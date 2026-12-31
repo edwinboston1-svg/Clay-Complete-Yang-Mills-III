@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PlaquetteArrangementChessboardJointBound4D/Forged_PlaquetteArrangementChessboardJointBound4D.lean:23:73: error: Application type mismatch: The argument
+  hmarg
+has type
+  (ymExpect4D G s β N fun U => h (orbitPlaqVal s n U 0 0 0 0)) ≤ W
+but is expected to have type
+  (ymExpect4D G s β N fun U => ∏ k₃, ∏ k₂, ∏ t₁, ∏ t₀, h (orbitPlaqVal s n U t₀ t₁ k₂ k₃)) ≤
+    ∏ _k₃, ∏ _k₂, ∏ _t₁, ∏ _t₀, W
+in the application
+  ymExpect4D_orbit_set_joint_le n hN h2 h3 hs hs_conj hs_inv β hh hh0 hW hmarg
+LEAN_RC=1

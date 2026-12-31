@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.FourthPrivate.eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.FourthPrivate.product_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.FourthPrivate.walk_price' depends on axioms: [propext, Classical.choice, Quot.sound]

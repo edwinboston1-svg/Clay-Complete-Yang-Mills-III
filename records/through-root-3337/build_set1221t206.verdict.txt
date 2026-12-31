@@ -1,0 +1,8 @@
+the set 1221t206: the root build of 2026-12-21 02:31:09 at HEAD e90b2b43a3 plus the module and its root line
+CB_RC=0
+37105:✔ [11245/11246] Built Aperanton (18s)
+37106:Build completed successfully (11246 jobs).
+error lines in the build: 0
+root 1953, TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D: 37104:✔ [11244/11246] Built Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 35 questions, 35 answers, 35 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

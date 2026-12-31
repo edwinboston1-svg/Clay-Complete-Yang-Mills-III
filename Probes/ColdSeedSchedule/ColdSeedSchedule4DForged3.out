@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdSeedSchedule/ColdSeedSchedule4DForged3.lean:38:2: error: Type mismatch
+  hcold m
+has type
+  swapDefect4D G L.carrier.wilsonPlaq (β_lat m) (nb m) ≤ 1 / 80
+but is expected to have type
+  swapDefect4D G L.carrier.wilsonPlaq (β_lat m) (rungN M m) ≤ 1 / 80
+LEAN_RC=1

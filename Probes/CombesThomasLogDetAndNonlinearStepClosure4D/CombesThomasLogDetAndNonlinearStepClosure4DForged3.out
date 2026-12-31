@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CombesThomasLogDetAndNonlinearStepClosure4D/CombesThomasLogDetAndNonlinearStepClosure4DForged3.lean:56:46: error: Application type mismatch: The argument
+  hq_bad
+has type
+  ↑(Fintype.card (Fin 2)) * η * (2 / (1 - Real.exp (-(κ / 8)))) ^ 4 ≤ 1
+but is expected to have type
+  ↑(Fintype.card (Fin 2)) * η * (2 / (1 - Real.exp (-(κ / 8)))) ^ 4 < 1
+in the application
+  combesThomas_log_det_rem3_banach_and_wrap_le hκ hη hK hq_bad
+LEAN_RC=1

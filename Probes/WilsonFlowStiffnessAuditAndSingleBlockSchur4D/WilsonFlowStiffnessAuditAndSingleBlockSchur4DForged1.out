@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WilsonFlowStiffnessAuditAndSingleBlockSchur4D/WilsonFlowStiffnessAuditAndSingleBlockSchur4DForged1.lean:31:14: error: Application type mismatch: The argument
+  hO2_weak
+has type
+  0 ≤ ∫ (ω : Link4D (cube4 2) → SU2Group), O ω ^ 2 ∂linkHaar4D SU2Group (cube4 2)
+but is expected to have type
+  0 < ∫ (ω : Link4D (cube4 2) → SU2Group), O ω ^ 2 ∂linkHaar4D SU2Group (cube4 2)
+in the application
+  cramerRao_uvOrthogonal_estimator_leaves_bare_contact_wall (linkHaar4D SU2Group (cube4 2)) H J_IR J_UV O hIR_m hUV_m
+    hO_m hIR_b hUV_b hO_b hH_decomp hO2_weak
+LEAN_RC=1

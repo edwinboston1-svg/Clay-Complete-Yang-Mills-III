@@ -1,0 +1,103 @@
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.partMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.partOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.partSum_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.partMass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.partMass_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.one_sub_partOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.partOf_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.partOf_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.partOf_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.partMass_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.partOf_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.partMass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.abs_partMass_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.slowWeight_partMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.abs_partOf_sub_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.cross_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.wide_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.thin_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.norm_mixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.wideRest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.thinRest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.abs_exp_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.abs_rests_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.abs_rests_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.wide_mixed_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.thin_mixed_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.scale_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.norm_far_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.mixedLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.mixedFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.farField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.slowParts_of_logistic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D.weighted_turn_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

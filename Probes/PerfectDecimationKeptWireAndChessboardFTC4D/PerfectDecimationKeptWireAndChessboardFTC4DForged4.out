@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PerfectDecimationKeptWireAndChessboardFTC4D/PerfectDecimationKeptWireAndChessboardFTC4DForged4.lean:15:42: error: Application type mismatch: The argument
+  hx_weak
+has type
+  0 < x
+but is expected to have type
+  2 < x
+in the application
+  gd_single_plaq_mgf_chernoff_eq hx_weak
+LEAN_RC=1

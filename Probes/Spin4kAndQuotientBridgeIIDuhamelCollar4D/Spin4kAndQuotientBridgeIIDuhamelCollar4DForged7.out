@@ -1,0 +1,42 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Spin4kAndQuotientBridgeIIDuhamelCollar4D/Spin4kAndQuotientBridgeIIDuhamelCollar4DForged7.lean:98:82: error: Application type mismatch: The argument
+  hcol_b
+has type
+  ∀ τ ∈ Set.Icc 0 1,
+    ∀ q ∈ ballCollarPlaqFinset M R p.1,
+      |duhamelActionCovPair (ballLinkHaar SU2Group M R p.1)
+            (fun u_in ↦
+              ballBulkAction (duhamelBridgePlaq s_F s_T β_sc β_G t) 1 M R p.1 u_in +
+                ballCollarAction (duhamelBridgePlaq s_F s_T β_sc β_G t) 1 M R p.1 (fun x ↦ 1) u_in)
+            (fun u_in ↦
+              ballBulkAction (duhamelBridgePlaq s_F s_T β_sc β_G t) 1 M R p.1 u_in +
+                ballCollarAction (duhamelBridgePlaq s_F s_T β_sc β_G t) 1 M R p.1 (fun x ↦ 1) u_in)
+            (fun u_in ↦ Y (patchBallLinks M R p.1 u_in fun x ↦ 1))
+            (fun u_in ↦
+              1 *
+                (duhamelBridgePlaq s_F s_T β_sc β_G t (plaquetteHolonomy4D (patchBallLinks M R p.1 u_in fun x ↦ 1) q) -
+                  duhamelBridgePlaq s_F s_T β_sc β_G t (plaquetteHolonomy4D (patchBallLinks M R p.1 u_in fun x ↦ 1) q)))
+            τ| ≤
+        η_col fun x ↦ 1
+but is expected to have type
+  ∀ W ∈ shiftedSpanningCutSetGoodEvent4D F_sc ε₀ M (R + 2) p.1,
+    ∀ τ ∈ Set.Icc 0 1,
+      ∀ q ∈ ballCollarPlaqFinset M R p.1,
+        |duhamelActionCovPair (ballLinkHaar SU2Group M R p.1)
+              (fun u_in ↦
+                ballBulkAction (duhamelBridgePlaq s_F s_T β_sc β_G t) 1 M R p.1 u_in +
+                  ballCollarAction (duhamelBridgePlaq s_F s_T β_sc β_G t) 1 M R p.1 (fun x ↦ 1) u_in)
+              (fun u_in ↦
+                ballBulkAction (duhamelBridgePlaq s_F s_T β_sc β_G t) 1 M R p.1 u_in +
+                  ballCollarAction (duhamelBridgePlaq s_F s_T β_sc β_G t) 1 M R p.1 W u_in)
+              (fun u_in ↦ Y (patchBallLinks M R p.1 u_in fun x ↦ 1))
+              (fun u_in ↦
+                1 *
+                  (duhamelBridgePlaq s_F s_T β_sc β_G t (plaquetteHolonomy4D (patchBallLinks M R p.1 u_in W) q) -
+                    duhamelBridgePlaq s_F s_T β_sc β_G t
+                      (plaquetteHolonomy4D (patchBallLinks M R p.1 u_in fun x ↦ 1) q)))
+              τ| ≤
+          η_col W
+in the application
+  (shiftedSpanningCutSet_exterior_and_bridgeII_duhamel_collar_split F_sc ε₀).right.right hsF hsT β_sc β_G t hR1 p hΨ_c
+    hY_c hΨ_ext hY_loc hBΨ hBY hΨ_b hY_b hη_c hη_nn hcol_b
+LEAN_RC=1

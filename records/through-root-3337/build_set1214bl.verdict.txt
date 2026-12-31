@@ -1,0 +1,9 @@
+the changed texts of 3 module(s): the root build of 2026-12-15 06:44:47 at HEAD cbd7d7ec89 plus the changes, 1335 root lines
+modules: ColdSublevelSuperExpSlopeAndFeynmanHellmann4D ZerosAtTheFirstCouplingWithNoColdBoxAndTheLastColdCouplingsOfTheLadder4D ExactCurvedWilsonHessianAndParamagneticSplit4D
+CB_RC=0
+37027:✔ [10627/10628] Built Aperanton (40s)
+37028:Build completed successfully (10628 jobs).
+modules built in this build: 3
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_ColdSublevelSuperExpSlopeAndFeynmanHellmann4D: LEAN_RC=0, 22 asked, 22 on axioms, 0 on none; ColdSublevelSuperExpSlopeAndFeynmanHellmann4DProbe: LEAN_RC=0, 0 asked, 0 on axioms, 0 on none; Axioms_ZerosAtTheFirstCouplingWithNoColdBoxAndTheLastColdCouplingsOfTheLadder4D: LEAN_RC=0, 15 asked, 15 on axioms, 0 on none; Axioms_ExactCurvedWilsonHessianAndParamagneticSplit4D: LEAN_RC=0, 47 asked, 47 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

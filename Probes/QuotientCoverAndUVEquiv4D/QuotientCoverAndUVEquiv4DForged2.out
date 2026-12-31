@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientCoverAndUVEquiv4D/QuotientCoverAndUVEquiv4DForged2.lean:35:47: error: Application type mismatch: The argument
+  hdiff_bad
+has type
+  ∀ (n : ℕ) (F : ↥(OffDiagSchwartzSubmodule n)), Tendsto (fun k ↦ (Sk₁ k n) F - (Sk₂ k n) F) atTop (𝓝 1)
+but is expected to have type
+  ∀ (n : ℕ) (F : ↥(OffDiagSchwartzSubmodule n)), Tendsto (fun k ↦ (Sk₁ k n) F - (Sk₂ k n) F) atTop (𝓝 0)
+in the application
+  meshContraction_of_asymptotic_schwinger_diff hdiff_bad
+LEAN_RC=1

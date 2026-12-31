@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CouplingWeightedUR6bAndColoredSlabContraction4D/CouplingWeightedUR6bAndColoredSlabContraction4DForged4.lean:21:68: error: Application type mismatch: The argument
+  hM_bad
+has type
+  0 ≤ 0
+but is expected to have type
+  0 < 0
+in the application
+  @unboundedCold_of_continuous_linear_slopes G inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³ inst✝² inst✝¹ inst✝ L₀ 0 hM_bad
+LEAN_RC=1

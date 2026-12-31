@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BlockedWeightSchurExtraction4D/BlockedWeightSchurExtraction4DForged3.lean:33:2: error: Type mismatch
+  (checkerboardMode4D_schur_le_two_thirds_plaq L_c).right.left
+has type
+  quadFormMat (schurCoarseMat (boxFull4D L_c) aBlockUV) (checkerboardMode4D L_c) ≤
+    2 / 3 * coarsePlaqQuad (boxFull4D L_c) (checkerboardMode4D L_c)
+but is expected to have type
+  quadFormMat (schurCoarseMat (boxFull4D L_c) aBlockUV) (checkerboardMode4D L_c) ≤
+    1 / 3 * coarsePlaqQuad (boxFull4D L_c) (checkerboardMode4D L_c)
+LEAN_RC=1

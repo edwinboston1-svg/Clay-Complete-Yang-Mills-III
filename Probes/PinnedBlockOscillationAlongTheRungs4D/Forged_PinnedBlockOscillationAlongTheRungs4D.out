@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedBlockOscillationAlongTheRungs4D/Forged_PinnedBlockOscillationAlongTheRungs4D.lean:44:2: error: Type mismatch
+  htrue
+has type
+  OscLe (levelBlock s aSeq β Nc r j fun U => ∑ c' ∈ t, φ' c' U) (↑(#t) * K)
+but is expected to have type
+  OscLe (levelBlock s aSeq β Nc r j fun U => ∑ c' ∈ t, φ' c' U) K
+LEAN_RC=1

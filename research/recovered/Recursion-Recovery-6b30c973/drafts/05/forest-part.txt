@@ -1,0 +1,21 @@
+### A compatible zero contribution at the beginning of every layer
+
+One can shorten the sum further without changing the order across layers. Here are the exact counts, including the low and high corner. In one box abbreviate the base radius by $b_j$ and write $h=2b_j-1$, $J=\{-b_j+1,\ldots,b_j-1\}$. The separator $I_j$ consists of the following disjoint sets.
+
+* At a base with one coordinate $+b_j$ and all others in $J$, take the three tangential links.
+* At a base with one coordinate $-b_j$ and all others in $J$, take all four links.
+* At a base with one coordinate $-b_j$, one $+b_j$, and all others in $J$, take only the link in the positive direction of the negative coordinate.
+
+Indeed a face has bases $x,x+\hat\mu,x+\hat\nu$. If $x$ is inside, any layer link in that face is tangential on a high side. If $x$ is outside and $x+\hat\mu$ is inside then $x$ has a single low coordinate $-b_j$ and the link with base $x+\hat\nu$ points in direction $\mu$. This gives exactly the last two cases, including the high corner when $x_\nu=b_j-1$. The converse follows by taking the indicated face with its base inside or one step before the interior in the low direction. Consequently the count is $28h^3+12h^2$.
+
+For each of the four high sides use a spanning tree of its $J^3$ tangential grid. Attach it to one low-high corner by a link of the third kind, entering at a vertex with one of its other coordinates $-b_j+1$. This gives $4h^3$ links. In addition for each vertex of $J^4$ with at least one coordinate $-b_j+1$, choose one of those coordinates and read the incoming link from that low side. This adds $h^4-(h-1)^4$ links. Call their union $\mathcal T_j$. The two sets have disjoint free vertex sets. The low-side tails can serve as fixed roots. A corner tail serves as a fixed root for a high component. One can order the readings from those roots outwards, taking all $s$ repetitions of each selected link before the remaining early links.
+
+Every nonroot vertex in this forest is free of earlier observations. A previously read link based at radius greater than $b_j$ can reach radius $b_j$ only at a low coordinate $-b_j$. The high grid vertices have none and the new interior heads are strictly inside. The outer pins in the one-origin test miss these vertices as well. This is also why a low corner cannot just be counted as a new unobserved vertex.
+
+Conditional on the incoming data, independent Haar vertex rotations at all the nonroot vertices preserve the ordinary and tilted actions, all previous likelihoods, the heads and the fixed charge cut. Given the old field, applying these rotations makes the selected link values independent Haar. To see this expose the rotations in tree order. Each next edge has a new independent endpoint rotation, even with the old field and all earlier rotations fixed. Integrating this invariance identity against any gauge-invariant observable shows that the entire forest is independent of that observable under the incoming law. Hence at **every** history within these readings $p_i=q_i$ and $a_i=0$, including after any number of previous repetitions of the same link. The prediction of the next bit itself need not be fair. This exact vanishing holds for both signs of each head and for every interpolation. It uses gauge invariance of the fixed cut. It need not persist under a trial pin touching a nonroot vertex.
+
+Define $\mathcal E^\circ$ by deleting these forest readings from $\mathcal E$ only in the sum. Their data remain in all histories. The exact number of possibly charged links per box and layer is now
+$$
+    20h^3+18h^2-4h+1 .
+$$
+Thus the bit count in the remaining sum is $(2400+o(1))n\beta^2 R^{11+\eta}$, since $\sum_{b=R+1}^{2R}(2b-1)^3=(30+o(1))R^4$. The complete experiment has $(3840+o(1))n\beta^2 R^{16}$ bits by summing $4[(2b+1)^4-(2b-1)^4]$ links per layer and four coordinates each. The remaining fraction is $(5/8+o(1))R^{-5+\eta}$. This is an exact use of a gauge forest and the separator in one chronology. No zero price is claimed on subsequent cycle closures.

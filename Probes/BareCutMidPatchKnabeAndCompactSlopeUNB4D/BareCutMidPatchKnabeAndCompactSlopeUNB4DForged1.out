@@ -1,0 +1,102 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BareCutMidPatchKnabeAndCompactSlopeUNB4D/BareCutMidPatchKnabeAndCompactSlopeUNB4DForged1.lean:64:4: error: Application type mismatch: The argument
+  hpatch_bent
+has type
+  ∀ (B : ℝ),
+    ∃ β,
+      B ≤ β ∧
+        0 ≤ β ∧
+          ∃ m,
+            2 ≤ m ∧
+              ∃ Γ_m,
+                18 / ↑m < Γ_m ∧
+                  ∀ (L_min : ℕ),
+                    ∃ L,
+                      ∃ (x : NeZero L),
+                        m ≤ L ∧
+                          L_min ≤ L ∧
+                            (∀ τ ∈ Set.Icc 0 1,
+                                ∀ u ∈ Set.Icc 0 1,
+                                  ∀ (x₀ : Site4D (boxHalf4D L)) (ω : Link4D (boxHalf4D L) → SU3Group)
+                                    {g : (↥(dressedCubePatch4D m x₀) → SU3Group) → ℝ} {Kg : ℝ},
+                                    Measure.Obs g Kg →
+                                      IsInteriorPatchGaugeInvariant m x₀ g →
+                                        Γ_m *
+                                            gibbsVar (probHaar SU3Group)
+                                              (fun σ ↦
+                                                cutMidSlabBoltzmann4D L (charPlaq SU3Group su3FundRep) β τ u
+                                                  (patchUpdate ω σ))
+                                              g ≤
+                                          heatBathDirichlet (probHaar SU3Group)
+                                            (fun σ ↦
+                                              cutMidSlabBoltzmann4D L (charPlaq SU3Group su3FundRep) β τ u
+                                                (patchUpdate ω σ))
+                                            g) ∧
+                              ∀ τ ∈ Set.Icc 0 1,
+                                ∀ u ∈ Set.Icc 0 1,
+                                  ∀ (x₀ : Site4D (boxFull4D L)) (ω : Link4D (boxFull4D L) → SU3Group)
+                                    {g : (↥(dressedCubePatch4D m x₀) → SU3Group) → ℝ} {Kg : ℝ},
+                                    Measure.Obs g Kg →
+                                      IsInteriorPatchGaugeInvariant m x₀ g →
+                                        Γ_m *
+                                            gibbsVar (probHaar SU3Group)
+                                              (fun σ ↦
+                                                cutMidSlabBoltzmann4D L (charPlaq SU3Group su3FundRep) β τ u
+                                                  (patchUpdate ω σ))
+                                              g ≤
+                                          heatBathDirichlet (probHaar SU3Group)
+                                            (fun σ ↦
+                                              cutMidSlabBoltzmann4D L (charPlaq SU3Group su3FundRep) β τ u
+                                                (patchUpdate ω σ))
+                                            g
+but is expected to have type
+  ∀ (B : ℝ),
+    ∃ β,
+      B ≤ β ∧
+        0 ≤ β ∧
+          ∃ m,
+            2 ≤ m ∧
+              ∃ Γ_m,
+                36 / ↑m < Γ_m ∧
+                  ∀ (L_min : ℕ),
+                    ∃ L,
+                      ∃ (x : NeZero L),
+                        m ≤ L ∧
+                          L_min ≤ L ∧
+                            (∀ τ ∈ Set.Icc 0 1,
+                                ∀ u ∈ Set.Icc 0 1,
+                                  ∀ (x₀ : Site4D (boxHalf4D L)) (ω : Link4D (boxHalf4D L) → SU3Group)
+                                    {g : (↥(dressedCubePatch4D m x₀) → SU3Group) → ℝ} {Kg : ℝ},
+                                    Measure.Obs g Kg →
+                                      IsInteriorPatchGaugeInvariant m x₀ g →
+                                        Γ_m *
+                                            gibbsVar (probHaar SU3Group)
+                                              (fun σ ↦
+                                                cutMidSlabBoltzmann4D L (charPlaq SU3Group su3FundRep) β τ u
+                                                  (patchUpdate ω σ))
+                                              g ≤
+                                          heatBathDirichlet (probHaar SU3Group)
+                                            (fun σ ↦
+                                              cutMidSlabBoltzmann4D L (charPlaq SU3Group su3FundRep) β τ u
+                                                (patchUpdate ω σ))
+                                            g) ∧
+                              ∀ τ ∈ Set.Icc 0 1,
+                                ∀ u ∈ Set.Icc 0 1,
+                                  ∀ (x₀ : Site4D (boxFull4D L)) (ω : Link4D (boxFull4D L) → SU3Group)
+                                    {g : (↥(dressedCubePatch4D m x₀) → SU3Group) → ℝ} {Kg : ℝ},
+                                    Measure.Obs g Kg →
+                                      IsInteriorPatchGaugeInvariant m x₀ g →
+                                        Γ_m *
+                                            gibbsVar (probHaar SU3Group)
+                                              (fun σ ↦
+                                                cutMidSlabBoltzmann4D L (charPlaq SU3Group su3FundRep) β τ u
+                                                  (patchUpdate ω σ))
+                                              g ≤
+                                          heatBathDirichlet (probHaar SU3Group)
+                                            (fun σ ↦
+                                              cutMidSlabBoltzmann4D L (charPlaq SU3Group su3FundRep) β τ u
+                                                (patchUpdate ω σ))
+                                            g
+in the application
+  unboundedCold_of_bareCutMidSlab_patch_thirtySix_div_m (continuous_charPlaq SU3Group su3FundRep)
+    (charPlaq_conj SU3Group su3FundRep) (fun g ↦ abs_charPlaq_le_dim SU3Group su3FundRep g) hpatch_bent
+LEAN_RC=1

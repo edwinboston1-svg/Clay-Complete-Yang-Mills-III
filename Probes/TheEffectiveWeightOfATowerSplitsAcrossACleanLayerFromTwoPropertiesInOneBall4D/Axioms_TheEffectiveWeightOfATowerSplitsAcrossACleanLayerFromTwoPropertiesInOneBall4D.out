@@ -1,0 +1,22 @@
+'Aperanton.EffectiveWeightOfATowerFromBowls4D.logFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EffectiveWeightOfATowerFromBowls4D.expo_logFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EffectiveWeightOfATowerFromBowls4D.prod_expo_logFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerFromBowls4D.site_logPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EffectiveWeightOfATowerFromBowls4D.innerCount' depends on axioms: [propext]
+'Aperanton.EffectiveWeightOfATowerFromBowls4D.MiddleFits' does not depend on any axioms
+'Aperanton.EffectiveWeightOfATowerFromBowls4D.spacing_eq_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerFromBowls4D.numbers_siteTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerFromBowls4D.BallInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EffectiveWeightOfATowerFromBowls4D.inputs_of_bowls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerFromBowls4D.effWeight_exchange_of_bowls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

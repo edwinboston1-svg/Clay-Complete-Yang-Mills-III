@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DefectCurvatureSeamCovariance4D/DefectCurvatureSeamCovariance4DForged1.lean:36:2: error: Type mismatch
+  defectCurvature_eq_pairedBulk_sub_antipodal hs β L
+has type
+  defectCurvature s β L =
+    16 * ↑L ^ 4 *
+      (∑ z, (siteActionCov G s β (boxHalf4D L) 0 z - siteActionCov G s β (boxFull4D L) 0 (embedSite0 L z)) -
+        ∑ z, siteActionCov G s β (boxFull4D L) 0 (embedSite1 L z))
+but is expected to have type
+  defectCurvature s β L =
+    16 * ↑L ^ 4 * ∑ z, (siteActionCov G s β (boxHalf4D L) 0 z - siteActionCov G s β (boxFull4D L) 0 (embedSite0 L z))
+LEAN_RC=1

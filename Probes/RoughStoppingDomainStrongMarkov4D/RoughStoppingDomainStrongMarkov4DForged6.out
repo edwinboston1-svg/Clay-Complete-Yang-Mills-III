@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RoughStoppingDomainStrongMarkov4D/RoughStoppingDomainStrongMarkov4DForged6.lean:63:85: error: Application type mismatch: The argument
+  hγ_lf_weak
+has type
+  0 ≤ γ_lf
+but is expected to have type
+  0 < γ_lf
+in the application
+  faithful_hoffB_of_stoppingDom_subexp_mgf_and_spanTail F_sc hℓ hC_mgf hM_mgf hC_lf hγ_lf_weak
+LEAN_RC=1

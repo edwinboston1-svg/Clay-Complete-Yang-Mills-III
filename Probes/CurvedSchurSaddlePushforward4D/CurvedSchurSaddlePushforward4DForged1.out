@@ -1,0 +1,88 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedSchurSaddlePushforward4D/CurvedSchurSaddlePushforward4DForged1.lean:145:4: error: Application type mismatch: The argument
+  hElf_h_bad
+has type
+  let s := L.carrier.wilsonPlaq;
+  let W_fluct_h := oneStepFluctWeight G s β_bare a₀ β_orth c_rect;
+  let W_fluct_f := oneStepFluctWeight G s β_bare a₀ β_orth c_rect;
+  let Φ_loc := extractedPatchPotential W_fluct_f;
+  let W_pin_h := pinnedMobiusActivity W_fluct_h M₀;
+  let R_raw_h := fun U ↦
+    localPatchAction4D (extractedPatchPotential W_fluct_h) U - localPatchAction4D Φ_loc U +
+      extractedWrapRemainder W_fluct_h M₀ U;
+  let R_cut_h := fun U ↦ coarseSmallFieldCutoff s δ₀ U * R_raw_h U;
+  let S_cl_h := S_cl_step s a₀ (S_cl_zero s);
+  let base_h :=
+    dressedBoltzmann4D s 0 c_rect fun U' ↦
+      -β_orth * S_cl_h U' + localPatchAction4D Φ_loc U' + pinnedLongPolymerAction4D W_pin_h U';
+  let z_half := W_fluct_h fun x ↦ 1;
+  let E_lf_tot_h := fun U ↦
+    stepSmallFieldWeight G s (β_bare * a₀) (wilsonBoltzmann4D s β_bare) U - z_half * base_h U * Real.exp (R_cut_h U) +
+      stepLargeFieldWeight G s (β_bare * a₀) (wilsonBoltzmann4D s β_bare) U;
+  ∫ (U : Link4D (boxHalf4D M₀) → G), |E_lf_tot_h U| ∂linkHaar4D G (boxHalf4D M₀) ≤
+    1 / 1280 *
+      (z_half *
+        dressedPartition4D G s 0 c_rect (boxHalf4D M₀) fun U' ↦
+          -β_orth * S_cl_h U' + localPatchAction4D Φ_loc U' + pinnedLongPolymerAction4D W_pin_h U' + R_cut_h U')
+but is expected to have type
+  ∫ (U : Link4D (boxHalf4D M₀) → G),
+      |(fun U ↦
+            stepSmallFieldWeight G L.carrier.wilsonPlaq (β_bare * a₀) (wilsonBoltzmann4D L.carrier.wilsonPlaq β_bare)
+                  U -
+                (oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect fun x ↦ 1) *
+                    dressedBoltzmann4D L.carrier.wilsonPlaq 0 c_rect
+                      (fun U' ↦
+                        -β_orth * S_cl_step L.carrier.wilsonPlaq a₀ (S_cl_zero L.carrier.wilsonPlaq) U' +
+                            localPatchAction4D
+                              (extractedPatchPotential
+                                (oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect))
+                              U' +
+                          pinnedLongPolymerAction4D
+                            (pinnedMobiusActivity (oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect)
+                              M₀)
+                            U')
+                      U *
+                  Real.exp
+                    ((fun U ↦
+                        coarseSmallFieldCutoff L.carrier.wilsonPlaq δ₀ U *
+                          (fun U ↦
+                              localPatchAction4D
+                                    (extractedPatchPotential
+                                      (oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect))
+                                    U -
+                                  localPatchAction4D
+                                    (extractedPatchPotential
+                                      (oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect))
+                                    U +
+                                extractedWrapRemainder
+                                  (oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect) M₀ U)
+                            U)
+                      U) +
+              stepLargeFieldWeight G L.carrier.wilsonPlaq (β_bare * a₀) (wilsonBoltzmann4D L.carrier.wilsonPlaq β_bare)
+                U)
+          U| ∂linkHaar4D G (boxHalf4D M₀) ≤
+    1 / 5120 *
+      ((oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect fun x ↦ 1) *
+        dressedPartition4D G L.carrier.wilsonPlaq 0 c_rect (boxHalf4D M₀) fun U' ↦
+          -β_orth * S_cl_step L.carrier.wilsonPlaq a₀ (S_cl_zero L.carrier.wilsonPlaq) U' +
+                localPatchAction4D
+                  (extractedPatchPotential (oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect)) U' +
+              pinnedLongPolymerAction4D
+                (pinnedMobiusActivity (oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect) M₀) U' +
+            (fun U ↦
+                coarseSmallFieldCutoff L.carrier.wilsonPlaq δ₀ U *
+                  (fun U ↦
+                      localPatchAction4D
+                            (extractedPatchPotential
+                              (oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect))
+                            U -
+                          localPatchAction4D
+                            (extractedPatchPotential
+                              (oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect))
+                            U +
+                        extractedWrapRemainder (oneStepFluctWeight G L.carrier.wilsonPlaq β_bare a₀ β_orth c_rect) M₀ U)
+                    U)
+              U')
+in the application
+  schurDressedTube_oneStep_of_curved_decomp G L hM₀ hβ_bare ha₀_pos ha₀_le hβ_lo hβ_hi hcrect hδ₀ hΦ_bd hΦ_osc hpoly_f
+    hpoly_h hRh_sm hRf_sm hElf_h_bad
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdCubeAllAxisCellCovAndTail4D/ColdCubeAllAxisCellCovAndTail4DForged2.lean:39:58: error: Application type mismatch: The argument
+  hd_bent
+has type
+  0 ≤ torusInfDist (2 * M) x w
+but is expected to have type
+  3 ≤ torusInfDist (2 * M) x w
+in the application
+  cold_cube_cube_torusInfDist_abs_le SU2Group R hβ hN₀ hcold k hk M hM hM4 x w hd_bent
+LEAN_RC=1

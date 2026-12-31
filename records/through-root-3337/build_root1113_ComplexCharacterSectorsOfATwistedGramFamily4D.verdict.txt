@@ -1,0 +1,8 @@
+root 1113, ComplexCharacterSectorsOfATwistedGramFamily4D: the root build of 2026-12-10 17:54:43 at HEAD 613c1d8b6c plus the module and its root line
+CB_RC=0
+37140:✔ [10404/10406] Built Aperanton.ComplexCharacterSectorsOfATwistedGramFamily4D (17s)
+37141:✔ [10405/10406] Built Aperanton (16s)
+37142:Build completed successfully (10406 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 8 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

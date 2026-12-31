@@ -1,0 +1,167 @@
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.quat_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.intAt' does not depend on any axioms
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.intAt_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.intAt_update' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.intAt_succ' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.Reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.cell_eq_norm_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.reads_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.reads_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.exists_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.reads_link_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.fieldAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.unit_fieldAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.reads_fieldAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.shiftField_fieldAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.pt_rel' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.rel_lt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.sum_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.mem_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.places' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.mem_places' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.sum_places' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.near_of_mem_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.sum_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.sum_cubes_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.blockPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.siteNoise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.leastCorner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.frameExcess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.siteEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.blockPlaq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.siteNoise_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.cornerEnergy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.leastCorner_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.leastCorner_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.frameExcess_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.frameExcess_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.siteEnergy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.block_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.blockPlaq_pt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.corner_le_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.cell_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.norm_stepMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.siteEnergy_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.nearBlock_pt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.exists_place_of_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.update_lt_two_mul' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.blockPlaq_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.stepMean_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.frameExcess_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.siteEnergy_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.exists_place_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.lineSpread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.linkCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.lineSpread_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.linkCost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.linkCost_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D.sum_linkCost_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

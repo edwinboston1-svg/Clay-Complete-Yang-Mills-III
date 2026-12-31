@@ -1,0 +1,10 @@
+'Aperanton.SemiNormLayeredExteriorFadingProbe.kat1_zero_semiNorm_and_eucl_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingProbe.kat2_twoCoord_isotropic_neg_and_three_layer_fading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingProbe.kat3_cube4_four_eight_shell_locality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

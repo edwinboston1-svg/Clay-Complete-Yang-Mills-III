@@ -1,0 +1,5 @@
+'Aperanton.WindowOfTheFormProbe.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WindowOfTheFormProbe.ka2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WindowOfTheFormProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WindowOfTheFormProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

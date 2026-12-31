@@ -1,0 +1,8 @@
+TheSignedWilsonRatioFromTwoDisjointStarsInEachColourOfTheUnitCube4D. start 2026-12-26 18:19:45 228bf127a4.
+CB_RC=0 (lake build Aperanton.TheSignedWilsonRatioFromTwoDisjointStarsInEachColourOfTheUnitCube4D)
+✔ [10330/10330] Built Aperanton.TheSignedWilsonRatioFromTwoDisjointStarsInEachColourOfTheUnitCube4D (40s)
+Build completed successfully (10330 jobs).
+2836 registered imports checked together at 2e3c82cc8a plus the new module. LEAN_RC=0. Import list SHA256 040b33b547a1852eef6881df5d82d73528caf272be6c57d6e518ff8cc6b9514b
+Axiom probe LEAN_RC=0. 8 answers. 8 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the first-level bound 67/500 is replaced with 67/1000.
+SHA256 0e51ef171c2b1064a24f70b2da3f6528f3a05d63e1b3b13d212d44ae1c9621d8

@@ -1,0 +1,8 @@
+the set 1220t100: the root build of 2026-12-20 16:41:57 at HEAD 6b6d108105 plus the module and its root line
+CB_RC=0
+37105:✔ [11099/11100] Built Aperanton (18s)
+37106:Build completed successfully (11100 jobs).
+error lines in the build: 0
+root 1807, ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D: 37104:✔ [11098/11100] Built Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D (31s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 12 questions, 12 answers, 12 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

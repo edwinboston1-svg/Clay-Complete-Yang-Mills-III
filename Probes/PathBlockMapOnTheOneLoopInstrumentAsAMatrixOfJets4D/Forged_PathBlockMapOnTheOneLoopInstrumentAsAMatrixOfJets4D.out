@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PathBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D/Forged_PathBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.lean:21:2: error: Type mismatch
+  map_c0_jetAdjoint P
+has type
+  (jetAdjoint P).map Jet2.c0 = (P.map Jet2.c0)ᴴ
+but is expected to have type
+  (jetAdjoint P).map Jet2.c0 = (P.map Jet2.c0)ᵀ
+LEAN_RC=1

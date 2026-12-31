@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverBallCondOPETaylorAndWardAnomaly4D/IdentityCoverBallCondOPETaylorAndWardAnomaly4DForged2.lean:64:14: error: Application type mismatch: The argument
+  ha_weak
+has type
+  0 ≤ δ
+but is expected to have type
+  ↑(2 * (r_sd + r_chan + 2)) * a ≤ δ
+in the application
+  spectatorLinkContactOp_eq_zero_of_offDiag_sep s β ha hδ ha_weak
+LEAN_RC=1

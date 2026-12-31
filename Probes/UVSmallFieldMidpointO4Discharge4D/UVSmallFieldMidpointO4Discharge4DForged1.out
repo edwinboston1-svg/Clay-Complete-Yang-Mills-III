@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSmallFieldMidpointO4Discharge4D/UVSmallFieldMidpointO4Discharge4DForged1.lean:26:2: error: Type mismatch
+  centralDiff24Face_vs_oneSided_symbol_parity_foil.right
+has type
+  (Real.cos (1 / 5 * 1) - 1) / (1 / 5) < 0
+but is expected to have type
+  (Real.cos (1 / 5 * 1) - 1) / (1 / 5) = 0
+LEAN_RC=1

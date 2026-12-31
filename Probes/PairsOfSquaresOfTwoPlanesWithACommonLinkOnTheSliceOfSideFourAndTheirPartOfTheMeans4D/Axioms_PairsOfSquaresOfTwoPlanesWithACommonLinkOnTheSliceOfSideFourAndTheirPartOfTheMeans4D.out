@@ -1,0 +1,45 @@
+'Aperanton.PairsOfTwoPlanes4D.condLink_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.norm_condLink_le_of_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.tupOf_update_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.mean_of_three_sides_at_a_free_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.abs_integral_six_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.integral_condList_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.integral_linkLev_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.mem_sideOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.choicePart_sixWalk_le_of_one_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.dirOne' depends on axioms: [propext]
+'Aperanton.PairsOfTwoPlanes4D.dirTwo' depends on axioms: [propext]
+'Aperanton.PairsOfTwoPlanes4D.placeAt' depends on axioms: [propext]
+'Aperanton.PairsOfTwoPlanes4D.across' depends on axioms: [propext]
+'Aperanton.PairsOfTwoPlanes4D.across_ne' depends on axioms: [propext]
+'Aperanton.PairsOfTwoPlanes4D.Corner' does not depend on any axioms
+'Aperanton.PairsOfTwoPlanes4D.cornerP' depends on axioms: [propext, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.cornerS' depends on axioms: [propext, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.cornerI' depends on axioms: [propext]
+'Aperanton.PairsOfTwoPlanes4D.cornerI'' depends on axioms: [propext]
+'Aperanton.PairsOfTwoPlanes4D.cornerAt' depends on axioms: [propext, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.common_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.link_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.disjoint_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.far_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.sites_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.trL_origin' depends on axioms: [propext, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.cornerP_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.cornerS_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.corner_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.corner_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.corner_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.corner_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.corner_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.cornerChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.cornerChoice_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.card_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.sum_choicePart_corner_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairsOfTwoPlanes4D.sum_means_le_rect_add_corner_add_rest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

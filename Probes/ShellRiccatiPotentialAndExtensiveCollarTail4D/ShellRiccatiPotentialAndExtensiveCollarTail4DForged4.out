@@ -1,0 +1,20 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ShellRiccatiPotentialAndExtensiveCollarTail4D/ShellRiccatiPotentialAndExtensiveCollarTail4DForged4.lean:56:49: error: Application type mismatch: The argument
+  hshell_bad
+has type
+  ∀ (r : ℕ),
+    R ≤ r →
+      r < R_cut →
+        ∀ W ∈ E_sh r,
+          ballCondExpect G s β M (2 * r) z (fun U ↦ Real.exp (t * ballIncrement G s β M r (2 * r) z Φ U + V r U)) W ≤
+            Real.exp (1 / 2 * (C_sh / ↑r ^ 3) ^ 2 * t ^ 2 + V (2 * r) W)
+but is expected to have type
+  ∀ (r : ℕ),
+    R ≤ r →
+      r < R_cut →
+        ∀ W ∈ E_sh r,
+          ballCondExpect G s β M (2 * r) z (fun U ↦ Real.exp (t * ballIncrement G s β M r (2 * r) z Φ U + V r U)) W ≤
+            Real.exp (1 / 2 * (C_sh / ↑r ^ 4) ^ 2 * t ^ 2 + V (2 * r) W)
+in the application
+  ymExpect4D_indicator_dyadic_riccati_mgf_to_cutoff G hs β hR z hΦ c C_sh t V hV_cont hV_init E_sh hE_meas hE_ext
+    hshell_bad
+LEAN_RC=1

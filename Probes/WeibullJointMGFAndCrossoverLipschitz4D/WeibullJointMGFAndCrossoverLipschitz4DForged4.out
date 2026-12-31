@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WeibullJointMGFAndCrossoverLipschitz4D/WeibullJointMGFAndCrossoverLipschitz4DForged4.lean:32:15: error: Application type mismatch: The argument
+  hδ_uv_weak
+has type
+  0 ≤ δ_uv
+but is expected to have type
+  0 < δ_uv
+in the application
+  unboundedCold_crossing_of_uvStep_and_lipschitzGrid pts β_next hδ_uv_weak
+LEAN_RC=1

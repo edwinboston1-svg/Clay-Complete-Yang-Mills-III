@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CentralQuotientLocalEquiv4D/CentralQuotientLocalEquiv4DForged1.lean:129:4: error: Application type mismatch: The argument
+  hcold_bad
+has type
+  ∀ (m : ℕ), swapDefect4D G_sc F_sc.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ m) (dyadicConfBase M₀ m) ≤ 1 / 80
+but is expected to have type
+  ∀ (m : ℕ),
+    swapDefect4D G_sc F_sc.wilsonPlaq (killingCouplingRatio F_sc L * twoLoopBetaSchedule G L β_cross δβ m)
+        (dyadicConfBase ?m.913 m) ≤
+      1 / 80
+in the application
+  groundedYangMills4D_of_universalCover_transfer F_sc L hℓ hβc hδ_lo hδ_zero K hK_top hcold_bad
+LEAN_RC=1

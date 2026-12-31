@@ -1,0 +1,4 @@
+import Aperanton.TheCompatibleWindingRowsAgainstAnyListedWilsonOctagon4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindColumn.direction_count
+#print axioms Aperanton.WilsonHaarContraction4D.WindColumn.one_axis
+#print axioms Aperanton.WilsonHaarContraction4D.WindColumn.count

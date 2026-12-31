@@ -1,0 +1,4 @@
+import Aperanton.TheSimultaneousPredictionBlocksOfTheOrderedWilsonOctagonSquare4D
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonGram.strip_price
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonGram.budget
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonGram.ledger

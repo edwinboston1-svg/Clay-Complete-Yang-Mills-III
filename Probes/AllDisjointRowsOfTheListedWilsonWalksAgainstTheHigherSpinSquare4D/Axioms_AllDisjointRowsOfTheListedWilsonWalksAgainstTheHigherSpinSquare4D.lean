@@ -1,0 +1,25 @@
+import Aperanton.AllDisjointRowsOfTheListedWilsonWalksAgainstTheHigherSpinSquare4D
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.kernelPart
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.pair_kernel
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.off_row
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.square_all
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.square_three
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.line_all
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.disjoint_orders
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.outside
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.away
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.turn
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.contact
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.both
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.otherSquare
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.otherSquare_eq
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.orders_exact
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.leftContacts
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.after_disjoint
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.innerBonds
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.contactsLeft
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.returnCost
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.returns_have_both
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.contacts_bound
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.signed_price
+#print axioms Aperanton.WilsonHaarContraction4D.OffWalk.signed_difference

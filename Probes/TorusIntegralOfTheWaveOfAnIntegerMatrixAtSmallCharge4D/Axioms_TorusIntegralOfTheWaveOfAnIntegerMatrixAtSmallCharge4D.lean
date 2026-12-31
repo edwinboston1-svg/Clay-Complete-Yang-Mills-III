@@ -1,0 +1,36 @@
+import Aperanton.TorusIntegralOfTheWaveOfAnIntegerMatrixAtSmallCharge4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.ang
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.energy
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.Whole
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.gram
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.ang_smul
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.ang_add
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.continuous_energy
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.energy_nonneg
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.eq_zero_of_ang_eq_zero
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.gram_isHermitian
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.quadFormMat_gram
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.exists_coercive
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.abs_ang_le
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.exists_energy_ge
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.cube
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.measurableSet_cube
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.tendsto_mul_one_sub_cos
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.integrable_exp_neg_mul_sum_sq
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.tendsto_cube_integral
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.continuous_re_circle
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.turnOnce
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.continuous_turnOnce
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.map_turnOnce
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.integral_torus
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.torusHom
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.zpow_finsetSum
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.continuous_torusHom
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.torusHom_mul
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.torusHom_one
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.map_torusHom
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.re_torusHom_turnOnce
+#print axioms Aperanton.TorusIntegralOfAnIntegerMatrix4D.tendsto_torus_integral

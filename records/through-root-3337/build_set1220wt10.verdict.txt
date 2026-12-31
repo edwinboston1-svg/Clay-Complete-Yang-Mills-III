@@ -1,0 +1,8 @@
+the set 1220wt10: the root build of 2026-12-20 00:52:28 at HEAD c41a2da69f plus the module and its root line
+CB_RC=0
+37105:✔ [10900/10901] Built Aperanton (20s)
+37106:Build completed successfully (10901 jobs).
+error lines in the build: 0
+root 1608, DyadicTransportAndDualityForRestrictedWilsonSources4D: 37104:✔ [10899/10901] Built Aperanton.DyadicTransportAndDualityForRestrictedWilsonSources4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

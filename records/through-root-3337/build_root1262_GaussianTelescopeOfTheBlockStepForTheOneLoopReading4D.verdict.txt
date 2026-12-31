@@ -1,0 +1,8 @@
+root 1262, GaussianTelescopeOfTheBlockStepForTheOneLoopReading4D: the root build of 2026-12-12 09:03:56 at HEAD 25fcf57383 plus the module and its root line
+CB_RC=0
+37140:✔ [10553/10555] Built Aperanton.GaussianTelescopeOfTheBlockStepForTheOneLoopReading4D (19s)
+37141:✔ [10554/10555] Built Aperanton (23s)
+37142:Build completed successfully (10555 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 13 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+the set 1220t38: the root build of 2026-12-20 11:43:26 at HEAD 6815d527c0 plus the module and its root line
+CB_RC=0
+37105:✔ [11017/11018] Built Aperanton (16s)
+37106:Build completed successfully (11018 jobs).
+error lines in the build: 0
+root 1725, TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D: 37104:✔ [11016/11018] Built Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D (17s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 31 questions, 31 answers, 31 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

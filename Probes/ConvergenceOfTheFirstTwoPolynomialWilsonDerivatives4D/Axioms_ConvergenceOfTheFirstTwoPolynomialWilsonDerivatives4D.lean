@@ -1,0 +1,5 @@
+import Aperanton.ConvergenceOfTheFirstTwoPolynomialWilsonDerivatives4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonJet.su2

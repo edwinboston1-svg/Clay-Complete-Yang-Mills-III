@@ -1,0 +1,26 @@
+### 4.4 Linear costs at the actual optimizer
+
+The unshifted tangent budget in (126) is exponential in $n$. A linear statement at the optimizing normalization is stronger than just summing its unshifted upper bounds. Here is that statement under the preceding sufficient inputs or at the unconditional rate in §7.2. Use the joint cap $B'$ from (175), $Z=\lambda U$, $h_*=\min(B',e^{Z-c})$, $E_0 h_*=1$. It maximizes (175) by the pointwise concave tangent and normalization. Put $\Phi=E_0h_*(Z-\log h_*)$. Since $E_0 Z\ge0$ by the positive predictive drift, $0\le\Phi\le n\log D$. The shift satisfies
+$$
+ -2\|Z\|_\infty/B'\le c\le\Phi,\qquad
+ E_0 T_{B'}(Z-c)=1+\Phi-c .
+$$
+Indeed $|c|\le\|Z\|_\infty$ by normalization, $E_0\log h_*\le0$, and $E_0(Z-c-\log B')_+\le2\|Z\|_\infty/B'$ by the saturated mass bound. The upper estimate and identity use the maximizing scalar in the tangent formula. The raw transfer (172) holds with $-c$ added at **every** argument, since it uses the same increments and only a polynomial absolute bound on the arguments for the exceptional part. Consequently
+$$
+ \sum_i E_0\mathcal R_{i,B'}(\lambda U_{i-1}-c)
+ \le 1+n\log D+o(1).
+$$
+The initial tangent has simply been dropped. The positive price contains the true combined nonlinear response and entropy of (171). This is an $O(n)$ bound at the actual normalizing shift, conditional at fixed rate and unconditional at (182).
+
+The slope at a parent is generally different from $E_0[h_*\mid\text{parent}]$. To price the latter weighting on the original bits, use a strictly smaller moment parameter $0<a_0<\lambda$ with optimizer $h_{a_0}$ at the same cap. By testing it in (175) and using nonnegativity of the value at $a_0$,
+$$
+ E_{h_{a_0}} U\le\frac{n\log D}{\lambda-a_0},\qquad
+ D(h_{a_0}P_0\Vert P_0)\le\frac{a_0 n\log D}{\lambda-a_0}.
+$$
+The second bound pays all bit transitions. Given the second input of §3 with $\kappa'<\gamma_e$, apply the entropy inequality to $\eta H1_{G_e}$ and bound the complement using the actual cap and polynomial cost ceiling. This yields
+$$
+ E_{h_{a_0}} H\le
+ \eta^{-1}\left(\frac{a_0 n\log D}{\lambda-a_0}+\log(1+D_e^n)\right)+o(1).
+$$
+The conditional signed response paired with the changed predictive probabilities is $E_{h_{a_0}}(U-H)$ jointly by the bit identity at (175). Its absolute value after summation is bounded by the larger of the last two expectation bounds since $E_{h_{a_0}}U\ge0$. This does not control the sum of absolute responses and uses no likelihood cap on any held kernel. At the vanishing rate these formulas retain their displayed inverse-rate factors. The distinct weightings cannot be identified merely by using the same terminal cap.
+

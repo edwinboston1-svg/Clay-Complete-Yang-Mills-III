@@ -1,0 +1,7 @@
+'Aperanton.WilsonHaarContraction4D.HingeRows.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeRows.cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeRows.both_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeRows.no_duplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeRows.included' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeRows.exact_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeRows.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]

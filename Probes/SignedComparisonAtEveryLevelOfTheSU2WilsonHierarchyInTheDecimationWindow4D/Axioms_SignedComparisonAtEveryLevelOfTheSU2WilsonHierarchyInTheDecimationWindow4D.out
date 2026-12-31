@@ -1,0 +1,7 @@
+'Aperanton.WilsonInverseStep.log_haar_char_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.first_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.coarse_peak_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.uniform_cold_at_all_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.no_hot_level_in_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.coarse_cold_with_visible_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.OctagonAxis.colour_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OctagonAxis.census' depends on axioms: [propext, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OctagonAxis.count' depends on axioms: [propext, Classical.choice, Quot.sound]

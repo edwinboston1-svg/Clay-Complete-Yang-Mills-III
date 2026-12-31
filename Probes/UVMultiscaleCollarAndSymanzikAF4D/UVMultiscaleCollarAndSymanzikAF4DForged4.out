@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVMultiscaleCollarAndSymanzikAF4D/UVMultiscaleCollarAndSymanzikAF4DForged4.lean:21:4: error: Application type mismatch: The argument
+  hd_bad
+has type
+  0 < d
+but is expected to have type
+  d ≠ 4
+in the application
+  @d_ne_four_green_not_harmonic_and_corner_shift_o1_foils d hd_bad
+LEAN_RC=1

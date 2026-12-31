@@ -1,0 +1,8 @@
+the set 1220drv: the root build of 2026-12-20 10:33:29 -05:00 at HEAD a3352ae948 plus the module and its root line
+CB_RC=0
+✔ [11003/11004] Built Aperanton (26s)
+Build completed successfully (11004 jobs).
+error lines in the build: 0
+root 1711, ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D: ✔ [10265/10265] Built Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 31 questions, 31 answers, 31 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

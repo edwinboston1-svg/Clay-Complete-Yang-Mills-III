@@ -1,0 +1,87 @@
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.hasDerivAt_of_abs_sub_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.abs_slope_le_of_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.abs_slope_sub_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.rpow_neg_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.sum_rpow_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.exists_abs_le_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.integrable_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.ladNum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.ladNum_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.ladNum_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.continuous_ladNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.abs_ladNum_add_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.hasDerivAt_ladNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.ladBlock_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.hasDerivAt_ladWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.hasDerivAt_log_ladWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.hasDerivAt_ladBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.ladSpread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.ladBlock_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.ladBlock_finsetSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.sum_ladBlock_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.hasDerivAt_reading_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.hasDerivAt_reading_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.StepValues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.StepBends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.abs_reading_block_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.sum_errors_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.abs_reading_block_sub_le_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeInTheCouplingOfTheLevelsOfALadder4D.sum_reading_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IntegratedLayerCouplingContractionAndExteriorFading4D/Forged_IntegratedLayerCouplingContractionAndExteriorFading4D.lean:27:2: error: Type mismatch
+  pathCrossLipOn_layeredExterior hlt hκ hℓ hlam n hc hsc hA hB
+has type
+  PathCrossLipOn D a b (layeredExterior D a b A B n) (lam * (ℓ / κ) ^ n)
+but is expected to have type
+  PathCrossLipOn D a b (layeredExterior D a b A B n) (lam * (ℓ / κ) ^ (n + 1))
+LEAN_RC=1

@@ -1,0 +1,22 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4D/FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4DForged5.lean:106:4: error: Application type mismatch: The argument
+  hlf_span_bent
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      R₀ < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D SU2Group F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R)ᶜ.indicator fun x ↦ 1) ≤
+            C_lf * Real.exp (-(γ_lf * ↑R))
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D SU2Group F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R)ᶜ.indicator fun x ↦ 1) ≤
+            C_lf * Real.exp (-(γ_lf * ↑R))
+in the application
+  hoffB_of_freeSeam_bdryCov_and_extMGF F_sc hℓ hC_mgf hC_dip hC_lin hM_ext hC_lf hγ_lf huv_pos huv_le1 hR₀ hK_top hβ_top
+    Φ_ext hΦ_ext_meas hΦ_ext_nn hΦ_ext_one hΦ_ext_bdd hseam_dom hseam_full hext_mgf hlf_span_bent
+LEAN_RC=1

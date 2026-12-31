@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4D/IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4DForged4.lean:41:30: error: Application type mismatch: The argument
+  hδ_bad
+has type
+  Tendsto δβ_sc atTop atTop
+but is expected to have type
+  Tendsto δβ_sc atTop (𝓝 0)
+in the application
+  spanningCutSet_clayComplete4D_of_simplyConnected (sunIsCompactConnectedSimpleLieGroup N hN)
+    (sunFaithfulGaugeCarrier N hN) rfl rfl hℓ hβ_sc₀ hδ_sc_lo hδ_bad
+LEAN_RC=1

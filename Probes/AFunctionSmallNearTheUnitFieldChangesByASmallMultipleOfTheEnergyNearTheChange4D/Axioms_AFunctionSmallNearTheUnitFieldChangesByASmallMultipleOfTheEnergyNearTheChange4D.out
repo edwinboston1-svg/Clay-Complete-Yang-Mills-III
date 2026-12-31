@@ -1,0 +1,51 @@
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.isLength_offOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.baseBox' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.mem_baseBox' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.cell_eq_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.exists_gauge_on_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.length_pullBack_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.squaresIn' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.exists_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.SmallNearUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.wordBox_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.wordBox_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.abs_tile_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.within_of_wordBox' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.hit_of_wordBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.abs_tile_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.card_layerLinks_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.card_links_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D.abs_sub_le_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

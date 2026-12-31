@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AnnulusMeanIncrementDecomposition4D/AnnulusMeanIncrementDecomposition4DForged1.lean:42:53: error: Application type mismatch: The argument
+  horth_bad
+has type
+  ∀ i ∈ S, ∀ k ∈ S, i = k → (ymExpect4D G s β N fun U ↦ d i U * d k U) = 0
+but is expected to have type
+  ∀ i ∈ S, ∀ k ∈ S, i ≠ k → (ymExpect4D G s β N fun U ↦ d i U * d k U) = 0
+in the application
+  ymExpect4D_sq_add_orthogonal_sum G hs β N w d S hd horth_bad
+LEAN_RC=1

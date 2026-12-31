@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelLatticeUVAndCover4D/MultiChannelLatticeUVAndCover4DForged2.lean:59:37: error: Application type mismatch: The argument
+  ha_bad
+has type
+  0 ≤ a
+but is expected to have type
+  0 < a
+in the application
+  integral_symDiffSchwartz_stress_eq_neg_latRenormSymDivStress su2IsCompactConnectedSimpleLieGroup.carrier
+    su2IsCompactConnectedSimpleLieGroup.carrier.rep (fun x => 4) (fun x x_1 x_2 => 0) (fun x x_1 => continuous_const) P
+    ha_bad
+LEAN_RC=1

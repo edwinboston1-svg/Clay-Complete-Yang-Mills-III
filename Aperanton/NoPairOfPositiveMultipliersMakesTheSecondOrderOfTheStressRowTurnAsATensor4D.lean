@@ -25,11 +25,12 @@ and the potential `pot13` of its example.
 ## The row
 
 The target (root 391, `hPin_stress2pp`) and the channel observable of a tower (root 473) type
-the stress channel `(μ, ν)` as one multiplier on the diagonal and one off it times the field of
-root 383, plus a term on the diagonal alone, and ask both multipliers positive. `rowOf` is that
-row on a matrix: `z_d * S μ μ + c` on the diagonal and `z_o * S μ ν` off it. `rowSecondOrder`
-is the row on the second order of the field of root 383 at a potential, with the term `q A` on
-the diagonal.
+the stress channel `(μ, ν)` as one multiplier on the diagonal and one off it times a lattice
+stress field, plus a term on the diagonal alone, and ask both multipliers positive. Until
+2026-12-26 that field was the one of root 383; since that day it is the one of root 2577, by
+statements 2 and 5 below. `rowOf` is the row on a matrix: `z_d * S μ μ + c` on the
+diagonal and `z_o * S μ ν` off it. `rowSecondOrder` is the row on the second order of the field
+of root 383 at a potential, with the term `q A` on the diagonal.
 
 ## What it holds
 

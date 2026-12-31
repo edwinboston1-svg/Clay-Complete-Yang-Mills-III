@@ -1,0 +1,8 @@
+SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D. start 2026-12-25 22:15:03 at a8b0c7eaaf
+CB_RC=0 (lake build Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D)
+✔ [10525/10525] Built Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D (27s)
+Build completed successfully (10525 jobs).
+2683 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs9.out)
+Axiom probe LEAN_RC=0. 21 answers. 21 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs9.fg.lean.
+SHA256 7416d085b002441f523731fd1dd058717181a9b2411a81f4f585b02539ed17d0

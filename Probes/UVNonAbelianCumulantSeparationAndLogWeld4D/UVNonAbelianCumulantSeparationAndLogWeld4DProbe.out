@@ -1,0 +1,16 @@
+'UVNonAbelianCumulantSeparationAndLogWeld4DProbe.k1_free_gauss_linear_cumulant4_and_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UVNonAbelianCumulantSeparationAndLogWeld4DProbe.k2_su2_oneill_laplacian_and_curvature_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UVNonAbelianCumulantSeparationAndLogWeld4DProbe.k3_su2_contractible_axial_gauge_smallField_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UVNonAbelianCumulantSeparationAndLogWeld4DProbe.k4_weyl_seven_elevenths_log_spacing_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UVNonAbelianCumulantSeparationAndLogWeld4DProbe.k5_foils_and_home_exports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

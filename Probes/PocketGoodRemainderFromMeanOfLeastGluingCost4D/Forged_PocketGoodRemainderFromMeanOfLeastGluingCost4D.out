@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PocketGoodRemainderFromMeanOfLeastGluingCost4D/Forged_PocketGoodRemainderFromMeanOfLeastGluingCost4D.lean:37:2: error: Type mismatch
+  (goodRemainder_of_meanBound G R hNf a β Λ S Vc U hw₀_m hw₀_nn hw₀_b hcbar hmean).left
+has type
+  (1 / 2 *
+      ∫ (y : { e // ¬touchHole hNf Λ S e } → G), restDensity G R hNf a β Λ S Vc U y ∂Measure.pi fun x => probHaar G) ≤
+    ∫ (y : { e // ¬touchHole hNf Λ S e } → G),
+      {y | w₀ y ≤ 2 * cbar}.indicator (restDensity G R hNf a β Λ S Vc U) y ∂Measure.pi fun x => probHaar G
+but is expected to have type
+  (1 * ∫ (y : { e // ¬touchHole hNf Λ S e } → G), restDensity G R hNf a β Λ S Vc U y ∂Measure.pi fun x => probHaar G) ≤
+    ∫ (y : { e // ¬touchHole hNf Λ S e } → G),
+      {y | w₀ y ≤ 2 * cbar}.indicator (restDensity G R hNf a β Λ S Vc U) y ∂Measure.pi fun x => probHaar G
+LEAN_RC=1

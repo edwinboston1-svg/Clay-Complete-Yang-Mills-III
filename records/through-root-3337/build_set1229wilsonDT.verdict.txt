@@ -1,0 +1,16 @@
+Roots 3217 through 3218 on 1fbc67318b9ae32515c36a86c9bb58b34f830c29. DirectedRows.pruning_gain and DiagonalTests.parity_price are unconditional.
+The residual upper bound, full H12/F12 endpoint and mass gap remain open.
+TARGETS_RC=0 (lake build on the directed Wilson Gram module)
+Build completed successfully (10336 jobs).
+COMBINED_RC=0 for 3218 imports, byte matched to the registered file.
+AGGREGATE_RC=0 (lake build Aperanton)
+Build completed successfully (12531 jobs).
+PROBE_RC=0 on 44 named declarations. Only propext, Classical.choice and Quot.sound allowed. Closed arithmetic on both row bills and the remaining budget.
+CONTROL_RC=1 with six type mismatches as expected. Two overcharges, separation sign, remaining budget, panel size, correction.
+a6ab4b15a2562e6f68ae9364f1a6819a2d8df18af2811a9f91bb40cd080bb7f2 *Aperanton.lean
+32e4ce30251955ed26c491cbaa1f9cb92d7282b67522efce0a4a04503fed34dc *Aperanton/DirectedGramCostsAndTheSurvivingOrderedWilsonCells4D.lean
+9321c419731277e1a0adb0fcc6f41998ddd9bf5e3d5e6ebc792d55bca0da78d8 *Probes/DirectedGramCostsAndTheSurvivingOrderedWilsonCells4D/Axioms_DirectedGramCostsAndTheSurvivingOrderedWilsonCells4D.lean
+81f62b8b334f6b75725cc96308f0da7cffadcb9003417fe98dda58580003662c *Probes/DirectedGramCostsAndTheSurvivingOrderedWilsonCells4D/Axioms_DirectedGramCostsAndTheSurvivingOrderedWilsonCells4D.out
+e97221d281638ebdf5932b0e573e90cc629b6f348911ca550e42508b77fb537f *Aperanton/ThePriceOfDiagonalDominationWithTheWilsonParityZeros4D.lean
+1352cbb3dcc543b0b733484e96272c371d9ab334a2e01e2c7850331befe2be4b *Probes/ThePriceOfDiagonalDominationWithTheWilsonParityZeros4D/Axioms_ThePriceOfDiagonalDominationWithTheWilsonParityZeros4D.lean
+a005cd142d76e20e2a52978c299a0fd71bdfc82a10c6a56617fd8b366fa08f23 *Probes/ThePriceOfDiagonalDominationWithTheWilsonParityZeros4D/Axioms_ThePriceOfDiagonalDominationWithTheWilsonParityZeros4D.out

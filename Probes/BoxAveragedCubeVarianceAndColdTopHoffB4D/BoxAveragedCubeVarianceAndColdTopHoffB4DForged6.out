@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxAveragedCubeVarianceAndColdTopHoffB4D/BoxAveragedCubeVarianceAndColdTopHoffB4DForged6.lean:36:14: error: Application type mismatch: The argument
+  hβle_bent
+has type
+  β ≤ 1 / (43 * ↑d)
+but is expected to have type
+  β ≤ 1 / (430 * ↑d)
+in the application
+  unconditional_boxAveraged_var_inv_card_4D SU2Group C hβ0 hβle_bent
+LEAN_RC=1

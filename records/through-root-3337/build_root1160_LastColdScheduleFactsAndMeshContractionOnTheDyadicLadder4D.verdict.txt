@@ -1,0 +1,8 @@
+root 1160, LastColdScheduleFactsAndMeshContractionOnTheDyadicLadder4D: the root build of 2026-12-10 21:33:21 at HEAD f85de11c1e plus the module and its root line
+CB_RC=0
+37140:✔ [10451/10453] Built Aperanton.LastColdScheduleFactsAndMeshContractionOnTheDyadicLadder4D (23s)
+37141:✔ [10452/10453] Built Aperanton (22s)
+37142:Build completed successfully (10453 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 4 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

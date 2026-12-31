@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVOctaveScales4D/UVOctaveScales4DForged1.lean:23:2: error: Type mismatch
+  rfl
+has type
+  ?m.9 = ?m.9
+but is expected to have type
+  UVOctaveScales4D.uvOctaveScale ℓ_conf s₀ = UVOctaveScales4D.uvOctaveScale ℓ_conf (s₀ + 1)
+LEAN_RC=1

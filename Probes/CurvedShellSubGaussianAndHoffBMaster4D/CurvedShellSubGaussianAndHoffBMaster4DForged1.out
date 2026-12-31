@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedShellSubGaussianAndHoffBMaster4D/CurvedShellSubGaussianAndHoffBMaster4DForged1.lean:38:45: error: Application type mismatch: The argument
+  hκ_weak
+has type
+  0 ≤ κ_lsi
+but is expected to have type
+  0 < κ_lsi
+in the application
+  herbst_lsi_subgaussian_mgf_le (linkHaar4D SU2Group (cube4 2)) aestronglyMeasurable_const hκ_weak
+LEAN_RC=1

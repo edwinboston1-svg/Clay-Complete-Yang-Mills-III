@@ -1,0 +1,73 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MiddleSlabCutTransferDecayAndCompactBandUNB4D/MiddleSlabCutTransferDecayAndCompactBandUNB4DForged2.lean:76:58: error: Type mismatch
+  htrans_bad hB
+has type
+  ∃ J_B K_B ρ_B,
+    (∀ k ∈ J_B, 0 < K_B k ∧ 0 ≤ ρ_B k) ∧
+      (∀ k ∈ J_B,
+          ∀ (m : ℕ) (hm : 0 < m) [inst : NeZero (m + 1)],
+            m + 1 = 2 ^ k * M →
+              ∀ (β : ℝ),
+                lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * M) ≤ β →
+                  β ≤ B →
+                    swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤
+                        1 / 75 →
+                      (∀ r < m / 4 - 1,
+                          ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                              (cons4 (m + 1) (spaceSides m))
+                              (condExpCollarDepth SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                (spaceSides m) m r
+                                (middleHalfSlabAvgPlaq SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq m
+                                  hm)) ≤
+                            ρ_B k *
+                              ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                (cons4 (m + 1) (spaceSides m))
+                                (condExpCollarDepth SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                  (spaceSides m) m (r + 1)
+                                  (middleHalfSlabAvgPlaq SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+                                    m hm))) ∧
+                        ρ_B k ^ (m / 4 - 1) *
+                              ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                (cons4 (m + 1) (spaceSides m))
+                                (middleHalfSlabAvgPlaq SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq m
+                                  hm) *
+                            ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                              (cons4 (m + 1) (spaceSides m))
+                              (swapInner su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (spaceSides m) m) ≤
+                          (K_B k / (32 * ↑(2 ^ k * M) ^ 3)) ^ 2) ∧
+        Tendsto (fun n ↦ ∑ j ∈ Finset.range n, J_B.indicator (fun j ↦ 1 / (1200 * K_B j)) j) atTop atTop
+but is expected to have type
+  ∃ J_B K_B ρ_B,
+    (∀ k ∈ J_B, 0 < K_B k ∧ 0 ≤ ρ_B k) ∧
+      (∀ k ∈ J_B,
+          ∀ (m : ℕ) (hm : 0 < m) [inst : NeZero (m + 1)],
+            m + 1 = 2 ^ k * M →
+              ∀ (β : ℝ),
+                lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * M) ≤ β →
+                  β ≤ B →
+                    swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤
+                        1 / 75 →
+                      (∀ r < m / 4 - 1,
+                          ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                              (cons4 (m + 1) (spaceSides m))
+                              (condExpCollarDepth SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                (spaceSides m) m r
+                                (middleHalfSlabAvgPlaq SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq m
+                                  hm)) ≤
+                            ρ_B k *
+                              ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                (cons4 (m + 1) (spaceSides m))
+                                (condExpCollarDepth SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                  (spaceSides m) m (r + 1)
+                                  (middleHalfSlabAvgPlaq SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+                                    m hm))) ∧
+                        ρ_B k ^ (m / 4 - 1) *
+                              ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                (cons4 (m + 1) (spaceSides m))
+                                (middleHalfSlabAvgPlaq SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq m
+                                  hm) *
+                            ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                              (cons4 (m + 1) (spaceSides m))
+                              (swapInner su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (spaceSides m) m) ≤
+                          (K_B k / (32 * ↑(2 ^ k * M) ^ 4)) ^ 2) ∧
+        Tendsto (fun n ↦ ∑ j ∈ Finset.range n, J_B.indicator (fun j ↦ 1 / (1200 * K_B j)) j) atTop atTop
+LEAN_RC=1

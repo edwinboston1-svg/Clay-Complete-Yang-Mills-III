@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D/SU2PlaquetteSecondVariationAndAxialGaugeCurvature4DForged3.lean:24:39: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  β_std ≤ 14000000000
+but is expected to have type
+  14000000000 ≤ β_std
+in the application
+  spqv_rational_sqrt_thresholds β_std hβ_bad
+LEAN_RC=1

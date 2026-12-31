@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.StripChord.exact_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.StripChord.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.StripChord.strip' depends on axioms: [propext, Classical.choice, Quot.sound]

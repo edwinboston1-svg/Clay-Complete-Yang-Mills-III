@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelMeshContraction4D/MultiChannelMeshContraction4DForged3.lean:40:44: error: Application type mismatch: The argument
+  hBsub
+has type
+  ∀ (α : ι), ∀ᶠ (m : ℕ) in atTop, B α m ≤ Real.exp (c₀ / twoLoopSpacing ℓ M₁ m)
+but is expected to have type
+  ∀ (α : ι) {c : ℝ}, 0 < c → ∀ᶠ (m : ℕ) in atTop, B α m ≤ Real.exp (c / twoLoopSpacing ℓ M₁ m)
+in the application
+  growth_of_subExp_twoLoop hℓ M₁ k hk B hB0 hBsub
+LEAN_RC=1

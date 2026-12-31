@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged130.lean:18:75: error: Application type mismatch: The argument
+  hW
+has type
+  WeightedCold (secH SU2Group su2FundRep β L' su2Twist) (secF SU2Group su2FundRep β L' su2Twist) ε
+but is expected to have type
+  WeightedCold (secH SU2Group su2FundRep β L su2SignTwists.τ) (secF SU2Group su2FundRep β L su2SignTwists.τ) ε
+in the application
+  neutral_purity_ge_of_weightedCold SU2Group su2FundRep hβ L su2SignTwists hW
+LEAN_RC=1

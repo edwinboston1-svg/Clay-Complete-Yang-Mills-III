@@ -1,0 +1,6 @@
+'Aperanton.WilsonHaarContraction4D.ListedFrame.cross_discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.ListedFrame.multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.ListedFrame.testRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.ListedFrame.weighted_by_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.ListedFrame.two_and_sixty_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.ListedFrame.endpoint_by_length' depends on axioms: [propext, Classical.choice, Quot.sound]

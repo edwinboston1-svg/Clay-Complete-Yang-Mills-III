@@ -1,0 +1,59 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedCollarAndLatticeAF4D/UVCurvedCollarAndLatticeAF4DForged2.lean:78:41: error: Application type mismatch: The argument
+  hmid_bad
+has type
+  ∀ ⦃k : ℕ⦄,
+    2 ≤ k →
+      ∀ {δ R_s : ℝ} (F_s : ↥(OffDiagSchwartzSubmodule k)),
+        IsOffDiagWithSep k δ R_s ↑F_s →
+          ∃ K_iso C_sym C_reg p_k,
+            0 ≤ C_sym ∧
+              0 ≤ C_reg ∧
+                (∀ (m : ℕ) (Q : ↥(orthogonalGroup (Fin 4) ℝ)) (x : SpacetimeN k),
+                    K_iso m ((o4EquivN k Q) x) = K_iso m x) ∧
+                  (∀ (m : ℕ) (Q : ↥(orthogonalGroup (Fin 4) ℝ)),
+                      ContDiff ℝ ↑2 fun x ↦ ((schwartzO4N k Q⁻¹) ↑F_s) x * ↑(K_iso m x)) ∧
+                    ∀ᶠ (m : ℕ) in atTop,
+                      let a_m := twoLoopSpacing 1 1 m;
+                      let N_m := twoLoopTorusSide 1 id m;
+                      let φ_m :=
+                        faithfulRescaledCubeField F_sc (canonicalCubeScale F_sc.c_R (twoLoopSpacing 1 1) m) 1
+                          (cube4 N_m);
+                      (∀ (Q : ↥(orthogonalGroup (Fin 4) ℝ)) (x : SpacetimeN k),
+                          ‖fderiv ℝ (fderiv ℝ fun z ↦ ((schwartzO4N k Q⁻¹) ↑F_s) z * ↑(K_iso m z)) x‖ ≤
+                            C_reg * (1 + |Real.log a_m|) ^ p_k) ∧
+                        ∀ (n : Fin k → Fin 4 → ℤ),
+                          gridMidpointN a_m k n ∈ offDiagShell4D k δ →
+                            (∀ (i : Fin k), euclidNormSq4 (gridMidpointN a_m k n i) ≤ R_s ^ 2) →
+                              |(siteCorrSites F_sc.wilsonPlaq 1 (cube4 N_m) φ_m k fun i ↦ idxSite (cube4 N_m) (n i)) -
+                                    K_iso m (gridMidpointN a_m k n)| ≤
+                                C_sym * a_m * (1 + |Real.log a_m|) ^ p_k
+but is expected to have type
+  ∀ ⦃k : ℕ⦄,
+    2 ≤ k →
+      ∀ {δ R_s : ℝ} (F_s : ↥(OffDiagSchwartzSubmodule k)),
+        IsOffDiagWithSep k δ R_s ↑F_s →
+          ∃ K_iso C_sym C_reg p_k,
+            0 ≤ C_sym ∧
+              0 ≤ C_reg ∧
+                (∀ (m : ℕ) (Q : ↥(orthogonalGroup (Fin 4) ℝ)) (x : SpacetimeN k),
+                    K_iso m ((o4EquivN k Q) x) = K_iso m x) ∧
+                  (∀ (m : ℕ) (Q : ↥(orthogonalGroup (Fin 4) ℝ)),
+                      ContDiff ℝ ↑2 fun x ↦ ((schwartzO4N k Q⁻¹) ↑F_s) x * ↑(K_iso m x)) ∧
+                    ∀ᶠ (m : ℕ) in atTop,
+                      have a_m := twoLoopSpacing 1 1 m;
+                      let N_m := twoLoopTorusSide 1 id m;
+                      have φ_m :=
+                        faithfulRescaledCubeField F_sc (canonicalCubeScale F_sc.c_R (twoLoopSpacing 1 1) m) 1
+                          (cube4 N_m);
+                      (∀ (Q : ↥(orthogonalGroup (Fin 4) ℝ)) (x : SpacetimeN k),
+                          ‖fderiv ℝ (fderiv ℝ fun z ↦ ((schwartzO4N k Q⁻¹) ↑F_s) z * ↑(K_iso m z)) x‖ ≤
+                            C_reg * (1 + |Real.log a_m|) ^ p_k) ∧
+                        ∀ (n : Fin k → Fin 4 → ℤ),
+                          gridMidpointN a_m k n ∈ offDiagShell4D k δ →
+                            (∀ (i : Fin k), euclidNormSq4 (gridMidpointN a_m k n i) ≤ R_s ^ 2) →
+                              |(siteCorrSites F_sc.wilsonPlaq 1 (cube4 N_m) φ_m k fun i ↦ idxSite (cube4 N_m) (n i)) -
+                                    K_iso m (gridMidpointN a_m k n)| ≤
+                                C_sym * a_m ^ 2 * (1 + |Real.log a_m|) ^ p_k
+in the application
+  midpoint_siteCorrSites_symanzik_implies_hsym_and_hrot F_sc one_pos (fun x ↦ 1) id tendsto_id hoff_shell hmid_bad
+LEAN_RC=1

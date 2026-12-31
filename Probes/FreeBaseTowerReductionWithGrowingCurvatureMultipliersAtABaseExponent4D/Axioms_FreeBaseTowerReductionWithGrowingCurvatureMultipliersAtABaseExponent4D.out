@@ -1,0 +1,15 @@
+'Aperanton.FreeBaseTowerReductionWithGrowthAtABaseExponent4D.atBase_of_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeBaseTowerReductionWithGrowthAtABaseExponent4D.growthAtBase_of_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeBaseTowerReductionWithGrowthAtABaseExponent4D.hrefl_sc_asymp_freeBaseTower_of_clause13_with_growth_at_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeBaseTowerReductionWithGrowthAtABaseExponent4D.layer3BClusterFree_of_freeBaseTower_with_growth_at_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeBaseTowerReductionWithGrowthAtABaseExponent4D.layer3BClusterFree_of_freeBaseTowerClass_with_growth_at_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

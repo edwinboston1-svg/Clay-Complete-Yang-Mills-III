@@ -1,0 +1,88 @@
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.exists_reader' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.abs_pairing_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.evolve_site_of_spike' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.evolve_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.resolver_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.evolve_sup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.resolver_sup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.resolver_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.evolve_long' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.resolver_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.sum_sq_list_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.mass_le_of_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.sum_loss_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.losses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.sum_losses_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.oneSource_le_losses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.mass_oneSource_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.mass_quadraticSource_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.norm_quadraticSource_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.magnetic_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.mass_magnetic_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.green_curl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.magnetic_site_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.lossAt_le_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.exists_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.face_le_of_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.face_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.face_le_of_force_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAWilsonFieldFromItsActionAndItsForceAtEveryScale4D.mass_face_le_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,33 @@
+'Aperanton.TheLeastPairOfABlockStepAndAllNearItAreRegularDeepInsideAWindow4D.within_of_nearBlock' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLeastPairOfABlockStepAndAllNearItAreRegularDeepInsideAWindow4D.sq_plaq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastPairOfABlockStepAndAllNearItAreRegularDeepInsideAWindow4D.cornerEnergy_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastPairOfABlockStepAndAllNearItAreRegularDeepInsideAWindow4D.sq_line_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastPairOfABlockStepAndAllNearItAreRegularDeepInsideAWindow4D.defectNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastPairOfABlockStepAndAllNearItAreRegularDeepInsideAWindow4D.defectNumber_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastPairOfABlockStepAndAllNearItAreRegularDeepInsideAWindow4D.smallSite_of_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastPairOfABlockStepAndAllNearItAreRegularDeepInsideAWindow4D.smallSite_of_cannotSave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastPairOfABlockStepAndAllNearItAreRegularDeepInsideAWindow4D.smallSite_of_nearRef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastPairOfABlockStepAndAllNearItAreRegularDeepInsideAWindow4D.sharpness_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastPairOfABlockStepAndAllNearItAreRegularDeepInsideAWindow4D.chance_not_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

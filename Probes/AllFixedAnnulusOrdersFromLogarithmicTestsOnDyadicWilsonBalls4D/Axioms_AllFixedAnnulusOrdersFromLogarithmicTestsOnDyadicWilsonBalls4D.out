@@ -1,0 +1,7 @@
+'Aperanton.WilsonLogarithmicTests.logTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLogarithmicTests.capped_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLogarithmicTests.octave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLogarithmicTests.DyadicCellTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLogarithmicTests.cell_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLogarithmicTests.Midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLogarithmicTests.cover_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

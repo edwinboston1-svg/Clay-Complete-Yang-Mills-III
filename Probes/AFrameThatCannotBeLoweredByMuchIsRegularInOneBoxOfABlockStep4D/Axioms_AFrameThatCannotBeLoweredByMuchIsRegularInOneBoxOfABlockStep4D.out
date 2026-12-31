@@ -1,0 +1,244 @@
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.dot_eq_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.dir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.norm_dir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.norm_smul_dir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.inner_dir_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.noise_eq_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.rise_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.rise_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.rise_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.inner_pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.force_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.sq_norm_im_le_of_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.baseMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.wordMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.wordMean_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.wordMean_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.wordMean_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.spread_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.card_pos_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.sq_norm_baseMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.norm_baseMean_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.norm_rest_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.abs_norm_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.mul_spread_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.wordMean_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.wordMean_update_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.noiseGrad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.norm_dir_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.norm_noiseGrad_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.noise_nonneg_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.sq_norm_noiseGrad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.frameCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.turn_by_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.frameCost_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.frameCost_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.force' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.norm_force_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.pullAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.norm_hub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.boxSum_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.noise_update_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.one_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.im_hub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.sum_im_hub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.links_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.sum_tangents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.pull_term_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.first_order_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.sum_rise_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.sum_noise_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.noisy_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.Held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.LeastCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.boxSum_le_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.sum_steps_le_boxSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.wordMean_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.frameCost_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.half_le_wordMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.sum_noiseGrad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.leastCost_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.noise_of_leastCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.least_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.size_of_leastCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.way_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.way_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.steps_of_leastCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.size_eq_of_leastCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.norm_between_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.noise_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.continuous_frameCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.exists_leastCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.isClosed_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.exists_small_leastCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.size_turn_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.exists_unit_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.two_mul_one_sub_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.one_sub_inner_const_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D.regular_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

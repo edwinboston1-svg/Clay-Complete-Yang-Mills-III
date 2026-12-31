@@ -1,0 +1,18 @@
+import Aperanton.WeightedFormOfTheGaugeOfAFineFieldAgainstTheLiftOfItsStapledAverage4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.sum_fineLink_eq_sum_blocks
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.sum_finePlaq_eq_sum_blocks
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.sum_weight_blockCurlSq_eq
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.lift_sq_le
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.lift_curl_sq_le
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.weight_mul_avg_le
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.sum_lin_comb
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.sum_blocks_avg_le
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.wNormSq_block_eq
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.wCurlSq_block_eq
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.wNormSq_lift_le
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.wCurlSq_lift_le
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.wNormSq_gauge_le_of_pointwise
+#print axioms Aperanton.WeightedGaugeAgainstTheLift4D.exists_gauge_against_lift_weighted

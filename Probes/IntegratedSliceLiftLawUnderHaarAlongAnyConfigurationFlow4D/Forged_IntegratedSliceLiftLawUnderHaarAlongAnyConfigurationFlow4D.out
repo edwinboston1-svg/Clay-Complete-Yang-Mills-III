@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D/Forged_IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.lean:31:2: error: Type mismatch
+  htrue
+has type
+  HasDerivAt (fun τ => haarFibreMean (Φ τ) (J τ))
+    (haarFibreMean (Φ t) (J₂ t) - ((haarFibreMean (Φ t) fun U => J t U ^ 2) - haarFibreMean (Φ t) (J t) ^ 2)) t
+but is expected to have type
+  HasDerivAt (fun τ => haarFibreMean (Φ τ) (J τ)) (haarFibreMean (Φ t) (J₂ t)) t
+LEAN_RC=1

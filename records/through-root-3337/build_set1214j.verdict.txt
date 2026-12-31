@@ -1,0 +1,11 @@
+the set 1214j: the root build of 2026-12-14 13:58:40 at HEAD c3e5d40c65 plus the modules and their root lines
+CB_RC=0
+37033:✔ [10607/10608] Built Aperanton (16s)
+37034:Build completed successfully (10608 jobs).
+error lines in the build: 0
+root 1314, NonTreeChartLocalizationAndSaddleSplit4D: 37031:✔ [10236/10608] Built Aperanton.NonTreeChartLocalizationAndSaddleSplit4D (29s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1315, CoarseBlockBackgroundActionAndChartCutoff4D: 37032:✔ [10254/10608] Built Aperanton.CoarseBlockBackgroundActionAndChartCutoff4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

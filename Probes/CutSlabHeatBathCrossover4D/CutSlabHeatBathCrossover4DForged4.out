@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CutSlabHeatBathCrossover4D/CutSlabHeatBathCrossover4DForged4.lean:26:53: error: Application type mismatch: The argument
+  hone
+has type
+  φ 1 = 1
+but is expected to have type
+  Continuous ⇑φ
+in the application
+  simpleLie_continuous_circleHom_eq_one L φ hone
+LEAN_RC=1

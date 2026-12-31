@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVPropagatorAndAnisotropySymanzik4D/Forged4.lean:68:37: error: Application type mismatch: The argument
+  hsc_bad
+has type
+  L.quotientDatum.pi1Order = 2
+but is expected to have type
+  L.quotientDatum.pi1Order = 1
+in the application
+  @rescaled_hrot_of_simplyConnected G inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³ inst✝² inst✝¹ L hsc_bad
+LEAN_RC=1

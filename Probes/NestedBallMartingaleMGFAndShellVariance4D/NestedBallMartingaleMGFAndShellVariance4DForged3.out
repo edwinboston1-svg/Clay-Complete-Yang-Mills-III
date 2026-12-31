@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NestedBallMartingaleMGFAndShellVariance4D/NestedBallMartingaleMGFAndShellVariance4DForged3.lean:47:4: error: Application type mismatch: The argument
+  htb_bad
+has type
+  |t| * b ≤ 2
+but is expected to have type
+  |t| * b < 1
+in the application
+  ballCondExpect_exp_ballIncrement_le_of_bernstein_moments G hs β hr z hΦ hB₀ hΦ_bdd hv hb htb_bad
+LEAN_RC=1

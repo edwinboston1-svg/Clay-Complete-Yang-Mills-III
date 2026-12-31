@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubGammaHerbstBernsteinAndSuperBandMGF4D/SubGammaHerbstBernsteinAndSuperBandMGF4DForged1.lean:35:40: error: Application type mismatch: The argument
+  hmean_bad
+has type
+  ∫ (x : Ω_f), X x ∂μ_f = 1
+but is expected to have type
+  ∫ (x : Ω_f), X x ∂μ_f = 0
+in the application
+  herbst_lsi_subgamma_bernstein_mgf_le μ_f hX_m hX_b hmean_bad
+LEAN_RC=1

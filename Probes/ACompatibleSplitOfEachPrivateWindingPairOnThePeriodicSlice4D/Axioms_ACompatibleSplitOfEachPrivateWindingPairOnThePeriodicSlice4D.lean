@@ -1,0 +1,3 @@
+import Aperanton.ACompatibleSplitOfEachPrivateWindingPairOnThePeriodicSlice4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindSplit.choice
+#print axioms Aperanton.WilsonHaarContraction4D.WindSplit.paid

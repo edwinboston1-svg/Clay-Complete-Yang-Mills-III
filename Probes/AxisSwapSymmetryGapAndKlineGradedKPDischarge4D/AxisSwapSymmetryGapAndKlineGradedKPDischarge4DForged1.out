@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AxisSwapSymmetryGapAndKlineGradedKPDischarge4D/AxisSwapSymmetryGapAndKlineGradedKPDischarge4DForged1.lean:38:81: error: Application type mismatch: The argument
+  hw_bad
+has type
+  0 ≤ w 0
+but is expected to have type
+  0 < w 0
+in the application
+  (axisSwap01_slice23_ymCov4D_eq_and_spectral_gap_transfer (charPlaq_conj (SUNGroup 2) (sunFundRep 2))
+          (charPlaq_inv (SUNGroup 2) (sunFundRep 2)) 1).right.right
+    hw_nn hr_nn hZ hspec hsp 0 hw_bad
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1220act: the root build of 2026-12-20 06:13:39 -05:00 at HEAD b4cf5d6677 plus the module and its root line
+CB_RC=0
+✔ [10971/10972] Built Aperanton (21s)
+Build completed successfully (10972 jobs).
+error lines in the build: 0
+root 1679, AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D: ✔ [10196/10196] Built Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 64 questions, 64 answers, 64 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,6 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SU2DecimatedInterval/Forged_SU2DecimatedInterval.lean:24:39: error: unsolved goals
+b : ℝ
+hb : 0 ≤ b
+hrow : alphaD b ≤ 1
+⊢ False
+LEAN_RC=1

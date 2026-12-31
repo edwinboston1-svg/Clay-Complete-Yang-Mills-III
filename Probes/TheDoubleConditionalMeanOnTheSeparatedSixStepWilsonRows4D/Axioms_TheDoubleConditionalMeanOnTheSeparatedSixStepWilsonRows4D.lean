@@ -1,0 +1,24 @@
+import Aperanton.TheDoubleConditionalMeanOnTheSeparatedSixStepWilsonRows4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.tilt_line
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.rowMean
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.walk_energy
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.row_energy
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.held
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.separated
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.conditional_product
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.twice
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.two_walk_price
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.flag
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.flag_iff
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.charged
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.charged_size
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.doubleRows
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.double_swap
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.double_bound
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.rest
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.restCharge
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.split_rows
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.split_price
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.signed_after_two_means
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedPanel.endpoint_of_rest

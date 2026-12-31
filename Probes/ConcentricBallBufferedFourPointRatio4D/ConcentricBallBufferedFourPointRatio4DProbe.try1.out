@@ -1,0 +1,116 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConcentricBallBufferedFourPointRatio4D/ConcentricBallBufferedFourPointRatio4DProbe.lean:69:2: error: Function expected at
+  obtain
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  ⟨r_0, h0, h1, h2, h⟩
+
+Hint: The identifier `obtain` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConcentricBallBufferedFourPointRatio4D/ConcentricBallBufferedFourPointRatio4DProbe.lean:69:33: error: Function expected at
+  concentricBlockBall_buffered_fourPoint L
+but this term has type
+  ∃ r_0,
+    0 < r_0 ∧
+      r_0 < haarChartRadius (carrierRange L) ⋯ ∧
+        r_0 ≤ 1 / 100 ∧
+          ∀ {Nc Nf : Fin 4 → ℕ} [inst : ∀ (μ : Fin 4), NeZero (Nc μ)] [inst_1 : ∀ (μ : Fin 4), NeZero (Nf μ)]
+            (hNf : ∀ (μ : Fin 4), Nf μ = 2 * Nc μ) (z₀ : Site4D Nc) (n : ℕ) {a_ker β r_sf r_plaq r_align BΨ : ℝ}
+            (W_bg_Λ : NonTreeIn4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G) (Λ_buf : Finset (Site4D Nc))
+            (K : Set (NonTreeIn4D Nc Nf hNf Λ_buf → G)) (Vc : Link4D Nc → G)
+            (Ψ_in : (Link4D Nf → ↥(carrierRange L)) → ℝ),
+            Disjoint (concentricBlockAnnulus4D z₀ 0 (n + 1)) Λ_buf →
+              MeasurableSet K →
+                0 < a_ker →
+                  a_ker ≤ 1 / (10 ^ 17 * ↑L.repDim ^ 2) →
+                    0 ≤ β →
+                      0 < r_sf →
+                        0 ≤ r_plaq →
+                          0 ≤ r_align →
+                            √↑(blockFibreLieDim L) * r_sf ≤ r_0 →
+                              2 * √↑(blockFibreLieDim L) * r_sf + r_plaq + r_align ≤
+                                  sharpNonTreeCoercivityConst a_ker / (10 ^ 12 * ↑L.repDim) →
+                                2 * r_align + 15 * √↑(blockFibreLieDim L) * r_sf ≤ cleanCollarPathRadius L →
+                                  (∀ b ∈ K,
+                                      ∀ (W : NonTreeOut4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1) ∪ Λ_buf) → G)
+                                        (p : Plaquette4D Nf),
+                                        fineBlock4D hNf p.1 ∈
+                                            regCollarBlocks Nc 1 (concentricBlockAnnulus4D z₀ 0 (n + 1)) →
+                                          frobNorm
+                                              (↑↑(plaquetteHolonomy4D
+                                                      (nonTreeBgToGroupField L
+                                                        (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ
+                                                          (regGlueOut hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) Λ_buf
+                                                            b W)))
+                                                      p) -
+                                                1) ≤
+                                            2 * r_plaq) →
+                                    (∀ b ∈ K,
+                                        ∀
+                                          (W :
+                                            NonTreeOut4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1) ∪ Λ_buf) → G),
+                                          ∀ ℓ ∈ regActiveCoarseLinks Nc (concentricBlockAnnulus4D z₀ 0 (n + 1)),
+                                            ∀ η ∈ faceOffsets4D ℓ.2,
+                                              ∀ (σ : Equiv.Perm (Fin 4)),
+                                                frobNorm
+                                                    (↑↑((stapledPathHolonomy
+                                                                (nonTreeBgToGroupField L
+                                                                  (patchNonTree hNf
+                                                                    (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ
+                                                                    (regGlueOut hNf
+                                                                      (concentricBlockAnnulus4D z₀ 0 (n + 1)) Λ_buf b
+                                                                      W)))
+                                                                ℓ η σ)⁻¹ *
+                                                            (carrierOnto L) (Vc ℓ)) -
+                                                      1) ≤
+                                                  2 * r_align) →
+                                      Continuous Ψ_in →
+                                        (∀ (U_H : Link4D Nf → ↥(carrierRange L)), 0 ≤ Ψ_in U_H) →
+                                          (∀ (U_H : Link4D Nf → ↥(carrierRange L)), Ψ_in U_H ≤ BΨ) →
+                                            (∀ {U₁ U₂ : Link4D Nf → ↥(carrierRange L)},
+                                                (∀ (e : Link4D Nf), fineBlock4D hNf e.1 = z₀ → U₁ e = U₂ e) →
+                                                  Ψ_in U₁ = Ψ_in U₂) →
+                                              let Λ_ann := concentricBlockAnnulus4D z₀ 0 (n + 1);
+                                              have D := annulusShellDim4D L hNf z₀ 0 (n + 1);
+                                              have κ := kappaStapledChart L a_ker β;
+                                              have ℓ_c := annulusCleanCrossConst L (a_ker * β) β;
+                                              have lam :=
+                                                (72 * √↑L.repDim * β + 480 * √↑L.repDim * (a_ker * β)) * √↑(D 0);
+                                              have Ω_n := chainSlopeConst κ ℓ_c lam n * (√↑(D (n + 1)) * (2 * r_sf));
+                                              ∀ (W W' : NonTreeOut4D Nc Nf hNf (Λ_ann ∪ Λ_buf) → G),
+                                                regTreeGaugeIntegral G hNf (Λ_ann ∪ Λ_buf) L.carrier.wilsonPlaq
+                                                      (a_ker * β) β
+                                                      (fun U =>
+                                                        (regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator
+                                                            (fun U' => Ψ_in fun e => (carrierOnto L) (U' e)) U *
+                                                          K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U))
+                                                      Vc W *
+                                                    regTreeGaugeIntegral G hNf (Λ_ann ∪ Λ_buf) L.carrier.wilsonPlaq
+                                                      (a_ker * β) β
+                                                      (fun U =>
+                                                        (regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator
+                                                            (fun x => 1) U *
+                                                          K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U))
+                                                      Vc W' ≤
+                                                  Real.exp (2 * Ω_n) *
+                                                    (regTreeGaugeIntegral G hNf (Λ_ann ∪ Λ_buf) L.carrier.wilsonPlaq
+                                                        (a_ker * β) β
+                                                        (fun U =>
+                                                          (regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator
+                                                              (fun U' => Ψ_in fun e => (carrierOnto L) (U' e)) U *
+                                                            K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U))
+                                                        Vc W' *
+                                                      regTreeGaugeIntegral G hNf (Λ_ann ∪ Λ_buf) L.carrier.wilsonPlaq
+                                                        (a_ker * β) β
+                                                        (fun U =>
+                                                          (regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator
+                                                              (fun x => 1) U *
+                                                            K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U))
+                                                        Vc W)
+
+Note: Expected a function because this term is being applied to the argument
+  refine
+'Aperanton.ConcentricBallBufferedFourPointRatio4D.concentricBlockBall_buffered_fourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=1

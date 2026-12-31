@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D/SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4DForged4.lean:45:41: error: Application type mismatch: The argument
+  hcold_bad
+has type
+  ∀ (m : ℕ),
+    swapDefect4D (SUNGroup 2) F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤
+      1 / 40
+but is expected to have type
+  ∀ (m : ℕ),
+    swapDefect4D (SUNGroup 2) F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤
+      1 / 80
+in the application
+  spanningCutSet_fourLayer_clayComplete4D L_sc F_sc L π_G hπG_ker_fin hℓ hβ_sc₀ hδ_sc_lo hδ_sc_zero hcold_bad
+LEAN_RC=1

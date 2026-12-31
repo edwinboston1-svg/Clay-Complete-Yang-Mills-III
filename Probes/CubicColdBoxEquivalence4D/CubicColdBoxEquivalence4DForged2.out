@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CubicColdBoxEquivalence4D/CubicColdBoxEquivalence4DForged2.lean:27:52: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  -1 ≤ β
+but is expected to have type
+  0 ≤ β
+in the application
+  @cubicDefect_two_mul_le_140_sq SU2Group su2Subgroup.toGroup instTopologicalSpaceSubtype
+    (Subgroup.instIsTopologicalGroupSubtypeMem su2Subgroup) instCompactSpaceSU2Group instT2SpaceSubtype
+    instSecondCountableSU2Group instMeasurableSpaceSU2Group instBorelSpaceSU2Group 2 su2FundRep β hβ_bad
+LEAN_RC=1

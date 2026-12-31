@@ -1,0 +1,59 @@
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.electricMagnetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.centeredHead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.head_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.site_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.source_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.pin_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.pin_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.Misses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.pin_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.mass_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.parent_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.continuous_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.compact_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.mass_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.head_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.head_misses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.both_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.likeCurrent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.signedCurrent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.common_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.normalized_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.wilson_currents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

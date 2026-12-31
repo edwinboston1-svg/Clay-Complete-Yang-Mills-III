@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Gate0/ThreeQuarterEntropyAndVirialSlack4DForged3.lean:30:25: error: Application type mismatch: The argument
+  hδ_forged
+has type
+  -1 ≤ δ
+but is expected to have type
+  0 ≤ δ
+in the application
+  hasDerivAt_defect_le_entropy_plus_slack_of_oneSided hM U lam hU hU' hspec L hL k₀ hlam_pos hlam_le hc₁ hδ_forged
+LEAN_RC=1

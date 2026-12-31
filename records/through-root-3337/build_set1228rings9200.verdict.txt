@@ -1,0 +1,32 @@
+Set 1228rings9200. 2026-12-28T07:44:02-05:00, master 9fb55b1e7e89dcd010ef8aac31b1e606c4441932 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10715 jobs).
+LAKE_RC=0
+All 3139 imports together. LEAN_RC=0. Root base 9fb55b1e7e89dcd010ef8aac31b1e606c4441932.
+bec74f1062e73fef154150c56c91ebb048b59f3d27bcc6b01bd33b5a1a87bd25 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group490/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group490/joined.out
+7e56447373671380ca834e2a8242b4b3c743a3d0c6a1b7e8455077d8536baa99 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group490/build.out
+Root 3139. TheSignedWallEnergyLostAcrossAnOrdinaryWilsonRing4D
+Ring estimates on the two original signed heads. The normalized Wilson ring only loses the tilt at fixed ends. A supporting line handles opposite predictions. The other comparison averages the squared signed difference against the true end laws and a function of the two Wilson rows. The five clean integrals use the smaller bound for each origin. The uniform rate is open.
+✔ [10715/10715] Built Aperanton.TheSignedWallEnergyLostAcrossAnOrdinaryWilsonRing4D (42s)
+Built import. 61 public names and 12 inputs, 73 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 11 unchanged statements accepted and 11 type mismatches, LEAN_RC=1. Rejected changes: change the relative sign, change the centered mean, add the smaller energy, halve the two-copy charge, change the contraction sign, reverse the iterated inequality, lower the aggregate coefficient, alter the centered two-point cost, double the binary loss, reverse the averaged comparison, halve its integral.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean:27:77: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean:31:50: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean:38:53: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean:46:65: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean:54:40: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean:62:44: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean:94:32: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean:100:82: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean:108:69: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean:113:54: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean:120:101: error: Type mismatch
+d74ca7bf033b89342f1ff1ffefd679f431fc171787d3cb7ce0e2df93d74ec9a5 *LEAN/aperanton/Aperanton/TheSignedWallEnergyLostAcrossAnOrdinaryWilsonRing4D.lean
+7dff809696eff2836ef74262ee11615803a4549ce5a8014b32ac7deaa933ab4f */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/good.out
+d6005ed66af97ae40151cfa4ef06c22ec335e58b8c38fe4e86bc1cf4da5e2a72 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.lean
+9d45cdd559db788414e68889e10655238b8d80412f98cf24c49d0869e3624779 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rg490/forged.out
+32a40732259705ca4b2530c28bca8729ddc5d06cfbc89720ec00fcb2a713bc28 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheSignedWallEnergyLostAcrossAnOrdinaryWilsonRing4D.olean
+46377d43d0916e6f371b63839ff0ef9cf86a3b3c1087a1bcb546ebf7d4874dc8 *LEAN/aperanton/Probes/TheSignedWallEnergyLostAcrossAnOrdinaryWilsonRing4D/Axioms_TheSignedWallEnergyLostAcrossAnOrdinaryWilsonRing4D.lean
+2df37527e19780a295f14581619a86d8aea44b5d99c602c0eb8b3906895d60bb *LEAN/aperanton/Probes/TheSignedWallEnergyLostAcrossAnOrdinaryWilsonRing4D/Axioms_TheSignedWallEnergyLostAcrossAnOrdinaryWilsonRing4D.out

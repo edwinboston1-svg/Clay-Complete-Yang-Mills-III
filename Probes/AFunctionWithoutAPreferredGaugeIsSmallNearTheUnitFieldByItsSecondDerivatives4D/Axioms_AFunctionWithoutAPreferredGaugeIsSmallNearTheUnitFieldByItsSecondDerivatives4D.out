@@ -1,0 +1,40 @@
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.abs_sub_second_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.exists_conj_of_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.exists_conj_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.unitChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.unitChart_of_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.unitChart_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.unitChart_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.exists_gauge_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.fderiv_unit_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.exists_unitChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.sum_sq_links_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.exists_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D.abs_sub_unit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

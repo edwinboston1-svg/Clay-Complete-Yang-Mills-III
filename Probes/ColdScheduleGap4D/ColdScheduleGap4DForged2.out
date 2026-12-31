@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdScheduleGap4D/ColdScheduleGap4DForged2.lean:49:39: error: Application type mismatch: The argument
+  C
+has type
+  CompactNonAbelianGaugeCarrier G d
+but is expected to have type
+  IsCompactConnectedSimpleLieGroup ?m.219
+in the application
+  @simple_cube_meshContraction_lastCold ?m.219 ?m.220 ?m.221 ?m.222 ?m.223 ?m.224 ?m.225 ?m.226 ?m.227 C
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdScheduleGap4D/ColdScheduleGap4DForged2.lean:32:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+LEAN_RC=1

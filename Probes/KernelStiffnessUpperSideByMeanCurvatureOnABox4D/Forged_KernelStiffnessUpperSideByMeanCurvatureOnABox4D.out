@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KernelStiffnessUpperSideByMeanCurvatureOnABox4D/Forged_KernelStiffnessUpperSideByMeanCurvatureOnABox4D.lean:33:2: error: Type mismatch
+  htrue
+has type
+  HasDerivAt (fun s => blockKernelPotential W (fun j x => x j) α y (Pi.single 0 1) t (Fin.cons s xs))
+    (firstCoordFibreForce dW α y t (Fin.cons x₀ xs)) x₀
+but is expected to have type
+  HasDerivAt (fun s => blockKernelPotential W (fun j x => x j) α y (Pi.single 0 1) t (Fin.cons s xs))
+    (dW (Fin.cons x₀ xs)) x₀
+LEAN_RC=1

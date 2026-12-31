@@ -1,0 +1,21 @@
+'Aperanton.FiveStatementsOfTheTowerStatement4D.AnnulusBoundOfTheTowerAtScheduleHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiveStatementsOfTheTowerStatement4D.RotationConjunctOfTheTowerAtScheduleHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiveStatementsOfTheTowerStatement4D.WardConjunctOfTheTowerAtScheduleHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiveStatementsOfTheTowerStatement4D.EveryLimitConjunctsOfTheTowerAtScheduleLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiveStatementsOfTheTowerStatement4D.ExpansionConjunctsOfTheTowerAtScheduleLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiveStatementsOfTheTowerStatement4D.remainingConjuncts_of_five_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiveStatementsOfTheTowerStatement4D.annulusBound_of_jointExcessVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpatialSectorExchangeAndNeutralDoubling4D/SpatialSectorExchangeAndNeutralDoubling4DForged4.lean:26:75: error: Application type mismatch: The argument
+  h_too_hot
+has type
+  swapDefect4D SU2Group (charPlaq SU2Group su2FundRep) β N ≤ 1 / 69
+but is expected to have type
+  swapDefect4D SU2Group (charPlaq SU2Group su2FundRep) β N ≤ 1 / 70
+in the application
+  swapDefect4D_sixteen_mul_le_eighty_of_le_seventy SU2Group su2FundRep β N h_too_hot
+LEAN_RC=1

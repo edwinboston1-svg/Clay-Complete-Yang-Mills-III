@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSourceCarryingCumulantAndCoarseBox4D/UVSourceCarryingCumulantAndCoarseBox4DForged2.lean:41:43: error: Application type mismatch: The argument
+  hW_bad
+has type
+  ∀ (e : Link4D (cube4 M)), torusInfDist M z_box e.1 ≤ R_b + r₀ → W₁ e = W₂ e
+but is expected to have type
+  ∀ (e : Link4D (cube4 M)), torusInfDist M z_box e.1 ≤ R_b + 2 * r₀ + 4 → W₁ e = W₂ e
+in the application
+  dressedBallCondExpect_congr_collar G s β_eff c_rect z_box Φ_loc hΨ_loc hW_bad
+LEAN_RC=1

@@ -1,0 +1,30 @@
+import Aperanton.FiniteHaarPriceForSignedWilsonPairs4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.cut
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.tail_bound
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.product_error
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.arg
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.density
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.faces
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.shiftedZ
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.full
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.full_prod
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.density_bound
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.Q
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.shiftedZ_pos
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.haar_price
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.mark_bound
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.mark_cont
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.pairQ
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.price_pair
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.lateQ
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.price_late
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.priced
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.allowance
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.perturb
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.finite_retained
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.contracts
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.finite_mask
+#print axioms Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.finite_stress

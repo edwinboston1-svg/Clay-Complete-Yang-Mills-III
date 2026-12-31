@@ -1,0 +1,37 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D/IdentityCoverContinuumSO4AndSpectralGapMasterWeld4DForged3.lean:311:27: error: Application type mismatch: The argument
+  hwmatch
+has type
+  ‖∑ α ∈ S_jet with deg4D α = 0, c_jet α * ↑(monom4D α z) -
+        (c_id +
+          ∑ k_idx,
+            wilsonC_ab k_idx *
+              ↑(ballCondExpect G F_sc.wilsonPlaq (β_sc m_idx) (twoLoopTorusSide M₁ K m_idx)
+                  (mcboPairBallRadius (euclidNorm4 z) (twoLoopSpacing ℓ_conf M₁ m_idx))
+                  (idxSite (cube4 (twoLoopTorusSide M₁ K m_idx)) fun μ ↦ ⌊x₀ μ / twoLoopSpacing ℓ_conf M₁ m_idx⌋)
+                  (idcCentredScaledObs4D F_sc L F_faith ℓ_conf M₁ β_cross δβ β_sc K
+                    (riemLoopCenteredRenormTower4D L.carrier F_faith.rep (twoLoopTorusSide M₁ K)
+                      (twoLoopBetaSchedule G L β_cross δβ) (canonicalReflWiredTower4D (twoLoopSpacing ℓ_conf M₁) ⋯))
+                    canonicalReflWiredPUV (opeBasis a b K_ord k_idx) m_idx
+                    (idxSite (cube4 (twoLoopTorusSide M₁ K m_idx)) fun μ ↦ ⌊x₀ μ / twoLoopSpacing ℓ_conf M₁ m_idx⌋))
+                  W))‖ ≤
+    max 0 C_wmatch * euclidNorm4 z ^ E_ope.M K_ord + |ε_wmatch|
+but is expected to have type
+  ‖∑ α ∈ S_jet with deg4D α % 2 = 0, c_jet α * ↑(monom4D α z) -
+        (c_id +
+          ∑ k_idx,
+            wilsonC_ab k_idx *
+              ↑(ballCondExpect G F_sc.wilsonPlaq (β_sc m_idx) (twoLoopTorusSide M₁ K m_idx)
+                  (mcboPairBallRadius (euclidNorm4 z) (twoLoopSpacing ℓ_conf M₁ m_idx))
+                  (idxSite (cube4 (twoLoopTorusSide M₁ K m_idx)) fun μ ↦ ⌊x₀ μ / twoLoopSpacing ℓ_conf M₁ m_idx⌋)
+                  (idcCentredScaledObs4D F_sc L F_faith ℓ_conf M₁ β_cross δβ β_sc K
+                    (riemLoopCenteredRenormTower4D L.carrier F_faith.rep (twoLoopTorusSide M₁ K)
+                      (twoLoopBetaSchedule G L β_cross δβ) (canonicalReflWiredTower4D (twoLoopSpacing ℓ_conf M₁) ⋯))
+                    canonicalReflWiredPUV (opeBasis a b K_ord k_idx) m_idx
+                    (idxSite (cube4 (twoLoopTorusSide M₁ K m_idx)) fun μ ↦ ⌊x₀ μ / twoLoopSpacing ℓ_conf M₁ m_idx⌋))
+                  W))‖ ≤
+    max 0 C_wmatch * euclidNorm4 z ^ E_ope.M K_ord + |ε_wmatch|
+in the application
+  canonicalTower_gball_ope_of_evenTaylor_and_cellLip F_sc L F_faith hℓ M₁ β_cross δβ β_sc K E_ope opeBasis c_id a b
+    K_ord m_idx wilsonC_ab x₀ z u_L u_R hz_pos hz_le hρ_cap S_jet c_jet W C_tay C_wmatch C_lip ε_tay ε_par ε_wmatch
+    ε_lip hpar htay_pos htay_neg hwmatch
+LEAN_RC=1

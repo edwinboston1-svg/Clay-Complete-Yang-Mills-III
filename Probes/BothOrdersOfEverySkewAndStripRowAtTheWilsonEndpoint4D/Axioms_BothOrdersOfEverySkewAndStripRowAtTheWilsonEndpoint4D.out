@@ -1,0 +1,4 @@
+'Aperanton.WilsonHaarContraction4D.SkewStripBound.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewStripBound.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewStripBound.exact_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewStripBound.endpoint_of_balance' depends on axioms: [propext, Classical.choice, Quot.sound]

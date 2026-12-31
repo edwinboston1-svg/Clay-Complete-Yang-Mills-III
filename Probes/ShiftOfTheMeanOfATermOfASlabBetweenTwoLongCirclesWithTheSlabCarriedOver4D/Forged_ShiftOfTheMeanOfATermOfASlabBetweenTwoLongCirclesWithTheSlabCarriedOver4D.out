@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D/Forged_ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.lean:29:46: error: Application type mismatch: The argument
+  hw'
+has type
+  w ≤ L'
+but is expected to have type
+  w + 1 ≤ L'
+in the application
+  @slabTwoSliceFn_pullConfig G ?m.61 ?m.62 ?m.63 ?m.64 ?m.65 ?m.66 ?m.67 ?m.68 L L' ?m.71 ?m.72 ?m.73 ?m.74 s β a a' w
+    hw1 hw hw'
+LEAN_RC=1

@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4DForged6.lean:42:78: error: Application type mismatch: The argument
+  hslope_bent
+has type
+  ∀ (m : ℕ),
+    ∀ b ∈ Icc (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc (m + 1)),
+      swapDefect4D SU2Group F_sc.wilsonPlaq b (dyadicConfBase M₀ (m + 1)) ≤ 1 / 160 →
+        defectSlope F_sc.wilsonPlaq b (dyadicConfBase M₀ (m + 1)) ≤ K m
+but is expected to have type
+  ∀ (m : ℕ),
+    ∀ b ∈ Icc (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc (m + 1)),
+      swapDefect4D SU2Group F_sc.wilsonPlaq b (dyadicConfBase M₀ (m + 1)) ≤ 1 / 80 →
+        defectSlope F_sc.wilsonPlaq b (dyadicConfBase M₀ (m + 1)) ≤ K m
+in the application
+  hcold_sc_of_doubledFirst_wide_slope F_sc hM₀ hβ_sc₀ hδ_sc_lo hcold₀ hstep_nn K hK hbudget_wide hslope_bent
+LEAN_RC=1

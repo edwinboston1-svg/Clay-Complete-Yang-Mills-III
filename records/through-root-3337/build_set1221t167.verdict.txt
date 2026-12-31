@@ -1,0 +1,8 @@
+the set 1221t167: the root build of 2026-12-20 22:54:07 at HEAD b01d9de904 plus the module and its root line
+CB_RC=0
+37105:✔ [11195/11196] Built Aperanton (17s)
+37106:Build completed successfully (11196 jobs).
+error lines in the build: 0
+root 1903, FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D: 37104:✔ [11194/11196] Built Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 60 questions, 60 answers, 60 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

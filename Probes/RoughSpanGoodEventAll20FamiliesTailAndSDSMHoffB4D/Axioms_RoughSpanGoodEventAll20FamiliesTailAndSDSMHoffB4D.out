@@ -1,0 +1,48 @@
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.cubeShiftSite_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.exists_roughCubeFace_of_isRoughCube4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.IsSpanningRoughCubePath4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.cubeSpanGoodEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.cubeSpanGoodEvent4D_open_meas_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.RoughWalkCode' does not depend on any axioms
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.RoughCubeTuple' does not depend on any axioms
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.decodeRoughWalk' depends on axioms: [propext, Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.roughCubeBadPlaqs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.validRoughCubeTuples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.exists_roughCubeBadTuple_of_not_mem_cubeSpanGoodEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.cubeSpanGoodEvent4D_compl_expect_le_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.cubeSpanGoodEvent4D_hlf_discharge_of_tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.roughSpanGoodEvent_compl_subset_cubeSpanGoodEvent4D_compl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.roughSpanGoodEvent_hlf_span_of_tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.faithful_hoffB_hlfFree_of_stoppingDom_subexp_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.su2FaithfulCarrierRSGT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D.su2_zeroThreshold_foil_and_weakCoupling_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

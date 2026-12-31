@@ -1,0 +1,72 @@
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.total_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.test_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.weight_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.cells_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.atom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.atom_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.average_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.atom_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.witnessed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.average_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.termCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.average_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.amount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.amountCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.cut_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.smear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.unitScale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSmearingOfTheThreeWilsonContractions4D.amount_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

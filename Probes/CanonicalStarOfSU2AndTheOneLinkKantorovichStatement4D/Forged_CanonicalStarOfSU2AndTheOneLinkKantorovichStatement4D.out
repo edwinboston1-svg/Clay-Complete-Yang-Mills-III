@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D/Forged_CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.lean:39:2: error: Type mismatch
+  canonical_star_kr hk hK hτ0 hτR hγ1 hN hN' hleaf hleaf' hψ hψl
+has type
+  |(∫ (g : SU2Group), ψ g * starP τ N' g ∂probHaar SU2Group) / ∫ (g : SU2Group), starP τ N' g ∂probHaar SU2Group -
+        (∫ (g : SU2Group), ψ g * starP τ N g ∂probHaar SU2Group) / ∫ (g : SU2Group), starP τ N g ∂probHaar SU2Group| ≤
+    (∑ a, 2 * k * √(qn (N' a - N a)) * (2 * k * τ a)) / (1 - ∑ a, (2 * k * τ a) ^ 2)
+but is expected to have type
+  |(∫ (g : SU2Group), ψ g * starP τ N' g ∂probHaar SU2Group) / ∫ (g : SU2Group), starP τ N' g ∂probHaar SU2Group -
+        (∫ (g : SU2Group), ψ g * starP τ N g ∂probHaar SU2Group) / ∫ (g : SU2Group), starP τ N g ∂probHaar SU2Group| ≤
+    (∑ a, 2 * k * √(qn (N' a - N a)) * (2 * k * τ a)) / (1 - ∑ a, (2 * k * τ a) ^ 3)
+LEAN_RC=1

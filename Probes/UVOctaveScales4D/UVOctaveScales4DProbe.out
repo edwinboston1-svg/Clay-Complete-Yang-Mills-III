@@ -1,0 +1,10 @@
+'Aperanton.UVOctaveScales4DProbe.k1_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.UVOctaveScales4DProbe.k2_octave_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.UVOctaveScales4DProbe.k2_octave_scale_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.UVOctaveScales4DProbe.k2_octave_scale_eight_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.UVOctaveScales4DProbe.k3_coarse_side' depends on axioms: [propext]
+'Aperanton.UVOctaveScales4DProbe.k3_coarse_side_value' depends on axioms: [propext]
+'Aperanton.UVOctaveScales4DProbe.k4_three_modules_export_the_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

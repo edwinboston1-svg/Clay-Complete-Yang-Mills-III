@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FiniteCeilingCriticalPointAndBoundedCouplingUNB4D/FiniteCeilingCriticalPointAndBoundedCouplingUNB4DForged1.lean:42:21: error: Application type mismatch: The argument
+  h_bad
+has type
+  swapDefect4D G L.carrier.wilsonPlaq β N ≤ 10
+but is expected to have type
+  swapDefect4D G L.carrier.wilsonPlaq β N ≤ 1 / 75
+in the application
+  sublevel_le_lastColdOf_double G L hN h_bad
+LEAN_RC=1

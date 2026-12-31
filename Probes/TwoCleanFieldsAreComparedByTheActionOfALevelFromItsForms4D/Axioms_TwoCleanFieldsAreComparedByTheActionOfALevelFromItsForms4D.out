@@ -1,0 +1,39 @@
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.form_eq_of_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.pullBack_eq_moved' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.movedPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.pullBack_unitChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.movedPoint_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.sum_sq_movedPoint_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.unitForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.unitForm_moved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.unitForm_near_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.smallNearUnit_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.formError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.restOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCleanFieldsAreComparedByTheActionOfALevelFromItsForms4D.energy_le_drop_of_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

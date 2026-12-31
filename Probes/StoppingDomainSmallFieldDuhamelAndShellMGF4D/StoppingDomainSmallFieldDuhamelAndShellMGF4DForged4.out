@@ -1,0 +1,28 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StoppingDomainSmallFieldDuhamelAndShellMGF4D/StoppingDomainSmallFieldDuhamelAndShellMGF4DForged4.lean:92:2: error: Type mismatch
+  hmgf_shell_of_stoppingDom_bdryDipole_and_coldWallShift F_sc hℓ hC_mgf hC_dip hC_lin hC_cw hM_ext huv_pos hR₀ hK_top
+    hβ_top Φ_ext hΦ_ext_meas hΦ_ext_nn hΦ_ext_one hΦ_ext_bdd hbdry_dip hext_mgf hcw_shift
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D G_sc F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R).indicator fun U ↦
+                Real.exp
+                  ((F_sc.c_R * C_mgf)⁻¹ * ↑R ^ 4 *
+                    |stopCondCentred G_sc F_sc.wilsonPlaq (β_sc m) δ₀ (twoLoopTorusSide M₁ K m) 0 R
+                        (plaqCubeCellField F_sc.wilsonPlaq) U|)) ≤
+            max (2 * M_ext) (Real.exp (2 * (F_sc.c_R * C_mgf)⁻¹ * ↑R₀ ^ 4))
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D G_sc F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R).indicator fun U ↦
+                Real.exp
+                  ((F_sc.c_R * C_mgf)⁻¹ * ↑R ^ 4 *
+                    |stopCondCentred G_sc F_sc.wilsonPlaq (β_sc m) δ₀ (twoLoopTorusSide M₁ K m) 0 R
+                        (plaqCubeCellField F_sc.wilsonPlaq) U|)) ≤
+            2 * M_ext
+LEAN_RC=1

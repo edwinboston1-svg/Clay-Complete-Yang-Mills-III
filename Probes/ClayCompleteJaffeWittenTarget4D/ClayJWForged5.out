@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged5.lean:9:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged5.lean:19:2: error: Type mismatch
+  zeroOPECorrelator_refused_by_jw4 base jw1 jw2
+has type
+  ¬∃ x,
+      jw1.schwinger_mixed 2
+          ![jw1.embedTag CurvatureChannelTag4D.scalar0pp, jw1.embedTag CurvatureChannelTag4D.scalar0pp] =
+        0
+but is expected to have type
+  ∃ x,
+    jw1.schwinger_mixed 2
+        ![jw1.embedTag CurvatureChannelTag4D.scalar0pp, jw1.embedTag CurvatureChannelTag4D.scalar0pp] =
+      0
+LEAN_RC=1

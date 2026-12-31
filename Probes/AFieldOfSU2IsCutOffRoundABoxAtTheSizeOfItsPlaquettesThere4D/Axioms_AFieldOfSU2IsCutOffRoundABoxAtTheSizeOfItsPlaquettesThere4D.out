@@ -1,0 +1,127 @@
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.InnerFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.innerFace_of_smallest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.faceOf_smallest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.refillIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.unit_refillIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.refillIn_of_card_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.refillIn_of_not_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.refillIn_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.refillIn_eq_of_not_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.RefillsCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.exists_refill_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.BoxLink' does not depend on any axioms
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.cutField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.cutField_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.cutField_of_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.unit_cutField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.boxLink_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.boxPlaq_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.boxPlaq_links' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.defect_congr_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.defect_of_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.square_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.defect_cut_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.defect_cut_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.exists_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.cut_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.clamp' does not depend on any axioms
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.clamp_mem' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.clamp_of_mem' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.clamp_of_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.clamp_succ' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.clamp_stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.nearest' does not depend on any axioms
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.Moves' does not depend on any axioms
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.nearest_of_mem' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.nearest_next_of_moves' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.nearest_next_of_not' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.excess' does not depend on any axioms
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.excess_nonneg' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.excess_of_mem' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.le_excess' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.abs_excess_succ_le' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.fade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.sum_excess_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.sum_excess_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.fade_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.fade_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.fade_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.Far' does not depend on any axioms
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.fade_of_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.fade_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.abs_fade_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.low' does not depend on any axioms
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.low_apply' does not depend on any axioms
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.onWall_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.rimLink_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.rimPlaq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.boxPlaq_of_rimPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.out_or_rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.norm_gauged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.norm_gauged_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.rimForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.rimForm_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.norm_rimForm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.cay_rimForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.norm_le_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.norm_le_of_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.norm_curl_rimForm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.fadedForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.fadedForm_of_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.fadedForm_of_not' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.fadedForm_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.norm_fadedForm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.norm_curl_fadedForm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.cay_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.norm_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.outer_of_rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.outer_of_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.cutGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.glued' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.glued_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.glued_of_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.cutGauge_of_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.cutGauge_of_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.norm_cutGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.not_far' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.cut_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.far_of_not_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.exists_cut_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutOffOfAFieldOfUnitQuaternions4D.exists_cut_off_of_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

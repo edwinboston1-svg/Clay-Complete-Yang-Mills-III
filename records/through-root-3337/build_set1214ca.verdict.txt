@@ -1,0 +1,9 @@
+the changed texts of 2 module(s): the root build of 2026-12-15 10:07:30 at HEAD 9f11d15015 plus the changes, 1335 root lines
+modules: ZerosAtTheFirstCouplingWithNoColdBoxAndTheLastColdCouplingsOfTheLadder4D WilsonExcitedTrace4D
+CB_RC=0
+37037:✔ [10627/10628] Built Aperanton (40s)
+37038:Build completed successfully (10628 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_ZerosAtTheFirstCouplingWithNoColdBoxAndTheLastColdCouplingsOfTheLadder4D: LEAN_RC=0, 76 asked, 76 on axioms, 0 on none; Axioms_WilsonExcitedTrace4D: LEAN_RC=0, 9 asked, 9 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

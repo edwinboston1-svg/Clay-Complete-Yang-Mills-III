@@ -1,0 +1,17 @@
+'Aperanton.TowerPairRungStepsOfSU2.PairRungSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerPairRungStepsOfSU2.pairCarry_of_rungSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerPairRungStepsOfSU2.su2_pseudoPair_nonpos_at_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerPairRungStepsOfSU2.su2_stressPair_nonpos_at_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerPairRungStepsOfSU2.su2_diffPair_nonpos_at_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerPairRungStepsOfSU2.su2_threeTowerCarries_of_rungSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerPairRungStepsOfSU2.su2_towerStatementAtBase_of_three_rungSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

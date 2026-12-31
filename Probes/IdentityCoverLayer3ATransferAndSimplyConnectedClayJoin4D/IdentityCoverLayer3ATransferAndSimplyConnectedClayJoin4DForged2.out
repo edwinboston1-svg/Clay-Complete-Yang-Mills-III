@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4D/IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4DForged2.lean:39:61: error: Application type mismatch: The argument
+  hplaq_bad
+has type
+  Eq.{1} (F_sc.wilsonPlaq 1) (L.carrier.wilsonPlaq 1)
+but is expected to have type
+  Eq.{u_1 + 1} F_sc.wilsonPlaq L.carrier.wilsonPlaq
+in the application
+  layer3A_transfer_of_same_plaq_and_killing L F_sc hplaq_bad
+LEAN_RC=1

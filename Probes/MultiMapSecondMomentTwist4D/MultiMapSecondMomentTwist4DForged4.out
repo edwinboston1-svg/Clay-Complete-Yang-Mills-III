@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiMapSecondMomentTwist4D/MultiMapSecondMomentTwist4DForged4.lean:22:2: error: Type mismatch
+  (multiMap_uniform_selfConsistent_quadratic_and_lowerBound hM hρ hWd hdiag hoff hsm).right.right
+has type
+  ρ ≤ 1 → 1 / (1 + (W_diag - 1) / ↑M) ≤ ρ
+but is expected to have type
+  1 / (1 + (W_diag - 1) / ↑M) ≤ ρ
+LEAN_RC=1

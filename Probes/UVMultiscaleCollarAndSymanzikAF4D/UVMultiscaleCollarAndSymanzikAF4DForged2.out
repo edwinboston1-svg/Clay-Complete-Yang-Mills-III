@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVMultiscaleCollarAndSymanzikAF4D/UVMultiscaleCollarAndSymanzikAF4DForged2.lean:22:60: error: Application type mismatch: The argument
+  hz_bad
+has type
+  0 ≤ TraceAmplitude.normSq z
+but is expected to have type
+  TraceAmplitude.normSq z ≠ 0
+in the application
+  greenLaplace4D_derivs_harmonic_and_gluonCurvCov hz_bad
+LEAN_RC=1

@@ -1,0 +1,8 @@
+'k47_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k47_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k47_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k47_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k47_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k47_f' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k47_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

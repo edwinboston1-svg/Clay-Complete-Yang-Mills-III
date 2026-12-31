@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D/SubLogTwoShortTimeAmplifierAndUnboundedColdIff4DForged1.lean:38:15: error: Application type mismatch: The argument
+  hδ_bent
+has type
+  δ ≤ 0
+but is expected to have type
+  0 < δ
+in the application
+  swapDefect4D_cold_of_subLogTwo_shortTime SU2Group R hβ hδ_bent
+LEAN_RC=1

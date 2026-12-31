@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D/Forged_OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D.lean:39:25: error: Application type mismatch: The argument
+  hFC
+has type
+  FrameCov K R
+but is expected to have type
+  FrameCov K (2 * R)
+in the application
+  tiltKR_of_frameCov hK0 hFC
+LEAN_RC=1

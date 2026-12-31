@@ -1,0 +1,18 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/UVEntranceTwoLoopMatch4D/UVEntranceTwoLoopMatch4DForged3.lean:41:2: error: Type mismatch
+  twoLoopSchedule_blockTheoryIter_tube_and_label_bound G L hM₀ hβc m
+has type
+  have β_m := twoLoopBetaSchedule G L β_cross (fun x ↦ 0) m;
+  ∃ (hβ_nn : 0 ≤ β_m),
+    have T_m := blockTheoryIter G L m (bareWilsonDressedUV G ⋯ hβ_nn (dyadicSide m M₀));
+    InDressedUVTube G L T_m ∧
+      |T_m.β_orth - twoLoopTargetCenter G L β_cross| ≤
+        1 / 2 * min (ClayCompleteJaffeWittenTarget4D.oneLoopBetaSlope4D G L) 1 +
+          OneLoopBackgroundDetShift4D.oneLoopBetaShift2 G L / 12
+but is expected to have type
+  let β_m := twoLoopBetaSchedule G L β_cross (fun x ↦ 0) m;
+  ∃ (hβ_nn : 0 ≤ β_m),
+    let T_m := blockTheoryIter G L m (bareWilsonDressedUV G ⋯ hβ_nn (dyadicSide m M₀));
+    InDressedUVTube G L T_m ∧
+      |T_m.β_orth - twoLoopTargetCenter G L β_cross| ≤
+        1 / 2 * min (ClayCompleteJaffeWittenTarget4D.oneLoopBetaSlope4D G L) 1
+LEAN_RC=1

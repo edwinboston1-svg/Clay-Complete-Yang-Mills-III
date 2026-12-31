@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpatialSectorExchangeAndNeutralDoubling4D/SpatialSectorExchangeAndNeutralDoubling4DForged2.lean:26:2: error: Type mismatch
+  neg_log_four_le_spatialNeutralDefect SU2Group su2FundRep hβ j T Ms X su2NegOne_mem_center su2FundRep_ρ_negOne
+has type
+  -Real.log 4 ≤ spatialNeutralDefect SU2Group su2FundRep β j T Ms X (zmod2SignTwist su2NegOne)
+but is expected to have type
+  0 ≤ spatialNeutralDefect SU2Group su2FundRep β j T Ms X su2Twist
+LEAN_RC=1

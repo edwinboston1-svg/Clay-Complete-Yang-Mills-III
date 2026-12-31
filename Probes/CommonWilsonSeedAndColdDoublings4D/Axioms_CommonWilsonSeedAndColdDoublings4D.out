@@ -1,0 +1,8 @@
+'Aperanton.CommonWilsonSeed4D.seed_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CommonWilsonSeed4D.wilson_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CommonWilsonSeed4D.wilson_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CommonWilsonSeed4D.wilson_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CommonWilsonSeed4D.wilson_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CommonWilsonSeed4D.uniform_128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CommonWilsonSeed4D.uniform_512' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CommonWilsonSeed4D.stays_cold' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/AdjointCompactSimpleGroup4D/AdjointCompactSimpleGroup4DForged4.lean:31:85: error: Application type mismatch: The argument
+  hab
+has type
+  ∀ (x y : 𝔤), ⁅x, y⁆ = 0
+but is expected to have type
+  ∃ x y, ⁅x, y⁆ ≠ 0
+in the application
+  adjointIsCompactConnectedSimpleLieGroup b ?m.56 ?m.57 had_skew hsimple hab
+LEAN_RC=1

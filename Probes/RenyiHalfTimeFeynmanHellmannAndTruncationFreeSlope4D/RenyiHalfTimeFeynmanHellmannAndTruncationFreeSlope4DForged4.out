@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4DForged4.lean:53:65: error: Application type mismatch: The argument
+  hbudget_bent
+has type
+  ∀ (m : ℕ), 10 * K m * faithfulTwoLoopStep F_sc β_sc₀ δβ_sc m ≤ 1
+but is expected to have type
+  ∀ (m : ℕ), 160 * K m * faithfulTwoLoopStep F_sc β_sc₀ δβ_sc m ≤ 1
+in the application
+  hcold_sc_of_doubledFirst_wide_slope F_sc hM₀ hβ_sc₀ hδ_sc_lo hcold₀ hstep_nn K hK hbudget_bent
+LEAN_RC=1

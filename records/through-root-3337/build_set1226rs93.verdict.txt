@@ -1,0 +1,8 @@
+SignedReturnsAtEachMiddleLinkOfTheOneSidedWilsonSeamSeries4D. start 2026-12-26 20:20:21 887860f927.
+CB_RC=0 (lake build Aperanton.SignedReturnsAtEachMiddleLinkOfTheOneSidedWilsonSeamSeries4D)
+✔ [10293/10293] Built Aperanton.SignedReturnsAtEachMiddleLinkOfTheOneSidedWilsonSeamSeries4D (29s)
+Build completed successfully (10293 jobs).
+2872 imports through this entry. Checked in the joint root file based on 887860f927 with the grouped returns estimate. LEAN_RC=0. Import prefix SHA256 63ca514c043b6eab4d3e7759fcc684a15c7aa9320853063d4c9afbef8381e269
+Axiom probe LEAN_RC=0. 6 answers. 6 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the lower bound is raised from minus three twentieths to minus one tenth.
+SHA256 d3245600e48c3d0bce5b3b4e18f8d52713c5fedf72da5c65d7234527ccb170df

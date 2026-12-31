@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KlineBlockStepToGradedKPDressedEntrance4D/KlineBlockStepToGradedKPDressedEntrance4DForged2.lean:34:10: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  0 ≤ β
+but is expected to have type
+  1 ≤ β
+in the application
+  (faithfulCarrier_klineLargeField_tail_evenBox (sunFaithfulGaugeCarrier 3 (Nat.le_succ 2))).right.left 1 a ε hβ_bad
+LEAN_RC=1

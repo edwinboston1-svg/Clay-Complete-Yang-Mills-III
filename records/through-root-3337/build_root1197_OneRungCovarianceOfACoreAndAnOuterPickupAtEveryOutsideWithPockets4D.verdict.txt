@@ -1,0 +1,8 @@
+root 1197, OneRungCovarianceOfACoreAndAnOuterPickupAtEveryOutsideWithPockets4D: the root build of 2026-12-11 09:38:39 at HEAD 0df4e3d0de plus the module and its root line
+CB_RC=0
+37140:✔ [10488/10490] Built Aperanton.OneRungCovarianceOfACoreAndAnOuterPickupAtEveryOutsideWithPockets4D (21s)
+37141:✔ [10489/10490] Built Aperanton (15s)
+37142:Build completed successfully (10490 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 5 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

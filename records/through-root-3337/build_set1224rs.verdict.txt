@@ -1,0 +1,7 @@
+the set 1224rs: the build of the module of 2026-12-27 04:25:46 at HEAD 3232627794; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D)
+18189:✔ [10370/10370] Built Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D (30s)
+18190:Build completed successfully (10370 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2914 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224rs.out)
+KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D: probe LEAN_RC=0, 45 questions, 45 answers, 45 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

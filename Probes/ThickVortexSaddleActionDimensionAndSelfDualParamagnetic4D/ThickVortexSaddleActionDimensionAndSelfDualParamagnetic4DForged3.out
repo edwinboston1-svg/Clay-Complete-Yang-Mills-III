@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D/ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4DForged3.lean:24:81: error: Application type mismatch: The argument
+  hB_bad
+has type
+  B₁ ≤ B₂
+but is expected to have type
+  B₂ < B₁
+in the application
+  selfDualToron_hessian_foil_and_nielsenHughes_pos.right.right.right.left hB_bad
+LEAN_RC=1

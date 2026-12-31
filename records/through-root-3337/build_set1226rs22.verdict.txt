@@ -1,0 +1,8 @@
+WeightedMoveCurvatureOnEverySideAtTheEndOfTheWilsonHierarchy4D. start 2026-12-26 00:33:07 at 0fff272e93
+CB_RC=0 (lake build Aperanton.WeightedMoveCurvatureOnEverySideAtTheEndOfTheWilsonHierarchy4D)
+✔ [10207/10207] Built Aperanton.WeightedMoveCurvatureOnEverySideAtTheEndOfTheWilsonHierarchy4D (20s)
+Build completed successfully (10207 jobs).
+2711 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs22.out)
+Axiom probe LEAN_RC=0. 15 answers. 15 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs22.fg.lean.
+SHA256 9c505c594ae95e993e9444c4858a4a50aa83c569c8a9415d8802ffceb7f11aa4

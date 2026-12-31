@@ -1,0 +1,7 @@
+'Aperanton.WilsonRecovery.hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRecovery.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRecovery.limitSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRecovery.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRecovery.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRecovery.variance_on_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

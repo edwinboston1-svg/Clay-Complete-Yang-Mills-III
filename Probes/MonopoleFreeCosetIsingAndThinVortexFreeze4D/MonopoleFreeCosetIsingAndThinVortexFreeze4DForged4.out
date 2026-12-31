@@ -1,0 +1,18 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MonopoleFreeCosetIsingAndThinVortexFreeze4D/MonopoleFreeCosetIsingAndThinVortexFreeze4DForged4.lean:38:2: error: Type mismatch
+  gks_second_ginibre_cov_nonneg S J A
+has type
+  (∀ i ∈ S, 0 ≤ J i) →
+    ∀ (B C : E → ZMod 2),
+      0 ≤
+        (∑ σ, Real.exp (walshHamiltonian S J A σ)) *
+            ∑ σ, walshChar B σ * walshChar C σ * Real.exp (walshHamiltonian S J A σ) -
+          (∑ σ, walshChar B σ * Real.exp (walshHamiltonian S J A σ)) *
+            ∑ σ, walshChar C σ * Real.exp (walshHamiltonian S J A σ)
+but is expected to have type
+  ∀ (B : E → ZMod 2) (C : E → ZMod 2),
+    0 ≤
+      (∑ σ, Real.exp (walshHamiltonian S J A σ)) *
+          ∑ σ, walshChar B σ * walshChar C σ * Real.exp (walshHamiltonian S J A σ) -
+        (∑ σ, walshChar B σ * Real.exp (walshHamiltonian S J A σ)) *
+          ∑ σ, walshChar C σ * Real.exp (walshHamiltonian S J A σ)
+LEAN_RC=1

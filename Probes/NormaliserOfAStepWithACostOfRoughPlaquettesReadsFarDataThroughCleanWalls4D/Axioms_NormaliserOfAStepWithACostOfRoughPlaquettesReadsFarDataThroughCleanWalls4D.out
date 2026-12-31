@@ -1,0 +1,420 @@
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.plaqReads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.mem_plaqReads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.linkHeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.linkHeight_le_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.linkDegree' does not depend on any axioms
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.nearLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.mem_nearLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.card_links_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.termsNear_plaqReads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.levels_linkHeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.exists_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.rareRough_of_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.wallRadius' does not depend on any axioms
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.collars_annuli' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.TraceNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.trDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.trDef_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.TraceNorm.trDef_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.TraceNorm.trDef_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.TraceNorm.trDef_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.norm_hom_mul_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.TraceNorm.trDef_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.TraceNorm.trDef_plaquette_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.expLaw_tail_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.linkDev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.norm_mul_hom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.Framed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.abs_linkDev_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.NearFlat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.norm_hom_inv_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.norm_pathHol_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.pathMean_eq_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.norm_pathMean_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.NearFlat.framed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.roughVals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.continuous_linkDev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.abs_linkDev_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.continuous_trDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.ballMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.ballMass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.Framed.rough_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.Framed.plaquette_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.plaqCharge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.contDiff_plaqCharge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.wordFun_plaquette_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.plaqCharge_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.ChargeShape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.powerCharge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.powerCharge_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.trDef_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.chargeShape_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.plaqCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.plaqCost_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.continuous_plaqCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.localCosts_plaqCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.Framed.cost_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.avgLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.isProbabilityMeasure_avgLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.collarLaw_of_framed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.matField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.continuous_matField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.linkPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.normPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.contDiff_linkPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.contDiff_costSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.contDiff_normPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.linkPot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.lpair_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.linkShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.linkPot_dev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.splitPotential_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.normFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.costFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.exp_neg_normPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.facMass_eq_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.integral_exp_linkLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.normFree_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.rightDers_congr_rel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.rightDer_eq_zero_of_rel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.rightDers_eq_zero_of_rel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.ReadsLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.readers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.mem_readers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.readers_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.card_readers_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.fieldWordVal_pathLetters_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.pathMean_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.SameAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.linkPot_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.sameAt_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.fineDir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.sameAt_fineDir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.normScore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.rightDers_normPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.normScore_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.normScore_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.normScore_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.rightDers_neg_fun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.exponentSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.kernelSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.exponentSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.abs_rightDers_linkExponent_sizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.contractive_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.abs_rightDers_linkFree_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.abs_rightDers_linkPot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.norm_atLink_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.abs_normScore_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.WallNumbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.exists_wallNumbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.LocallyFlat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.InWall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.midLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.card_midLinks_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.innLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.colLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.measurableSet_roughVals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.WallNumbers.collarSetting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.LocallyFlat.framed_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.WallNumbers.collarLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.abs_rightDer_normFree_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.StepsOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.stepBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.WallPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.WallPair.moved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.matField_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.matField_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.contDiff_normFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.stepBound_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.WallPair.abs_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.WallPair.abs_steps_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.WallPair.abs_update_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.WallPair.abs_piecewise_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.mixedLe_normFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.Reached' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.OneStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.Reached.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.exists_stepsOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.exists_mixedLe_normFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.traceNorm_matrixHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.exists_stepsOf_matrixHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostOfRoughPlaquettesReadsFarDataThroughCleanWalls4D.exists_mixedLe_normFree_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

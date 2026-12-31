@@ -1,0 +1,8 @@
+the set 1220t49: the root build of 2026-12-20 13:24:32 at HEAD 427aab70af plus the module and its root line
+CB_RC=0
+37105:✔ [11037/11038] Built Aperanton (18s)
+37106:Build completed successfully (11038 jobs).
+error lines in the build: 0
+root 1745, WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D: 37104:✔ [11036/11038] Built Aperanton.WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged146.lean:25:42: error: Application type mismatch: The argument
+  hm'
+has type
+  0 ≤ m
+but is expected to have type
+  0 < m
+in the application
+  @integral_wilson_eq_form G inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³ inst✝² inst✝¹ Ms inst✝ m s hs hconj hinv β hm'
+LEAN_RC=1

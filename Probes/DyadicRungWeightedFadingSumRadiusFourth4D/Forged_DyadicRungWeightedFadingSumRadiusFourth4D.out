@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DyadicRungWeightedFadingSumRadiusFourth4D/Forged_DyadicRungWeightedFadingSumRadiusFourth4D.lean:12:2: error: Type mismatch
+  sum_sixteenth_pow_mul_le hρ hK hg1 hfade J
+has type
+  ∑ j ∈ range J, (1 / 16) ^ j * g j ≤ (2 * K₅ + 2) / ρ ^ 4
+but is expected to have type
+  ∑ j ∈ range J, (1 / 16) ^ j * g j ≤ (2 * K₅ + 1) / ρ ^ 4
+LEAN_RC=1

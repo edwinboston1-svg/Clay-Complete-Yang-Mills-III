@@ -1,0 +1,76 @@
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.quotient_factor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.mean_true_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.mean_factor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.shift_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.single_bounds' depends on axioms: [propext]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.corner_under' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.holdsCorners_of_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.finer' does not depend on any axioms
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.WeightFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.wilsonFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.nextFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.weightAfter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.weightAfter_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.continuous_weightAfter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.weightAfter_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.integral_coarseWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.finest' does not depend on any axioms
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.finest_eq' depends on axioms: [propext]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.integral_weightAfter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.coarseWeight_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.ind_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.RareRoughAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.rareRoughAt_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.rareRoughAt_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.frameDensity_ball_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.rareRoughAt_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.su2_rough_rare_after_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D.su2_rough_chance_after_steps_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+the set 1224xi: the build of the module of 2026-12-24 08:13:57 at HEAD 650324692b, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.PinOfALadderLevelFromTwoSidedRatiosAcrossCleanScreensInTheLaddersOwnLetters4D)
+18175:✔ [10290/10290] Built Aperanton.PinOfALadderLevelFromTwoSidedRatiosAcrossCleanScreensInTheLaddersOwnLetters4D (88s)
+18176:Build completed successfully (10290 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2480 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224xi.out)
+PinOfALadderLevelFromTwoSidedRatiosAcrossCleanScreensInTheLaddersOwnLetters4D: no probe and no forged claim were run.

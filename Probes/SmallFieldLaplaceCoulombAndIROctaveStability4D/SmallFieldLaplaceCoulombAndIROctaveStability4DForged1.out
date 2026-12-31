@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SmallFieldLaplaceCoulombAndIROctaveStability4D/SmallFieldLaplaceCoulombAndIROctaveStability4DForged1.lean:43:47: error: Application type mismatch: The argument
+  h32_le
+has type
+  32 * 0 ^ 2 ≤ 0
+but is expected to have type
+  32 * 0 ^ 2 < 0
+in the application
+  (faithfulExpConfig_smallField_and_wilsonAction4D_quadratic_expansion su2F 0 le_rfl zero_le_one hX0).left h0_half
+    h32_le
+LEAN_RC=1

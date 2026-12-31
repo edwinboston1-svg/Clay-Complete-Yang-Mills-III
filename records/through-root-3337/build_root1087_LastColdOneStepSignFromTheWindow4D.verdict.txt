@@ -1,0 +1,8 @@
+root 1087, LastColdOneStepSignFromTheWindow4D: the root build of 2026-12-10 15:16:43 at HEAD ecb10d68be plus the module and its root line
+CB_RC=0
+37140:✔ [10378/10380] Built Aperanton.LastColdOneStepSignFromTheWindow4D (19s)
+37141:✔ [10379/10380] Built Aperanton (18s)
+37142:Build completed successfully (10380 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 2 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

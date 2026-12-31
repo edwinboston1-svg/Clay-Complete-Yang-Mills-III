@@ -1,0 +1,28 @@
+import Aperanton.EachZoomOfTheHierarchyMayLoseAnythingUnderSevenFiftieths4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ZoomSevenFiftieths4D.start_low
+#print axioms Aperanton.ZoomSevenFiftieths4D.last_numbers_low
+#print axioms Aperanton.ZoomSevenFiftieths4D.law_of_levels_low
+#print axioms Aperanton.ZoomSevenFiftieths4D.law_of_levels_both
+#print axioms Aperanton.ZoomSevenFiftieths4D.halfOf
+#print axioms Aperanton.ZoomSevenFiftieths4D.pairs_of_box
+#print axioms Aperanton.ZoomSevenFiftieths4D.totOf_law_pairs
+#print axioms Aperanton.ZoomSevenFiftieths4D.keptOf_law_pairs
+#print axioms Aperanton.ZoomSevenFiftieths4D.reached_law_pairs
+#print axioms Aperanton.ZoomSevenFiftieths4D.defect_double_pairs
+#print axioms Aperanton.ZoomSevenFiftieths4D.cold_of_box_under_seven_fiftieths
+#print axioms Aperanton.ZoomSevenFiftieths4D.cold_back_through_a_wider_step
+#print axioms Aperanton.ZoomSevenFiftieths4D.losesLessThanATenth_of_wider
+#print axioms Aperanton.ZoomSevenFiftieths4D.cold_of_each_wider_step
+#print axioms Aperanton.ZoomSevenFiftieths4D.cold_of_each_wider_step_at_one_box
+#print axioms Aperanton.ZoomSevenFiftieths4D.cold_of_each_loss_at_one_box
+#print axioms Aperanton.ZoomSevenFiftieths4D.cold_beyond_every_bound_of_wider_steps
+#print axioms Aperanton.ZoomSevenFiftieths4D.levelDefect_double_pairs
+#print axioms Aperanton.ZoomSevenFiftieths4D.levelLoses_of_wider
+#print axioms Aperanton.ZoomSevenFiftieths4D.levelLoses_of_wider_curvature
+#print axioms Aperanton.ZoomSevenFiftieths4D.cold_box_of_a_loss_at_every_level
+#print axioms Aperanton.ZoomSevenFiftieths4D.wilson_cold_levels_of_each_wider_zoom
+#print axioms Aperanton.ZoomSevenFiftieths4D.unboundedCold_of_each_wider_zoom
+#print axioms Aperanton.ZoomSevenFiftieths4D.one_zoom_keeps_seven_fiftieths

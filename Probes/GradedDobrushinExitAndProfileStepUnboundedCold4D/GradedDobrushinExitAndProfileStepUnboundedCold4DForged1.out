@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GradedDobrushinExitAndProfileStepUnboundedCold4D/GradedDobrushinExitAndProfileStepUnboundedCold4DForged1.lean:40:51: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (M₀ : ℕ) [inst : NeZero M₀],
+    3 * r₀ + 1 ≤ M₀ → StepSP G F r₀ (Bfun β_target) β_floor (β_target + 1) c_lo Bfun Cfun M₀
+but is expected to have type
+  ∀ (M₀ : ℕ) [inst : NeZero M₀], 3 * r₀ + 1 ≤ M₀ → StepSP G F r₀ (Bfun β_target) β_floor β_target c_lo Bfun Cfun M₀
+in the application
+  unboundedCold_of_profileStep_and_gradedDobrushinWindow G F r₀ hr₀ hBmono hCmono hBwin hCwin hfloor_nn hc_lo hfl_t hρ0
+    hρ1 hγ₀ hγ₀_1 hsmall hbad
+LEAN_RC=1

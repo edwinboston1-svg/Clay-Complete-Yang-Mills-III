@@ -1,0 +1,19 @@
+import Aperanton.WeightedMoveCurvatureOnEverySideAtTheEndOfTheWilsonHierarchy4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WeightedMoveCurvature4D.continuous_moveCurv
+#print axioms Aperanton.WeightedMoveCurvature4D.weightedMove
+#print axioms Aperanton.WeightedMoveCurvature4D.weightedMove_eq
+#print axioms Aperanton.WeightedMoveCurvature4D.zoomLog_osc_contract
+#print axioms Aperanton.WeightedMoveCurvature4D.tailWeight
+#print axioms Aperanton.WeightedMoveCurvature4D.tailWeight_nonneg
+#print axioms Aperanton.WeightedMoveCurvature4D.tailWeight_succ
+#print axioms Aperanton.WeightedMoveCurvature4D.tailWeight_sum
+#print axioms Aperanton.WeightedMoveCurvature4D.PaidTail
+#print axioms Aperanton.WeightedMoveCurvature4D.paidTail_of_osc
+#print axioms Aperanton.WeightedMoveCurvature4D.wilson_paidTail
+#print axioms Aperanton.WeightedMoveCurvature4D.wilson_weightedMove_sum
+#print axioms Aperanton.WeightedMoveCurvature4D.every_side_of_small_unit
+#print axioms Aperanton.WeightedMoveCurvature4D.levelDefect_small_setting
+#print axioms Aperanton.WeightedMoveCurvature4D.weightedMove_sum_from_zero

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSubExpCompositeAndOrbitLaplacian4D/UVSubExpCompositeAndOrbitLaplacian4DForged4.lean:31:12: error: Application type mismatch: The argument
+  hsol_bad
+has type
+  orbitCovLap4D su2FundRep U ζ = 0
+but is expected to have type
+  orbitCovLap4D su2FundRep U ζ = adjCovDiv4D su2FundRep U δA
+in the application
+  hf1 hsol_bad
+LEAN_RC=1

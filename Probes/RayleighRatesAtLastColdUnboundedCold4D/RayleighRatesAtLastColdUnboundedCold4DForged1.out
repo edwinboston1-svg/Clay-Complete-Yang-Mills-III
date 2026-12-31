@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RayleighRatesAtLastColdUnboundedCold4D/RayleighRatesAtLastColdUnboundedCold4DForged1.lean:28:2: error: Type mismatch
+  swapDefect4D_step_of_eventually_rayleigh_stretch G R hβ₀ hβ hγ_dn hγ_up hS hstep N hA₀ hsub_ev
+has type
+  swapDefect4D G (charPlaq G R) β₁ (2 * N) ≤ 1 / 75
+but is expected to have type
+  swapDefect4D G (charPlaq G R) β₁ (2 * N) ≤ 1 / 80
+LEAN_RC=1

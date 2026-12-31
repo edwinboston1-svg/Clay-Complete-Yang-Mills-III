@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelCurvedUVAndOPEDischarge4D/MultiChannelCurvedUVAndOPEDischarge4DForged3.lean:57:72: error: Application type mismatch: The argument
+  hZ_bad
+has type
+  0 < P.Z_2pp_diag m
+but is expected to have type
+  P.Z_2pp_diag m = P.Z_2pp_off m
+in the application
+  @hypercube18_latticeMixedSchwinger_signedPerm384_equivariant G iG iT iTG iC iT2 iSC iM iB d d_aux C R_aux N_lat iN
+    φ_0pp m hφ_b4 P hZ_bad
+LEAN_RC=1

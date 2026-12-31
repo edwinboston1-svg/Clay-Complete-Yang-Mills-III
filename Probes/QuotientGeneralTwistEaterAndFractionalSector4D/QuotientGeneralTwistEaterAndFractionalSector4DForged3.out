@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientGeneralTwistEaterAndFractionalSector4D/QuotientGeneralTwistEaterAndFractionalSector4DForged3.lean:26:12: error: Application type mismatch: The argument
+  hN_bad
+has type
+  1 ≤ N
+but is expected to have type
+  2 ≤ N
+in the application
+  hfn hN_bad
+LEAN_RC=1

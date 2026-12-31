@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MassGapChainContinuumInterfaces4D/MassGapChainContinuumInterfaces4DForged4.lean:39:12: error: Application type mismatch: The argument
+  hη_bad
+has type
+  ∀ x ∈ 𝔇.Pos, ∀ (m : ℕ), Tendsto (η_vol x m) atTop (𝓝 1)
+but is expected to have type
+  ∀ x ∈ 𝔇.Pos, ∀ (m : ℕ), Tendsto (η_vol x m) atTop (𝓝 0)
+in the application
+  interfaceIState_of_thermo_limit A a_UV β M 𝔇 evThermo evVol Ksup η_vol hthermo hη_bad
+LEAN_RC=1

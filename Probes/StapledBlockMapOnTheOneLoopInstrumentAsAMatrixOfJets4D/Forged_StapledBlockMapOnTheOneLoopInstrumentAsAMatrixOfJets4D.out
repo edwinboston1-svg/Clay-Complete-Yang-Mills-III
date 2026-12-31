@@ -1,0 +1,25 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D/Forged_StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.lean:29:2: error: Type mismatch
+  stapledP_mul_grad M c n2 n3 n4 i k lam
+has type
+  ∑ j,
+      stapledP M c n2 n3 n4 i (j, k) *
+        (lam j.2 -
+          adjFac c true (phE M (aliasTriple M n2 n3 n4 k).1) (phE M (aliasTriple M n2 n3 n4 k).2.1)
+              (phE M (aliasTriple M n2 n3 n4 k).2.2) j.1 j.2 *
+            lam (inx j.1 j.2)) =
+    lam (dblPos i.2) -
+      coarseStep M c (phE M (aliasTriple M n2 n3 n4 k).1) (phE M (aliasTriple M n2 n3 n4 k).2.1)
+          (phE M (aliasTriple M n2 n3 n4 k).2.2) i.1 i.2 *
+        lam (endPos i.1 i.2)
+but is expected to have type
+  ∑ j,
+      stapledP M c n2 n3 n4 i (j, k) *
+        (lam j.2 -
+          adjFac c true (phE M (aliasTriple M n2 n3 n4 k).1) (phE M (aliasTriple M n2 n3 n4 k).2.1)
+              (phE M (aliasTriple M n2 n3 n4 k).2.2) j.1 j.2 *
+            lam (inx j.1 j.2)) =
+    lam (dblPos i.2) +
+      coarseStep M c (phE M (aliasTriple M n2 n3 n4 k).1) (phE M (aliasTriple M n2 n3 n4 k).2.1)
+          (phE M (aliasTriple M n2 n3 n4 k).2.2) i.1 i.2 *
+        lam (endPos i.1 i.2)
+LEAN_RC=1

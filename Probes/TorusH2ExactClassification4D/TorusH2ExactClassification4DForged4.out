@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TorusH2ExactClassification4D/TorusH2ExactClassification4DForged4.lean:32:4: error: Application type mismatch: The argument
+  torusFluxPeriod_torusFluxSheet f pl
+has type
+  (torusFluxPeriod ?m.55 Z pl) (torusFluxSheet ?m.55 f) = f pl
+but is expected to have type
+  (torusFluxPeriod N Z pl) (torusFluxSheet N f) = 0
+in the application
+  Eq.trans (torus4DFluxIso_mk (torusFluxSheet N f) (AddMonoidHom.mem_ker.mpr (torusD2_torusFluxSheet f)) pl)
+    (torusFluxPeriod_torusFluxSheet f pl)
+LEAN_RC=1

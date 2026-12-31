@@ -1,0 +1,53 @@
+'Aperanton.RaisedWilsonPairs4D.faceTwelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.taylorTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.taylorTotal_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.original_two_periods_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.prefix_single_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.rest_cut_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.su2_second_rung_single_cut_and_cofinal_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.fullRaise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.raisedLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.raised_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.four_or_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.all_rest_one_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.all_rest_from_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.su2_second_rung_of_one_prefix_and_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.Choice' does not depend on any axioms
+'Aperanton.RaisedWilsonPairs4D.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.raised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.pairs_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.pairs_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.all_rest_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.su2_second_rung_of_low_and_raised' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.ordered_with_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.both_orders_twelve_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.prefixBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.ordered_twelve_of_two_prefixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.remaining_budget_of_two_prefixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.isolated_square_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.ordered_twelve_with_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.budget_of_single_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.secondRaise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.all_rest_through_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.su2_second_rung_of_prefixes_through_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RaisedWilsonPairs4D.ordered_twelve_second_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

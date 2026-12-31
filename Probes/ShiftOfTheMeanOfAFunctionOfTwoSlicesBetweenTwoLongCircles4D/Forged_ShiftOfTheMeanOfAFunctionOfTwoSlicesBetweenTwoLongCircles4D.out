@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D/Forged_ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.lean:19:2: error: Type mismatch
+  abs_div_sub_div_le hq hE₁ hE₂ hρ₁0 hρ₁ hρ₂0 hρ₂
+has type
+  |(q + E₂) / (1 + ρ₂) - (q + E₁) / (1 + ρ₁)| ≤ 3 * (c * η)
+but is expected to have type
+  |(q + E₂) / (1 + ρ₂) - (q + E₁) / (1 + ρ₁)| ≤ 2 * (c * η)
+LEAN_RC=1

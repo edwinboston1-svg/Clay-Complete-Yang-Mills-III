@@ -1,0 +1,126 @@
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.switchLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.isProbabilityMeasure_switchLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.switchLaw_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.integral_switchLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.linksOf' does not depend on any axioms
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.Calm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.switchFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.switchCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.badSwitch' does not depend on any axioms
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.integral_switchFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.switchFactor_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.le_switchFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.switchFactor_on_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.calm_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.measurableSet_calm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.measurable_switchFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.measurable_linksOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.measurable_switchAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.localCosts_switch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.cleanUpTo_switch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.switchLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.isProbabilityMeasure_switchLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.measurableSet_badSwitch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.switchLaws_badSwitch_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.integral_prod_seats' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.integral_prod_switchFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.integral_switchLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.abs_switchFactor_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.integral_linksOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.map_linksOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.integral_switch_on_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.AlmostCollarLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.AlmostCollarLaw.joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.rareRough_badSwitch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.costMean_linksOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.switchCost_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.abs_costMean_sub_le_of_almost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.abs_costCov_le_sqrt_of_almost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.measure_clean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.measure_clean_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.subsingleton_plaquette_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.measure_rough_of_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorsNearOneAtCleanLinksAreCleanFactorsWithARareSwitch4D.one_le_rough_add_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KovacsTomboulisCosetTwistIdentity4D/KovacsTomboulisCosetTwistIdentity4DForged1.lean:38:73: error: Application type mismatch: The argument
+  hχ_bad
+has type
+  ∀ (U : Link4D (boxHalf4D 2) → SU2Group), χ U ≤ 2
+but is expected to have type
+  ∀ (U : Link4D (boxHalf4D 2) → SU2Group), χ U ≤ 1
+in the application
+  @Zt_ge_of_cutoff_cosetTwistRatio_ge SU2Group inferInstance inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance ⊥ inferInstance (charPlaq SU2Group su2FundRep)
+    (continuous_charPlaq SU2Group su2FundRep) 0 (boxHalf4D 2) inferInstance 1 χ hχ_cont hχ_nn hχ_bad
+LEAN_RC=1

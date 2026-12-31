@@ -1,0 +1,5 @@
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetCondExpect_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetClassTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

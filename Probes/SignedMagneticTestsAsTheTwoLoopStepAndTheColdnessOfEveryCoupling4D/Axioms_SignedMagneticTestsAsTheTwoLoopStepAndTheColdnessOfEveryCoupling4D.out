@@ -1,0 +1,58 @@
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.excess_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.sq_excess_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.advanceTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.stepBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.budget_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.step_of_advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.advanceConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.advance_of_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.excess_at_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.short_of_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.growth_of_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.finite_weight_of_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.short_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.escape_iff_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.both_of_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.wall_of_step_and_one_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticTestsAsTheTwoLoopStepAndTheColdnessOfEveryCoupling4D.wall_of_step_and_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

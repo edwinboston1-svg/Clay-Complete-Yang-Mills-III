@@ -1,0 +1,7 @@
+the set 1219s2r: the root build of 2026-12-19 21:53:46 at HEAD f35dff0d33 plus the modules and their root lines
+CB_RC=0
+37104:Build completed successfully (10850 jobs).
+error lines in the build: 0
+root 1557, WilsonStapleRadialResponse4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

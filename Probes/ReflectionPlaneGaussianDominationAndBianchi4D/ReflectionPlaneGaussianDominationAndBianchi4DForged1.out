@@ -1,0 +1,23 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReflectionPlaneGaussianDominationAndBianchi4D/ReflectionPlaneGaussianDominationAndBianchi4DForged1.lean:61:4: error: Application type mismatch: The argument
+  hZ0_weak
+has type
+  0 ≤
+    ∫ (U : Link4D N → SU2Group),
+      ((W_half fun e ↦ U ↑e) * W_half fun e ↦ bisectReflConf4D μ₀ U ↑e) *
+        Real.exp
+          (∑ p,
+            if isCrossPlaqPi4D μ₀ m p ∨ isCrossPlaqPiPrime4D μ₀ m p then
+              c p * charPlaq SU2Group su2FundRep (plaquetteHolonomy4D U p)
+            else 0) ∂linkHaar4D SU2Group N
+but is expected to have type
+  0 <
+    ∫ (U : Link4D N → SU2Group),
+      ((W_half fun e ↦ U ↑e) * W_half fun e ↦ bisectReflConf4D μ₀ U ↑e) *
+        Real.exp
+          (∑ p,
+            if isCrossPlaqPi4D μ₀ m p ∨ isCrossPlaqPiPrime4D μ₀ m p then
+              c p * charPlaq SU2Group su2FundRep (plaquetteHolonomy4D U p)
+            else 0) ∂linkHaar4D SU2Group N
+in the application
+  su2_gaussian_domination_layer_mgf_4D μ₀ hN hm W_half hW_cont hW_nn c hc hWeight_gauge hZ0_weak
+LEAN_RC=1

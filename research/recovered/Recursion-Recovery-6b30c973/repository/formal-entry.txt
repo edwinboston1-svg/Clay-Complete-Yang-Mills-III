@@ -1,0 +1,50 @@
+commit b85e2c4347b74fb78c2662abc7f628228ed5b9aa
+Author:     III dev <apocryphalcontent@gmail.com>
+AuthorDate: Sun Dec 27 12:15:26 2026 -0500
+Commit:     III dev <apocryphalcontent@gmail.com>
+CommitDate: Sun Dec 27 12:15:26 2026 -0500
+
+    Aperanton 2962 and 2963. Predictable Wilson entropy on a common field event and the six-staple exponent at every outside
+    
+    2026-12-27 12:15 EST, seat rec973, manual recursion continuation.
+    
+    In the first module the real law is Q, ballCondExpect at the unhalved
+    fundamental SU(2) plaquette character. The actual positive incoming
+    likelihood is retained in each of two normalized predictive probabilities.
+    A zero-weight bit still updates both likelihoods. The exponential compensator
+    at the bit uses the binary affinity. At leaves insert the smaller Wilson
+    integral by the nested-ball tower law with the exterior word still present.
+    Sum the whole finite tree. After maximizing over held exteriors at the
+    given coupling, volume and source, the compensated entropy moment at
+    one tenth costs at most one. This is a single inner radius.
+    
+    For any common measurable field event A, twice the true moment at
+    one twentieth restricted to A is at most one plus the restricted
+    inverse square-root moment of the actual inner partition ratio. Both
+    indicator integrals keep the original conditional denominator. The
+    source is the actual growing electric-magnetic one at an arbitrary
+    site with its ordinary periodic subtraction. The theorem permits
+    both signs and both choices of the head. It does not bound the
+    inverse pressure or prove existence of the required large event.
+    
+    In the second module keep the saving and the cost of thickening a
+    minimizer independent. Use the graded filling theorem on the excess
+    over a chosen saving, with a fixed strict margin. Lift all squares of
+    the seven-slice charged box without duplication, then apply the local
+    six-staple curve of root 2930. The result is an exponential bound at
+    any nonnegative rate strictly below 1089/50 - 2s - 26s^2/25. Its
+    fixed window and constant work uniformly over the exterior and
+    sufficiently large rectangular sides. The free set must contain the
+    window. The incoming positive continuous factor pays its stated
+    log oscillation there. In particular 53899/2500 at one tenth clears
+    the area and schedule margin even with pi bounded by 22/7.
+    This proves the single-window estimate used on paper in ef1218c1b2.
+    No clean signed score, field event, physical iteration, unconditional
+    target or continuum mass gap is inferred.
+    
+    Shared Lean slot. Both Lake builds passed. The combined list of 2963
+    imports elaborated. All 36 public names were checked by reimport.
+    The two stronger applications dropped the inner square root and raised
+    the rate by one. Both were rejected. The 49 historical form probes
+    and their two separate application controls are recorded in the recovery
+    bundle, leaving the independent historical ledger to its own checks.

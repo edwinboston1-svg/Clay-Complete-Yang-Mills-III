@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PrekopaLeindlerAndHaarJacobianLogConcavity4D/PrekopaLeindlerAndHaarJacobianLogConcavity4DForged3.lean:25:60: error: Application type mismatch: The argument
+  hx
+has type
+  euclidNorm3 x ≤ 2 * Real.pi
+but is expected to have type
+  euclidNorm3 x < 2 * Real.pi
+in the application
+  su2HaarNegLogJac_midpoint_convex_alcove hx
+LEAN_RC=1

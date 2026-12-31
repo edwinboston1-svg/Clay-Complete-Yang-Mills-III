@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/VirialTraceAnomalyShiftAndCompactCeilingUNB4D/VirialTraceAnomalyShiftAndCompactCeilingUNB4DForged1.lean:44:40: error: Application type mismatch: The argument
+  hM
+has type
+  0 ≤ M
+but is expected to have type
+  0 < M
+in the application
+  unboundedCold_of_compact_ceiling_frequent_virialTraceShift SU2Group su2IsCompactConnectedSimpleLieGroup hM
+LEAN_RC=1

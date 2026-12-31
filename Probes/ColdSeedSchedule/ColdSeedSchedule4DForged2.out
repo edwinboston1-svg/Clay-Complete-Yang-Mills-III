@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdSeedSchedule/ColdSeedSchedule4DForged2.lean:51:30: error: Application type mismatch: The argument
+  hcold70
+has type
+  ∀ (m : ℕ), swapDefect4D G C.wilsonPlaq (β₀ m) (N₀ m) ≤ 1 / 70
+but is expected to have type
+  ∀ (m : ℕ), swapDefect4D G C.wilsonPlaq (β₀ m) (N₀ m) ≤ 1 / 80
+in the application
+  @cold_seed_schedule G inst✝⁸ inst✝⁷ ?m.236 ?m.237 ?m.238 ?m.239 ?m.240 ?m.241 d C β₀ N₀ hN₀ hcold70
+LEAN_RC=1

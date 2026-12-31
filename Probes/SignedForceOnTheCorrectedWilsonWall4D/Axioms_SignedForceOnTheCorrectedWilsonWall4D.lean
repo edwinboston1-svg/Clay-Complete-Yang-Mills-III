@@ -1,0 +1,5 @@
+import Aperanton.SignedForceOnTheCorrectedWilsonWall4D
+
+#print axioms Aperanton.SignedForceOnTheCorrectedWilsonWall4D.joint_lower
+#print axioms Aperanton.SignedForceOnTheCorrectedWilsonWall4D.compare
+#print axioms Aperanton.SignedForceOnTheCorrectedWilsonWall4D.corrected_wilson_currents

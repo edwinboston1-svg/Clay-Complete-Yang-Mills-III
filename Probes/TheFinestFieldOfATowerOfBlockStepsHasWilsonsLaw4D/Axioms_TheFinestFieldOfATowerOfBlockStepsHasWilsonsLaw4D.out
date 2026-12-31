@@ -1,0 +1,99 @@
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.lintegral_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.lintegral_kernels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.Var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.Drawn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.drawn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.finest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.isLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.drawn_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.finest_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.allLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.allFrames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.withOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.allLinks_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.allFrames_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.allLinks_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.drawnSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.mem_drawnSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.inl_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.link_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.frame_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.allLinks_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.allFrames_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.continuous_frameDensity_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.lintegral_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.onesOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.lintegral_onesOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.lintegral_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.continuous_onesOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.continuous_someFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.lintegral_someFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.continuous_withOnes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.lintegral_drawn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.stepDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.continuous_allLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.continuous_allFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.continuous_stepDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.stepDensity_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.lmarginal_stepDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.lintegral_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.allDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.allDensity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.continuous_allDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.continuous_towerDensity_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.continuous_effWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.lintegral_finest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.integral_effWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.wilsonPartition4D_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestFieldOfATowerHasWilsonsLaw4D.swapDefect4D_eq_effWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

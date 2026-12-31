@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVPlanarSquareCumulantWeld4D/UVPlanarSquareCumulantWeld4DForged2.lean:51:75: error: Application type mismatch: The argument
+  hmean_bad
+has type
+  ∀ (x : Site4D N), ymExpect4D G s β N (φ x) = 1
+but is expected to have type
+  ∀ (x : Site4D N), ymExpect4D G s β N (φ x) = 0
+in the application
+  os_refl_skewness_sq_le_ursellCumulant4 hN0 hs hs_conj hs_inv β ha hcont hmean_bad
+LEAN_RC=1

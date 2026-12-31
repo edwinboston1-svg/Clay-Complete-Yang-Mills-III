@@ -1,0 +1,7 @@
+'Aperanton.StapledKernelCrossLipschitzProbe.kat1_zero_a_stapled_factor_and_lip_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzProbe.kat2_nonconvex_innerPot_zero_lam_and_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

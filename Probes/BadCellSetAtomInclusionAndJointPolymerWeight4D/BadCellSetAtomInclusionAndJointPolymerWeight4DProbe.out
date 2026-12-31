@@ -1,0 +1,10 @@
+'Aperanton.BadCellSetAtomInclusionProbe.kat1_hundred_atom_count_and_two_to_four_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadCellSetAtomInclusionProbe.kat2_su2_orbit01_badCellSet_joint_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadCellSetAtomInclusionProbe.kat3_su2_full_badCellSet_allClasses_joint_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

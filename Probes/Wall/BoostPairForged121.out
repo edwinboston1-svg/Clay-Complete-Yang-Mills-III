@@ -1,0 +1,9 @@
+BoostPairForged121.lean:22:42: error: Application type mismatch: The argument
+  hx
+has type
+  r + |σ| ≤ y.δ
+but is expected to have type
+  r + |σ| ≤ x.δ
+in the application
+  inner_mol_boost hS ho4 x y hk hl hρ hρc hx
+LEAN_RC=1

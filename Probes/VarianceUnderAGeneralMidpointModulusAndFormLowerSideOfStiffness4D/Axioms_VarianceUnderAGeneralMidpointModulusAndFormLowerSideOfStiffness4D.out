@@ -1,0 +1,10 @@
+'Aperanton.VarianceUnderAGeneralMidpointModulusAndFormLowerSideOfStiffness4D.maurey_box_product_of_general_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceUnderAGeneralMidpointModulusAndFormLowerSideOfStiffness4D.boxProbExpect_variance_le_of_general_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceUnderAGeneralMidpointModulusAndFormLowerSideOfStiffness4D.blockKernel_stiffness_lower_of_general_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

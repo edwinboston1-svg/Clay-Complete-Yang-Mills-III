@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TreeCotreeGibbsBogoliubovPartitionBound4D/TreeCotreeGibbsBogoliubovPartitionBound4DForged2.lean:20:42: error: Application type mismatch: The argument
+  hu0_weak
+has type
+  -2 ≤ u
+but is expected to have type
+  0 ≤ u
+in the application
+  one_sub_pow_le_nat_mul_one_sub hu0_weak
+LEAN_RC=1

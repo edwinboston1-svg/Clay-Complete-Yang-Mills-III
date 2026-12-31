@@ -1,0 +1,8 @@
+root 1265, OneColdBoxGivesOneClusteringRateOnEveryLargerTorus4D: the root build of 2026-12-13 02:33:55 at HEAD 458f03fc3c plus the module and its root line
+CB_RC=0
+36988:✔ [10556/10558] Built Aperanton.OneColdBoxGivesOneClusteringRateOnEveryLargerTorus4D (19s)
+36989:✔ [10557/10558] Built Aperanton (15s)
+36990:Build completed successfully (10558 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 8 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

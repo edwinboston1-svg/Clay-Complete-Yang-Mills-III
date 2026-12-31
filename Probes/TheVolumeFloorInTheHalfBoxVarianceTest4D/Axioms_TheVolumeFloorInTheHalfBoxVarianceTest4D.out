@@ -1,0 +1,7 @@
+'Aperanton.WilsonVarianceBulk.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonVarianceBulk.floor_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonVarianceBulk.over_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonVarianceBulk.automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonVarianceBulk.bounded_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonVarianceBulk.unless_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/exothen2/unify/pcf/probes/PairLawChainFormAndOneStepSlope4DForged1.lean:17:2: error: Type mismatch
+  chain_rate_of_chainFormAt U lam hU hspec k₀ hlam_pos hcf k
+has type
+  (Uᵀ * M' * U) k k / lam k - (Uᵀ * M' * U) k₀ k₀ / lam k₀ ≤ κ * (lam k₀ / lam k - 1)
+but is expected to have type
+  (Uᵀ * M' * U) k k / lam k - (Uᵀ * M' * U) k₀ k₀ / lam k₀ ≤ κ * Real.log (lam k₀ / lam k)
+LEAN_RC=1

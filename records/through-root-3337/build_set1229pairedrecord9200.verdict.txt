@@ -1,0 +1,92 @@
+Set 1229pairedrecord9200. 2026-12-29T15:39:01-05:00, master 1d2118f50ad0a76d01e82866334f99bb55c775af at build.
+Trial 71506 exit 0 and empty log. The Lake source matches byte for byte. All 64 negative lines matched.
+Control tests specialize the pair formulas and the physical orders under reducible transparency.
+4ee69edfa70f0851d2ec38074e45bb458efbe334a0699496086d3f04c05acb19 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/trial71506.lean
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/trial71506.out
+Lake echoed 2121 warnings from imported sources, zero naming the new module. Full build log hash below.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10739 jobs).
+LAKE_RC=0
+All 3260 imports together. LEAN_RC=0. Root base 1d2118f50ad0a76d01e82866334f99bb55c775af.
+68ec0dd4092decd8b7a553e38cf95203ef26482b8aef596a3b5bf3f4fdb72412 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group71560/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group71560/joined.out
+f5a745c857ad9d5082d2762e50b30cdc38a0350be431624d5ee96b8cf67b5ad6 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group71560/build.out
+Root 3260. TheTwoOrdersOfNormalizedWilsonRecordsAcrossTheFifthPass4D
+In the original two-loop order of limits, pair an ordinary record with a full-tilt record in product Haar. Both density factors move with the exchange. Charge only positive signed differences beyond one over R of the crossed variance mass, retaining the full negative integral. Price both ends of every record by integrating the two power weights in conditional mean coordinates. A surviving pair needs opposing order at a common tilt in the interior of one response. Both sides of a rare rectangle are paid at time zero. Each origin may choose its own deeper shell for the integrated comparison, with the actual squared change subtracted. Over a common growing block the sum of independently selected depth costs for the simultaneous clock, held cores and held edges is at most epsilon times n divided by 112. The block may depend on the tilt endpoint. The first four passes and the remaining signed excess are still unpaid. Keep the negative exterior debit and count the late fifth once. No uniform bound on the full signed response is claimed.
+✔ [10739/10739] Built Aperanton.TheTwoOrdersOfNormalizedWilsonRecordsAcrossTheFifthPass4D (32s)
+Built import. 51 declarations and 534 upstream probes, 585 replies restricted to propext, Classical.choice and Quot.sound.
+Explicit printing and reducible transparency for signature tests.
+Controls. 64 original signatures accepted and 64 altered conclusions rejected with type mismatches.
+Controls include full and single-head density, order reversal, rare projection, cutoff, global center, pins, omitted negative terms, four or five passes, and the exterior debit sign.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:57:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:63:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:69:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:76:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:85:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:94:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:100:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:111:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:118:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:128:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:133:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:139:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:148:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:154:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:163:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:169:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:181:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:190:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:199:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:208:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:218:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:232:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:237:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:300:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:307:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:314:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:321:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:328:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:335:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:342:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:349:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:356:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:370:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:384:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:398:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:412:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:426:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:440:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:454:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:468:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:482:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:498:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:502:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:514:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:519:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:525:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:532:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:539:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:548:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:555:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:564:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:575:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:582:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:589:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:597:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:606:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:613:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:673:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:733:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:754:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:814:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:874:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:883:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean:895:20: error: Type mismatch
+4ee69edfa70f0851d2ec38074e45bb458efbe334a0699496086d3f04c05acb19 *LEAN/aperanton/Aperanton/TheTwoOrdersOfNormalizedWilsonRecordsAcrossTheFifthPass4D.lean
+08d464a4c97ca3bd0c075119e2ef032d1f4809fe0830f227804d0ecd6865ff1c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/good.out
+50f52c91a5155a1ee9d6980b3bc20dd770a06183e3a64587264e226b95f89678 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.lean
+f6f19981fa53b3149fc5550848f2661d7a67d1b895c2d3c7941dbce43e12cc57 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71562/forged.out
+170024077d5386b8617d48d6d13f7ce3974960eb405a62308c2e4b2ca162e4ae *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheTwoOrdersOfNormalizedWilsonRecordsAcrossTheFifthPass4D.olean
+cf1283e889d39cceb7868a54e20a2cbad21b5d33c1c239cced6a0b7a439d6122 *LEAN/aperanton/Probes/TheTwoOrdersOfNormalizedWilsonRecordsAcrossTheFifthPass4D/Axioms_TheTwoOrdersOfNormalizedWilsonRecordsAcrossTheFifthPass4D.lean
+e7356709634a6717b49a2ec1067991c2c24fc66e910d111fd1040f5736ce230c *LEAN/aperanton/Probes/TheTwoOrdersOfNormalizedWilsonRecordsAcrossTheFifthPass4D/Axioms_TheTwoOrdersOfNormalizedWilsonRecordsAcrossTheFifthPass4D.out

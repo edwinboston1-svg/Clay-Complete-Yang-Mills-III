@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/All20FamiliesSpanningCutSetAndHlfFreeHoffB4D/All20FamiliesSpanningCutSetAndHlfFreeHoffB4DForged3.lean:42:10: error: Application type mismatch: The argument
+  Nat.zero_le 0
+has type
+  0 ≤ 0
+but is expected to have type
+  1 ≤ 0
+in the application
+  h (Nat.zero_le 0)
+LEAN_RC=1

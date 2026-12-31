@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CombesThomasLogDetAndNonlinearStepClosure4D/CombesThomasLogDetAndNonlinearStepClosure4DForged1.lean:68:11: error: Application type mismatch: The argument
+  hηl1_bad
+has type
+  η_l1 ≤ 1 / 1280
+but is expected to have type
+  η_l1 ≤ 1 / 5120
+in the application
+  (bareWilson_and_gradedBudget_to_exitTube (SUNGroup 3) (sunFaithfulGaugeCarrier 3 (Nat.le_succ 2)) r₀ hr₀).right L T
+    { hr₀ := hr₀, hBΦ_nn := hBΦ, hηw_nn := hηw_nn, hηl1_nn := hηl1_nn, hβ_lo := hβ_lo, hβ_hi := hβ_hi,
+      hrect_bd := hrect, hΦ_bd := hΦ, hRw_h_bd := hRw_h, hRw_f_bd := hRw_f, hElf_h_l1 := hElf_h, hElf_f_l1 := hElf_f }
+    hηw_le hηl1_bad
+LEAN_RC=1

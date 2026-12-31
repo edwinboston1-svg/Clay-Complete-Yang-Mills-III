@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedDuhamelCollarAndContinuumAF4D/UVCurvedDuhamelCollarAndContinuumAF4DForged4.lean:25:12: error: Application type mismatch: The argument
+  hZ_bad
+has type
+  0 ≤ duhamelGibbsPartition (probHaar SU2Group) (fun x ↦ 0) (fun x ↦ 0) 0
+but is expected to have type
+  duhamelGibbsPartition (probHaar SU2Group) (fun x ↦ 0) (fun x ↦ 0) 0 ≠ 0
+in the application
+  hf1 hZ_bad
+LEAN_RC=1

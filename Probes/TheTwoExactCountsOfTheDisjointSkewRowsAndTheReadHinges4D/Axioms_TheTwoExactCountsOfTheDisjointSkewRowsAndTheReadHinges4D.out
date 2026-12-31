@@ -1,0 +1,6 @@
+'Aperanton.WilsonHaarContraction4D.SkewCensus.strip_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewCensus.translates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewCensus.skew_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewCensus.disjoint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewCensus.by_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewCensus.counts' depends on axioms: [propext, Classical.choice, Quot.sound]

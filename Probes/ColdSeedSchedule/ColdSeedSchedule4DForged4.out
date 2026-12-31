@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdSeedSchedule/ColdSeedSchedule4DForged4.lean:51:4: error: Application type mismatch: The argument
+  hκ1
+has type
+  ⌈ℓ / t₀⌉₊ ≤ κ₀
+but is expected to have type
+  ⌈2 * ℓ / t₀⌉₊ ≤ κ₀
+in the application
+  @simple_seed_schedule G inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³ inst✝² inst✝¹ L M hM ℓ hℓ x R t₀ hR ht₀ hbdd hpos
+    hre htight κ₀ hκ1
+LEAN_RC=1

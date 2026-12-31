@@ -1,0 +1,36 @@
+import Aperanton.TheMinimumOverCompatibleFreeLinksInTheOrderedWilsonSquare4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.candidates
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.face
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.twistAt
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.factors
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.factors_pos
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.cross
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.agrees
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.four_fields
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.kernel_price
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.cost_floor
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.candidate_swap
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.zBlock
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.moment
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.inner
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.zBlock_pos
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.inner_eq
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.signedRead
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.signed_read
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.grouped_exact
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.estimate
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.empty_choice
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.cost
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.best
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.best_le
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.covers
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.bestPrice
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.price_le
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.empty_cheaper
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.chosen
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.chosen_swap
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.untouched
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.envelope
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.ledger
+#print axioms Aperanton.WilsonHaarContraction4D.RefreshChoice.signed_minimum

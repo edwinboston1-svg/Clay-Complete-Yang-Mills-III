@@ -1,0 +1,12 @@
+import WilsonSignedEdge4D
+#print axioms Aperanton.WilsonSignedEdge4D.signed_edge_local
+#print axioms Aperanton.WilsonSignedEdge4D.signed_edge
+#print axioms Aperanton.WilsonSignedEdge4D.signed_edge_positive_part
+#print axioms Aperanton.WilsonSignedEdge4D.filtered_integrable
+#print axioms Aperanton.WilsonSignedEdge4D.separator_bound
+#print axioms Aperanton.WilsonSignedEdge4D.separator_nonneg
+#print axioms Aperanton.WilsonSignedEdge4D.separator_antitoneOn
+#print axioms Aperanton.WilsonSignedEdge4D.prod_antitoneOn
+#print axioms Aperanton.WilsonSignedEdge4D.separator_prod_bound
+#print axioms Aperanton.WilsonSignedEdge4D.separator_prod_zero
+#print axioms Aperanton.WilsonSignedEdge4D.separator_prod_antitoneOn

@@ -1,0 +1,125 @@
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.integrable_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.integral_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.pathK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.pathK_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.continuous_pathK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.pathK_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.pathK_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.pathK_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.stepBefore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.continuous_stepBefore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.iterate_stepBefore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.integral_chain_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.fromOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.fromOne_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.fromOne_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.fromOne_castSucc_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.fromOne_castSucc_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.fromOne_last_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.integral_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.gram_wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.sum_sq_turned_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.chain_double_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.plaqPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.stepWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.stepKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.layerWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.turn' does not depend on any axioms
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.turn_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.continuous_stepWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.continuous_stepKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.continuous_plaquetteHolonomy3D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.continuous_layerWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.layerWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.continuous_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.measurePreserving_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.stepKernel_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.stepKernel_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.plaquetteHolonomy3D_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.layerWeight_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.plaqPartition_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.plaqPartition_eq_pathK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D.plaqPartition_double_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

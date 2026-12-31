@@ -1,0 +1,20 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubExpMGFCoverCorrelatorScheduleWeld4D/SubExpMGFCoverCorrelatorScheduleWeld4DForged1.lean:611:13: error: Application type mismatch: The argument
+  hbad
+has type
+  LatticeTwoPointMatch L (fun k ↦ twoLoopTorusSide M₁ K (ν₀ k)) ⋯ (fun k ↦ twoLoopSpacing ℓ_conf M₁ (ν₀ k))
+    (fun k ↦ twoLoopBetaSchedule G L β_cross δβ (ν₀ k))
+    (fun k ↦
+      rescaledCubeField L.carrier (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₁) (ν₀ k))
+        (twoLoopBetaSchedule G L β_cross δβ (ν₀ k)) (cube4 (twoLoopTorusSide M₁ K (ν₀ k))))
+    (fun r ↦ r ^ 8 * Real.log (1 / r) ^ 2) mdl₂
+but is expected to have type
+  LatticeTwoPointMatch L (fun k ↦ twoLoopTorusSide M₁ K (ν₀ k)) ⋯ (fun k ↦ twoLoopSpacing ℓ_conf M₁ (ν₀ k))
+    (fun k ↦ twoLoopBetaSchedule G L β_cross δβ (ν₀ k))
+    (fun k ↦
+      rescaledCubeField L.carrier (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₁) (ν₀ k))
+        (twoLoopBetaSchedule G L β_cross δβ (ν₀ k)) (cube4 (twoLoopTorusSide M₁ K (ν₀ k))))
+    (twoLoopMatchWeight (twoLoopRatio4D G L) Λ_YM) mdl₂
+in the application
+  clayCompleteCorrelator_of_subExpMGF_cover_uv_ward_and_ope F_sc π_G L F_faith hℓ hβ_pos hβ_top K hK_top hν₀ hC₀ S hlaws
+    hconv_G ho4 hEuclid hgap hUrs hc_AF hLat_af_ν₀ hΛ_pos mdl₂ hmdl₂_cont hmdl₂_eq hbad
+LEAN_RC=1

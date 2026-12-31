@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelCurvedUVAndOPEDischarge4D/MultiChannelCurvedUVAndOPEDischarge4DForged4.lean:49:75: error: Application type mismatch: The argument
+  hθ_bad
+has type
+  0 ≤ θ
+but is expected to have type
+  θ * θ = 1
+in the application
+  cellRefl0SymPartner_reflPair_twoPoint_nonneg_and_pos n_half hs hs_conj hs_inv β ha hθ_bad
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OperatorNormOfMatricesIsALevelNormOfTheGaussianTower4D/Forged_OperatorNormOfMatricesIsALevelNormOfTheGaussianTower4D.lean:23:2: error: Type mismatch
+  opNorm_centredP_c0_le M c n2 n3 n4
+has type
+  ‖(centredP M c n2 n3 n4).map Jet2.c0‖ ≤ √(8 * (17 / 36))
+but is expected to have type
+  ‖(centredP M c n2 n3 n4).map Jet2.c0‖ ≤ √(8 * (16 / 36))
+LEAN_RC=1

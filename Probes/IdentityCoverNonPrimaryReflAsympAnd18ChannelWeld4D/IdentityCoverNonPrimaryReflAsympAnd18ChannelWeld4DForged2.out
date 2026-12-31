@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D/IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4DForged2.lean:152:46: error: Application type mismatch: The argument
+  hc_bent
+has type
+  c_plus + c_minus = 1
+but is expected to have type
+  c_plus = c_minus
+in the application
+  schwartz_symSecondDiff_and_schwinger_o_a_sq N_lat a_lat β_lat ha_pos ha_zero hIR
+    (FaithfulGaugeCarrier.continuous_wilsonPlaq (sunFaithfulGaugeCarrier 3 (Nat.le_succ 2))) φ hφ_cont M_shell hM_shell
+    c_plus c_minus hc_bent
+LEAN_RC=1

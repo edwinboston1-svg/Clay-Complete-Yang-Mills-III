@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FiniteCeilingCriticalPointAndBoundedCouplingUNB4D/FiniteCeilingCriticalPointAndBoundedCouplingUNB4DForged2.lean:58:28: error: Application type mismatch: The argument
+  hunb_bad
+has type
+  UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq)
+but is expected to have type
+  ¬UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq)
+in the application
+  sharp_critical_coupling_of_not_unboundedCold G L hM hunb_bad
+LEAN_RC=1

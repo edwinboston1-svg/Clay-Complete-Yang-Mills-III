@@ -1,0 +1,10 @@
+import Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.exact_late
+#print axioms Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.late_pos
+#print axioms Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.actual_box
+#print axioms Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.retention
+#print axioms Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.tail_mask
+#print axioms Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.all_later

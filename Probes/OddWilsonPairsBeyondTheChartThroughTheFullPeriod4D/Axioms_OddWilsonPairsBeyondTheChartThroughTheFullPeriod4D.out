@@ -1,0 +1,46 @@
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.geometric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.to_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.stepFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.step_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.power_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.beginAt' does not depend on any axioms
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.chord_numeric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.through_period' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddWilsonPairsBeyondTheChartThroughTheFullPeriod4D.explicit_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

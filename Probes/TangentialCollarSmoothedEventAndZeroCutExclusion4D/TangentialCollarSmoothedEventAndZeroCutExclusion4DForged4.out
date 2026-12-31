@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TangentialCollarSmoothedEventAndZeroCutExclusion4D/TangentialCollarSmoothedEventAndZeroCutExclusion4DForged4.lean:37:23: error: Application type mismatch: The argument
+  hδ_bent
+has type
+  δ_col ≤ 0
+but is expected to have type
+  0 < δ_col
+in the application
+  @smoothedTangentialCollar_markov_compl_le SU2Group inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance s hs hs_le β δ_col hδ_bent
+LEAN_RC=1

@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.TwoReturns.census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.TwoReturns.directed_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.TwoReturns.signed_census' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+the set 1220wt55: the root build of 2026-12-20 03:36:44 at HEAD f73f86034f plus the module and its root line
+CB_RC=0
+37105:✔ [10957/10958] Built Aperanton (25s)
+37106:Build completed successfully (10958 jobs).
+error lines in the build: 0
+root 1665, UniformFirstAndSecondDispersionEstimatesForTheWilsonVertices4D: 37104:✔ [10956/10958] Built Aperanton.UniformFirstAndSecondDispersionEstimatesForTheWilsonVertices4D (28s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

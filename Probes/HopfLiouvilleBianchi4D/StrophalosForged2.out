@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HopfLiouvilleBianchi4D/StrophalosForged2.lean:5:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HopfLiouvilleBianchi4D/StrophalosForged2.lean:7:68: error: Application type mismatch: The argument
+  0
+has type
+  ℕ
+of sort `Type` but is expected to have type
+  1 ≤ 0
+of sort `Prop` in the application
+  hopf_jacobi_identity_and_integral_spectral_gap_ge_two 10 0
+LEAN_RC=1

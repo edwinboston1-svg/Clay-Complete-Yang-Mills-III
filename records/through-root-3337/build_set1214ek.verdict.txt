@@ -1,0 +1,8 @@
+the set 1214ek: the root build of 2026-12-16 02:47:47 at HEAD 9d8215ab20 plus the modules and their root lines
+CB_RC=0
+37058:✔ [10687/10688] Built Aperanton (35s)
+37059:Build completed successfully (10688 jobs).
+error lines in the build: 0
+root 1395, BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D: 37057:✔ [10327/10688] Built Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D (54s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 15 questions, 15 answers, 15 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,4 @@
+import Aperanton.ThreeActionFacesCoverEachShortOctagonOnThePeriodicWilsonSlice4D
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonCover.translates
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonCover.three
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonCover.not_four

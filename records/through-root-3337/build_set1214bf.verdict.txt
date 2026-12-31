@@ -1,0 +1,8 @@
+the set 1214bf: the root build of 2026-12-15 05:28:02 at HEAD 0ad867eef9 plus the modules and their root lines
+CB_RC=0
+37025:✔ [10626/10627] Built Aperanton (50s)
+37026:Build completed successfully (10627 jobs).
+error lines in the build: 0
+root 1334, InverseSquareKnabeAndPinnedBoxBismutWard4D: 36934:✔ [10104/10627] Built Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D (79s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 12 questions, 12 answers, 12 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCappedDyadicCollarSubGaussianMGF4D/UVCappedDyadicCollarSubGaussianMGF4DForged2.lean:40:58: error: Application type mismatch: The argument
+  hfib_weak
+has type
+  ∀ ω ∈ Set.univ, -1 ≤ condFib ω
+but is expected to have type
+  ∀ ω ∈ Set.univ, 0 ≤ condFib ω
+in the application
+  @tower_step_subgaussian_mgf (Link4D (cube4 2) → SU2Group) MeasurableSpace.pi (linkHaar4D SU2Group (cube4 2)) Set.univ
+    MeasurableSet.univ (fun x ↦ 0) condFib aestronglyMeasurable_const hfib_m hfib_weak
+LEAN_RC=1

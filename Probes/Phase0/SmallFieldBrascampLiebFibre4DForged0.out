@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Phase0/SmallFieldBrascampLiebFibre4DForged0.lean:65:85: error: Application type mismatch: The argument
+  h1_forged
+has type
+  Real.log
+      (∫ (V : Link4D (boxHalf4D L_c) → SU2Group),
+        coarseBoltzmannSmallField SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+          su2IsCompactConnectedSimpleLieGroup.repDim (1 / 2) a β' V ∂linkHaar4D SU2Group (boxHalf4D L_c)) =
+    -(1 / 2) * Real.log (c • (1 - cyclicLocalMat L_c K)).det + short_h + long_h
+but is expected to have type
+  Real.log
+      (∫ (V : Link4D (boxHalf4D L_c) → SU2Group),
+        coarseBoltzmannSmallField SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+          su2IsCompactConnectedSimpleLieGroup.repDim (1 / 2) a β V ∂linkHaar4D SU2Group (boxHalf4D L_c)) =
+    -(1 / 2) * Real.log (c • (1 - cyclicLocalMat L_c K)).det + short_h + long_h
+in the application
+  hthm L_c K hTh hTf hq0 hq1 heig_h heig_f hc a hβ hhalf hlift hlong_h hlong_f h1_forged
+LEAN_RC=1

@@ -1,0 +1,73 @@
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.hat_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.line_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.cell_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.sum_cell_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.sum_wt_place_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.side_mul_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.sum_lines_wt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.lay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.lay_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.lay_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.lay_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.lay_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.lay_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.sum_sq_of_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.sum_lay_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.sum_lay_const_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.norm_sq_eq_re_add_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.norm_im_cyc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.two_norm_im_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.norm_im_bead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForcesOfTheNoisesOfAFramedStepLaidOnTheLinesOfItsAverages4D.norm_spread_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

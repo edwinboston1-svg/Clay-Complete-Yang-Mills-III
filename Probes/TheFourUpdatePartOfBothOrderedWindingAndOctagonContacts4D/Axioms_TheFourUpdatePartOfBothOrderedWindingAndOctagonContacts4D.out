@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.OctagonWindow.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OctagonWindow.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OctagonWindow.image' depends on axioms: [propext, Classical.choice, Quot.sound]

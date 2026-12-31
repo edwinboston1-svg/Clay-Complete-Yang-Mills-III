@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReverseMartingaleShellMGF4D/ReverseMartingaleShellMGF4DForged1.lean:26:46: error: Application type mismatch: The argument
+  hx_bad
+has type
+  |x| ≤ 2 * b
+but is expected to have type
+  |x| ≤ b
+in the application
+  exp_mul_le_affine_cosh hb hx_bad
+LEAN_RC=1

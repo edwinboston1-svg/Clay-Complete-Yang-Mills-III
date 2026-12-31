@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MarginalDerivativesAlongAnyJointDirectionWithFaces4D/Forged_MarginalDerivativesAlongAnyJointDirectionWithFaces4D.lean:29:2: error: Type mismatch
+  htrue
+has type
+  ((b - a) * boxProbExpect D a b u fun x => ∑ i, w i * du i x) =
+    -∑ i,
+        w i *
+          (((boxIterIntegral D a b fun x => 1 * Real.exp (-u (Function.update x i b))) -
+              boxIterIntegral D a b fun x => 1 * Real.exp (-u (Function.update x i a))) /
+            boxIterIntegral D a b fun x => Real.exp (-u x))
+but is expected to have type
+  ((b - a) * boxProbExpect D a b u fun x => ∑ i, w i * du i x) = 0
+LEAN_RC=1

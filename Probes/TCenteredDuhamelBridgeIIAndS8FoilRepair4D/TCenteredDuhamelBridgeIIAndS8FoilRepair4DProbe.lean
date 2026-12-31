@@ -1,0 +1,35 @@
+/-
+Copyright (c) 2026 Edwin Boston. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Edwin Boston
+-/
+import Aperanton.TCenteredDuhamelBridgeIIAndS8FoilRepair4D
+
+set_option autoImplicit false
+
+namespace Aperanton.TCenteredDuhamelBridgeIIProbe
+
+open Filter Set Topology MeasureTheory
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
+open Aperanton.LatticeGaugeModel4D Aperanton.Peristrophe
+open Aperanton.CompactSimpleGaugeData4D Aperanton.SimpleLieMatrixReduction4D
+open Aperanton.SimpleLieKillingCasimir4D
+open Aperanton.TwoLoopRescaledSchedule4D Aperanton.RescaledScheduleGroundedBridge4D
+open Aperanton.FaithfulRescaledCubeField4D
+open Aperanton.ClassicalSpAndSpinGroups4D
+open Aperanton.QuotientDuhamelAndTwoBridgeDischarge4D
+open Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D
+open Aperanton.TCenteredDuhamelBridgeIIAndS8FoilRepair4D
+
+#check @uncentered_bridgeII_twoPoint_shift_tendsto_atTop_foil
+#check @poly_meanShift_refutes_separatedShell_and_combesThomas_s8
+#check @tCenteredActionField
+#check @tCenteredBridgeCellField
+#check @hasDerivAt_tCenteredActionExpect_prod_and_ftc
+#check @siteCorr_sheetTamed_sub_faithful_eq_tCentered_plaqCov_integral
+#check @hlayer3A_transfer_of_tCentered_dyadic_combesThomas
+#check @spin4k_hlayer3A_transfer_of_tCentered_dyadic_combesThomas
+#check @clayComplete4D_of_tCentered_dyadic_combesThomas
+
+
+end Aperanton.TCenteredDuhamelBridgeIIProbe

@@ -1,0 +1,48 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GramSliceFactorizationAndDonskerVaradhanRayleigh4D/GramSliceFactorizationAndDonskerVaradhanRayleigh4DForged6.lean:46:71: error: Application type mismatch: The argument
+  hrates_bent
+has type
+  ∀ (k : ℕ) [inst : NeZero (2 ^ k * M)] [inst_1 : NeZero (2 * (2 ^ k * M))] (β : ℝ),
+    lastColdOf (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) (2 ^ k * (2 * M)) ≤ β →
+      swapDefect4D (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq β (2 ^ k * (2 * M)) ≤
+          1 / 75 →
+        ∃ δ,
+          0 < δ ∧
+            ∀ᶠ (K : ℕ) in atTop,
+              ∀ b ∈ Icc β β,
+                ∃ γ_dn γ_up,
+                  0 ≤ γ_dn ∧
+                    0 ≤ γ_up ∧
+                      GramSummedFactoredRates (SUNGroup 2) (slice4 (2 ^ k * M))
+                          (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.rep b K (2 ^ k * M) γ_dn γ_up ∧
+                        2 * γ_dn *
+                              polyAxis0Defect (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.rep b K
+                                (2 ^ k * M) (slice4 (2 ^ k * M)) +
+                            γ_up *
+                              polyAxis0Defect (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.rep b K
+                                (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) ≤
+                          C β * (↑k + 1)
+but is expected to have type
+  ∀ (k : ℕ) [inst : NeZero (2 ^ k * M)] [inst_1 : NeZero (2 * (2 ^ k * M))] (β : ℝ),
+    lastColdOf (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) (2 ^ k * (2 * M)) ≤ β →
+      swapDefect4D (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq β (2 ^ k * (2 * M)) ≤
+          1 / 75 →
+        ∃ δ,
+          0 < δ ∧
+            ∀ᶠ (K : ℕ) in atTop,
+              ∀ b ∈ Icc β (β + δ),
+                ∃ γ_dn γ_up,
+                  0 ≤ γ_dn ∧
+                    0 ≤ γ_up ∧
+                      GramSummedFactoredRates (SUNGroup 2) (slice4 (2 ^ k * M))
+                          (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.rep b K (2 ^ k * M) γ_dn γ_up ∧
+                        2 * γ_dn *
+                              polyAxis0Defect (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.rep b K
+                                (2 ^ k * M) (slice4 (2 ^ k * M)) +
+                            γ_up *
+                              polyAxis0Defect (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.rep b K
+                                (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) ≤
+                          C β * (↑k + 1)
+in the application
+  unboundedCold_of_summed_factored_rayleigh_linear_slopes (SUNGroup 2)
+    (sunIsCompactConnectedSimpleLieGroup 2 (Nat.le_refl 2)) hM hC_cont hrates_bent
+LEAN_RC=1

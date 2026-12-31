@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ZeroPotentialBernsteinPoincareAndColdTop4D/ZeroPotentialBernsteinPoincareAndColdTop4DForged2.lean:36:28: error: Application type mismatch: The argument
+  hK0
+has type
+  K 0 = 3
+but is expected to have type
+  Tendsto K atTop atTop
+in the application
+  macro_top_scale_eventually_le_half_uv_scale one_pos zero_le_one one_pos 1000 16 hK0
+LEAN_RC=1

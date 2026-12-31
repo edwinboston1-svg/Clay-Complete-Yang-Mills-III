@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulRescaledCubeField4D/FaithfulRescaledCubeField4DForged1.lean:35:2: error: Type mismatch
+  rfl
+has type
+  ?m.65 = ?m.65
+but is expected to have type
+  FaithfulRescaledCubeField4D.faithfulRescaledCubeField F Z β N x U =
+    Z * (plaqCubeCellField F.wilsonPlaq x U - ymExpect4D G F.wilsonPlaq (β + 1) N (plaqCubeCellField F.wilsonPlaq 0))
+LEAN_RC=1

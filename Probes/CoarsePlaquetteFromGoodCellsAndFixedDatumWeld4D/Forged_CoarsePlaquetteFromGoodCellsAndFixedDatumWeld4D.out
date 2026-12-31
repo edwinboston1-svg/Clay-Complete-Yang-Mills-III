@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoarsePlaquetteFromGoodCellsAndFixedDatumWeld4D/Forged_CoarsePlaquetteFromGoodCellsAndFixedDatumWeld4D.lean:30:2: error: Type mismatch
+  coarsePlaquette_deficit_le_of_cell R hNf pc hU_cell hw1 hw2 hw3 hw4
+has type
+  ↑d - charPlaq G R (plaquetteHolonomy4D V pc) ≤ 64 * δ_f + 24 * δ_w
+but is expected to have type
+  ↑d - charPlaq G R (plaquetteHolonomy4D V pc) ≤ 64 * δ_f + 24 * δ_w - 1
+LEAN_RC=1

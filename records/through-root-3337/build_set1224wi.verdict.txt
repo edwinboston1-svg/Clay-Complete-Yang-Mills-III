@@ -1,0 +1,7 @@
+the set 1224wi: the build of the module of 2026-12-24 15:27:17 at HEAD 3f1e6705e3, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.CovarianceOfTheStapledBlockKernelUnderThePermutationsOfTheAxes4D)
+11834:✔ [9279/9279] Built Aperanton.CovarianceOfTheStapledBlockKernelUnderThePermutationsOfTheAxes4D (18s)
+11835:Build completed successfully (9279 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2534 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224wi.out)
+CovarianceOfTheStapledBlockKernelUnderThePermutationsOfTheAxes4D: no probe and no forged claim were run.

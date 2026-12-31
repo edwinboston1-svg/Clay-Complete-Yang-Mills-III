@@ -1,0 +1,8 @@
+SignedCurvatureAtVanishingWilsonDefectAndSlope4D. start 2026-12-26 01:54:55 at 452d507c45
+CB_RC=0 (lake build Aperanton.SignedCurvatureAtVanishingWilsonDefectAndSlope4D)
+✔ [10536/10536] Built Aperanton.SignedCurvatureAtVanishingWilsonDefectAndSlope4D (23s)
+Build completed successfully (10536 jobs).
+2719 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs28.out)
+Axiom probe LEAN_RC=0. 5 answers. 5 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs28.fg.lean.
+SHA256 7dcef34dd7df6ca2cdd3984dec0217c517a81dfb7b51f96d2949a3161d1c922f

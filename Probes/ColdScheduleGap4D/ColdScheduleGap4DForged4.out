@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdScheduleGap4D/ColdScheduleGap4DForged4.lean:59:39: error: Application type mismatch: The argument
+  hUb
+has type
+  ∀ B ≤ B₀, ∃ β, B ≤ β ∧ ∃ N, 0 < N ∧ swapDefect4D G C.wilsonPlaq β N ≤ 1 / 80
+but is expected to have type
+  UnboundedCold.UnboundedCold (swapDefect4D G C.wilsonPlaq)
+in the application
+  @unboundedCold_cube_meshContraction G inst✝⁷ inst✝⁶ ?m.373 ?m.374 ?m.375 ?m.376 ?m.377 ?m.378 d C hUb
+LEAN_RC=1

@@ -1,0 +1,19 @@
+'Aperanton.HubbardStratonovichQuadShellMGF4D.hubbard_stratonovich_exp_sq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HubbardStratonovichQuadShellMGF4D.indicator_subgaussian_sq_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HubbardStratonovichQuadShellMGF4D.discrete_exp_weighted_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HubbardStratonovichQuadShellMGF4D.multiComp_indicator_subgaussian_sq_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HubbardStratonovichQuadShellMGF4D.cubeChart_quadratic_response_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HubbardStratonovichQuadShellMGF4D.coldPair_mgf_of_quadratic_harmonic_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

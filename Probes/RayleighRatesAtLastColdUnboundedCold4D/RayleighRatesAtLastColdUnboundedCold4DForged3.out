@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RayleighRatesAtLastColdUnboundedCold4D/RayleighRatesAtLastColdUnboundedCold4DForged3.lean:34:2: error: Type mismatch
+  gramSliceRayleighRates_of_generatorForms G M R β K i₀ htop hpos₀ W hW hdn
+has type
+  GeneratorFormAt ((-W).submatrix Subtype.val Subtype.val) (fun i => gramEig G M R β K ↑i) ⟨i₀, hpos₀⟩ ?m.114 →
+    GramSliceRayleighRates G M R β K γ ?m.114
+but is expected to have type
+  GramSliceRayleighRates G M R β K γ γ
+LEAN_RC=1

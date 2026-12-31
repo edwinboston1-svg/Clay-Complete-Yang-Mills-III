@@ -1,0 +1,8 @@
+the set 1220t65: the root build of 2026-12-20 15:43:11 at HEAD fe97757e5b plus the module and its root line
+CB_RC=0
+37105:✔ [11078/11079] Built Aperanton (19s)
+37106:Build completed successfully (11079 jobs).
+error lines in the build: 0
+root 1786, DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D: 37104:✔ [11077/11079] Built Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 26 questions, 26 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

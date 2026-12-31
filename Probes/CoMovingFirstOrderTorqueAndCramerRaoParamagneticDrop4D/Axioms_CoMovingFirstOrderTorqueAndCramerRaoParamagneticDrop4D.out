@@ -1,0 +1,89 @@
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.groupFlow_softFibreMean_deriv_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.groupFlow_softFibreMean_cramerRao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.skewLinkField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.skewLinkFlow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.skewLinkFlow_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.Z_skewLinkFlow_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.skewLinkFlow_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.continuous_skewLinkFlow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.measurePreserving_skewLinkFlow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.skewLinkFlow_softFibreMean_deriv_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.skewLinkFlow_softFibreMean_cramerRao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.selfReading_skewLinkFlow_breaks_invariance_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.sideWallFarLink' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.closedNearLoop' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.classFn_plaquetteHolonomy4D_transMove_exitFst_closedLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.closedNearLoop_indep_of_sideWallFarLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.adjointConjTangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.farEdgeLoop_skewLinkFlow_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.coarseOneLinkCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.sideWallPlaqTorque' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.hasDerivAt_sideWallPlaq_transMove_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.covSideWallGenerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.covSideWallGenerator_indep_of_sideWallFarLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.hasDerivAt_sideWallPlaqTorque_covSkewFlow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.covSideWallTorqueDeriv_trivialFarLoop_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.abelian_commutator_sideWallTorque_eq_zero_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.simpleLie_exists_config_pos_covSideWallTorqueDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.coMoving_softFibreMean_jointDerivative_cramerRao_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.stapled_integratedSlice_secondDifference_le_mean_sub_skewCramerRao_of_transMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D.twoWall_roughMisalignment_or_smoothParamagnetic_softening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

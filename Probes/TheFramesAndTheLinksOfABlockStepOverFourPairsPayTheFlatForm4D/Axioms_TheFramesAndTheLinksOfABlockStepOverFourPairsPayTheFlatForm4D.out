@@ -1,0 +1,55 @@
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.FourPairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.AtScale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.SlowParts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.cubeSize_far_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.cubeSize_near_multiple_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.cube_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.cube_cross_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.sq_flatMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.lineSize_multiple_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.link_cross_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.cubeCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.cubeFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.lineCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.lineFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.cubeThird' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.lineThird' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.frames_cross_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D.noises_cross_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

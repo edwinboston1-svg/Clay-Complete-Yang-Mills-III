@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverCollarVacuumAndBallTaylorDischarge4D/IdentityCoverCollarVacuumAndBallTaylorDischarge4DForged2.lean:31:86: error: Application type mismatch: The argument
+  hB
+has type
+  0 ≤ B₃ * a ^ 3
+but is expected to have type
+  ‖f (-a) - (c₀ + c₁ * -↑a + c₂ * (-↑a) ^ 2)‖ ≤ B₃ * a ^ 3
+in the application
+  (symCentralDiff_even_quadratic_cancel_and_cubic_bound c₀ c₁ c₂ 0 0 0).right.left f ha hpos hB
+LEAN_RC=1

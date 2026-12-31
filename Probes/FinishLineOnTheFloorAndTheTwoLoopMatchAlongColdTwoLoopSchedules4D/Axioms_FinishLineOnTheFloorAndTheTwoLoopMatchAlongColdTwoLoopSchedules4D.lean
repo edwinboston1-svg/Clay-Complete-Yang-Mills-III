@@ -1,0 +1,5 @@
+import Aperanton.FinishLineOnTheFloorAndTheTwoLoopMatchAlongColdTwoLoopSchedules4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FinishLineOnTheFloorAndTheTwoLoopMatchAlongColdTwoLoopSchedules4D.claim

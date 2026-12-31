@@ -1,0 +1,3 @@
+III-WilsonChecks.zip  20 verified. Remaining {'SHA256SUMS'}
+III-WilsonClosingChecks.zip  31 verified. Remaining {'SHA256SUMS'}
+III-WilsonSignedShellChecks.zip  25 verified. Remaining {'SHA256SUMS'}

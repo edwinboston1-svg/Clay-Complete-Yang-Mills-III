@@ -1,0 +1,8 @@
+the set 1227skyc4: the build of the module of 2026-12-27 08:20:55 at HEAD ef1218c1b2; the exact HEAD import list plus this module was elaborated separately
+CB_RC=0 (lake build Aperanton.ExponentialMomentsOfProjectedWilsonElectricMagneticHeads4D)
+18200:✔ [10459/10459] Built Aperanton.ExponentialMomentsOfProjectedWilsonElectricMagneticHeads4D (26s)
+18201:Build completed successfully (10459 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2930 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1227skyc4.out)
+ExponentialMomentsOfProjectedWilsonElectricMagneticHeads4D: probe LEAN_RC=0, 18 questions, 18 answers, 17 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom
+Forged zero-charge conclusion rejected, LEAN_RC=1, 1 error, 1 type mismatch.

@@ -1,0 +1,351 @@
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.shift_eq_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.back_eq_sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipSite_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipSite_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipSite_single' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.backVec' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipSign_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.abs_flipSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipLink_eq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipSite_backVec' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipLink_flipLink' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipSiteEquiv' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipLinkEquiv' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.sum_flipLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linFlip_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linFlip_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linFlip_linFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.abs_linFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linFlip_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipPlaq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipPlaq_flipPlaq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipPlaqEquiv' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linPlaqCurl_linFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linFlip_latticeGrad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linkPair_linFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linFlip_shiftField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.backDiff_linFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.wNormSq_linFlip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.wCurlSq_linFlip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.wLongSq_linFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.coarseCurlForm_linFlip_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.closedNull_linFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.pullSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.pullSize_linFlip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.siteInfDist_flipSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.siteInfDist_sub_backVec_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.siteInfDist_flipLink_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.siteInfDist_flipPlaq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.NearWeights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.nearWeights_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.NearWeights.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.siteInfDist_dbl_block_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.NearWeights.block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.NearWeights.coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.NearWeights.fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.NearWeights.flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.cornerLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.dbl_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.dbl_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.dbl_sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.dbl_backVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.cornerLin_linFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.avgCoeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.avg_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.pullOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linkPair_pullOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.StepLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.wNormSq_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.wCurlSq_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.pullSize_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.StepLaws.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.StepLaws.at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipConj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipConj_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linFlip_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.avgCoeff_flipConj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.abs_avgCoeff_flipConj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.pullOf_flipConj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.StepLaws.flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linFwdTrans_map_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.cellCentre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.abs_add_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.abs_cellCentre_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.reEntry_cellLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.stapAvg_add_grad_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.siteInfDist_stepBack_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.siteInfDist_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.stapled_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.wNormEnd_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.stapLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.stapLin_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.avgCoeff_stapLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.isPull_pullOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.stapled_pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.stepLaws_stapLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.torusCoordDist_le_of_eq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.backNum' does not depend on any axioms
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.backVec_coord' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.stapCoeff_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.range_flipConj_stapLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.sq_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.wNormSq_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.backLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.wLongSq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.pullSize_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.avgCoeff_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.pullOf_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.StepLaws.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.symLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.mixLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.mixLin_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.mixLin_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.stepLaws_symLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.stepLaws_mixLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.shortAverage_of_stepLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.LinearPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linearPart_stapledMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipCLM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipCLM_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipField_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.flipField_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.LinearPart.flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.LinearPart.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.LinearPart.between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linearPart_symMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.linearPart_mixMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.hasDerivAt_mixMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.wordCount_pathWord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.norm_stapledMean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.norm_symMean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepLawsOfTheReflectedAndMixedBlockAveragesInWeightedNorms4D.norm_stapledMean_sub_symMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

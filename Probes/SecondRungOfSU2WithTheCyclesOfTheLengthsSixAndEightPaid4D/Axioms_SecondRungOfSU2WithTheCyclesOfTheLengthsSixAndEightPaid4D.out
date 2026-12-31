@@ -1,0 +1,33 @@
+'Aperanton.LengthsSixAndEightPaid4D.map_stepSrc_walkOf_add' depends on axioms: [propext, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.nodup_sites_walkOf' depends on axioms: [propext, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.repsO_sites' does not depend on any axioms
+'Aperanton.LengthsSixAndEightPaid4D.descsO_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.alongN' does not depend on any axioms
+'Aperanton.LengthsSixAndEightPaid4D.shapesK' does not depend on any axioms
+'Aperanton.LengthsSixAndEightPaid4D.descsK' does not depend on any axioms
+'Aperanton.LengthsSixAndEightPaid4D.length_descsK' does not depend on any axioms
+'Aperanton.LengthsSixAndEightPaid4D.descsK_good' depends on axioms: [propext]
+'Aperanton.LengthsSixAndEightPaid4D.descsK_shape' does not depend on any axioms
+'Aperanton.LengthsSixAndEightPaid4D.descsK_sites' does not depend on any axioms
+'Aperanton.LengthsSixAndEightPaid4D.descsK_masks_nodup' depends on axioms: [propext, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.descChoice_le_of_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.octThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.octFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.octFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.octFam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.sum_desc_list_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.spec_of_mem_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.spec_of_mem_descsK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.sum_octThree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.sum_octFour_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.sum_octFive_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.parts_of_eight_link_walks_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.sum_union_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.sum_octFam_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.sum_compl_six_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LengthsSixAndEightPaid4D.su2_second_rung_with_the_lengths_six_and_eight_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

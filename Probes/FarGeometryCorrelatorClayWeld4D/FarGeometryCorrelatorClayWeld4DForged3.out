@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FarGeometryCorrelatorClayWeld4D/FarGeometryCorrelatorClayWeld4DForged3.lean:83:20: error: Application type mismatch: The argument
+  hbad
+has type
+  Tendsto β_sc atTop (𝓝 1)
+but is expected to have type
+  Tendsto β_sc atTop atTop
+in the application
+  h F hplaq hℓ hK hbad
+LEAN_RC=1

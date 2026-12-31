@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovariantKatoDiamagneticAndGaugeInvFriedrichs4D/CovariantKatoDiamagneticAndGaugeInvFriedrichs4DForged5.lean:31:54: error: Application type mismatch: The argument
+  hW_bent
+has type
+  ∀ (γ : (Site4D fun x ↦ 4) → SU2Group),
+    (∀ (z : Site4D fun x ↦ 4), γ z = 1) →
+      ∀ (ω : (Link4D fun x ↦ 4) → SU2Group) (τ : ↥(dressedCubePatch4D 2 0) → SU2Group),
+        (W_B fun b ↦ gaugeTransform4D γ (patchUpdate ω τ) ↑b) = W_B τ
+but is expected to have type
+  IsInteriorPatchGaugeInvariant 2 0 W_B
+in the application
+  condExpSub_preserves_isInteriorPatchGaugeInvariant 2 0 hW_bent
+LEAN_RC=1

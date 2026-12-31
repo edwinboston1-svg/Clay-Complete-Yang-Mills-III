@@ -1,0 +1,145 @@
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.updateFinset_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.lmarginal_mono_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.lmarginal_congr_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.lmarginal_mul_const_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.lmarginal_add_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.lmarginal_const_prob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.allClean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.ReadOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.Weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.mem_allClean_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.measurableSet_allClean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.flag_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.flag_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.flag_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.measurable_flag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.flag_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.mass_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.mass_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.mass_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.measurable_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.mass_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.mass_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.mass_flag_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.mass_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.ratio_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.ratio_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.inv_mul_absorb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.inv_mul_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.pairOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.pairOff_mono_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.pairOff_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.pairOff_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.pairOff_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.pairOff_const_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.pairOff_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.Place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.measurable_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.measurable_common' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.measurable_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.measurable_lost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.kept_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.keep_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.mul_ratio_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.lost_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.part_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.lost_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.lost_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.step_mono_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.ratio_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.step_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.step_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.step_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.step_const_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.step_clean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.Known' depends on axioms: [propext, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.Known.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.Known.fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.given' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.Live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.Plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.measurable_given' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.given_le_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.certN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.roughOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.measurable_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.measurableSet_roughOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.readOff_roughOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.slot_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.measurable_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.step_certN_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.step_cert_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.step_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.step_bill_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.given_indicator_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.one_le_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.cert_start_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoLawsRevealedTogetherCellByCell4D.mean_le_of_plan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

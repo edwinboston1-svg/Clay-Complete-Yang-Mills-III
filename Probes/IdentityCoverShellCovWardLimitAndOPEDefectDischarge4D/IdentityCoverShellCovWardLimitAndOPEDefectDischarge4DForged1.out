@@ -1,0 +1,25 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D/IdentityCoverShellCovWardLimitAndOPEDefectDischarge4DForged1.lean:84:36: error: Application type mismatch: The argument
+  hcov_ct_bent
+has type
+  ∀ U ∈ E_good,
+    ∀ (j : Fin R),
+      ∀ t ∈ Set.Icc 0 1,
+        ∀ p ∈ collarBoundaryPlaqs M (R + ↑j) 0,
+          |duhamelSinglePlaqCollarCov SU3Group su3GaugeCarrier.wilsonPlaq β M (R + ↑j) 0
+                (plaqCubeCellField su3GaugeCarrier.wilsonPlaq 0) 1 U p t| ≤
+            C_CT * Real.exp (m_CT * ↑(R + ↑j + 2))
+but is expected to have type
+  ∀ U ∈ E_good,
+    ∀ (j : Fin R),
+      ∀ t ∈ Set.Icc 0 1,
+        ∀ p ∈ collarBoundaryPlaqs M (R + ↑j) 0,
+          |duhamelSinglePlaqCollarCov SU3Group su3GaugeCarrier.wilsonPlaq β M (R + ↑j) 0
+                (plaqCubeCellField su3GaugeCarrier.wilsonPlaq 0) 1 U p t| ≤
+            C_CT * Real.exp (-(m_CT * ↑(R + ↑j + 2)))
+in the application
+  collarWeibullMGF_of_combesThomas_shellDecay SU3Group
+    (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su3GaugeCarrier) β hR1
+    (plaqCubeCellField su3GaugeCarrier.wilsonPlaq)
+    (continuous_plaqCubeCellField (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su3GaugeCarrier) 0) hloc C_CT
+    hm_CT p_uv L_w E_good hcov_ct_bent
+LEAN_RC=1

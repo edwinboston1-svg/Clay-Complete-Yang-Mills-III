@@ -1,0 +1,28 @@
+'Aperanton.KLineSchwingerPullbackAndHStepDischarge4D.markovPullbackObs4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KLineSchwingerPullbackAndHStepDischarge4D.markovBlockedEffBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KLineSchwingerPullbackAndHStepDischarge4D.ymExpect4D_markovPullback_eq_eff_and_scaleFree_logRatio_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KLineSchwingerPullbackAndHStepDischarge4D.norm_latticeSchwinger_step_sub_le_of_siteCorr_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KLineSchwingerPullbackAndHStepDischarge4D.khsw_exp_two_eta_sub_one_and_tail_domination_symanzik' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KLineSchwingerPullbackAndHStepDischarge4D.stepI3ContinuumInput_of_markovBlocking_stepBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KLineSchwingerPullbackAndHStepDischarge4D.khsw_unique_o4_gapped_limit_of_markovBlocking_hstep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KLineSchwingerPullbackAndHStepDischarge4D.khsw_nonSummable_log_remainder_refuses_symanzik_hstep_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KLineSchwingerPullbackAndHStepDischarge4D.khsw_su2_su3_u1_hstep_discharge_and_foil_weld_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

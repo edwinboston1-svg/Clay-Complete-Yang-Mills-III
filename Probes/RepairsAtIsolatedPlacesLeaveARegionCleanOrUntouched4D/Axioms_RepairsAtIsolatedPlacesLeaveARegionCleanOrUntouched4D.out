@@ -1,0 +1,126 @@
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.cubeCorner' depends on axioms: [propext, Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.val_from_corner' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.siteInfDist_le_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.relCoord_cubeCorner_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.dist_of_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.dist_le_of_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.relCoord_lt_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.Isolated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.friends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.mem_friends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.friends_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.centres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.choice_mem_friends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.mem_centres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.isolated_of_mem_centres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.exists_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.centres_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.repairAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.repairAt_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.repairAt_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.holonomy_congr' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.dist_of_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.repairAt_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.repairAt_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.repairedField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.repairedField_eq_of_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.cleanSurface_of_isolated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.repairedField_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.repairedField_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.clean_or_untouched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.askPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.allPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.askPlaces_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.cubesOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.repairList_cubesOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.cubesOf_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.Thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.le_of_notMem_askPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.le_of_notMem_allPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.lt_of_mem_askPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.lt_of_mem_allPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.drawn_eq_of_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D.drawn_clean_or_untouched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

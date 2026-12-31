@@ -1,0 +1,6 @@
+Exact powers OK, contraction slack 1/132 head 59/26 cell 131/65 3 exponent controls rejected
+Strip multiplicity, repeated and coinciding line tests OK, collapsed line rejected
+Framed force invariance: 84 nonincident ordered pairs, max error 1.7763568394002505e-15 different-axis control 2.763996804503265
+Electric contact, four edges, max error 4.020472843535572e-11 wrong-sign discrepancy 1.475318742780092
+These are arithmetic and finite geometry checks, not verification of a uniform Wilson inequality.
+Mixture geometry checks 50000 with equality controls. Spatial exponent costs 4.458132080262862 1.8200248004294186 0.18721814510290236

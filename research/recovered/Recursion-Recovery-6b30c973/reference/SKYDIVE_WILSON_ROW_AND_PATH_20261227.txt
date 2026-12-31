@@ -1,0 +1,17 @@
+Wilson SU(2) row noise and path variance
+27 December 2026 | Manual calculation for the III proof
+
+1. Ordinary heat-bath row. Let a_1,...,a_6 be the six oriented unit SU(2) staples independent of the resampled link q, S=sum a_p and d_p=1-q dot a_p=1-ReTr(P_p)/2. In the full-trace Wilson convention the conditional density is proportional to exp(2 beta q dot S). Put r=beta |S|, x=q dot S/|S| and Y=|S|(1-x), with Y=0 for S=0. Then sum d_p=6-|S|+Y.
+
+Tilted Haar t=1-x has density proportional to sqrt(t(2-t)) exp(-2rt). Integration by parts gives 2r E t=3/2-E[t/(2-t)]/2 <=3/2.
+
+Hence E(Y|staples)<=3/(4 beta). Exactly 6-|S|=sum_{p<q}|a_p-a_q|^2/(6+|S|). Integrating E_r t along the tilt gives E exp(c beta Y)<= (1-c/2)^(-3/2), 0<=c<2.
+
+2. Path variance. For same-endpoint SU(2) transports U_i and weights w_i>=0 summing to one, Ubar=sum_i w_i U_i and sum_i w_i|U_i-Ubar|^2=(1/2)sum_{i,j}w_i w_j|U_i-U_j|^2.
+A plaquette homotopy from i to j using A_ij faces gives |U_i-U_j|^2<=2 A_ij sum_faces d_p by telescoping and Cauchy-Schwarz.
+Thus variance<=sum_p kappa_p d_p, where kappa_p=sum_{i,j}w_i w_j A_ij times the multiplicity of p in that homotopy.
+If every used face has E d_p<=delta under the same law, E variance<=delta sum_{i,j}w_i w_j A_ij^2. Also variance=1-|Ubar|^2<=1. Construct the actual 192 paths and homotopies, including multiplicities, winding and blocked-link conventions; conditional energy and costs remain open.
+
+3. Static thermal noise. For a fixed set E of distinct links, join two when they share an action plaquette. Max degree<=18, hence K<=19 colors. Given a color's complement, rows factor and Y_e depends on that  row and its complement. Holder gives E exp((c beta/K) sum_E Y_e)<=(1-c/2)^(-3|E|/(2K)), for 0<=c<2.
+K=8 on open or even-periodic boxes via direction and transverse parity. The bound controls thermal noise, not geometric frustration.
+Assumes fixed links, simple plaquettes and ordinary Wilson rows; source tilts and history conditioning need proof.

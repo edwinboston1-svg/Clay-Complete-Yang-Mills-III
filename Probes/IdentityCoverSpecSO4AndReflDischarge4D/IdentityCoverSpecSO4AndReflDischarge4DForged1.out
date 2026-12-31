@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverSpecSO4AndReflDischarge4D/IdentityCoverSpecSO4AndReflDischarge4DForged1.lean:82:43: error: Application type mismatch: The argument
+  hcold_bad
+has type
+  ∀ (m : ℕ),
+    swapDefect4D G F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤ 1 / 8
+but is expected to have type
+  ∀ (m : ℕ),
+    swapDefect4D G F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤ 1 / 80
+in the application
+  spanningCutSet_clayComplete4D_of_simplyConnected_specSO4Reduced L F_sc hplaq hcR hℓ hβ_sc₀ hδ_sc_lo hδ_sc_zero
+    hcold_bad
+LEAN_RC=1

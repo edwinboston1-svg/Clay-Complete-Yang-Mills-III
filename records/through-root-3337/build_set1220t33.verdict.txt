@@ -1,0 +1,8 @@
+the set 1220t33: the root build of 2026-12-20 10:59:05 at HEAD 905b2c9162 plus the module and its root line
+CB_RC=0
+37105:✔ [11009/11010] Built Aperanton (18s)
+37106:Build completed successfully (11010 jobs).
+error lines in the build: 0
+root 1717, ConditionalExponentialSquareOfWilsonLinkForces4D: 37104:✔ [11008/11010] Built Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 26 questions, 26 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

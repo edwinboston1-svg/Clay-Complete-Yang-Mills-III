@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetLayer2ARotAFUrsellReduction4D/SpanningCutSetLayer2ARotAFUrsellReduction4DForged4.lean:69:24: error: Application type mismatch: The argument
+  hg_nonneg
+has type
+  0 ≤ g_floor
+but is expected to have type
+  0 < g_floor
+in the application
+  And.intro hg_nonneg
+LEAN_RC=1

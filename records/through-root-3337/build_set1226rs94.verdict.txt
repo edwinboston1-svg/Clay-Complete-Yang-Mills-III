@@ -1,0 +1,8 @@
+EnergyOfAllSignedWilsonReturnsThroughACompleteSweep4D. start 2026-12-26 20:25:08 e89add39fd.
+CB_RC=0 (lake build Aperanton.EnergyOfAllSignedWilsonReturnsThroughACompleteSweep4D)
+✔ [10294/10294] Built Aperanton.EnergyOfAllSignedWilsonReturnsThroughACompleteSweep4D (28s)
+Build completed successfully (10294 jobs).
+2874 imports through this entry. Checked in the joint root file based on a48dd89397 with the variance identity and all-round bound. LEAN_RC=0. Import prefix SHA256 e1a577bd4549fd27ef9562cf766ce0b73a998cc8e00277e4d08fd7a0258519e1
+Axiom probe LEAN_RC=0. 4 answers. 4 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the sweep length is removed from the density ratio exponent.
+SHA256 ca4dce94e3b0174f7e33d271bead6cea54fc3f3ba384a731fdee66ee5d6680ac

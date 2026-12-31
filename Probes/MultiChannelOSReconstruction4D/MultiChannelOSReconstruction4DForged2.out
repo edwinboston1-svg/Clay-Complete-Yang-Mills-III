@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelOSReconstruction4D/MultiChannelOSReconstruction4DForged2.lean:35:72: error: Application type mismatch: The argument
+  hΔ_bad
+has type
+  0 ≤ Δ
+but is expected to have type
+  0 < Δ
+in the application
+  poincareTubeOp_laws_and_cp10 Ω U hU_one hU_mul hU_unit hU_trans_cont hΔ_bad
+LEAN_RC=1

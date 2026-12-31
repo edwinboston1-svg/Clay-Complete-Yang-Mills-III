@@ -1,0 +1,9 @@
+import Aperanton.GaugeOfAFineFieldAgainstTheLiftOfItsStapledAverageWithARemainderInTheTreeGauge4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.GaugeAgainstTheLiftOfTheStapledAverage4D.add_sq_le_par
+#print axioms Aperanton.GaugeAgainstTheLiftOfTheStapledAverage4D.blockCurlSq
+#print axioms Aperanton.GaugeAgainstTheLiftOfTheStapledAverage4D.blockCurlSq_nonneg
+#print axioms Aperanton.GaugeAgainstTheLiftOfTheStapledAverage4D.blockCurlSq_eq_norm
+#print axioms Aperanton.GaugeAgainstTheLiftOfTheStapledAverage4D.exists_gauge_against_lift

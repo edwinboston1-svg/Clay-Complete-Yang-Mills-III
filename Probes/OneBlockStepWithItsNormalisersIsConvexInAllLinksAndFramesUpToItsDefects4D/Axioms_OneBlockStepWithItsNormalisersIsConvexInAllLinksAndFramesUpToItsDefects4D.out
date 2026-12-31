@@ -1,0 +1,67 @@
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.sum_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.sum_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.sum_nearSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.sum_two_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.sum_sitePlaqs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.stepPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.StepTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.stepLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.second_step_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.nearFine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.mem_nearFine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.card_nearFine_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.cellGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.heldGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.heldGain_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.sum_heldGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.exists_line_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.cells_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.cellGain_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.sum_cellGain_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.second_step_cells_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D.second_wilson_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

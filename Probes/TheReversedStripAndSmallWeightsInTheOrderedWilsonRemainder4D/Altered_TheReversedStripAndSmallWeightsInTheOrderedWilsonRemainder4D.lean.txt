@@ -1,0 +1,80 @@
+import Aperanton.TheReversedStripAndSmallWeightsInTheOrderedWilsonRemainder4D
+import Aperanton.TheEightFoldedNeighboursOfAPlaquetteInTheSignedWilsonSquare4D
+
+set_option autoImplicit false
+set_option maxRecDepth 8192
+set_option Elab.async false
+open MeasureTheory
+open Aperanton.WilsonHaarContraction4D
+open Aperanton.WilsonHaarContraction4D.ReturnedStrip
+open Aperanton.LatticeGaugeModel4D Aperanton.ClayYangMillsDefs
+open Aperanton.RaisedWilsonPairs4D (taylorTotal taylorTotal_error)
+open Aperanton.WilsonHaarContraction4D.SixRows
+open Aperanton.WilsonHaarContraction4D.SixEightExchange
+open Aperanton.WilsonHaarContraction4D.JointTransfer
+open Aperanton.WilsonHaarContraction4D.JointDiagonal
+open Aperanton.WilsonHaarContraction4D.JointExchange4D
+open Aperanton.WilsonHaarContraction4D.DirectedRows
+open Aperanton.WilsonHaarContraction4D.SeparatedPanel (rest doubleRows double_swap)
+open Aperanton.WilsonHaarContraction4D.PrivateBond (strip)
+open Aperanton.WilsonHaarContraction4D.StripCover (paid partners leftover misses)
+open Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D (layerOf)
+local notation "Λ" => (fun _ : Fin 3 ↦ 2 * 2)
+local notation "E" => Link3D Λ
+local notation "Ω" => (Link3D Λ → SU2Group)
+local notation "μ₃" => sliceHaar3D SU2Group Λ
+local notation "T" => middleList 194
+
+example (X : Ω) :
+    layerOf SU2Group Λ endpointPlane X X ≤ (1.63 * 1.365 : ℝ)^95 :=
+  gauge_bound X
+
+example {m : Pattern} (hm : m ∈ T) (h : 176 ≤ labelDegree m) :
+    m ∈ light :=
+  light_of_degree hm h
+
+example : chargeOn lightPairs ≤ 0.00000040 :=
+  light_price
+
+example (m n : Pattern) :
+    (m, n) ∈ reversePairs ↔ n ∈ signedStrip ∧ m ∈ heavy ∧ (m, n) ∈ rest ∧ misses m n :=
+  reverse_iff m n
+
+example :
+    chargeOn reversePairs ≤ 0.01064682 * Real.sqrt (pairAmount heavy heavy) :=
+  reverse_price
+
+example {S : Finset (Pattern × Pattern)} (hs : S ⊆ AllSlabs.otherEntries)
+    (ht : ∀ m n, (m, n) ∈ S → m ∈ signedStrip ∧ n ∈ signedStrip)
+    (h : chargeOn (afterStrip S) ≤ 0.00024432) :
+    chargeOn (AllSlabs.otherEntries \ S) ≤ 0.00041118729 :=
+  tail_sufficient hs ht h
+
+example : amount = balance - pairAmount heavy heavy :=
+  square_exact
+
+example :
+    0.04884517 * (0.409 *
+      ((taylorTotal endpoint (boxHalf4D 2) - 1.008126976129 * fullRoot) * sliceTotal ^ 2 +
+       (secondForm * sliceTotal / firstForm - firstForm)^2 +
+       0.008126976129 * AllSlabs.surplus) + vacuum ^ 2 * loss 0.409) ≤
+      0.059492 * 1.409 * (vacuum ^ 2 * sliceTotal ^ 4) *
+      (amount + 0.01064683 * Real.sqrt (pairAmount heavy heavy) - 0.000124245553) :=
+  signed_net
+
+example
+    (h : balance + pairAmount heavy heavy +
+      0.01064683 * Real.sqrt (pairAmount heavy heavy) ≤ 0.000124245553) :
+    taylorTotal (12223/25000) (boxHalf4D 2) ^ 2 ≤
+      (3176/3125) * taylorTotal (12223/25000) (boxFull4D 2) :=
+  endpoint_of_net h
+
+example (h : StripCover.unpaid ≤ 0.00012736861) :
+    taylorTotal (12223/25000) (boxHalf4D 2) ^ 2 ≤
+      (3175/3125) * taylorTotal (12223/25000) (boxFull4D 2) :=
+  endpoint_of_strip h
+
+example (h : TwoReturns.tailAmount ≤ 0.000604328) :
+    taylorTotal (12223/25000) (boxHalf4D 2) ^ 2 ≤
+      (3176/3125) * taylorTotal (12223/25000) (boxFull4D 2) :=
+  Folded.endpoint_of_paid_tail h

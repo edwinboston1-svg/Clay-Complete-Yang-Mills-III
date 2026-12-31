@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PerfectDecimationKeptWireAndChessboardFTC4D/PerfectDecimationKeptWireAndChessboardFTC4DForged3.lean:24:12: error: Application type mismatch: The argument
+  hsub_weak
+has type
+  0 ≤ n_sub
+but is expected to have type
+  0 < n_sub
+in the application
+  ftc_log_partition_sub_contour_le hb hvol hsub_weak
+LEAN_RC=1

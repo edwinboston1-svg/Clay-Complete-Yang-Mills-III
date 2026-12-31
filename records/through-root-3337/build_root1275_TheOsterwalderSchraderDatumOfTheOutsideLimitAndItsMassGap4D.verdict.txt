@@ -1,0 +1,8 @@
+root 1275, TheOsterwalderSchraderDatumOfTheOutsideLimitAndItsMassGap4D: the root build of 2026-12-13 05:30:50 at HEAD d3feb67d47 plus the module and its root line
+CB_RC=0
+36988:✔ [10566/10568] Built Aperanton.TheOsterwalderSchraderDatumOfTheOutsideLimitAndItsMassGap4D (23s)
+36989:✔ [10567/10568] Built Aperanton (26s)
+36990:Build completed successfully (10568 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 47 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

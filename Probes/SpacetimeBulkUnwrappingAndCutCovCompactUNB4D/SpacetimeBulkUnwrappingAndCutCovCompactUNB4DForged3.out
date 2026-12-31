@@ -1,0 +1,39 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpacetimeBulkUnwrappingAndCutCovCompactUNB4D/SpacetimeBulkUnwrappingAndCutCovCompactUNB4DForged3.lean:60:61: error: Type mismatch
+  hsusc_cut_bad hB
+has type
+  ∃ χ_B C_cut,
+    0 < χ_B ∧
+      0 < C_cut ∧
+        ∀ (k m : ℕ) (hm : 0 < m) [inst : NeZero (m + 1)],
+          m + 1 = 2 ^ k * M →
+            ∀ (β : ℝ),
+              lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * M) ≤ β →
+                β ≤ B →
+                  swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 90 →
+                    ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                          (cons4 (m + 1) (spaceSides m))
+                          (middleHalfSlabAvgPlaq SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq m hm) ≤
+                        χ_B / ↑(2 ^ k * M) ^ 4 ∧
+                      ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                          (cons4 (m + 1) (spaceSides m))
+                          (swapInner su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (spaceSides m) m) ≤
+                        C_cut * (↑k + 1) ^ 2 / (1024 * ↑(2 ^ k * M) ^ 4)
+but is expected to have type
+  ∃ χ_B C_cut,
+    0 < χ_B ∧
+      0 < C_cut ∧
+        ∀ (k m : ℕ) (hm : 0 < m) [inst : NeZero (m + 1)],
+          m + 1 = 2 ^ k * M →
+            ∀ (β : ℝ),
+              lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * M) ≤ β →
+                β ≤ B →
+                  swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 75 →
+                    ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                          (cons4 (m + 1) (spaceSides m))
+                          (middleHalfSlabAvgPlaq SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq m hm) ≤
+                        χ_B / ↑(2 ^ k * M) ^ 4 ∧
+                      ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                          (cons4 (m + 1) (spaceSides m))
+                          (swapInner su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (spaceSides m) m) ≤
+                        C_cut * (↑k + 1) ^ 2 / (1024 * ↑(2 ^ k * M) ^ 4)
+LEAN_RC=1

@@ -1,0 +1,13 @@
+Root 3095, RationalWilsonContractionAndTheParityOfSharedSpinReadings4D, joint prefix e58079c89c9e2a2b562ef88104519ae8cc331315.
+CB_RC=0 (lake build Aperanton.RationalWilsonContractionAndTheParityOfSharedSpinReadings4D)
+✔ [10320/10320] Built Aperanton.RationalWilsonContractionAndTheParityOfSharedSpinReadings4D (160s)
+Build completed successfully (10320 jobs).
+LEAN_RC=0 for the 3095 joint imports before registration, byte matched.
+CB_RC=0 (lake build Aperanton)
+Build completed successfully (12408 jobs).
+LEAN_RC=0 on 121 axiom probes. All dependencies inside [propext, Classical.choice, Quot.sound].
+LEAN_RC=1 on the negative tests. Type mismatches at four odd bonds instead of two and at 3175/3125 instead of 3176/3125.
+fb83a62130e60c05c89efe15c12d9c58693f102771df9feef3eed5a7441561a6 *Aperanton/RationalWilsonContractionAndTheParityOfSharedSpinReadings4D.lean
+61e12df6cade5fe0244bc81b570a614bb8fed946188351d94c9cf0890421f8ef *Probes/RationalWilsonContractionAndTheParityOfSharedSpinReadings4D/Axioms_RationalWilsonContractionAndTheParityOfSharedSpinReadings4D.lean
+420b2e7aa5274db4944876f69168fcc30dfcbdf035bfdbe111acc2443734630e *Probes/RationalWilsonContractionAndTheParityOfSharedSpinReadings4D/Axioms_RationalWilsonContractionAndTheParityOfSharedSpinReadings4D.out
+12eabf47d923fa7426462f6675aa3fe100853125c39aa1a036a1e8b13992e560 *Aperanton.lean

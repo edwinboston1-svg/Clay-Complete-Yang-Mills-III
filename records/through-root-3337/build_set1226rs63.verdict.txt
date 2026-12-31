@@ -1,0 +1,8 @@
+CancellationOfSingleEndpointEnergiesInTheSignedWilsonTail4D. start 2026-12-26 08:45:21 at 9682aed420
+CB_RC=0 (lake build Aperanton.CancellationOfSingleEndpointEnergiesInTheSignedWilsonTail4D)
+✔ [10656/10656] Built Aperanton.CancellationOfSingleEndpointEnergiesInTheSignedWilsonTail4D (39s)
+Build completed successfully (10656 jobs).
+2788 registered imports within combined check of 2788. LEAN_RC=0 (rootcheck.set1226rs63.out)
+Axiom probe LEAN_RC=0. 24 answers. 24 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs63.fg.lean in combined control file.
+SHA256 6ab43f05a6267bc61e4677774e4def3f88a5f05f3b0502294ba5c2513bea0cfd

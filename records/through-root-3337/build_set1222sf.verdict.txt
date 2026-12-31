@@ -1,0 +1,7 @@
+the set 1222sf: built with 6 other module(s) by one lake build on 2026-12-28, landed at HEAD b0eff039b4 (build_vf_1228_0422.out); the root file is not rebuilt
+CB_RC=0 (lake build Aperanton.TwoPairsThatCannotSaveInAWindowExchangePartsAndTheWallsCostLittle4D Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D Aperanton.TheGapAndTheRowsOfTheBlockPotentialInCoordinates4D Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D)
+18197:✔ [10631/10636] Built Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D (24s)
+18203:Build completed successfully (10644 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the root file of HEAD with the lines of all 7 built module(s) (3109 import lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.vf_1228_0422.out); roots of HEAD left out because they have no compiled file here: 0: 
+TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D: probe LEAN_RC=0, 35 questions, 35 answers, 35 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

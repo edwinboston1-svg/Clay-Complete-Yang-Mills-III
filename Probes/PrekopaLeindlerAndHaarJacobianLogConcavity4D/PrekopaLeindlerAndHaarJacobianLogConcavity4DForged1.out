@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PrekopaLeindlerAndHaarJacobianLogConcavity4D/PrekopaLeindlerAndHaarJacobianLogConcavity4DForged1.lean:32:8: error: Application type mismatch: The argument
+  hκ
+has type
+  0 ≤ κ
+but is expected to have type
+  0 < κ
+in the application
+  maurey_box_strong_midpoint_convex_subgaussian_mgf 1 hlt hκ
+LEAN_RC=1

@@ -1,0 +1,8 @@
+root 1173, FinishLineOnTheStepLawOfTheLastColdCouplingAndTheNamedStatements4D: the root build of 2026-12-10 23:06:40 at HEAD 0dfbf3edfa plus the module and its root line
+CB_RC=0
+37140:✔ [10464/10466] Built Aperanton.FinishLineOnTheStepLawOfTheLastColdCouplingAndTheNamedStatements4D (228s)
+37141:✔ [10465/10466] Built Aperanton (20s)
+37142:Build completed successfully (10466 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 6 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

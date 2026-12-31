@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DefectBoundsBetweenTheRadiiFromThoseOfTheScalarTower4D/Forged_DefectBoundsBetweenTheRadiiFromThoseOfTheScalarTower4D.lean:34:2: error: Type mismatch
+  jn_theta_cG_le 3 le_rfl true true (0, 0, 0) (fun J => norm_allG_c0_le 3 le_rfl true true (0, 0, 0) J) 1
+has type
+  jn (opLevelNorm (levelIdx 3)) ?m.132 1 1 (1 - freeProp (cG 3 true true (0, 0, 0) 1) * cG 3 true true (0, 0, 0) 1) ≤
+    jn (opLevelNorm (levelIdx 3)) ?m.132 1 1
+        (1 - freeProp (allG 3 true true (0, 0, 0) 1) * allG 3 true true (0, 0, 0) 1) +
+      ?m.132 ^ 2 * (2 * (omg 3 * 16))
+but is expected to have type
+  jn (opLevelNorm (levelIdx 3)) w1 1 1 (1 - freeProp (cG 3 true true (0, 0, 0) 1) * cG 3 true true (0, 0, 0) 1) ≤
+    jn (opLevelNorm (levelIdx 3)) w1 1 1 (1 - freeProp (allG 3 true true (0, 0, 0) 1) * allG 3 true true (0, 0, 0) 1) +
+      w1 ^ 2 * (omg 3 * 16)
+LEAN_RC=1

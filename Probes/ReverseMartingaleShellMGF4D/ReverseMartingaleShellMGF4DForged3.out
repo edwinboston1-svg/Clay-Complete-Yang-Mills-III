@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReverseMartingaleShellMGF4D/ReverseMartingaleShellMGF4DForged3.lean:56:18: error: Application type mismatch: The argument
+  hχ_bad
+has type
+  ∀ i < 1, ∀ (U : Link4D (cube4 4) → SU2Group), χ i U ≤ 2
+but is expected to have type
+  ∀ i < 1, ∀ (U : Link4D (cube4 4) → SU2Group), χ i U ≤ 1
+in the application
+  ymExpect4D_exp_cutoff_shell_increments_le SU2Group (continuous_charPlaq SU2Group su2FundRep) 0 0 continuous_const
+    (fun x ↦ 0) (fun x ↦ 0) χ 1 1 continuous_const (fun x ↦ zero_le_one) (fun x x_1 x_2 ↦ rfl) hχ_cont hχ_nn hχ_bad
+LEAN_RC=1

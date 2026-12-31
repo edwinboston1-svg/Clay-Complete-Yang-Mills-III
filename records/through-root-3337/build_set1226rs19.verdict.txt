@@ -1,0 +1,8 @@
+TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D. start 2026-12-26 00:25:03 at 374afbf706
+CB_RC=0 (lake build Aperanton.TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D)
+✔ [10564/10564] Built Aperanton.TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D (23s)
+Build completed successfully (10564 jobs).
+2707 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs19.out)
+Axiom probe LEAN_RC=0. 9 answers. 9 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs19.fg.lean.
+SHA256 2c9d5a6852407f0e43df8bd992e61a3c837e4aeecb0b8dbb99e9f2be18ea3600

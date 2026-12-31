@@ -1,0 +1,119 @@
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.updateFinset_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.updateFinset_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.near_mass_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.chance_of_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.lmarginal_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.chance_of_saving_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.StepCell' does not depend on any axioms
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.fieldOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.framesOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.InnerCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.innerCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.mem_innerCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.readCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.mem_readCells_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.mem_readCells_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.readCells_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.windowSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.mem_windowSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.sum_windowSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.card_windowSites_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.stepAgree_of_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.card_readFrames_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.card_readCells_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.continuous_leastCorner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.continuous_fieldOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.continuous_framesOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.continuous_pairOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.continuous_blockPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.continuous_siteNoise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.continuous_frameExcess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.continuous_siteEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.continuous_stepWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.depthEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.continuous_depthEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.windowEnergy_move_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.exists_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.cellWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.chance_of_can_save' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.front_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D.chance_of_window_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

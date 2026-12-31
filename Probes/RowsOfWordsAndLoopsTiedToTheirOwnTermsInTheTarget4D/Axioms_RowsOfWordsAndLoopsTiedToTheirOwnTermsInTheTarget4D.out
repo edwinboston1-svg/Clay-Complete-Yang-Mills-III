@@ -1,0 +1,103 @@
+'Aperanton.RowsTiedToTheirOwnTerms4D.OwnTermKept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.IsMultiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.ownTermKept_of_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.ownTermKept_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.not_ownTermKept_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.not_ownTermKept_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.not_ownTermKept_zero_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.row_ne_const_add_shares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.row_not_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.row_eq_own_add_others' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.spelled_sum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.ownTermKept_cons_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.ownTermKept_cons_of_degrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.ownTermKept_cons_of_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.RowsKeepOwnTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.RowsKeepOwnTerm.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.not_rowsKeepOwnTerm_of_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.wordFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.loopFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.word_row_ne_const_add_shares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.loop_row_ne_const_add_shares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.RowsTied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.RowsTied.word_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.RowsTied.loop_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.ClayYangMillsForGroupWithTiedRows4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.ClayYangMillsStatementWithTiedRows4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.ClayYangMillsUniformCarrierStatementWithTiedRows4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.FaithfulRowsTied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.FaithfulRowsTied.loop_channel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.ClayFaithfulYangMillsStatementWithTiedRows4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.clayYangMillsForGroup_of_tiedRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.clayYangMillsStatement_of_tiedRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.clayYangMillsUniformCarrier_of_tiedRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.tiedRows_statement_of_uniformCarrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.clayFaithfulYangMillsStatement_of_tiedRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.tiedRows_statement_of_faithful' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.faithfulRowsTied_of_rowsTied' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.char_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.char_mul_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.char_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.tetA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.tetB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.tetC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.tetElem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.tetTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.char_tet_plaq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.tetTrace_range_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.properCount' depends on axioms: [propext]
+'Aperanton.RowsTiedToTheirOwnTerms4D.flatFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.flatFactor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.word_at_tet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.not_multiple_of_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.wordFn_not_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.word_not_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.backSteps' does not depend on any axioms
+'Aperanton.RowsTiedToTheirOwnTerms4D.loopTrace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.loopTrace_mul_loopTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.plaqLetter' depends on axioms: [propext]
+'Aperanton.RowsTiedToTheirOwnTerms4D.plaqWalk' does not depend on any axioms
+'Aperanton.RowsTiedToTheirOwnTerms4D.swappedList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.swapped_list_refused' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.twoTraces' depends on axioms: [propext]
+'Aperanton.RowsTiedToTheirOwnTerms4D.splitList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsTiedToTheirOwnTerms4D.split_list_refused' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

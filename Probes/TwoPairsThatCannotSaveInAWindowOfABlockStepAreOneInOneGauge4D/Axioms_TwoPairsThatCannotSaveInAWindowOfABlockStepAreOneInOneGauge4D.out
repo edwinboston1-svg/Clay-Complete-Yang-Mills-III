@@ -1,0 +1,133 @@
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.closing_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.first_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.second_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.third_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.winSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.winSum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.winSum_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.sum_weight_const_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.winSum_le_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.winSum_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.Ready' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.closeSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.closeSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.smallNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.partNumber_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.closeSq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.nearPair_crude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.close_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.nearPair_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.paid_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.diff_le_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.closeNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.closeNumber_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.remainder_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.size_window_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.closeSq_sum_le_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.closeSq_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.closeSq_centre_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.closeSq_centre_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.sqrt_mul_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.crude_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.slope_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.decay_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.ready_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.part_of_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.wall_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.calm_of_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.pairs_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.near_of_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.near_at_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveInAWindowOfABlockStepAreOneInOneGauge4D.two_pairs_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

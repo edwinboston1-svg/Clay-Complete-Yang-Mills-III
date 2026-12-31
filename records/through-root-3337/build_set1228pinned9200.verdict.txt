@@ -1,0 +1,55 @@
+Set 1228pinned9200. 2026-12-28T03:31:47-05:00, master 002f848399423082e4ff625f8a003de7f42348b0 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10706 jobs).
+LAKE_RC=0
+All 3096 imports together. LEAN_RC=0. Root base 002f848399423082e4ff625f8a003de7f42348b0.
+615ee013b522b24ef13f9efee04f16876fcd3a6aea02c07c18545db5d7ab74db */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group310/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group310/joined.out
+5ab544fe51ff79044a683331489304e691bfcdc1bcb26c37b0c7ab22ecb8b027 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group310/build.out
+Root 3096. TheSignedWilsonPredictionOnForestsAndTheClosuresOfAFullLayer4D
+Raw Wilson readings, full pins and predictions, hard flags, exact cancellations, sharp uniform row comparison, five physical layers with terminal error at most epsilon per insertion. The clean sum is open.
+✔ [10706/10706] Built Aperanton.TheSignedWilsonPredictionOnForestsAndTheClosuresOfAFullLayer4D (51s)
+Built import. 350 public names and 30 inputs, 380 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 36 type mismatches, LEAN_RC=1. Dropped or shifted means, changed denominator, price, flag, pinned value, moving a closed path, and exaggerated closure count rejected. Reversed covariance, missing predictive density, omitted variance correction and wrong character normalization rejected.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:18:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:22:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:26:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:31:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:36:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:40:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:44:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:48:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:53:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:57:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:62:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:68:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:74:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:79:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:84:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:91:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:97:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:102:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:107:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:113:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:119:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:125:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:130:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:135:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:140:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:147:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:153:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:160:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:165:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:170:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:176:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:181:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:187:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:192:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:202:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean:209:17: error: Type mismatch
+dbd4d761f478a0dc9b6ce6ed01cccba5e746a32b50ab99845491c42aacb27542 *LEAN/aperanton/Aperanton/TheSignedWilsonPredictionOnForestsAndTheClosuresOfAFullLayer4D.lean
+43cc0a8b5f6cabf0aeabb4b686b7fd88a6cd133639e42c090c83b4923258f433 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.lean
+490bb632329ad33b4f1a3786c91f9aa559e799f44a5ec00f40a1d0a95bb19925 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/pn/forged.out
+9bdd755e819ecbcb2a10f25c904693a94a731f2853b36cf8ad978638d731cde7 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheSignedWilsonPredictionOnForestsAndTheClosuresOfAFullLayer4D.olean
+368ec834217661b6a3fdd1b3f840d6d80bf28e480f23a23553cfc8b4d18572b4 *LEAN/aperanton/Probes/TheSignedWilsonPredictionOnForestsAndTheClosuresOfAFullLayer4D/Axioms_TheSignedWilsonPredictionOnForestsAndTheClosuresOfAFullLayer4D.lean
+210c693cd24d944e082b0c8262024f3b25c66ff77ab9e4d73b8635e7a4611799 *LEAN/aperanton/Probes/TheSignedWilsonPredictionOnForestsAndTheClosuresOfAFullLayer4D/Axioms_TheSignedWilsonPredictionOnForestsAndTheClosuresOfAFullLayer4D.out

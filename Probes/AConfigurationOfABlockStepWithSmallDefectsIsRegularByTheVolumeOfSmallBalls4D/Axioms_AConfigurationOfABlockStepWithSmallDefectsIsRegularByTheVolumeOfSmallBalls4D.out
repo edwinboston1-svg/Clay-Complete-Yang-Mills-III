@@ -1,0 +1,40 @@
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.weight_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.mean_self_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.neg_log_smallBall_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.sharp_mul_radius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.norm_framedLink_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.mean_frames_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.valueEnergy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.mean_value_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.mean_line_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.SmallSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.regularSite_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.dev_move_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConfigurationOfABlockStepWithSmallDefectsIsRegularByTheVolumeOfSmallBalls4D.smallSite_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

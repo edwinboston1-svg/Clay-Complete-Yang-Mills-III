@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/EvenParityJacobianAndFirstCrossingWeld4D/EvenParityJacobianAndFirstCrossingWeld4DForged4.lean:42:23: error: Application type mismatch: The argument
+  hγ_bad
+has type
+  0 ≤ γ₀
+but is expected to have type
+  0 < γ₀
+in the application
+  exists_exitSide_for_generalRange_heatBath_gap d r₀ hr₀ hBΦ hβ_max hC_rect hγ_bad
+LEAN_RC=1

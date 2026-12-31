@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LatticeLimitTargetCorrelatorRoutes4D/LatticeLimitTargetCorrelatorRoutes4DForged1.lean:126:95: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (m : ℕ), swapDefect4D G L.carrier.wilsonPlaq (β_lat m) (dyadicConfBase M₀ m) ≤ 1 / 40
+but is expected to have type
+  ∀ (m : ℕ), swapDefect4D G L.carrier.wilsonPlaq (β_lat m) (dyadicConfBase M₀ m) ≤ 1 / 80
+in the application
+  clayCompleteCorrelator_of_coldSchedule_twoLoopWalls_and_latticeLimitTarget L hℓ β_lat hβ_pos hbad
+LEAN_RC=1

@@ -1,0 +1,171 @@
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.two_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.three_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.four_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.four_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.move_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.double_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.same_kick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.sum_double_kick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.kick_cross_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.cross_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.field_cross_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.cross_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.face_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.defect_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.field_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.flux_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.cross_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.cycle_normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.dot_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.dot_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.triple_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.cross_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.framePrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.frame_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.localPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.leg_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.tripleRowPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.triple_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.triple_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.tripleSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.tripleForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.tripleForm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.tripleForm_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.tripleForm_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossRowPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossed_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossed_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossForm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossForm_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossForm_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.tripleTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.tripleForm_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossForm_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.tripleLapPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.tripleContactPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.triple_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossLapPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.crossContactPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.cross_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.four_current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D.four_current_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

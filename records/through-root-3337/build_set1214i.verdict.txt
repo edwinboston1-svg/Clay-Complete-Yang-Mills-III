@@ -1,0 +1,11 @@
+the set 1214i: the root build of 2026-12-14 13:39:49 at HEAD 3ea2a4db57 plus the modules and their root lines
+CB_RC=0
+37033:✔ [10605/10606] Built Aperanton (16s)
+37034:Build completed successfully (10606 jobs).
+error lines in the build: 0
+root 1312, BalabanThreeZoneCutoffAndDressedAnnulus4D: 37031:✔ [10211/10606] Built Aperanton.BalabanThreeZoneCutoffAndDressedAnnulus4D (78s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1313, SymanzikRectDominationAndDressedCutoffRemoval4D: 37032:✔ [10255/10606] Built Aperanton.SymanzikRectDominationAndDressedCutoffRemoval4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

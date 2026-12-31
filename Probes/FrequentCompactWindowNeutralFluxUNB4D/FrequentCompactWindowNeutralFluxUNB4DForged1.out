@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FrequentCompactWindowNeutralFluxUNB4D/FrequentCompactWindowNeutralFluxUNB4DForged1.lean:34:12: error: Application type mismatch: The argument
+  hunb_bad
+has type
+  UnboundedCold (swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq)
+but is expected to have type
+  ¬UnboundedCold (swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq)
+in the application
+  exists_pos_strict_upper_of_not_unboundedCold SU2Group su2IsCompactConnectedSimpleLieGroup two_pos hunb_bad
+LEAN_RC=1

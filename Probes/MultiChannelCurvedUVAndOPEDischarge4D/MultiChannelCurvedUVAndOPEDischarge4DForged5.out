@@ -1,0 +1,81 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelCurvedUVAndOPEDischarge4D/MultiChannelCurvedUVAndOPEDischarge4DForged5.lean:134:24: error: Application type mismatch: The argument
+  hsite_bad
+has type
+  ∀ (a b : CurvatureChannelTag4D) (K n : ℕ) (γs : Fin n → FullChannelIdx4D) (x₀ z : Spacetime4) (δ_spec ρ R_pkt : ℝ),
+    0 < δ_spec →
+      0 < R_pkt →
+        0 < euclidNorm4 z →
+          euclidNorm4 z ≤ min r_base (δ_spec / 2) →
+            0 < ρ →
+              4 * ρ ≤ euclidNorm4 z →
+                ρ ≤ euclidNorm4 z ^ (⌈max 0 (E_ope.M K)⌉₊ + 9) →
+                  ∃ ε_ope,
+                    Tendsto ε_ope atTop (𝓝 0) ∧
+                      ∀ᶠ (m_idx : ℕ) in atTop,
+                        ∀ x ∈ offDiagShell4D (n + 2) (euclidNorm4 z / 2),
+                          x ∈ ballN (n + 2) R_pkt →
+                            x ∈ ballN (n + 2) (↑(N_lat m_idx) * a_lat m_idx / 4) →
+                              euclidNormSq4 (x 0 - (x₀ + (1 / 2) • z)) ≤ ρ ^ 2 →
+                                euclidNormSq4 (x 1 - (x₀ - (1 / 2) • z)) ≤ ρ ^ 2 →
+                                  (∀ (j : Fin n), δ_spec ^ 2 ≤ euclidNormSq4 (x j.succ.succ - x₀)) →
+                                    (∀ (i j : Fin n),
+                                        i ≠ j → δ_spec ^ 2 ≤ euclidNormSq4 (x i.succ.succ - x j.succ.succ)) →
+                                      ‖↑(latticeMixedSiteCorr F_sc.wilsonPlaq (β_sc m_idx) (cube4 (N_lat m_idx))
+                                                (a_lat m_idx) (n + 2)
+                                                (fun i =>
+                                                  φ_sc (Fin.cons (embedTag4D a) (Fin.cons (embedTag4D b) γs) i) m_idx)
+                                                x) -
+                                            (cid_G a b z *
+                                                ↑(latticeMixedSiteCorr F_sc.wilsonPlaq (β_sc m_idx)
+                                                    (cube4 (N_lat m_idx)) (a_lat m_idx) n (fun j => φ_sc (γs j) m_idx)
+                                                    fun j => x j.succ.succ) +
+                                              ∑ k_idx,
+                                                wilsonC a b K k_idx z *
+                                                  ↑(latticeMixedSiteCorr F_sc.wilsonPlaq (β_sc m_idx)
+                                                      (cube4 (N_lat m_idx)) (a_lat m_idx) (n + 1)
+                                                      (fun i => φ_sc (Fin.cons (opeBasis a b K k_idx) γs i) m_idx)
+                                                      (Fin.cons (x 0 - (1 / 2) • z) fun j => x j.succ.succ)))‖ ≤
+                                        max 0 (C_ope a b K n γs x₀ δ_spec) * euclidNorm4 z ^ (E_ope.M K - 1) +
+                                          |ε_ope m_idx|
+but is expected to have type
+  ∀ (a b : CurvatureChannelTag4D) (K n : ℕ) (γs : Fin n → FullChannelIdx4D) (x₀ z : Spacetime4) (δ_spec ρ R_pkt : ℝ),
+    0 < δ_spec →
+      0 < R_pkt →
+        0 < euclidNorm4 z →
+          euclidNorm4 z ≤ min r_base (δ_spec / 2) →
+            0 < ρ →
+              4 * ρ ≤ euclidNorm4 z →
+                ρ ≤ euclidNorm4 z ^ (⌈max 0 (OPERemainderExponent4D.M ?m.600 K)⌉₊ + 9) →
+                  ∃ ε_ope,
+                    Tendsto ε_ope atTop (𝓝 0) ∧
+                      ∀ᶠ (m_idx : ℕ) in atTop,
+                        ∀ x ∈ offDiagShell4D (n + 2) (euclidNorm4 z / 2),
+                          x ∈ ballN (n + 2) R_pkt →
+                            x ∈ ballN (n + 2) (↑(N_lat m_idx) * a_lat m_idx / 4) →
+                              euclidNormSq4 (x 0 - (x₀ + (1 / 2) • z)) ≤ ρ ^ 2 →
+                                euclidNormSq4 (x 1 - (x₀ - (1 / 2) • z)) ≤ ρ ^ 2 →
+                                  (∀ (j : Fin n), δ_spec ^ 2 ≤ euclidNormSq4 (x j.succ.succ - x₀)) →
+                                    (∀ (i j : Fin n),
+                                        i ≠ j → δ_spec ^ 2 ≤ euclidNormSq4 (x i.succ.succ - x j.succ.succ)) →
+                                      ‖↑(latticeMixedSiteCorr F_sc.wilsonPlaq (β_sc m_idx) (cube4 (N_lat m_idx))
+                                                (a_lat m_idx) (n + 2)
+                                                (fun i =>
+                                                  φ_sc (Fin.cons (embedTag4D a) (Fin.cons (embedTag4D b) γs) i) m_idx)
+                                                x) -
+                                            (cid_G a b z *
+                                                ↑(latticeMixedSiteCorr F_sc.wilsonPlaq (β_sc m_idx)
+                                                    (cube4 (N_lat m_idx)) (a_lat m_idx) n (fun j => φ_sc (γs j) m_idx)
+                                                    fun j => x j.succ.succ) +
+                                              ∑ k_idx,
+                                                wilsonC a b K k_idx z *
+                                                  ↑(latticeMixedSiteCorr F_sc.wilsonPlaq (β_sc m_idx)
+                                                      (cube4 (N_lat m_idx)) (a_lat m_idx) (n + 1)
+                                                      (fun i => φ_sc (Fin.cons (opeBasis a b K k_idx) γs i) m_idx)
+                                                      (Fin.cons (x 0 - (1 / 2) • z) fun j => x j.succ.succ)))‖ ≤
+                                        max 0 (C_ope a b K n γs x₀ δ_spec) *
+                                            euclidNorm4 z ^ OPERemainderExponent4D.M ?m.600 K +
+                                          |ε_ope m_idx|
+in the application
+  lattice_shortDistance_ope_of_siteCorr_ope_kernel F_sc L N_lat a_lat β_G β_sc hIR φ_G φ_sc S_mix hLat_mix
+    hmixed_schwinger_diff r_base opeBasis cid_G wilsonC C_ope hsite_bad
+LEAN_RC=1

@@ -1,0 +1,10 @@
+import Aperanton.AllRepeatedSpinsOnTheFourBondRowsOfTheWilsonCovariance4D
+#print axioms Aperanton.WilsonHaarContraction4D.FourBondSpins.mode_one
+#print axioms Aperanton.WilsonHaarContraction4D.FourBondSpins.projected
+#print axioms Aperanton.WilsonHaarContraction4D.FourBondSpins.cell
+#print axioms Aperanton.WilsonHaarContraction4D.FourBondSpins.covariance_modes
+#print axioms Aperanton.WilsonHaarContraction4D.FourBondSpins.second_mode
+#print axioms Aperanton.WilsonHaarContraction4D.FourBondSpins.doubled_line
+#print axioms Aperanton.WilsonHaarContraction4D.FourBondSpins.price
+#print axioms Aperanton.WilsonHaarContraction4D.FourBondSpins.row_membership
+#print axioms Aperanton.WilsonHaarContraction4D.FourBondSpins.both_orders

@@ -1,0 +1,8 @@
+the set 1220t122: the root build of 2026-12-20 18:12:53 at HEAD aa698f2155 plus the module and its root line
+CB_RC=0
+37105:✔ [11125/11126] Built Aperanton (17s)
+37106:Build completed successfully (11126 jobs).
+error lines in the build: 0
+root 1833, LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D: 37104:✔ [11124/11126] Built Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 14 questions, 14 answers, 14 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

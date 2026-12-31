@@ -1,0 +1,19 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GradedKoteckyPreissDobrushinAndScopedExit4D/GradedKoteckyPreissDobrushinAndScopedExit4DForged4.lean:57:10: error: Application type mismatch: The argument
+  hreal_weak
+has type
+  ∀ (T_exit : CoupledL1SchurTheory G r₀ M₀),
+    T_exit.s_plaq = F.wilsonPlaq →
+      ExitWindowAt β_floor β_target T_exit.β_eff →
+        MandatoryCoverWrappingExitTube G r₀ (max |β_floor| |β_target|) C_rect B_Φ T_exit →
+          |dressedSwapDefect4D G T_exit.s_plaq T_exit.β_eff T_exit.c_rect M₀ (localPatchAction4D T_exit.Φ_loc)
+                (localPatchAction4D T_exit.Φ_loc)| ≤
+            1
+but is expected to have type
+  ∀ (T_exit : CoupledL1SchurTheory G r₀ M₀),
+    T_exit.s_plaq = F.wilsonPlaq →
+      ExitWindowAt β_floor β_target T_exit.β_eff →
+        MandatoryCoverWrappingExitTube G r₀ (max |β_floor| |β_target|) C_rect B_Φ T_exit →
+          RealizedExitColdAt G r₀ M₀ T_exit
+in the application
+  realizedExit_unboundedCold_noWholeBallPoincare G F hr₀ hBΦ hCr hc₁ hwin_width hβ_fl_nn htraj hreal_weak
+LEAN_RC=1

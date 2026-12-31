@@ -1,0 +1,154 @@
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.ChangeSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.ChangeSize.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.ChangeSize.line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.lineSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.ChangeSize.framed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.ChangeSize.pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.ChangeSize.energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.plaqSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.ChangeSize.plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.abs_log_integral_exp_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.ChangeSize.logLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.ChangeSize.logFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.zero_le_ite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_ite_mem_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.shift_injective' depends on axioms: [propext, Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_links_at_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_frames_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_blockWeight_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_lines_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_plaquettes_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.linksIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sitesIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.mem_linksIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.mem_sitesIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.linksIn_eq_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sitesIn_eq_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.card_in_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.size_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.size_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.coarseCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_coarse_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_logFrames_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_logLinks_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_logPlaquettes_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.weightSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_range_le_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.sum_abs_logFactor_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.matrixSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.changeSize_matrixSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.abs_trace_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.norm_toLp_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.chartSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.chartSlope_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.matrixSize_expAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.matrixSize_cellChart_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.ballSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.weightSlope_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.ballSlope_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.card_siteBall_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.logLipschitz_ballCharts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.RareAndCurved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.lawInBalls_of_rareAndCurved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogarithmOfTheWeightOfATowerIsLipschitz4D.effWeight_exchange_of_rare_and_curved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

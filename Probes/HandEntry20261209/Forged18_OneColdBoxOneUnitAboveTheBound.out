@@ -1,0 +1,7 @@
+Probes/HandEntry20261209/Forged18_OneColdBoxOneUnitAboveTheBound.lean:30:2: error: Type mismatch
+  htrue
+has type
+  β₀ ≤ lastColdOf G L (2 ^ (r + 1) * L_c)
+but is expected to have type
+  β₀ + 1 ≤ lastColdOf G L (2 ^ (r + 1) * L_c)
+LEAN_RC=1

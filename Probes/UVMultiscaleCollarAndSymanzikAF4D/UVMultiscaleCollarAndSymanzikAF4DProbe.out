@@ -1,0 +1,19 @@
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4DProbe.k1_green_harmonic_and_su2_free_wick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4DProbe.k2_su2_cAFCube_1loop_and_2loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4DProbe.k3_no_pointwise_step_o2_on_radialAF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4DProbe.k4_cellReflectN_measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4DProbe.k5_two_channel_hanson_wright_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4DProbe.k6_foils_concrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

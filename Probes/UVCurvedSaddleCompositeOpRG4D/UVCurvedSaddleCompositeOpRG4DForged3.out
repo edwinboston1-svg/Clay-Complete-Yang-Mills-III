@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedSaddleCompositeOpRG4D/UVCurvedSaddleCompositeOpRG4DForged3.lean:44:12: error: Application type mismatch: The argument
+  hM_bad
+has type
+  M_s + r_fluct ≤ 1
+but is expected to have type
+  M_s + r_fluct ≤ 1 / 80
+in the application
+  hf1 hM_bad
+LEAN_RC=1

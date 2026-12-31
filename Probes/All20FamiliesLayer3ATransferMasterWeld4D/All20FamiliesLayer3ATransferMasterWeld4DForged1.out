@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/All20FamiliesLayer3ATransferMasterWeld4D/All20FamiliesLayer3ATransferMasterWeld4DForged1.lean:95:48: error: Application type mismatch: The argument
+  hpi1
+has type
+  F.pi1Order = 1
+but is expected to have type
+  isCyclicSCTag20 F.tag = true
+in the application
+  nineCyclicSC_families_layer3A_unconditional F hpi1
+LEAN_RC=1

@@ -1,0 +1,108 @@
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.secondDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.secondDiff_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.HasRoots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.HasRoots.inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.HasRoots.of_setting_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.sub_le_of_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.continuous_secondDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.integral_secondDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.neg_mul_le_integral_weight_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.integral_combination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.hconv_exp_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.hconv_exp_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.neg_le_secondDiff_log_hconv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.neg_le_secondDiff_convLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.zoomLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.continuous_zoomLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.zoomLog_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.eq_zoomLog_of_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.convLog_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.sub_le_of_forall_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.zoomRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.zoomRate_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.zoomRate_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.zoomLog_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.pow_four_le_mul_two_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.abs_swapDefect4D_le_of_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.neg_le_secondDiff_char' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.exists_uniform_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.rep_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.exists_hasRoots_mem_nhds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.exists_zoomLog_osc_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.exists_forall_abs_swapDefect4D_zoomLog_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.exists_forall_zoomLog_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.faithful_exists_forall_abs_swapDefect4D_zoomLog_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.faithful_exists_forall_zoomLog_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndOfTheHierarchyOfACompactConnectedGroup4D.sun_exists_forall_zoomLog_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

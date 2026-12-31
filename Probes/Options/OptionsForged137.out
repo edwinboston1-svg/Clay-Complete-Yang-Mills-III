@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged137.lean:15:47: error: Application type mismatch: The argument
+  h'
+has type
+  ∀ (B : ℝ), ∃ m, B ≤ rungβ R3' m
+but is expected to have type
+  ∀ (B : ℝ), ∃ m, B ≤ rungβ R3 m
+in the application
+  unboundedCold_of_rungs_of_unbounded IC IB R3 h'
+LEAN_RC=1

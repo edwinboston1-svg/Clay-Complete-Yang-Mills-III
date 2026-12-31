@@ -1,0 +1,53 @@
+Set 1229debit9200. 2026-12-29T06:52:04-05:00, master fafe8186f5929ada8989f987576214b8338e8877 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10728 jobs).
+LAKE_RC=0
+All 3237 imports together. LEAN_RC=0. Root base fafe8186f5929ada8989f987576214b8338e8877.
+756afeadf7b7ffe487de60b5fb83ffaa8e443931a1b03d581bbe8bd5a02a5f5f */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7870/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7870/joined.out
+169b9ec7bda3b1952e4e73ecce0534179991e9476899afadd758e874769bf9de */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7870/build.out
+Root 3237. TheSignedCostOfSeparatedWilsonSourcesAtOneCommonShellRecord4D
+At fixed shell values, remove the other sources from the inner redraw and differentiate the normalized identity. Prove the vanishing mixed conditional covariances directly, even under variation of the second coefficient. Keep the outer covariance with the full score. This splits the hidden variance on the torus into one term per origin. For held exteriors the two contributions use opposite shells. Both endpoints and every variance debit retain the full simultaneous outer law. The resulting local comparison holds for all five passes at each admissible distance. Its cutoff-uniform rate is open.
+✔ [10728/10728] Built Aperanton.TheSignedCostOfSeparatedWilsonSourcesAtOneCommonShellRecord4D (21s)
+Built import. 32 public names and 160 inputs, 192 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Explicit printing and reducible transparency for signature tests.
+Controls. 30 original signatures accepted and 30 altered conclusions rejected with type mismatches, LEAN_RC=1.
+Altered tilt, clock, shell, orientation, subtraction and physical constants.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:49:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:57:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:68:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:79:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:87:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:95:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:100:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:105:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:110:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:118:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:127:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:133:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:138:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:146:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:154:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:161:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:168:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:176:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:207:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:238:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:269:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:280:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:291:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:305:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:318:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:324:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:330:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:339:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:349:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean:360:20: error: Type mismatch
+9162588987a8ad178c89d9a3786c59021690fb22fecdc74e6467c7320e07cd70 *LEAN/aperanton/Aperanton/TheSignedCostOfSeparatedWilsonSourcesAtOneCommonShellRecord4D.lean
+f4c9994a91aeae5412589daf9901663ec48b0f7e6824137621650665c289882b */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/good.out
+7ccf865df08bdd6617f5fbc83b9c7bab0caeaa6e4e9e7c8743139f09be181dec */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.lean
+6c860d0e48eb6076048f660087602038ec169535cfc2e4550ab719cdcbe1c914 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7870/forged.out
+b885a36ce7882ab13c9238e3c0ce089856b500f092314b1ca7dedb3a264c724a *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheSignedCostOfSeparatedWilsonSourcesAtOneCommonShellRecord4D.olean
+3f08f71f2903700444f6ce4fc713508edcc0a4f8ceb247fde6ffe0abd7b14092 *LEAN/aperanton/Probes/TheSignedCostOfSeparatedWilsonSourcesAtOneCommonShellRecord4D/Axioms_TheSignedCostOfSeparatedWilsonSourcesAtOneCommonShellRecord4D.lean
+0da3f47c8c17ad90a45f934b5f2c1330100fc6c3e0fd749ebc5eed731ccdacbf *LEAN/aperanton/Probes/TheSignedCostOfSeparatedWilsonSourcesAtOneCommonShellRecord4D/Axioms_TheSignedCostOfSeparatedWilsonSourcesAtOneCommonShellRecord4D.out

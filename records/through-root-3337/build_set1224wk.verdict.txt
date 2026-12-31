@@ -1,0 +1,7 @@
+the set 1224wk: the build of the module of 2026-12-24 16:21:52 at HEAD 2a15bafefe, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.ReflectionAsymptoticsFromShiftDifferencesWithGrowingCoefficients4D)
+17901:✔ [9658/9658] Built Aperanton.ReflectionAsymptoticsFromShiftDifferencesWithGrowingCoefficients4D (26s)
+17902:Build completed successfully (9658 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2544 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224wk.out)
+ReflectionAsymptoticsFromShiftDifferencesWithGrowingCoefficients4D: no probe and no forged claim were run.

@@ -1,0 +1,106 @@
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.rightDer_add_number' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.rightDer_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.fieldRoot_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.exists_move_of_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.NearSmooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.NearThird' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.IsMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.flowCentre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.flowNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.sub_flowCentre_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.exists_functionMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.pointMotion_of_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.fieldRoot_move_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.nearSlope_add_number' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.nearSlope_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.nearFlat_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.nearMinimum_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.pointMotion_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.quadAt_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.abs_shift_number_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.SharpPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.CentredQuad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.sharp_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.sharpPoint_of_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.sharpQuad_of_centredQuad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.exists_sharpness_of_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.FlowModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.abs_flowNum_sub_model_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.abs_square_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.abs_four_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.abs_threeCycles_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.abs_weighted_pair_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.abs_pair_term_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.abs_four_term_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfThePairAndTheFourFromDerivativesAtANearlyCriticalPointAndItsModel4D.exists_sharpness_against_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

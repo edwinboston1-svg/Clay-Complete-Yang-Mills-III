@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientTwoBridgeCorrelator4D/QuotientTwoBridgeCorrelator4DForged3.lean:27:54: error: Application type mismatch: The argument
+  hk_bad
+has type
+  0 ≤ ∑ ρ, k ρ ^ 2
+but is expected to have type
+  ∑ ρ, k ρ ^ 2 ≠ 0
+in the application
+  hyperoctahedral_plaquette_curl_trace_sum_eq_three k hk_bad
+LEAN_RC=1

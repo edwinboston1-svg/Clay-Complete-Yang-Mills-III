@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorAsymptoticFreedomTarget4D/CorrelatorAsymptoticFreedomTarget4DForged3.lean:24:40: error: Application type mismatch: The argument
+  hbad
+has type
+  Tendsto (fun r ↦ r ^ 7 * Real.log (1 / r) ^ 2 * tp r) (𝓝[>] 0) (𝓝 c)
+but is expected to have type
+  Tendsto (fun r ↦ r ^ 8 * Real.log (1 / r) ^ 2 * tp r) (𝓝[>] 0) (𝓝 c)
+in the application
+  corrBeta_div_log_tendsto_slope G L hc hbad
+LEAN_RC=1

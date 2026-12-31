@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WeitzenbockLatticeGreenTent4D/WeitzenbockLatticeGreenTent4DForged4.lean:41:2: error: Type mismatch
+  tentAnnulusWeight_abs_le_inv_pow4 hR G_z4 χ hC0 hC1 hχ1 hχ2 hG0 hG1 hχ_d1
+has type
+  |lapZ4 χ y| ≤ C_χ2 / ↑R ^ 2 → |tentAnnulusWeight G_z4 χ y| ≤ (C_0 * C_χ2 + 8 * C_1 * C_χ1) / ↑R ^ 4
+but is expected to have type
+  |tentAnnulusWeight G_z4 χ y| ≤ (C_0 * C_χ2 + 8 * C_1 * C_χ1) / ↑R ^ 4
+LEAN_RC=1

@@ -1,0 +1,27 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ComplexCouplingStripTwoConstants4D/ComplexCouplingStripTwoConstants4DForged4.lean:40:45: error: Application type mismatch: The argument
+  hdisc_bad
+has type
+  ∀ (β_star : ℝ),
+    0 < β_star →
+      ∃ β₀ R r M,
+        ∃ (hM : 0 < M),
+          ∃ J,
+            0 ≤ β₀ - r ∧
+              0 < r ∧
+                r < R ∧
+                  β_star ∈ Ioo β₀ (β₀ + r) ∧
+                    J.Nonempty ∧ ∀ k ∈ J, Nonempty (ZeroFreeLogPairOnBall G C.wilsonPlaq β₀ R (2 ^ k * M))
+but is expected to have type
+  ∀ (β_star : ℝ),
+    0 < β_star →
+      ∃ β₀ R r M,
+        ∃ (hM : 0 < M),
+          ∃ J,
+            0 ≤ β₀ - r ∧
+              0 < r ∧
+                r < R ∧
+                  β_star ∈ Ioo β₀ (β₀ + r) ∧
+                    J.Infinite ∧ ∀ k ∈ J, Nonempty (ZeroFreeLogPairOnBall G C.wilsonPlaq β₀ R (2 ^ k * M))
+in the application
+  unboundedCold_of_frequent_zeroFree_discs C hdisc_bad
+LEAN_RC=1

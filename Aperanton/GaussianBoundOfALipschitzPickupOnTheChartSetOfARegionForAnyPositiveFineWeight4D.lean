@@ -139,8 +139,9 @@ The Gaussian bound of the currents under the law of a level: the sixth of the re
 Wilson's weight in the laws at the scale of the lattice (the pair of two cubes, root 1800; the
 triple, root 2272; the stress cube, root 2451), for the laws of the pair of two stress cubes and
 of the third cumulant under the weight of a level, and through them the four-point conjunct of
-the second premise of the end theorems (`StressExcessAtLargeRungs`, root 2489). In statements
-3, 4 and 6 the modulus of the chart potential of the level is a hypothesis.
+the second premise of the end theorems (`StressExcessAtLargeRungs`, root 2489). Statements 3, 4
+and 6 hold under a modulus of the chart potential of the level; statement 5 holds at Wilson's
+weight under the collar conditions of root 852.
 
 ## The names it supplies
 

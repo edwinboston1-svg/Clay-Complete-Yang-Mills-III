@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PrimitiveLayer3BCorrelatorRoutes4D/PrimitiveLayer3BCorrelatorRoutes4DForged5.lean:98:24: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      (∀ (m : ℕ), m ≤ K m) →
+        KernelLayer3BAtLatticeLimitHyp L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) F_faith ℓ_conf M₀
+          (fun m ↦ K m + 1) (dyadicLastColdSchedule G L M₀)
+but is expected to have type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      (∀ (m : ℕ), m ≤ K m) →
+        KernelLayer3BAtLatticeLimitHyp L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) F_faith ℓ_conf M₀ K
+          (dyadicLastColdSchedule G L M₀)
+in the application
+  h F_faith hℓ hU hfg hbad
+LEAN_RC=1

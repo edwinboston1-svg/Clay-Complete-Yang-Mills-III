@@ -1,0 +1,53 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVShortDistanceAFAndAnnulus4D/UVShortDistanceAFAndAnnulus4DForged1.lean:65:58: error: Application type mismatch: The argument
+  hLat_af_bad
+has type
+  ∀ (ε : ℝ),
+    0 < ε →
+      ∃ r₀,
+        0 < r₀ ∧
+          ∀ (r : ℝ),
+            0 < r →
+              r ≤ r₀ →
+                ∀ {δ : ℝ},
+                  0 < δ →
+                    8 * δ ≤ r →
+                      ∀ᶠ (m : ℕ) in atTop,
+                        ∀ (x : SpacetimeN 2),
+                          euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                            euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                              r ^ 8 * Real.log (1 / r) ^ 2 *
+                                  |siteCorr F.wilsonPlaq (β_lat m) (cube4 (twoLoopTorusSide M₀ K m))
+                                        (twoLoopSpacing ℓ_conf M₀ m)
+                                        (faithfulRescaledCubeField F
+                                          (canonicalCubeScale F.c_R (twoLoopSpacing ℓ_conf M₀) m) (β_lat m)
+                                          (cube4 (twoLoopTorusSide M₀ K m)))
+                                        2 x -
+                                      twoPointRadialAF c_AF (euclidNorm4 (x 0 - x 1))| ≤
+                                ε
+but is expected to have type
+  ∀ (ε : ℝ),
+    0 < ε →
+      ∃ r₀,
+        0 < r₀ ∧
+          ∀ (r : ℝ),
+            0 < r →
+              r ≤ r₀ →
+                ∀ {δ : ℝ},
+                  0 < δ →
+                    4 * δ ≤ r →
+                      ∀ᶠ (m : ℕ) in atTop,
+                        ∀ (x : SpacetimeN 2),
+                          euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                            euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                              r ^ 8 * Real.log (1 / r) ^ 2 *
+                                  |siteCorr F.wilsonPlaq (β_lat m) (cube4 (twoLoopTorusSide M₀ K m))
+                                        (twoLoopSpacing ℓ_conf M₀ m)
+                                        (faithfulRescaledCubeField F
+                                          (canonicalCubeScale F.c_R (twoLoopSpacing ℓ_conf M₀) m) (β_lat m)
+                                          (cube4 (twoLoopTorusSide M₀ K m)))
+                                        2 x -
+                                      twoPointRadialAF c_AF (euclidNorm4 (x 0 - x 1))| ≤
+                                ε
+in the application
+  faithful_hv_floor_of_offDiag_hLat_af F hℓ hc_AF K β_lat hLat_af_bad
+LEAN_RC=1

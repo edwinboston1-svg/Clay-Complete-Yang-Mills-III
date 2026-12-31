@@ -1,0 +1,58 @@
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.rowPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.rowPair_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.abs_rowPair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.RowForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.RowForm.sum_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.RowForm.sum_rowPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.RowForm.sum_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.sum_cycle_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.sum_cycle_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.sum_cycle_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.clusterCycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.sum_clusterCycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.abs_pair_mem_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.abs_four_mem_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.pair_le_of_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.RowCluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.rowEntry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.abs_rowEntry_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourTermOfClustersOfCurrentsRoundFourPointsOfTheMainDiagonalIsPositive4D.exists_cluster_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

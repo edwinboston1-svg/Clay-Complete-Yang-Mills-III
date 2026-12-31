@@ -1,0 +1,14 @@
+import Aperanton.FrustrationFreeNormalFormEveryLevelRates4D
+
+open Aperanton.FrustrationFreeNormalFormEveryLevelRates4D
+
+#print axioms relative_sum_le
+#print axioms form_le_of_annihilates
+#print axioms one_sub_comp_form_le
+#print axioms rel_bound_of_frustrationFree
+#print axioms normalForm_form_bounds
+#print axioms normalForm_rate_of_eigenvector
+#print axioms normalForm_affine_form_bounds
+#print axioms normalForm_affine_rate_of_eigenvector
+#print axioms ff_core
+#print axioms neg_form_le_of_annihilates

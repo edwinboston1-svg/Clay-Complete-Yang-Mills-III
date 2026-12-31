@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/VaryingLayerSchurModulusAndFlatBoxExteriorFading4D/Forged_VaryingLayerSchurModulusAndFlatBoxExteriorFading4D.lean:27:2: error: Type mismatch
+  boxProbExpect_response_behind_layersV hlt hℓ hlam hLg hκ hκ₀ hfix 0 (fun k hk => absurd hk (Nat.not_lt_zero k))
+    (fun k hk => absurd hk (Nat.not_lt_zero k)) (fun k hk => absurd hk (Nat.not_lt_zero k))
+    (fun k hk => absurd hk (Nat.not_lt_zero k)) hBc hBx hB hA₀c hA₀x hg hg_lip
+has type
+  |boxProbExpect (D 0) a b (fun x => A₀ x + layeredExteriorV D a b A B 0 1 x) g -
+        boxProbExpect (D 0) a b (fun x => A₀ x + layeredExteriorV D a b A B 0 0 x) g| ≤
+    L_g * (lam * (ℓ / (m_x + μ)) ^ 0) / (m₀ + μ)
+but is expected to have type
+  |boxProbExpect (D 0) a b (fun x => A₀ x + layeredExteriorV D a b A B 0 1 x) g -
+        boxProbExpect (D 0) a b (fun x => A₀ x + layeredExteriorV D a b A B 0 0 x) g| ≤
+    L_g * (lam * (ℓ / (m_x + μ)) ^ 1) / (m₀ + μ)
+LEAN_RC=1

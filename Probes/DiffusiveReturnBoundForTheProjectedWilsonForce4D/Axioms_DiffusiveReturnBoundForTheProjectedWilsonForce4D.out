@@ -1,0 +1,37 @@
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.barrier_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.view' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.view_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.norm_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.propagation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.projected_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.sweep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.one_sweep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.many_sweeps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveReturnBoundForTheProjectedWilsonForce4D.diffusive_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

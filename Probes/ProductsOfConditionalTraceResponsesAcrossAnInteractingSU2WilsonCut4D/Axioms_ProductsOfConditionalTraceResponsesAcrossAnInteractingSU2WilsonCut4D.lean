@@ -1,0 +1,12 @@
+import Aperanton.ProductsOfConditionalTraceResponsesAcrossAnInteractingSU2WilsonCut4D
+
+#print axioms Aperanton.WilsonConditionalResponse.response_cont
+#print axioms Aperanton.WilsonConditionalResponse.local_estimate
+#print axioms Aperanton.WilsonConditionalResponse.wilson_response
+#print axioms Aperanton.WilsonConditionalResponse.response_eq
+#print axioms Aperanton.WilsonConditionalResponse.mixed_cont
+#print axioms Aperanton.WilsonConditionalResponse.mixed_le
+#print axioms Aperanton.WilsonConditionalResponse.wilson_mixed_square
+#print axioms Aperanton.WilsonConditionalResponse.wilson_cut_contraction
+#print axioms Aperanton.WilsonConditionalResponse.wilson_cut_large
+#print axioms Aperanton.WilsonConditionalResponse.signed_cut_pairing

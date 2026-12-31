@@ -1,0 +1,41 @@
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.harmonicPart_entry_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.redFace' depends on axioms: [propext, Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.redFace_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.roll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.roll_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.roll_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.curlLin_roll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.curlLin_innerPot_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.unroll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.unroll_supported' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.roll_unroll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.inner_curlLin_roll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.innerProj_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicProjectionAgainstTheProjectionOfZ4InABox4D.periodic_entry_sub_global_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

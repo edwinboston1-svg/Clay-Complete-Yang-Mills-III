@@ -1,0 +1,10 @@
+'Aperanton.SecondDerivativeOfTheLogOfAnIntegralOfExponentials4D.quotient_rule_eq_cumulant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDerivativeOfTheLogOfAnIntegralOfExponentials4D.hasDerivAt_log_integral_exp_and_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDerivativeOfTheLogOfAnIntegralOfExponentials4D.deriv_deriv_log_integral_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

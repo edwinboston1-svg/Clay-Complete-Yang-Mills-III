@@ -1,0 +1,76 @@
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.Reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.Tight' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.linkExchange_of_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.boxExchange_of_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.linkExchange_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.boxExchange_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.linkExchange_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.boxExchange_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.linkExchange_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.boxExchange_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.compMap_isoMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.moveBy_eq_isoMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.moveEquiv' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.movedLink' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.pullBack_isoMap_congr' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.movedLink_apply' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.within_symm' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.within_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.within_neg' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.within_pred' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.tight_moved' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.reads_pullBack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.moveSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.moveSum_isoMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.moveSum_moveBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.moveSum_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.linkExchange_moveSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.boxExchange_moveSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D.moveSum_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

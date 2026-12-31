@@ -1,0 +1,59 @@
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.card_mul_integral_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.pair₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.pair₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.corner₁_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.corner₂_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.turned' depends on axioms: [propext]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.char_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.continuous_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.siteTraces_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.card_mul_siteIntegral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.siteTraces_spinRep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.card_mul_spinSiteIntegral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.cl' depends on axioms: [propext]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.sg' depends on axioms: [propext]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.el' depends on axioms: [propext, Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.cl_el' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.sg_el' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.el_cl_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.chi_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.abs_char_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.constantAlong' depends on axioms: [Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.fieldsAlong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.cornerRel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.card_fields_with_central_corners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.prod_le_of_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeansOverAFiniteGroupAndSiteIntegrals4D.spinSiteIntegral_half_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

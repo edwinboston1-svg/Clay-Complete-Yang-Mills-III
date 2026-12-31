@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MixCenteredCurvatureRenormTower4D/MixCenteredCurvatureRenormTower4DForged4.lean:75:4: error: Application type mismatch: The argument
+  hZ_weak
+has type
+  ∀ (i j k l : Fin 4) (m : ℕ),
+    base.Z_curvQuad j i k l m = base.Z_curvQuad i j k l m ∧ base.Z_curvQuad i j l k m = base.Z_curvQuad i j k l m
+but is expected to have type
+  ∀ (i j k l : Fin 4) (m : ℕ),
+    base.Z_curvQuad j i k l m = base.Z_curvQuad i j k l m ∧
+      base.Z_curvQuad i j l k m = base.Z_curvQuad i j k l m ∧ base.Z_curvQuad k l i j m = base.Z_curvQuad i j k l m
+in the application
+  mcMixCenteredRenormTower_mix_and_sub_symmetries C R_aux N_lat β_lat base hZ_weak
+LEAN_RC=1

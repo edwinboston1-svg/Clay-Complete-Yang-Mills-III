@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CouplingWeightedUR6bAndColoredSlabContraction4D/CouplingWeightedUR6bAndColoredSlabContraction4DForged2.lean:12:34: error: Application type mismatch: The argument
+  hγ_bad
+has type
+  0 ≤ γ
+but is expected to have type
+  0 < γ
+in the application
+  pow_four_mul_exp_neg_le hx hγ_bad
+LEAN_RC=1

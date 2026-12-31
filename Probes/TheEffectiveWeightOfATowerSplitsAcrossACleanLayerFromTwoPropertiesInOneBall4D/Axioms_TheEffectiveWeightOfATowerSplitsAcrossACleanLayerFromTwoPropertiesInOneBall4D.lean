@@ -1,0 +1,15 @@
+import Aperanton.TheEffectiveWeightOfATowerSplitsAcrossACleanLayerFromTwoPropertiesInOneBall4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.EffectiveWeightOfATowerFromBowls4D.logFactor
+#print axioms Aperanton.EffectiveWeightOfATowerFromBowls4D.expo_logFactor
+#print axioms Aperanton.EffectiveWeightOfATowerFromBowls4D.prod_expo_logFactor
+#print axioms Aperanton.EffectiveWeightOfATowerFromBowls4D.site_logPair
+#print axioms Aperanton.EffectiveWeightOfATowerFromBowls4D.innerCount
+#print axioms Aperanton.EffectiveWeightOfATowerFromBowls4D.MiddleFits
+#print axioms Aperanton.EffectiveWeightOfATowerFromBowls4D.spacing_eq_next
+#print axioms Aperanton.EffectiveWeightOfATowerFromBowls4D.numbers_siteTower
+#print axioms Aperanton.EffectiveWeightOfATowerFromBowls4D.BallInputs
+#print axioms Aperanton.EffectiveWeightOfATowerFromBowls4D.inputs_of_bowls
+#print axioms Aperanton.EffectiveWeightOfATowerFromBowls4D.effWeight_exchange_of_bowls

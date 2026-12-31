@@ -1,0 +1,55 @@
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.renyiHalf_ratio_le_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.affine_oneSided_weighted_defect_slope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.affine_oneSided_omitting_shift_fails_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.GramSliceAffineOneSidedRates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.gramSliceAffineOneSidedRates_global_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.gramDefectDeriv_le_of_affineOneSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.gramSliceOneSidedRates_of_normalForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.gramSliceAffineOneSidedRates_of_normalForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.pathDefect_gap_floor_of_le_log_three_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.pathDefect_one_le_zero_of_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.polyAxis0Defect_moving_le_of_affineOneSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.swapDefect4D_rung_of_affine_oneSided_rates_no_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.unboundedCold_of_affine_rates_ladder_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.oneColdBox_S2_of_affine_rates_ladder_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.gramSliceLowWindow_of_pinchedBand_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS24D.foil_5d_geometric_rate_schedule_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS2Probe.probe_su2_renyi_affine_and_shift_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalFormPinchedBandAndAffineSlopeS2Probe.probe_foil_5d_geometric_rate_stagnation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

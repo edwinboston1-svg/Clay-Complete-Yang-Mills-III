@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LatticeLimitTargetCorrelatorRoutes4D/LatticeLimitTargetCorrelatorRoutes4DForged2.lean:125:88: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (m : ℕ), 0 ≤ β_lat m
+but is expected to have type
+  ∀ (m : ℕ), 0 < β_lat m
+in the application
+  clayCompleteCorrelator_of_coldSchedule_twoLoopWalls_and_latticeLimitTarget L hℓ β_lat hbad
+LEAN_RC=1

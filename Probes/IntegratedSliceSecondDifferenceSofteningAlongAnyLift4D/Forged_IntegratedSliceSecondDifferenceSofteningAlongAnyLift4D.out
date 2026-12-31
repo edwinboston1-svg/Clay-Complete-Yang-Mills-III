@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IntegratedSliceSecondDifferenceSofteningAlongAnyLift4D/Forged_IntegratedSliceSecondDifferenceSofteningAlongAnyLift4D.lean:27:2: error: Type mismatch
+  htrue
+has type
+  haarFreeEnergy Φp + haarFreeEnergy Φm - 2 * haarFreeEnergy Φ ≤
+    haarFibreMean Φ fun U => Φp (Tp U) + Φm (Tm U) - 2 * Φ U
+but is expected to have type
+  haarFreeEnergy Φp + haarFreeEnergy Φm - 2 * haarFreeEnergy Φ ≤ 0
+LEAN_RC=1

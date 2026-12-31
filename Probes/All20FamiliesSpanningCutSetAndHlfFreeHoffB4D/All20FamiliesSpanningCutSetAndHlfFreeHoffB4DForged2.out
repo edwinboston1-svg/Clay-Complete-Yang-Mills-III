@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/All20FamiliesSpanningCutSetAndHlfFreeHoffB4D/All20FamiliesSpanningCutSetAndHlfFreeHoffB4DForged2.lean:37:10: error: Application type mismatch: The argument
+  hβ_nn
+has type
+  ∀ (m : ℕ), 0 ≤ (fun x ↦ 0) m
+but is expected to have type
+  Tendsto (fun x ↦ 0) atTop atTop
+in the application
+  h hβ_nn
+LEAN_RC=1

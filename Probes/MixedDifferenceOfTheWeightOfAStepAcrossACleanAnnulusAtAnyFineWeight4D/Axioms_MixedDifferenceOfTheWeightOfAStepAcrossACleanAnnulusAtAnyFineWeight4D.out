@@ -1,0 +1,25 @@
+'Aperanton.MixedDifferenceOfTheWeightOfAStepAcrossACleanAnnulusAtAnyFineWeight4D.stepSetCondExpectW_weighted_enclosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferenceOfTheWeightOfAStepAcrossACleanAnnulusAtAnyFineWeight4D.stepSetCondExpectW_larger_enclosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferenceOfTheWeightOfAStepAcrossACleanAnnulusAtAnyFineWeight4D.stepSetCondExpectW_cutoff_removal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferenceOfTheWeightOfAStepAcrossACleanAnnulusAtAnyFineWeight4D.stepSetCondExpectW_two_sided_of_cutoff_ratio_and_set_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferenceOfTheWeightOfAStepAcrossACleanAnnulusAtAnyFineWeight4D.kerQuot_readsTreeGaugeOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferenceOfTheWeightOfAStepAcrossACleanAnnulusAtAnyFineWeight4D.readsTreeGaugeOn_patchLinks_regNonTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferenceOfTheWeightOfAStepAcrossACleanAnnulusAtAnyFineWeight4D.annulus_stepSetCondExpectW_two_sided_no_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferenceOfTheWeightOfAStepAcrossACleanAnnulusAtAnyFineWeight4D.annulus_abs_log_stepStapledWeight_fourPoint_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

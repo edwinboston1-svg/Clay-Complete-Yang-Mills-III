@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-15 01:08:32 at HEAD ba54dcd23b plus the changes, 1328 root lines
+modules: ComparisonContinuedToComplexCouplingsGivesColdBoxesAtUnboundedCouplings4D
+CB_RC=0
+37032:✔ [10620/10621] Built Aperanton (17s)
+37033:Build completed successfully (10621 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_ComparisonContinuedToComplexCouplingsGivesColdBoxesAtUnboundedCouplings4D: LEAN_RC=0, 25 asked, 25 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,70 @@
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.second_dev_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.second_dev_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.continuous_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.second_log_defects_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.second_place_add_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.siteEnergy_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.siteEnergy_eq_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.framedLink_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.continuous_framedLink_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.siteHaar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.siteNorm_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.gibbsMean_framedLink_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.second_log_siteNorm_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.second_frames_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.norm_quat_inv_mul_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.starts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.mem_starts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.valueEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.linePull_eq_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.continuous_valueEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.neg_log_linkLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersInSecondDifferences4D.second_linkLaw_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

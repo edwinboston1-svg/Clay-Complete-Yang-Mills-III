@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OnePhysicalTorusSequence4D/Forged_OnePhysicalTorusSequence4D.lean:31:46: error: Type mismatch
+  Nat.zero_le m
+has type
+  0 ≤ m
+but is expected to have type
+  m ≤ 0
+LEAN_RC=1

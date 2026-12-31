@@ -1,0 +1,8 @@
+the set 1220eco: the root build of 2026-12-20 13:11:45 -05:00 at HEAD 0ec862df51 plus the module and its root line
+CB_RC=0
+✔ [11033/11034] Built Aperanton (24s)
+Build completed successfully (11034 jobs).
+error lines in the build: 0
+root 1741, AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D: ✔ [10287/10287] Built Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D (35s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 53 questions, 53 answers, 53 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

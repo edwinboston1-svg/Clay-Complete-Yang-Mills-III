@@ -1,0 +1,7 @@
+'Aperanton.IdentityCoverCollarVacuumAndBallTaylorDischarge4DProbe3.ballCondExpect_indicator_le_exp_neg_mul_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCollarVacuumAndBallTaylorDischarge4DProbe3.collar_event_above_a_level_is_small_at_every_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

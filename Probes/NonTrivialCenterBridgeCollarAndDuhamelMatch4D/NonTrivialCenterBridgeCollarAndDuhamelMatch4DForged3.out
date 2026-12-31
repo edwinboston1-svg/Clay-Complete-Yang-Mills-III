@@ -1,0 +1,22 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NonTrivialCenterBridgeCollarAndDuhamelMatch4D/NonTrivialCenterBridgeCollarAndDuhamelMatch4DForged3.lean:60:54: error: Application type mismatch: The argument
+  hgood_cov
+has type
+  ∀ t ∈ Set.Icc 0 1,
+    ∀ (p : Plaquette4D (cube4 M)),
+      |duhamelActionExpect μ A₀ A₁
+            ((G_good p).indicator fun ω ↦
+              (Ψ ω - duhamelActionExpect μ A₀ A₁ Ψ t) * (Y_p p ω - duhamelActionExpect μ A₀ A₁ (Y_p p) t))
+            t| ≤
+        ε_good / ↑(plaqMinSiteDist M x p + 1) ^ 4
+but is expected to have type
+  ∀ t ∈ Set.Icc 0 1,
+    ∀ (p : Plaquette4D (cube4 M)),
+      |duhamelActionExpect μ A₀ A₁
+            ((G_good p).indicator fun ω ↦
+              (Ψ ω - duhamelActionExpect μ A₀ A₁ Ψ t) * (Y_p p ω - duhamelActionExpect μ A₀ A₁ (Y_p p) t))
+            t| ≤
+        ε_good / ↑(plaqMinSiteDist M x p + 1) ^ 6
+in the application
+  duhamelCov_shell_of_goodEvent_and_badTail μ hA₀_m hA₁_m hΨ_m hA₀_b hA₁_b hΨ_b hn x Y_p hY_m hY_b G_good hG_meas
+    hε_good hε_tail hgood_cov
+LEAN_RC=1

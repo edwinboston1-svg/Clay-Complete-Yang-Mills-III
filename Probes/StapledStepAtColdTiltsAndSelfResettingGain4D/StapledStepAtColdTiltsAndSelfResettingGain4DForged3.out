@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StapledStepAtColdTiltsAndSelfResettingGain4D/StapledStepAtColdTiltsAndSelfResettingGain4DForged3.lean:22:58: error: Application type mismatch: The argument
+  hloss
+has type
+  W9Walk.aW k + ε ≤ 1 / 80
+but is expected to have type
+  W9Walk.aW k + ε < 1 / 80
+in the application
+  coldGain_of_stapled_steps_at_cold_tilts G C k hβ₁ hδ hε hloss
+LEAN_RC=1

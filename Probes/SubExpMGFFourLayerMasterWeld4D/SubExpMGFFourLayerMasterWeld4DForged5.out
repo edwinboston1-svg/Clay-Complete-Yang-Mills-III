@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubExpMGFFourLayerMasterWeld4D/SubExpMGFFourLayerMasterWeld4DForged5.lean:136:68: error: Application type mismatch: The argument
+  hB_sub_bad
+has type
+  ∀ (α : FullChannelIdx4D), ∃ c, 0 < c ∧ ∀ᶠ (m : ℕ) in atTop, B_raw α m ≤ Real.exp (c / twoLoopSpacing ℓ_conf M₁ m)
+but is expected to have type
+  ∀ (α : FullChannelIdx4D) {c : ℝ}, 0 < c → ∀ᶠ (m : ℕ) in atTop, B_raw α m ≤ Real.exp (c / twoLoopSpacing ℓ_conf M₁ m)
+in the application
+  mcJointWeibull_shell_and_e0prime_of_annulus_mgf F_sc hℓ hγ_lf hM_mgf hr_uv K hK_top β_sc r_max hr_zero L_weib p_uv
+    c_amp c_weib B_raw hc_weib hB_nn hB_sub_bad
+LEAN_RC=1

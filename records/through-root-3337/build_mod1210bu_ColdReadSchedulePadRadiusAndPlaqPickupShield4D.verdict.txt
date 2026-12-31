@@ -1,0 +1,8 @@
+the changed text of ColdReadSchedulePadRadiusAndPlaqPickupShield4D: the root build of 2026-12-10 04:48:31 at HEAD 831afcbc41 plus the change, 1041 root lines
+CB_RC=0
+37140:✔ [10332/10334] Built Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D (53s)
+37141:✔ [10333/10334] Built Aperanton (20s)
+37142:Build completed successfully (10334 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probes: Axioms_ColdReadSchedulePadRadiusAndPlaqPickupShield4D: LEAN_RC=0, 21 statements; ColdReadSchedulePadRadiusAndPlaqPickupShield4DProbe: LEAN_RC=0, 3 statements; every axiom set inside [propext, Classical.choice, Quot.sound]

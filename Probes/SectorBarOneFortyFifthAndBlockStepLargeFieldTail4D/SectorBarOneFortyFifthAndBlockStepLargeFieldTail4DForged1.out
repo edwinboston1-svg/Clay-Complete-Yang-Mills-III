@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SectorBarOneFortyFifthAndBlockStepLargeFieldTail4D/SectorBarOneFortyFifthAndBlockStepLargeFieldTail4DForged1.lean:25:54: error: Application type mismatch: The argument
+  hhot_bad
+has type
+  ∀ (B : ℝ),
+    ∃ β L, ∃ (hL : NeZero L), B ≤ β ∧ 0 ≤ β ∧ su2NeutralDefect β L + 2 * Real.log (1 + su2FluxHalf β L) ≤ 1 / 40
+but is expected to have type
+  ∀ (B : ℝ),
+    ∃ β L, ∃ (hL : NeZero L), B ≤ β ∧ 0 ≤ β ∧ su2NeutralDefect β L + 2 * Real.log (1 + su2FluxHalf β L) ≤ 1 / 45
+in the application
+  su2_unboundedCold_of_neutralFlux_le_one_fortyfifth hhot_bad
+LEAN_RC=1

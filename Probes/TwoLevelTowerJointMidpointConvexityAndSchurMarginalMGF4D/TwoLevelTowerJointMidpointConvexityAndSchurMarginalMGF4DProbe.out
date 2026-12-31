@@ -1,0 +1,10 @@
+'Aperanton.TwoLevelTowerJointMidpointProbe.kat1_su2_unitary_force_and_canonical_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointProbe.kat2_twoLevel_chart_zero_and_linear_coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointProbe.kat3_su2_twoLevelSoftBlockLadder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

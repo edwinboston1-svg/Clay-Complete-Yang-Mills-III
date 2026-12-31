@@ -1,0 +1,44 @@
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.cubeSides' does not depend on any axioms
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.asT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.ofT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.asT_ofT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.linkPair_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.linPlaqCurl_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.curlPair_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.exists_red_of_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.carried_of_tailWithin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.stepEquiv_symm_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.div_of_closedNull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.sum_abs_face_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.UnitCurl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.flux_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoCurrentsOfACubicTorusAtASeparation4D.exists_separated_pairing_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulCurvedSaddleIntegralAndDeckDet4D/FaithfulCurvedSaddleIntegralAndDeckDet4DForged3.lean:60:29: error: Application type mismatch: The argument
+  hr_bad
+has type
+  r ≤ 2 * haarChartRadius (faithfulRange (sunFaithfulGaugeCarrier 3 h3)) ⋯
+but is expected to have type
+  r ≤ haarChartRadius (faithfulRange (sunFaithfulGaugeCarrier 3 h3)) ⋯
+in the application
+  faithfulNonTreeSaddlePullback (sunFaithfulGaugeCarrier 3 h3) (boxFull4D_double_eq L_c) W_sad hΦ hr0 hr_bad
+LEAN_RC=1

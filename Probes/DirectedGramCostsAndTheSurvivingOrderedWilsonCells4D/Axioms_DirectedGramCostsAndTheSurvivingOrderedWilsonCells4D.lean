@@ -1,0 +1,26 @@
+import Aperanton.DirectedGramCostsAndTheSurvivingOrderedWilsonCells4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.link_ratio
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.walk_floor
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.transpose_left
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.degreeCost
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.directed
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.with_weights
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.zero_family
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.unfiltered_fails
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.original_prices
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.viable
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.compatible
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.surviving
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.surviving_exact
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.swap_surviving
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.pruning_gain
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.stratum
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.part
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.geometric
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.priceByClass
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.classified
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.classified_bound
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.surviving_balance
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.signed_rows
+#print axioms Aperanton.WilsonHaarContraction4D.DirectedRows.endpoint_of_class_price

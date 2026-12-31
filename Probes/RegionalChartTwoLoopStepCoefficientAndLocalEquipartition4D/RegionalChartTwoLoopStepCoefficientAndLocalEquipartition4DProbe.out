@@ -1,0 +1,7 @@
+'Aperanton.RegionalChartTwoLoopStepCoefficientProbe.kat1_harmonic_virial_and_odd_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientProbe.kat2_su2_wrongRatio_foil_and_torus4D_shell_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

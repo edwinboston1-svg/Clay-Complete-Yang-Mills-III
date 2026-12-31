@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D/Forged_CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.lean:25:50: error: Application type mismatch: The argument
+  h4
+has type
+  ∀ (i : ℕ), N ≤ i → i ≤ 3 * N → -cf i ≤ B
+but is expected to have type
+  ch N ≤ B + A
+in the application
+  sum_half_sub_sum_full_le N hN ch cf hA hB h1 h2 h4
+LEAN_RC=1

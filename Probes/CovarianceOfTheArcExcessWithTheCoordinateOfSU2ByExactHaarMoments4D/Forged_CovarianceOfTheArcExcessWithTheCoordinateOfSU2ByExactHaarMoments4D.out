@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovarianceOfTheArcExcessWithTheCoordinateOfSU2ByExactHaarMoments4D/Forged_CovarianceOfTheArcExcessWithTheCoordinateOfSU2ByExactHaarMoments4D.lean:40:2: error: Type mismatch
+  X_le_exact hB hB1 hkp
+has type
+  (∫ (g : SU2Group), dens B₀ kp g ∂μH) * ∫ (g : SU2Group), fhat (χ g) * sc g * dens B₀ kp g ∂μH -
+      (∫ (g : SU2Group), fhat (χ g) * dens B₀ kp g ∂μH) * ∫ (g : SU2Group), sc g * dens B₀ kp g ∂μH ≤
+    kp * xpoly (shc (2 * √(qn B₀)) - 1) (lamK kp) / Real.pi
+but is expected to have type
+  (∫ (g : SU2Group), dens B₀ kp g ∂μH) * ∫ (g : SU2Group), fhat (χ g) * sc g * dens B₀ kp g ∂μH -
+      (∫ (g : SU2Group), fhat (χ g) * dens B₀ kp g ∂μH) * ∫ (g : SU2Group), sc g * dens B₀ kp g ∂μH ≤
+    kp * xpoly (shc (2 * √(qn B₀)) - 1) (lamK kp / 2) / Real.pi
+LEAN_RC=1

@@ -1,0 +1,7 @@
+the set 1222wl: the build of the module of 2026-12-22 08:19:34 at HEAD 25d08ed2c1; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.ClosedTrailsOfALengthAreAtMostTheClosedWalksOverTwiceTheLength4D)
+18175:✔ [10212/10212] Built Aperanton.ClosedTrailsOfALengthAreAtMostTheClosedWalksOverTwiceTheLength4D (17s)
+18176:Build completed successfully (10212 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2034 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222wl.out)
+ClosedTrailsOfALengthAreAtMostTheClosedWalksOverTwiceTheLength4D: probe LEAN_RC=0, 34 questions, 34 answers, 30 with every axiom inside [propext, Classical.choice, Quot.sound], 4 with no axiom

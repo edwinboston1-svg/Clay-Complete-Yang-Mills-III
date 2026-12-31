@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UnboundedColdCorrelatorClayWeld4D/UnboundedColdCorrelatorClayWeld4DForged3.lean:121:21: error: Application type mismatch: The argument
+  hbad
+has type
+  MeshContraction (rescaledCubeFam L.carrier N_lat a_lat β_lat Z_lat) (Δ / 2) δ
+but is expected to have type
+  MeshContraction (rescaledCubeFam L.carrier N_lat a_lat β_lat Z_lat) Δ δ
+in the application
+  clayCompleteCorrelator_of_meshContraction_and_layer3B_atLatticeLimit L F_faith N_lat hN_even a_lat ha_pos ha_zero hIR
+    β_lat hβ_pos hβ_atTop Z_lat R hR t₀ ht₀ f hf_bdd hf_pos hv₀ hv_floor C₀ hC₀ hoffB hrot hΔ hδ hbad
+LEAN_RC=1

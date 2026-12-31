@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdWindowMacroscopicTailElimination4D/ColdWindowMacroscopicTailElimination4DForged2.lean:57:10: error: Application type mismatch: The argument
+  hstep_bad
+has type
+  1 ≤ C_step
+but is expected to have type
+  18 ≤ C_step
+in the application
+  h hstep_bad
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LatticeLimitTargetCorrelatorRoutes4D/LatticeLimitTargetCorrelatorRoutes4DForged4.lean:98:65: error: Application type mismatch: The argument
+  hbad
+has type
+  ExitX G F r₀ B_Φ C_rect β_floor (β_target + 1) M_x
+but is expected to have type
+  ExitX G F r₀ B_Φ C_rect β_floor β_target M_x
+in the application
+  h hℓ F hplaq r₀ hr₀ hBΦ hC_rect hfloor_nn hc_lo hfl_t M_x (fun {β_bare} ↦ hS) hbad
+LEAN_RC=1

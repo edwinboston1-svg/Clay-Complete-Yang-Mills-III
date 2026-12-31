@@ -1,0 +1,7 @@
+the set 1224sl: the build of the module of 2026-12-26 18:42:16 at HEAD 963fa2f488; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.EachOddSideOfAClassHalvesItsSquaresAndTheThreeDoublingsOfASlice4D)
+6175:✔ [9084/9084] Built Aperanton.EachOddSideOfAClassHalvesItsSquaresAndTheThreeDoublingsOfASlice4D (42s)
+6176:Build completed successfully (9084 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2838 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224sl.out)
+EachOddSideOfAClassHalvesItsSquaresAndTheThreeDoublingsOfASlice4D: probe LEAN_RC=0, 42 questions, 42 answers, 42 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,8 @@
+the set 1221wseam: the root build of 2026-12-21 01:55:23 -05:00 at HEAD 1c41001dd9 plus the module and its root line
+CB_RC=0
+✔ [11239/11240] Built Aperanton (22s)
+Build completed successfully (11240 jobs).
+error lines in the build: 0
+root 1947, TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D: ✔ [10504/10504] Built Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D (33s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 32 questions, 32 answers, 32 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

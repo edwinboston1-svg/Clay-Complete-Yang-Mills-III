@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSourceCarryingRGAndWeylO4Weld4D/UVSourceCarryingRGAndWeylO4Weld4DForged4.lean:23:11: error: Application type mismatch: The argument
+  hsm_bad
+has type
+  m ≤ s
+but is expected to have type
+  s ≤ m
+in the application
+  hf hsm_bad
+LEAN_RC=1

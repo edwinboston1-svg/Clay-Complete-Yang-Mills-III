@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4D/IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4DForged4.lean:95:73: error: Application type mismatch: The argument
+  hbad
+has type
+  Tendsto K atTop (𝓝 0)
+but is expected to have type
+  Tendsto K atTop atTop
+in the application
+  clusterFree_of_cloverAndEvenJet F_sc L F_faith hℓ M₁ β_cross δβ β_sc K hbad
+LEAN_RC=1

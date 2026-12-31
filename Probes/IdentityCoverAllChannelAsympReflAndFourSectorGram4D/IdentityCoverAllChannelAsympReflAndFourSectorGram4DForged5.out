@@ -1,0 +1,21 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverAllChannelAsympReflAndFourSectorGram4D/IdentityCoverAllChannelAsympReflAndFourSectorGram4DForged5.lean:124:26: error: Application type mismatch: The argument
+  hM_shell
+has type
+  ∀ (n : ℕ) (αs : Fin n → FullChannelIdx4D) {δ : ℝ},
+    0 < δ →
+      ∀ᶠ (m : ℕ) in atTop,
+        ∀ y ∈ offDiagShell4D n δ,
+          y ∈ ballN n (↑(N_lat m) * a_lat m / 4) →
+            |latticeMixedSiteCorr s (β_lat m) (cube4 (N_lat m)) (a_lat m) n (fun i ↦ φ (αs i) m) y| ≤
+              M_shell n αs δ * ↑(N_lat m)
+but is expected to have type
+  ∀ (n : ℕ) (αs : Fin n → FullChannelIdx4D) {δ : ℝ},
+    0 < δ →
+      ∀ᶠ (m : ℕ) in atTop,
+        ∀ y ∈ offDiagShell4D n δ,
+          y ∈ ballN n (↑(N_lat m) * a_lat m / 4) →
+            |latticeMixedSiteCorr s (β_lat m) (cube4 (N_lat m)) (a_lat m) n (fun i ↦ φ (αs i) m) y| ≤ M_shell n αs δ
+in the application
+  hrefl_sc_asymp_of_shift_and_rem_shell_decay N_lat a_lat β_lat ha_pos ha_zero hIR hs φ hφ_cont θ_sign v_refl M_shell
+    hM_shell
+LEAN_RC=1

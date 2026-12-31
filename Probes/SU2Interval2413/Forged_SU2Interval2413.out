@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SU2Interval2413/Forged_SU2Interval2413.lean:23:83: error: Application type mismatch: The argument
+  alphaD_2413
+has type
+  alphaD (2413 / 20000) ≤ 9999 / 10000
+but is expected to have type
+  alphaD (1 / 8) ≤ 9999 / 10000
+in the application
+  cold_window_of_row ?m.46 ?m.47 ?m.48 alphaD_2413
+LEAN_RC=1

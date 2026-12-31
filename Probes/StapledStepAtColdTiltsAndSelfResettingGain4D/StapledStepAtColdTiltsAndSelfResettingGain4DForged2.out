@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StapledStepAtColdTiltsAndSelfResettingGain4D/StapledStepAtColdTiltsAndSelfResettingGain4DForged2.lean:20:2: error: Type mismatch
+  swapDefect4D_le_of_stapledStepBoundAtCold G hs a hβ hb hε L hgap
+has type
+  StapledStepBoundAtCold G s a b β ε bar L → swapDefect4D G s β (2 * L) ≤ swapDefect4D G s b L + ε
+but is expected to have type
+  swapDefect4D G s β (2 * L) ≤ swapDefect4D G s b L + ε
+LEAN_RC=1

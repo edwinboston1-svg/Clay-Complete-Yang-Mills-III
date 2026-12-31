@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DyadicL2CurvedRGInvariantAndHafnian4D/DyadicL2CurvedRGInvariantAndHafnian4DForged2.lean:25:44: error: Application type mismatch: The argument
+  hk_weak
+has type
+  k ≤ K_R + 1
+but is expected to have type
+  k ≤ K_R
+in the application
+  dyadicL2_polymer_instanton_contraction_le I k hk_weak
+LEAN_RC=1

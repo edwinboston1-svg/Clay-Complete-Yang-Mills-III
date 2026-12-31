@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiFunctionSlabChessboardJointBound4D/Forged_MultiFunctionSlabChessboardJointBound4D.lean:28:16: error: Application type mismatch: The argument
+  hmarg
+has type
+  (ymExpect4D G s β N fun U => g U 0) ≤ w
+but is expected to have type
+  (ymExpect4D G s β N fun U => ∏ t, g U t) ≤ w ^ N 0
+in the application
+  ymExpect4D_slab_set_joint_le hN0 hn hs hs_conj hs_inv β g hg_cont hg_nn hg_supp hg_refl hg_shift hw hmarg
+LEAN_RC=1

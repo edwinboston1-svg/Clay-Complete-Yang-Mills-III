@@ -1,0 +1,37 @@
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.ymExpect4D_mul_sub_eq_sum_levelCov_cast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.onLadder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.continuous_onLadder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.rungLevelBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.rungLevelCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.rung_expect_mul_sub_eq_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.reflCumulant3_eq_expect_mul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.continuous_rungSmeared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.continuous_rungStress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.rungPairing_eq_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.rungStressPairing_eq_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheExcessAtARungAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.rungStressThird_eq_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

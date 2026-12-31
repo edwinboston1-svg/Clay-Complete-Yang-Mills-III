@@ -1,0 +1,49 @@
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.Walk' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.Loops' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.walk_mul' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.loops_mono' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.loops_mul' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.loops_conj' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.loops_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.update_le' does not depend on any axioms
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.wire_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.seg_from_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.walk_wire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.mix_le' does not depend on any axioms
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.walk_comb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.exists_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.exists_comb_loops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.exists_gauge_loops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.size_walk_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.size_loops_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.size_link_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinksInACombGaugeAreProductsOfPlaquettesCarriedAlongWalksInTheBox4D.exists_gauge_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

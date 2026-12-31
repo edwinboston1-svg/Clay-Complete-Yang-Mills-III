@@ -1,0 +1,16 @@
+'Aperanton.SectorBarOneFortyFifthAndBlockStepLargeFieldTail4D.su2_swapDefect4D_le_neutral_add_two_log_fluxHalf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SectorBarOneFortyFifthAndBlockStepLargeFieldTail4D.su2_cold_sixteen_of_neutralFlux_le_one_fortyfifth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SectorBarOneFortyFifthAndBlockStepLargeFieldTail4D.su2_unboundedCold_of_neutralFlux_le_one_fortyfifth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SectorBarOneFortyFifthAndBlockStepLargeFieldTail4D.su2_klineLargeField_coarseAverage_le_exp50' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SectorBarOneFortyFifthAndBlockStepLargeFieldTail4D.su2_wilsonProb4D_someLargePlaquette_le_exp50' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

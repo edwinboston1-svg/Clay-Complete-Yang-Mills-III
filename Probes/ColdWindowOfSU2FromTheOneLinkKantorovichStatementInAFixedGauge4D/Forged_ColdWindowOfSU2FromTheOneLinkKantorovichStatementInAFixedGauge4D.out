@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D/Forged_ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D.lean:48:45: error: Application type mismatch: The argument
+  hrow
+has type
+  104 * (2 * k * β_max) ^ 2 < 1
+but is expected to have type
+  110 * (2 * k * β_max) ^ 2 < 1
+in the application
+  su2ColdWindowUpTo_of_tiltKR_fixed hβ hk hK hrow
+LEAN_RC=1

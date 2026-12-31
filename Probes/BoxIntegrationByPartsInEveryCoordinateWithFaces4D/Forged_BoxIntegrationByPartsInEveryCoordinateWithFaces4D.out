@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxIntegrationByPartsInEveryCoordinateWithFaces4D/Forged_BoxIntegrationByPartsInEveryCoordinateWithFaces4D.lean:30:2: error: Type mismatch
+  htrue
+has type
+  ((b - a) * boxProbExpect D a b u fun x => dg x - g x * du x) =
+    ((boxIterIntegral D a b fun x => g (Function.update x i b) * Real.exp (-u (Function.update x i b))) -
+        boxIterIntegral D a b fun x => g (Function.update x i a) * Real.exp (-u (Function.update x i a))) /
+      boxIterIntegral D a b fun x => Real.exp (-u x)
+but is expected to have type
+  ((b - a) * boxProbExpect D a b u fun x => dg x - g x * du x) = 0
+LEAN_RC=1

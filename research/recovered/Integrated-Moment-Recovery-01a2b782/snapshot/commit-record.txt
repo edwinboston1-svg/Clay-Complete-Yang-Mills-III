@@ -1,0 +1,162 @@
+dddda8d65aaadaa1052a399ab97504f51bcfffc4
+commit dddda8d65aaadaa1052a399ab97504f51bcfffc4
+Author:     III dev <apocryphalcontent@gmail.com>
+AuthorDate: Sun Dec 27 07:41:06 2026 -0500
+Commit:     III dev <apocryphalcontent@gmail.com>
+CommitDate: Sun Dec 27 07:41:06 2026 -0500
+
+    Aperanton. The six staple radius and the signed Wilson score across buffered layers
+    
+    2026-12-27 07:40 EST, Codex Integrated Ring. Paper proof on the full trace Wilson law in four dimensions.
+    
+    Use the quadratic sum in the octahedral comparison before rounding at a fixed threshold. The patch for an arbitrary link pays 1089/50 - 2s - 26s^2/25 when the joint radius is at most s. Use the graded refilling theorem in a free constant-width strip to recover every fixed loss of exponent under the actual mixed tilts, even at arbitrary held buffering layers. The probability estimate from the periodic four chessboards would not justify this conditional step.
+    
+    At each contact prefix decompose the derivative into good and bad numerators with the same full denominator and the original global centering. Project the hidden variable on the next inner and outer layers and sum squares of the resulting martingale differences. Four steps at 1/10 or five at 1/4 give vanishing terminal Fisher length cost. Endpoint entropy uses a common strip and a nonnegative subprobability divergence. An independent positive-part iteration gives exponential precision on the ordinary signed site conditional on the clean terms. The row normalizer after a common hard exclusion has an explicit lower bound from the 18 possible holes.
+    
+    The signed clean predictions, the contact price and the physical inverse fifth power site assertion remain open. No build claim for the buffered-layer argument.
+
+ ...heSignedWilsonScoreBetweenSuccessiveLayers4D.md | 154 +++++++++++++++++++++
+ 1 file changed, 154 insertions(+)
+
+commit 519f92f6c3659b5cc1d82d5a8ffca64c191ef103
+Author:     III dev <apocryphalcontent@gmail.com>
+AuthorDate: Sun Dec 27 06:39:45 2026 -0500
+Commit:     III dev <apocryphalcontent@gmail.com>
+CommitDate: Sun Dec 27 06:39:45 2026 -0500
+
+    Aperanton. The exact saturated F123 cost and a two-term law for both normalized Wilson sources
+    
+    2026-12-27 06:39 EST, Codex Integrated Ring, III/master. Paper proof on the physical fundamental Wilson measure.
+    
+    The alternating transverse edge angles in equation (3) distribute a half turn over the four sides while keeping both longitudinal planes flat. The F123 limiting energy is exactly 8 minus 2 sqrt 2 for either sign. Swapping the stagger or one transverse direction preserves the cost while losing saturation, tested on 1024 bases per sign and variant.
+    
+    The pressure of the tilted source deficit is beta e d plus 3 d log(w/beta) to order d. Account for the ordinary denominator and the uncharged Gaussian coordinates in both sources. In transverse planes restrict the two off-axis coordinates at the thermal scale and solve only the scalar real face constraint along columns, controlling the accumulated bilinear error on strips of length ceil beta. A subsequent integration of local conjugations pays the other two coordinates. The temporal energy variation cancels to first order after adding the four sides.
+    
+    This proves a normalized concentration bound on the total loss at every fixed contact and identifies a second cancelling term in the two entropies of facdf2d5f8. Secant bounds and the integrated ring give a polynomial estimate of the time integral of the supremum of the actual projected score. It is subvolume and still grows. No fixed contact budget, inverse fifth power ordinary site estimate or continuum claim.
+
+ ...PressureOfTheWilsonElectricMagneticSources4D.md | 206 +++++++++++++++++++++
+ 1 file changed, 206 insertions(+)
+
+commit facdf2d5f8eeaf9151b2e45089dbad528d53274e
+Author:     III dev <apocryphalcontent@gmail.com>
+AuthorDate: Sun Dec 27 04:12:53 2026 -0500
+Commit:     III dev <apocryphalcontent@gmail.com>
+CommitDate: Sun Dec 27 04:12:53 2026 -0500
+
+    Aperanton. Bulk entropy of the growing F112 and F123 sources at fixed contact and on the whole ball
+    
+    2026-12-27 04:12 EST, Codex Integrated Ring. Paper proof for both signs under the physical SU(2) Wilson scaling.
+    
+    Remove the crossing plaquettes of the source cube at surface cost, then use time gauge and a triangular product-Haar change to electric and magnetic variables. The temporal chain of repeated magnetic faces gives a 3 d log w log price at source strength w. The Wilson energy adds beta d e. The exact F112 energy per site at saturation is 4. For F123 a two-slice minimization converges at rate O(1/n), between 8 minus 2 sqrt 2 and 8. Propagate the remaining magnetic links in the transverse direction at seams, so the neighborhood volume pays the correct number of constraints.
+    
+    The relative entropy at the whole ball and in every contact fiber has the same leading term. Check the two signed cross-time identities with the conditional variance averaged at the starting contact. The ring comparison bounds the integrated difference at surface cost even on intermediate boundary actions. A fixed contact price remains open. No continuum conclusion or kernel verification is claimed for this paper.
+
+ ...GrowingWilsonHeadsBeforeAndAfterProjection4D.md | 213 +++++++++++++++++++++
+ 1 file changed, 213 insertions(+)
+
+commit b5e59ea47f850384e00a822140ffb6212e4a43f4
+Author:     III dev <apocryphalcontent@gmail.com>
+AuthorDate: Sun Dec 27 04:07:39 2026 -0500
+Commit:     III dev <apocryphalcontent@gmail.com>
+CommitDate: Sun Dec 27 04:07:39 2026 -0500
+
+    Aperanton. Second Haar integration for F112 and F123 on the ordinary periodic Wilson law
+    
+    2026-12-27 04:07 EST, Codex Integrated Ring. Paper proof using the rectangular exponential estimate of 34af929792.
+    
+    At p from two to beta and a protected radius at least 1000 ceil((beta/p)^(1/4)), the projected signed site has ordinary p-norm at most C(p/beta)^(7/4) log^3(2beta/p). This treats the two actual spatial pairs with the original torus centering. The initial projected variance is O(beta^(-7/2) log^6 beta).
+    
+    First use a compact Green test for the difference of two magnetic faces, then a single-face test at the electric insertion. The sum over colors kills the linear term of a frame rotation. Concentrate the resulting derivative at the incident links, using the summability of the Green gradient along each monotone path. Two independent grid shifts leave a single interacting field throughout. The cutoff errors are estimated on their shell through the additive curl and a quadratic frame remainder.
+    
+    This improves the ordinary conditional estimate, without the inverse fifth power of physical radius or a uniform bad-history price. The growing-source logarithmic derivative is different. No Lean registration is claimed here.
+
+ ...onsByPartsForTheWilsonElectricMagneticSite4D.md | 182 +++++++++++++++++++++
+ 1 file changed, 182 insertions(+)
+
+commit 2c1824f3e619b8eb9c388961ddaf9c0819f1bcde
+Author:     III dev <apocryphalcontent@gmail.com>
+AuthorDate: Sun Dec 27 04:04:46 2026 -0500
+Commit:     III dev <apocryphalcontent@gmail.com>
+CommitDate: Sun Dec 27 04:04:46 2026 -0500
+
+    Aperanton. Which rough contact rows can be removed and which Wilson derivatives a projected test must vary
+    
+    2026-12-27 04:04 EST, Codex Integrated Ring. Paper proofs on the finite full-trace Wilson law.
+    
+    At every contact prefix a free neighboring link forces the event |A| < 4.8 beta with probability at least c exp(-15.624 beta). The summed conditional surcharge diverges on the actual SU(2) slope. This is a limitation of that threshold. The smaller event |A| < beta/4 is removable. Check the 54 faces of Roughness 8fc7dd37cc and use a249012fa0 on a fixed patch before disclosure, for each endpoint under its own law. This pays the ordinary-first rough KL charge and both harmonic subdensities. In particular an ordinary paired first moment suffices. A signed finite path can use ceil(R^(1/10)) steps with vanishing rough chord cost.
+    
+    Give a smooth minimizing field for the divergence formulation, the exact magnetic-parity projection and two necessary tests for a trial approximation. Varying only the collar leaves volume-order squared error. Neither the unrestricted projected variance, the clean harmonic margin nor the signed site at inverse fifth-power scale follows. The note identifies the independent unproved estimates and does not register a Lean root.
+
+ ...ughRowsAndDivergenceOfTheSignedWilsonScore4D.md | 191 +++++++++++++++++++++
+ 1 file changed, 191 insertions(+)
+
+commit 84e48a50134b597d92572511f0bce8e3d4904718
+Author:     III dev <apocryphalcontent@gmail.com>
+AuthorDate: Sun Dec 27 03:52:22 2026 -0500
+Commit:     III dev <apocryphalcontent@gmail.com>
+CommitDate: Sun Dec 27 03:52:22 2026 -0500
+
+    Wilson redraws without a cap tail and the score hidden at every contact
+    
+    2026-12-27 03:52 EST. Codex III contact lane. Paper supplement to
+    34af929792. Verify the cap argument by conditional partition of KL
+    and the convex boundary theorem, then couple the full bare rows by
+    the same angular quantile and imaginary unit. A bound on the speed
+    of the quantile gives 216 H/s^2 with no additive tail, using only the
+    first staple length. Track all six based plaquettes in one draw and
+    give a clean Wilson star with no strict contraction of that cost.
+    
+    Use the exact normalized path at the maximizing exterior, with both
+    signs of each electric-magnetic head. A parity class of magnetic links
+    retains variance at least c times the core volume in the full score,
+    even after holding the contact. This is a lower bound on the hidden
+    term, not on the projected score. Keep the difference of the two
+    scores inside each conditional covariance and give the finite-degree
+    error on the integrated path length. Its fixed margin remains open.
+    
+    Checked angular constants, the two real stencils and both signs for
+    24,856 signed magnetic terms and 8,800 interior force sums at three
+    box lengths. These are arithmetic checks, separate from the proof.
+    No Lean module or shared input is part of this commit.
+
+ ...hericalTransportAndTheProjectedWilsonScore4D.md | 267 +++++++++++++++++++++
+ 1 file changed, 267 insertions(+)
+
+commit 34af929792045badd73e408e0a35fc22c7490bbe
+Author:     III dev <apocryphalcontent@gmail.com>
+AuthorDate: Sun Dec 27 03:45:10 2026 -0500
+Commit:     III dev <apocryphalcontent@gmail.com>
+CommitDate: Sun Dec 27 03:45:10 2026 -0500
+
+    Wilson contact marginals and signed electric-magnetic sites at positive coupling
+    
+    2026-12-27 03:45 EST. Codex III contact lane, with the physical-site
+    and physical-contact reviews. Paper proofs using 615c4ab5cb as the
+    opening Lean source pin. Three files, no change to a shared proof.
+    
+    Prove the one-sided bare heat-bath KL bound by concavity in squared
+    staple length. At an exact common contact prefix the rotated coupling
+    requires the whole stabilizer and a final common Haar rotation. Account
+    for the posterior subtraction, the ordinary rough count and a tilted
+    completion at an ordinary prefix. Independent latent draws still pay
+    at least order R^3/beta^2 in summed row KL after optimal rotations.
+    This lower bound does not pass to the marginal.
+    
+    Prove an integrated log-ratio upper bound of order R^3(1+log beta)^2
+    at late physical levels by open cubes, Gaussian factorization, square
+    loops and interpolation of transported gauges. Retain a separate
+    explicit bound for smaller rings. Prove a centered projected-site Lp
+    bound of order (p/beta)^(3/2) log^2(2 beta/p) up to order beta using
+    the periodic transfer and local conditional integration by parts.
+    Keep the common subtraction and both growing signs in the endpoint
+    test. Fixed contact cost, R^-5 site decay off exponential loss, the
+    all-label interpolated variance condition and the mass gap remain open.
+    
+    Checked the three texts, their source anchors, constants, and the
+    orientation of each normalized law. The papers are distinct from the
+    separate Lean work on exponential moments at the coupling scale.
+
+ ...ontactEntropiesFromWilsonStripsInAnAnnulus4D.md | 377 +++++++++++++++++
+ ...ilsonHeatBathAndThePriceOfRoughContactRows4D.md | 319 ++++++++++++++
+ ...sonElectricMagneticSiteAndNarrowRectangles4D.md | 456 +++++++++++++++++++++
+ 3 files changed, 1152 insertions(+)

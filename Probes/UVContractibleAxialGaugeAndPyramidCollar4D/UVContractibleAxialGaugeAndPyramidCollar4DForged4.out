@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVContractibleAxialGaugeAndPyramidCollar4D/UVContractibleAxialGaugeAndPyramidCollar4DForged4.lean:20:37: error: Application type mismatch: The argument
+  hk_bad
+has type
+  0 ≤ k
+but is expected to have type
+  1 ≤ k
+in the application
+  real_prod_abs_le_avg_pow hk_bad
+LEAN_RC=1

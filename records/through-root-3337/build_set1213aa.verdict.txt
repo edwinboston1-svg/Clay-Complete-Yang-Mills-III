@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-13 06:46:02 at HEAD b611422df3 plus the changes, 1277 root lines
+modules: ColdBoxesAlongTheOutsideCouplingsAreColdBoxesAtUnboundedCouplings4D
+CB_RC=0
+36990:✔ [10569/10570] Built Aperanton (17s)
+36991:Build completed successfully (10570 jobs).
+modules built in this build: 2
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_ColdBoxesAlongTheOutsideCouplingsAreColdBoxesAtUnboundedCouplings4D: LEAN_RC=0, 11 asked, 11 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCompositeOperatorLocalization4D/UVCompositeOperatorLocalization4DForged4.lean:32:2: error: Type mismatch
+  gaussian_multidim_quadSum_centred_moment_linear_factorial Q hQ hc hcoerc ℓ hμ k
+has type
+  (∫ (v : I → ℝ), |∑ m, (ℓ m ⬝ᵥ v) ^ 2 - μ_Q| ^ k * Real.exp (-(1 / 2) * quadFormMat Q v)) / multidimGaussZ Q ≤
+    (48 * ∑ m, quadFormMat Q⁻¹ (ℓ m)) ^ k * ↑k.factorial
+but is expected to have type
+  (∫ (v : I → ℝ), |∑ m, (ℓ m ⬝ᵥ v) ^ 2 - μ_Q| ^ k * Real.exp (-(1 / 2) * quadFormMat Q v)) / multidimGaussZ Q ≤
+    (24 * ∑ m, quadFormMat Q⁻¹ (ℓ m)) ^ k * ↑k.factorial
+LEAN_RC=1

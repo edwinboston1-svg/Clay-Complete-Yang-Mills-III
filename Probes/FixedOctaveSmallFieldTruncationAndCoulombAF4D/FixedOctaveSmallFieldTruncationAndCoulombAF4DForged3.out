@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FixedOctaveSmallFieldTruncationAndCoulombAF4D/FixedOctaveSmallFieldTruncationAndCoulombAF4DForged3.lean:36:49: error: Application type mismatch: The argument
+  hβ_nonneg
+has type
+  0 ≤ β
+but is expected to have type
+  1 ≤ β
+in the application
+  (su2_globalPlaqSmallFieldEvent_tail_and_truncation su2F).left rfl hβ_nonneg
+LEAN_RC=1

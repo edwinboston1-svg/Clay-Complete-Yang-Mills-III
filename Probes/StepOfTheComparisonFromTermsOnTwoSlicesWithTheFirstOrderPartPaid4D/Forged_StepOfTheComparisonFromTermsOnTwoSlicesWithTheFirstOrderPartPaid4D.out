@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StepOfTheComparisonFromTermsOnTwoSlicesWithTheFirstOrderPartPaid4D/Forged_StepOfTheComparisonFromTermsOnTwoSlicesWithTheFirstOrderPartPaid4D.lean:24:57: error: Application type mismatch: The argument
+  hσ
+has type
+  5 * (Real.exp (43 * a) - 1) ≤ σ
+but is expected to have type
+  6 * (Real.exp (43 * a) - 1) ≤ σ
+in the application
+  swapDefect4D_le_of_twoSliceTermStep R hy hy' K ha ha40 hσ
+LEAN_RC=1

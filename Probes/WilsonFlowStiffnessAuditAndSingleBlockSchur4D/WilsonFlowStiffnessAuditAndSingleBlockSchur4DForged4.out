@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WilsonFlowStiffnessAuditAndSingleBlockSchur4D/WilsonFlowStiffnessAuditAndSingleBlockSchur4DForged4.lean:19:37: error: Application type mismatch: The argument
+  hn_weak
+has type
+  n₁ ^ 2 + n₂ ^ 2 + n₃ ^ 2 ≤ 1
+but is expected to have type
+  n₁ ^ 2 + n₂ ^ 2 + n₃ ^ 2 = 1
+in the application
+  su2_roughWall_orthogonalPolyakov_commutator_floor hn_weak
+LEAN_RC=1

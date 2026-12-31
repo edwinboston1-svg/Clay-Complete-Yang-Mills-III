@@ -1,0 +1,22 @@
+'Aperanton.RelativeMixingOfAMeanOverASetOfLinksAtAnyFineWeightAndTheCovarianceItGives4D.RelativeW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingOfAMeanOverASetOfLinksAtAnyFineWeightAndTheCovarianceItGives4D.relativeW_of_annulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingOfAMeanOverASetOfLinksAtAnyFineWeightAndTheCovarianceItGives4D.RelativeW.mono_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingOfAMeanOverASetOfLinksAtAnyFineWeightAndTheCovarianceItGives4D.RelativeW.mono_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingOfAMeanOverASetOfLinksAtAnyFineWeightAndTheCovarianceItGives4D.RelativeW.abs_cov_le_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingOfAMeanOverASetOfLinksAtAnyFineWeightAndTheCovarianceItGives4D.RelativeW.abs_cov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingOfAMeanOverASetOfLinksAtAnyFineWeightAndTheCovarianceItGives4D.RelativeW.abs_cov_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

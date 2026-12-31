@@ -1,0 +1,8 @@
+the set 1220hg: the root build of 2026-12-20 16:23:33 -05:00 at HEAD 6625854638 plus the module and its root line
+CB_RC=0
+✔ [11093/11094] Built Aperanton (19s)
+Build completed successfully (11094 jobs).
+error lines in the build: 0
+root 1801, TransferGapFromAnIntegratedDeficitOfTheCutDensity4D: ✔ [10314/10314] Built Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 39 questions, 39 answers, 39 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

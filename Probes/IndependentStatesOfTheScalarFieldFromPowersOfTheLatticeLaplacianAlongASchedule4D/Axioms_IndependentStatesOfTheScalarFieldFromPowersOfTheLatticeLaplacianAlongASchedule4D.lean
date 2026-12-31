@@ -1,0 +1,42 @@
+import Aperanton.IndependentStatesOfTheScalarFieldFromPowersOfTheLatticeLaplacianAlongASchedule4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.IndependentScalarStates4D.siteLap
+#print axioms Aperanton.IndependentScalarStates4D.lapField
+#print axioms Aperanton.IndependentScalarStates4D.lapField_iterate_apply
+#print axioms Aperanton.IndependentScalarStates4D.continuous_lapField
+#print axioms Aperanton.IndependentScalarStates4D.continuous_lapField_iterate
+#print axioms Aperanton.IndependentScalarStates4D.corr_pair
+#print axioms Aperanton.IndependentScalarStates4D.cell_step
+#print axioms Aperanton.IndependentScalarStates4D.cell_second
+#print axioms Aperanton.IndependentScalarStates4D.corr_lapField
+#print axioms Aperanton.IndependentScalarStates4D.corr_lapField_iterate
+#print axioms Aperanton.IndependentScalarStates4D.bddMeas_corr
+#print axioms Aperanton.IndependentScalarStates4D.pairing_lapField
+#print axioms Aperanton.IndependentScalarStates4D.stepLap_scale
+#print axioms Aperanton.IndependentScalarStates4D.pairing_scale
+#print axioms Aperanton.IndependentScalarStates4D.exists_log_bound
+#print axioms Aperanton.IndependentScalarStates4D.near_of_law
+#print axioms Aperanton.IndependentScalarStates4D.normSq_le
+#print axioms Aperanton.IndependentScalarStates4D.normSq_smul
+#print axioms Aperanton.IndependentScalarStates4D.norm_axisPoint
+#print axioms Aperanton.IndependentScalarStates4D.points_of_pairs
+#print axioms Aperanton.IndependentScalarStates4D.cubeBump_real
+#print axioms Aperanton.IndependentScalarStates4D.cubeBump_re
+#print axioms Aperanton.IndependentScalarStates4D.coord_of_re_ne_zero
+#print axioms Aperanton.IndependentScalarStates4D.timeRefl_timeRefl
+#print axioms Aperanton.IndependentScalarStates4D.firstTest
+#print axioms Aperanton.IndependentScalarStates4D.secondTest
+#print axioms Aperanton.IndependentScalarStates4D.firstTest_props
+#print axioms Aperanton.IndependentScalarStates4D.secondTest_props
+#print axioms Aperanton.IndependentScalarStates4D.integral_tests_pos
+#print axioms Aperanton.IndependentScalarStates4D.atScale
+#print axioms Aperanton.IndependentScalarStates4D.atScale_apply
+#print axioms Aperanton.IndependentScalarStates4D.timePositive_atScale
+#print axioms Aperanton.IndependentScalarStates4D.exists_real_floor
+#print axioms Aperanton.IndependentScalarStates4D.lapRowField
+#print axioms Aperanton.IndependentScalarStates4D.lapRowField_zero
+#print axioms Aperanton.IndependentScalarStates4D.continuous_lapRowField
+#print axioms Aperanton.IndependentScalarStates4D.law_of_scalarField
+#print axioms Aperanton.IndependentScalarStates4D.exists_independent_floor

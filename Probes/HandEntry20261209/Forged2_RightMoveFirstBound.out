@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HandEntry20261209/Forged2_RightMoveFirstBound.lean:25:2: error: Type mismatch
+  htrue
+has type
+  |stapledLinkAct (charPlaq G R) a (configRightMul S U) ℓ (v * w) - stapledLinkAct (charPlaq G R) a U ℓ v| ≤
+    |a| / 192 * ∑ η ∈ faceOffsets4D ℓ.2, ∑ σ, frobNorm 1 * (pathTurnDist R S ℓ η σ + frobNorm (R.ρ w - 1))
+but is expected to have type
+  |stapledLinkAct (charPlaq G R) a (configRightMul S U) ℓ (v * w) - stapledLinkAct (charPlaq G R) a U ℓ v| ≤
+    |a| / 192 * ∑ η ∈ faceOffsets4D ℓ.2, ∑ σ, frobNorm 1 * pathTurnDist R S ℓ η σ
+LEAN_RC=1

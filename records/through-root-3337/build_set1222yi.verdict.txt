@@ -1,0 +1,7 @@
+the set 1222yi: the build of the module of 2026-12-22 15:31:41 at HEAD 24e51a267e; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.SecondDifferenceOfThreePointsOfMinimumOfALayeredEnergyAsASystemOverTheLayers4D)
+17652:✔ [9597/9597] Built Aperanton.SecondDifferenceOfThreePointsOfMinimumOfALayeredEnergyAsASystemOverTheLayers4D (20s)
+17653:Build completed successfully (9597 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2088 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222yi.out)
+SecondDifferenceOfThreePointsOfMinimumOfALayeredEnergyAsASystemOverTheLayers4D: probe LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

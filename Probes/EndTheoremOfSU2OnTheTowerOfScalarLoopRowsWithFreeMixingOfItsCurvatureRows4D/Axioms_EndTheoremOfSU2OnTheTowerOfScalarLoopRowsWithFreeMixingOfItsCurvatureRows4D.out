@@ -1,0 +1,78 @@
+'Aperanton.CurvatureRowsWithFurtherMixing4D.withFurtherMixing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.withFurtherMixing_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.IsCurvatureChannel' does not depend on any axioms
+'Aperanton.CurvatureRowsWithFurtherMixing4D.not_isCurvatureChannel_inr' does not depend on any axioms
+'Aperanton.CurvatureRowsWithFurtherMixing4D.not_isCurvatureChannel_pseudoscalar' does not depend on any axioms
+'Aperanton.CurvatureRowsWithFurtherMixing4D.not_isCurvatureChannel_stress' does not depend on any axioms
+'Aperanton.CurvatureRowsWithFurtherMixing4D.FourDifferent' does not depend on any axioms
+'Aperanton.CurvatureRowsWithFurtherMixing4D.FourDifferent.swap_left' does not depend on any axioms
+'Aperanton.CurvatureRowsWithFurtherMixing4D.FourDifferent.swap_right' does not depend on any axioms
+'Aperanton.CurvatureRowsWithFurtherMixing4D.FourDifferent.swap_pairs' does not depend on any axioms
+'Aperanton.CurvatureRowsWithFurtherMixing4D.polyBounded_withFurtherMixing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.scalarEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.scalarEntries_of_fourDifferent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.abs_scalarEntries_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.scalarEntries_polyBounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.idcRawField_off_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.idcRawField_curvatureChannel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.idcRawField_fourDifferent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.scaledChannel_off_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.scaledChannel_fourDifferent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.centredShiftScale_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.RowsReflectionLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.idcRawField_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.scaledChannel_refl_inr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.reflectionAsymptotics_off_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.ReflectionAtCurvatureChannelsHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.reflectionAsymptotics_of_curvature_channels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.exponentFour_admitted' does not depend on any axioms
+'Aperanton.CurvatureRowsWithFurtherMixing4D.polyBounded_fourKindRowsOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.reducedTowerBounds_of_furtherMixing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.su2_states_of_furtherMixing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.su2_complete_of_cold_schedule_with_furtherMixing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureRowsWithFurtherMixing4D.su2_complete_of_cold_schedule_with_furtherMixing_and_tensor_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

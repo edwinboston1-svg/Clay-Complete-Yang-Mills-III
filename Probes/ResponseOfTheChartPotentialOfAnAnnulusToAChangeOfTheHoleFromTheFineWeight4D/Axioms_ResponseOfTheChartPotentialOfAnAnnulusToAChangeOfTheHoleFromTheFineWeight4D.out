@@ -1,0 +1,28 @@
+'Aperanton.ResponseOfTheChartPotentialOfAnAnnulusToAChangeOfTheHoleFromTheFineWeight4D.flatHead_eq_of_flatInnerBlock_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfTheChartPotentialOfAnAnnulusToAChangeOfTheHoleFromTheFineWeight4D.flatInnerZeroExtend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfTheChartPotentialOfAnAnnulusToAChangeOfTheHoleFromTheFineWeight4D.flatInnerBlock_flatInnerZeroExtend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfTheChartPotentialOfAnAnnulusToAChangeOfTheHoleFromTheFineWeight4D.continuous_flatInnerZeroExtend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfTheChartPotentialOfAnAnnulusToAChangeOfTheHoleFromTheFineWeight4D.flatInnerZeroExtend_mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfTheChartPotentialOfAnAnnulusToAChangeOfTheHoleFromTheFineWeight4D.annulus_stepChartPot_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfTheChartPotentialOfAnAnnulusToAChangeOfTheHoleFromTheFineWeight4D.regGlueOut_agree_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfTheChartPotentialOfAnAnnulusToAChangeOfTheHoleFromTheFineWeight4D.regGlueOut_agree_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfTheChartPotentialOfAnAnnulusToAChangeOfTheHoleFromTheFineWeight4D.annulus_response_within_of_weight_fourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdCubeAllAxisCellCovAndTail4D/ColdCubeAllAxisCellCovAndTail4DForged5.lean:31:20: error: Application type mismatch: The argument
+  hcold_bent
+has type
+  swapDefect4D SU2Group (charPlaq SU2Group R) β N₀ ≤ 1 / 75
+but is expected to have type
+  swapDefect4D SU2Group (charPlaq SU2Group R) β N₀ ≤ 1 / 80
+in the application
+  cold_cube_far_susceptibility_le SU2Group R hβ hN₀ hcold_bent
+LEAN_RC=1

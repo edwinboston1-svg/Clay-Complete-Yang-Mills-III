@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D/CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4DForged4.lean:118:20: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (B : ℝ),
+    ∃ M_x,
+      ∃ (x : NeZero M_x),
+        M_min ≤ M_x ∧ ∃ T, B ≤ T.β_bare ∧ InGeneralRangeCoupledExitTube G F r₀ B_Φ β_floor (β_target + 1) C_rect T
+but is expected to have type
+  ∀ (B : ℝ),
+    ∃ M_x,
+      ∃ (x : NeZero M_x),
+        M_min ≤ M_x ∧ ∃ T, B ≤ T.β_bare ∧ InGeneralRangeCoupledExitTube G F r₀ B_Φ β_floor β_target C_rect T
+in the application
+  hfin F_faith hℓ hbad
+LEAN_RC=1

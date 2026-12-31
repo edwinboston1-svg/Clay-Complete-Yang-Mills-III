@@ -1,0 +1,7 @@
+root 1028, SharpVarianceConstantForTheSecondDifferenceAlongAnyMove4D: the root build of 2026-12-10 01:50:16 at HEAD 345e4b9a8a plus the module and its root line
+CB_RC=0
+37140:✔ [10319/10321] Built Aperanton.SharpVarianceConstantForTheSecondDifferenceAlongAnyMove4D (23s)
+37141:✔ [10320/10321] Built Aperanton (16s)
+37142:Build completed successfully (10321 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0

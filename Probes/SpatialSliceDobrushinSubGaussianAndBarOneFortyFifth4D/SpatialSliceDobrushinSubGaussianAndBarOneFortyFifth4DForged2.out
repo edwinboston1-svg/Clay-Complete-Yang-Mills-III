@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D/SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4DForged2.lean:47:36: error: Application type mismatch: The argument
+  hm
+has type
+  m ≤ 1 / 30
+but is expected to have type
+  m ≤ 131 / 6300
+in the application
+  direct_bar45_to_sixteen_cold80_of_base700_and_error su3IsCompactConnectedSimpleLieGroup.carrier 13 r₀ M₀ β b_stop m
+    hbase hdesc hm
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1220wcpass: the root build of 2026-12-20 20:35:41 -05:00 at HEAD af52db72b8 plus the module and its root line
+CB_RC=0
+✔ [11163/11164] Built Aperanton (23s)
+Build completed successfully (11164 jobs).
+error lines in the build: 0
+root 1871, FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D: ✔ [10374/10374] Built Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D (28s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 56 questions, 56 answers, 56 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

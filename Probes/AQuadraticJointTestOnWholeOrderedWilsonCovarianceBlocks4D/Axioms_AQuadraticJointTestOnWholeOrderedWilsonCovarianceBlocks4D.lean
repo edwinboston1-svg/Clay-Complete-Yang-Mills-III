@@ -1,0 +1,3 @@
+import Aperanton.AQuadraticJointTestOnWholeOrderedWilsonCovarianceBlocks4D
+#print axioms Aperanton.WilsonHaarContraction4D.KernelChord.spread_nonneg
+#print axioms Aperanton.WilsonHaarContraction4D.KernelChord.quadratic

@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D/PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4DProbe.lean:16:0: warning: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `set_option autoImplicit false`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+'Aperanton.PropagatorFormProbe.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PropagatorFormProbe.ka2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PropagatorFormProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PropagatorFormProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PropagatorFormProbe.ka5' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

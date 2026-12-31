@@ -1,0 +1,26 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverAllChannelAsympReflAndFourSectorGram4D/IdentityCoverAllChannelAsympReflAndFourSectorGram4DForged6.lean:123:51: error: Application type mismatch: The argument
+  hrem_shell
+has type
+  ∀ (n : ℕ) (αs : Fin n → FullChannelIdx4D) (k : Fin n) {δ : ℝ},
+    0 < δ →
+      (¬∀ᶠ (m : ℕ) in atTop, siteShiftReflRem (θ_sign (αs k)) (v_refl (αs k)) (φ (αs k) m) = 0) →
+        ∀ᶠ (m : ℕ) in atTop,
+          ∀ y ∈ offDiagShell4D n δ,
+            y ∈ ballN n (↑(N_lat m) * a_lat m / 4) →
+              |latticeMixedSiteCorr s (β_lat m) (cube4 (N_lat m)) (a_lat m) n
+                    (hybridReflRemSlot (fun i ↦ θ_sign (αs i)) (fun i ↦ v_refl (αs i)) (fun i ↦ φ (αs i) m) k) y| ≤
+                ε_rem n αs k δ m + 1
+but is expected to have type
+  ∀ (n : ℕ) (αs : Fin n → FullChannelIdx4D) (k : Fin n) {δ : ℝ},
+    0 < δ →
+      (¬∀ᶠ (m : ℕ) in atTop, siteShiftReflRem (θ_sign (αs k)) (v_refl (αs k)) (φ (αs k) m) = 0) →
+        ∀ᶠ (m : ℕ) in atTop,
+          ∀ y ∈ offDiagShell4D n δ,
+            y ∈ ballN n (↑(N_lat m) * a_lat m / 4) →
+              |latticeMixedSiteCorr s (β_lat m) (cube4 (N_lat m)) (a_lat m) n
+                    (hybridReflRemSlot (fun i ↦ θ_sign (αs i)) (fun i ↦ v_refl (αs i)) (fun i ↦ φ (αs i) m) k) y| ≤
+                ε_rem n αs k δ m
+in the application
+  hrefl_sc_asymp_of_shift_and_rem_shell_decay N_lat a_lat β_lat ha_pos ha_zero hIR hs φ hφ_cont θ_sign v_refl M_shell
+    hM_shell ε_rem hrem_zero hrem_shell
+LEAN_RC=1

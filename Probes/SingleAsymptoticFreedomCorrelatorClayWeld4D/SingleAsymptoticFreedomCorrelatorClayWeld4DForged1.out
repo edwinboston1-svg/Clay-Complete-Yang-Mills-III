@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SingleAsymptoticFreedomCorrelatorClayWeld4D/SingleAsymptoticFreedomCorrelatorClayWeld4DForged1.lean:131:18: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (m : ℕ), swapDefect4D G L.carrier.wilsonPlaq (β_lat m) (dyadicConfBase M₀ m) ≤ 1 / 40
+but is expected to have type
+  ∀ (m : ℕ), swapDefect4D G L.carrier.wilsonPlaq (β_lat m) (dyadicConfBase M₀ m) ≤ 1 / 80
+in the application
+  clayCompleteCorrelator_of_coldSchedule_twoLoopWalls_and_layer3B_atLatticeLimit L F_faith hℓ β_lat hβ_pos hβ_top hbad
+LEAN_RC=1

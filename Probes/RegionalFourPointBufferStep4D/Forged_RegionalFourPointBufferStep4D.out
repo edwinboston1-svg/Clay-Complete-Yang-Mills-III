@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RegionalFourPointBufferStep4D/Forged_RegionalFourPointBufferStep4D.lean:40:2: error: Type mismatch
+  regTreeGaugeIntegral_fourPoint_buffer G hNf Λ_B Λ_buf hdisj hs a β hf_m hg_m hκ_m hf_b hg_b hκ_b κ hκ0 hκ_eq Vc C
+    hfour W W'
+has type
+  regTreeGaugeIntegral G hNf (Λ_B ∪ Λ_buf) s a β (fun U => f U * κh U) Vc W *
+      regTreeGaugeIntegral G hNf (Λ_B ∪ Λ_buf) s a β (fun U => g U * κh U) Vc W' ≤
+    C *
+      (regTreeGaugeIntegral G hNf (Λ_B ∪ Λ_buf) s a β (fun U => f U * κh U) Vc W' *
+        regTreeGaugeIntegral G hNf (Λ_B ∪ Λ_buf) s a β (fun U => g U * κh U) Vc W)
+but is expected to have type
+  regTreeGaugeIntegral G hNf (Λ_B ∪ Λ_buf) s a β (fun U => f U * κh U) Vc W *
+      regTreeGaugeIntegral G hNf (Λ_B ∪ Λ_buf) s a β (fun U => g U * κh U) Vc W' ≤
+    C / 2 *
+      (regTreeGaugeIntegral G hNf (Λ_B ∪ Λ_buf) s a β (fun U => f U * κh U) Vc W' *
+        regTreeGaugeIntegral G hNf (Λ_B ∪ Λ_buf) s a β (fun U => g U * κh U) Vc W)
+LEAN_RC=1

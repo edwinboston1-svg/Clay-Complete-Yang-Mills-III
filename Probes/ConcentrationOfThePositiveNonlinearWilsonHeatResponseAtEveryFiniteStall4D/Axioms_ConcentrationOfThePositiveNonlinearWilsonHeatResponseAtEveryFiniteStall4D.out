@@ -1,0 +1,34 @@
+'Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D.high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D.block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D.small_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D.high_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D.one_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D.block_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D.block_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D.concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D.cold_of_bounded_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D.cold_of_dyadic_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,8 @@
+'Aperanton.WilsonInverseStep.spinDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.spin_cut_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.first_box_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.first_spin_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.all_levels_spin_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.no_hot_to_cold_spin_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.spin_window_all_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

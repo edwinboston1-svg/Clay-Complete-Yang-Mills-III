@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WeitzenbockLatticeGreenTent4D/WeitzenbockLatticeGreenTent4DForged3.lean:37:57: error: Application type mismatch: The argument
+  hχ_in
+has type
+  ∀ x ∈ boxZ4 (R + 1), χ x = 1
+but is expected to have type
+  ∀ (x : SiteZ4), -lapZ4 G_z4 x = if x = 0 then 1 else 0
+in the application
+  discrete_green_tent_annulus_representation hR G_z4 χ F hχ_in
+LEAN_RC=1

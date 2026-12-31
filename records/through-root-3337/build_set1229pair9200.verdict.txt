@@ -1,0 +1,57 @@
+Set 1229pair9200. 2026-12-29T04:26:00-05:00, master c82b4fc9e261c71216b3f5ad60565cd54c85a0ee at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10721 jobs).
+LAKE_RC=0
+All 3219 imports together. LEAN_RC=0. Root base c82b4fc9e261c71216b3f5ad60565cd54c85a0ee.
+5226878a72389c44408753434878fe00c07d1dcb4819ea94cb26305b9d4b7278 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7100/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7100/joined.out
+c692c8b9faa1f036d01bbb1f7eaa9238a541fac4880fde71ecdc265acabb7576 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7100/build.out
+Root 3219. TheSquaredConditionalVarianceDifferenceAcrossWilsonTiltTimes4D
+For a fixed Wilson pin and a single mixed score, compute the mixed-time squared difference of conditional and total variance, including the correction under the outer posterior. A signed endpoint identity gives a centered bound. The two endpoint weights recover the whole wall with factors one and two. For both heads and signs, the sum C of the five clean prices and the new sum A satisfy C <= 3 A + eps n/4 and A <= 3 C/2 + eps n/4. With the exact two shell radii, split the conditional variance into a core part and an edge part, and identify both subtractions in the signed exterior comparison. Also identify the extra twice-offset times signal in the raw square. No cutoff-uniform O(n) estimate for A or C, no continuum conclusion.
+✔ [10721/10721] Built Aperanton.TheSquaredConditionalVarianceDifferenceAcrossWilsonTiltTimes4D (25s)
+Built import. 68 public names and 35 inputs, 103 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Shell-offset retries after elaboration and formatting timeouts. Reducible transparency and explicit print on outer_variance. No timeout accepted.
+Controls. 34 original signatures accepted and 34 altered conclusions rejected with type mismatches, LEAN_RC=1.
+Altered signs, coefficients, moments, the outer time, the covariance transport, the retained initial and endpoint terms, the two weights, the five-pass comparison, the held offset, time transport, the actual shell masks, separate kernels and boundary subtractions.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:39:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:44:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:51:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:57:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:64:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:71:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:78:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:84:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:90:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:96:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:104:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:113:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:119:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:127:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:135:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:143:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:149:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:155:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:162:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:168:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:194:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:204:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:219:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:225:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:234:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:242:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:247:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:259:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:267:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:275:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:284:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:297:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:311:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean:324:2: error: Type mismatch
+924168ede201d57fc8ecb75b5d05498a8c69abf261179cb727164c58b58caa63 *LEAN/aperanton/Aperanton/TheSquaredConditionalVarianceDifferenceAcrossWilsonTiltTimes4D.lean
+603b3795e94cd45c7f26d2b752b94f53140844e3553839c76120469f0ba5e366 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/good.out
+3986230dbe48807e8cf4338e80dacf1a7bef2549aa8dc62c4f711b7311be5a80 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.lean
+bfc90bde43f6eb2e59b175350bc16d9834e57b2a2b86f7c3eccdf83871d9849c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7106/forged.out
+70a87a348273f86f725d6865134d4bef52dd48a2e2421aee80bc72919f8e47bd *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheSquaredConditionalVarianceDifferenceAcrossWilsonTiltTimes4D.olean
+b3626e074a2e51c456a393e275de9c78348c5cacd4f1045e70a6c77f104a33a0 *LEAN/aperanton/Probes/TheSquaredConditionalVarianceDifferenceAcrossWilsonTiltTimes4D/Axioms_TheSquaredConditionalVarianceDifferenceAcrossWilsonTiltTimes4D.lean
+b2abec1c57c3d1cf38da128eb84df524f1cf4f1f19c350ee06636db2da61a2d1 *LEAN/aperanton/Probes/TheSquaredConditionalVarianceDifferenceAcrossWilsonTiltTimes4D/Axioms_TheSquaredConditionalVarianceDifferenceAcrossWilsonTiltTimes4D.out

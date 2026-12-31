@@ -1,0 +1,37 @@
+Commit dddda8d65aaadaa1052a399ab97504f51bcfffc4 root file SHA256 73d70c04c6cf6cb0e79655d8080d6bf22848e27e6a31f4ad5360c73b8ca89198 imports 2927
+2314 Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D
+2850 Aperanton.MirrorsOfTheSliceAndTheBarThirtyOneTwoHundredths4D
+2851 Aperanton.SecondRungOfSU2AtTheBarThirtyOneTwoHundredthsWithEveryCycleOfTheLengthSixPaid4D
+2882 Aperanton.EveryCouplingOfSU2FromZeroToTheFirstRungIsCold4D
+2908 Aperanton.EndTheoremOfSU2OnTheTowerOfScalarLoopRowsWithFreeMixingOfItsCurvatureRows4D
+2915 Aperanton.TwoVertexDisjointWilsonLoopsHaveNegativeCovarianceAtSmallPositiveCoupling4D
+2916 Aperanton.TheThirteenVertexTwinsAgreeOnLinearPencilsAndSeparateAtSevenLetters
+2917 Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D
+2918 Aperanton.TheWilsonCubeOnThePhysicalAnnulusAndItsCompressedHeatBath4D
+2919 Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D
+2920 Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D
+2921 Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D
+2922 Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D
+2923 Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D
+2924 Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D
+2925 Aperanton.CleanFieldsInTheFibreOfABlockStepAtEveryOutsideAndTheirFrequency4D
+2926 Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D
+2927 Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D
+All 28 source and probe files match the c46b3b85bd archive
+Root 2915 Aperanton closure including self 17 direct source importers outside aggregate []
+Saved probes, no axioms, union 309 45 ['Classical.choice', 'Quot.sound', 'propext']
+Root 2916 Aperanton closure including self 5 direct source importers outside aggregate []
+Saved probes, no axioms, union 43 10 ['Classical.choice', 'Quot.sound', 'propext']
+2908 includes 2314: True 2908 includes any of those 22 modules: no
+neg_sum_le_jointExcessVar 1 source files (text, incl. comments) ['Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D']
+jointExcessVar_eq_sum_sub_cov 1 source files (text, incl. comments) ['Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D']
+sum_mul_condMean_sub_mean_le 1 source files (text, incl. comments) ['Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D']
+JointExcessVarianceHyp 14 source files (text, incl. comments) 
+clayYangMillsStatement4D_holds 0 source files (text, incl. comments) []
+clayFaithfulYangMillsStatement4D_holds 0 source files (text, incl. comments) []
+clayCompleteYangMills4D_nonempty_of_simple 0 source files (text, incl. comments) []
+clayCompleteFaithfulYangMills4D_nonempty_of_simple 0 source files (text, incl. comments) []
+groundedYangMills4D_nonempty_of_simple 0 source files (text, incl. comments) []
+clayStandard_nonempty 2 source files (text, incl. comments) ['Aperanton.AssemblyLimitDataOnTheComplexNumbers4D', 'Aperanton.MultiscaleUVRGBlockPolymerEngine4D']
+groundedYangMills4DCore_nonempty 1 source files (text, incl. comments) ['Aperanton.ClaySpecTrivialCore4D']
+Top names are a spelling screen only. Imports are a source graph, not a kernel proof trace.

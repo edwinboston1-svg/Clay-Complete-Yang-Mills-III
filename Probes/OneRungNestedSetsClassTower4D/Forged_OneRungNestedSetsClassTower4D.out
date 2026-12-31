@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneRungNestedSetsClassTower4D/Forged_OneRungNestedSetsClassTower4D.lean:17:2: error: Type mismatch
+  stepSetCondExpect_const G hs a β S 2 Vc U
+has type
+  stepSetCondExpect G s a β S (fun x => 2) Vc U = 2
+but is expected to have type
+  stepSetCondExpect G s a β S (fun x => 2) Vc U = 1
+LEAN_RC=1

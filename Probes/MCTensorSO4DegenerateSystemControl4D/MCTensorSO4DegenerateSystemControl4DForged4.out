@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MCTensorSO4DegenerateSystemControl4D/MCTensorSO4DegenerateSystemControl4DForged4.lean:45:48: error: Application type mismatch: The argument
+  hTimeRefl₂
+has type
+  ∀ (n : ℕ) (αs : Fin n → FullChannelIdx4D) (F : ↥(OffDiagSchwartzSubmodule n)),
+    (S_mix₂ n αs) (offDiagO4N n thetaMat4D F) = ↑(∏ i, θ_sign (αs i)) * (S_mix₂ n αs) F
+but is expected to have type
+  ∀ (n : ℕ) (αs : Fin n → FullChannelIdx4D) (F : ↥(OffDiagSchwartzSubmodule n)),
+    (S_mix n αs) (offDiagO4N n thetaMat4D F) = ↑(∏ i, θ_sign (αs i)) * (S_mix n αs) F
+in the application
+  degSys_polyChannelState_eq_zero sys hTimeRefl₂
+LEAN_RC=1

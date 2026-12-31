@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MixCenteredCurvatureRenormTower4D/MixCenteredCurvatureRenormTower4DForged3.lean:73:74: error: Application type mismatch: The argument
+  hMix_zero_bad
+has type
+  ∀ (i j k l : Fin 4) (m : ℕ) (a b c d' : Fin 4), i = j → base.curvQuadMix i j k l m a b c d' = 0
+but is expected to have type
+  ∀ (i j k l : Fin 4) (m : ℕ) (a b c d' : Fin 4), base.curvQuadMix i j k l m a b c d' = 0
+in the application
+  mcMixCentered_latticeChannelObs_eq_of_mix_zero C R_aux N_lat β_lat base hMix_zero_bad
+LEAN_RC=1

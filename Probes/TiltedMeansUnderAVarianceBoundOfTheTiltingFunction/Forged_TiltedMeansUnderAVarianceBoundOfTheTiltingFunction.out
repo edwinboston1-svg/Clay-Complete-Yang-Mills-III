@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TiltedMeansUnderAVarianceBoundOfTheTiltingFunction/Forged_TiltedMeansUnderAVarianceBoundOfTheTiltingFunction.lean:29:2: error: Type mismatch
+  tilt_change_le_var hF hβ hs hmid hvar r₁ r₂
+has type
+  (∫ (x : Ω), F x * Real.exp (r₁ * β x) ∂μ) / ∫ (x : Ω), Real.exp (r₁ * β x) ∂μ -
+      (∫ (x : Ω), F x * Real.exp (r₂ * β x) ∂μ) / ∫ (x : Ω), Real.exp (r₂ * β x) ∂μ ≤
+    |r₁ - r₂| * D * s
+but is expected to have type
+  (∫ (x : Ω), F x * Real.exp (r₁ * β x) ∂μ) / ∫ (x : Ω), Real.exp (r₁ * β x) ∂μ -
+      (∫ (x : Ω), F x * Real.exp (r₂ * β x) ∂μ) / ∫ (x : Ω), Real.exp (r₂ * β x) ∂μ ≤
+    |r₁ - r₂| * D * s / 2
+LEAN_RC=1

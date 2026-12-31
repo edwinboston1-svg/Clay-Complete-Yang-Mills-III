@@ -1,0 +1,8 @@
+the set 1221warea: the root build of 2026-12-21 00:05:34 -05:00 at HEAD 53b281c3c1 plus the module and its root line
+CB_RC=0
+✔ [11213/11214] Built Aperanton (20s)
+Build completed successfully (11214 jobs).
+error lines in the build: 0
+root 1921, SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D: ✔ [10483/10483] Built Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 48 questions, 48 answers, 48 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,13 @@
+'Aperanton.WilsonTieBarrier.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTieRadius.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTieDial.real_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExterior.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExterior.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExterior.tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExterior.at_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExterior.tilted_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExterior.all_tilts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExterior.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExterior.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExterior.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

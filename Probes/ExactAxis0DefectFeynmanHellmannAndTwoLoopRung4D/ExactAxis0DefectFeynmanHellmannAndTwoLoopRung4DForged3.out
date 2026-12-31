@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D/ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4DForged3.lean:43:66: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  β' ≤ β
+but is expected to have type
+  β ≤ β'
+in the application
+  swapDefect4D_rung_of_finiteTime_plaquette_shift G R hβ hβ_bad
+LEAN_RC=1

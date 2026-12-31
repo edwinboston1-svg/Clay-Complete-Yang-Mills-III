@@ -1,0 +1,25 @@
+'Aperanton.EffectiveWeightOfATowerInAnyGauge4D.chain_of_short_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerInAnyGauge4D.Gives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EffectiveWeightOfATowerInAnyGauge4D.gives_cellLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EffectiveWeightOfATowerInAnyGauge4D.siteMean_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerInAnyGauge4D.abs_log_siteMean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerInAnyGauge4D.effWeight_change_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerInAnyGauge4D.gain_congr_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerInAnyGauge4D.effWeight_step_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerInAnyGauge4D.Inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EffectiveWeightOfATowerInAnyGauge4D.effWeight_exchange_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

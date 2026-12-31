@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HandEntry20261209/Forged8_SecondDifferenceFromFirstAlone.lean:24:2: error: Type mismatch
+  htrue
+has type
+  |charPlaq G R xp + charPlaq G R xm - 2 * charPlaq G R x₀| ≤
+    frobNorm 1 * frobNorm (R.ρ xp - R.ρ x₀) ^ 2 + 2 * t ^ 4 +
+      2 * t ^ 2 * (frobNorm (R.ρ x₀ - 1) + frobNorm (R.ρ xp - R.ρ x₀))
+but is expected to have type
+  |charPlaq G R xp + charPlaq G R xm - 2 * charPlaq G R x₀| ≤ frobNorm 1 * frobNorm (R.ρ xp - R.ρ x₀) ^ 2
+LEAN_RC=1

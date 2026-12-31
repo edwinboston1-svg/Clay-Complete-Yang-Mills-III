@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HandEntry20261209/Forged11_SideWallPlaquetteKeptByTheMove.lean:35:2: error: Type mismatch
+  htrue
+has type
+  frobNorm
+      (R.ρ (plaquetteHolonomy4D (transMove hNf σ₀ W U) (blockSite4D X ξ, pq)) -
+        R.ρ (plaquetteHolonomy4D U (blockSite4D X ξ, pq))) =
+    frobNorm
+      (R.ρ (W (X, (↑pq).1)) * R.ρ (farEdgeLoop σ₀ U (X, (↑pq).1) (Function.update ξ (↑pq).1 false) (↑pq).2) -
+        R.ρ (farEdgeLoop σ₀ U (X, (↑pq).1) (Function.update ξ (↑pq).1 false) (↑pq).2) * R.ρ (W (X, (↑pq).1)))
+but is expected to have type
+  frobNorm
+      (R.ρ (plaquetteHolonomy4D (transMove hNf σ₀ W U) (blockSite4D X ξ, pq)) -
+        R.ρ (plaquetteHolonomy4D U (blockSite4D X ξ, pq))) =
+    0
+LEAN_RC=1

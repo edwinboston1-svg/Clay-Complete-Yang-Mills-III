@@ -1,0 +1,10 @@
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.iterTrajExpect_mul_trajCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.trajCondExpect_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.pyrCondExpect_eq_trajCondExpect_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

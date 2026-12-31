@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LayerChainConditionalMeanGlobalSlope4D/Forged_LayerChainConditionalMeanGlobalSlope4D.lean:37:2: error: Type mismatch
+  condMeanV_succ_lipschitz hlt hκ hℓ hlam hBc hh hhb hh_lip N hAc hX hCC y y' hy hy'
+has type
+  |condMeanV D a b A B t h (N + 1) y - condMeanV D a b A B t h (N + 1) y'| ≤
+    chainSlopeConst κ ℓ lam N * √(∑ j, (y j - y' j) ^ 2)
+but is expected to have type
+  |condMeanV D a b A B t h (N + 1) y - condMeanV D a b A B t h (N + 1) y'| ≤
+    chainSlopeConst κ ℓ lam (N + 1) * √(∑ j, (y j - y' j) ^ 2)
+LEAN_RC=1

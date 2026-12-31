@@ -1,0 +1,8 @@
+import Aperanton.RealReadingsAreBlindToTorsionAndAPlaceSeesIt
+
+set_option autoImplicit false
+
+#print axioms Aperanton.RealReadingsAreBlindToTorsionAndAPlaceSeesIt.real_blind_to_torsion
+#print axioms Aperanton.RealReadingsAreBlindToTorsionAndAPlaceSeesIt.real_blind_to_torsion_hom
+#print axioms Aperanton.RealReadingsAreBlindToTorsionAndAPlaceSeesIt.place_sees_torsion
+#print axioms Aperanton.RealReadingsAreBlindToTorsionAndAPlaceSeesIt.nsmul_real_injective

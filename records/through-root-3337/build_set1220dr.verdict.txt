@@ -1,0 +1,8 @@
+the set 1220dr: the root build of 2026-12-20 04:16:01 at HEAD 90af0f9c3f plus the modules and their root lines
+CB_RC=0
+37105:✔ [10960/10961] Built Aperanton (31s)
+37106:Build completed successfully (10961 jobs).
+error lines in the build: 0
+root 1668, DefectBoundsBetweenTheRadiiFromThoseOfTheScalarTower4D: 37072:✔ [10442/10961] Built Aperanton.DefectBoundsBetweenTheRadiiFromThoseOfTheScalarTower4D (182s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 54 questions, 54 answers, 54 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

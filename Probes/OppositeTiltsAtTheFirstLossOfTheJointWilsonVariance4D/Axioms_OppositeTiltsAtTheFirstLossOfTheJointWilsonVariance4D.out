@@ -1,0 +1,50 @@
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.rayPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.rayPrice_mean_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.paired_price_at_first_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.exterior_score_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfTheExcessVarianceIsMinusTheVarianceOfTheConditionalMeans4D.torusTiltMean_jointExcessVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.ymExpect4D_exp_sum_condLogMoment_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.extra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.extra_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.conjugated_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.conjugated_dissipation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.shareFace' depends on axioms: [propext, Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.shared_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.omittedStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.same_depth_at_attachments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

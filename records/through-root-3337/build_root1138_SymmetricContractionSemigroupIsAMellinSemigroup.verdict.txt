@@ -1,0 +1,8 @@
+root 1138, SymmetricContractionSemigroupIsAMellinSemigroup: the root build of 2026-12-10 19:29:37 at HEAD 8646657a03 plus the module and its root line
+CB_RC=0
+37140:✔ [10429/10431] Built Aperanton.SymmetricContractionSemigroupIsAMellinSemigroup (16s)
+37141:✔ [10430/10431] Built Aperanton (16s)
+37142:Build completed successfully (10431 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 7 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.trajCondExpect_finestLevel_eq_stepSetCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.iterTrajBoltzmann_succ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

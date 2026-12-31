@@ -1,0 +1,8 @@
+the set 1220t42: the root build of 2026-12-20 12:18:59 at HEAD e555dc87da plus the module and its root line
+CB_RC=0
+37105:✔ [11023/11024] Built Aperanton (21s)
+37106:Build completed successfully (11024 jobs).
+error lines in the build: 0
+root 1731, ExactContactOfTwoDiscreteHarmonicAverages4D: 37104:✔ [11022/11024] Built Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 30 questions, 30 answers, 30 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

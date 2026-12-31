@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IntegratedSliceLiftFormulaInEveryDirectionKernelFree4D/Forged_IntegratedSliceLiftFormulaInEveryDirectionKernelFree4D.lean:28:2: error: Type mismatch
+  htrue
+has type
+  ∑ i, c i * fibreForceCoord dW α y c t i x = ∑ i, c i * dW i x - blockKernelForce (fun j z => z j) α y c t x
+but is expected to have type
+  ∑ i, c i * fibreForceCoord dW α y c t i x = ∑ i, c i * dW i x
+LEAN_RC=1

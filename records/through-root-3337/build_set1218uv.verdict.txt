@@ -1,0 +1,20 @@
+the set 1218uv: the root build of 2026-12-18 23:37:29 at HEAD e6973a8a89 plus the modules and their root lines
+CB_RC=0
+37109:✔ [10797/10798] Built Aperanton (25s)
+37110:Build completed successfully (10798 jobs).
+error lines in the build: 0
+root 1501, SignedWilsonIntervals4D: 37075:✔ [10744/10798] Built Aperanton.SignedWilsonIntervals4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1502, SparseWilsonGrid4D: 37108:✔ [10753/10798] Built Aperanton.SparseWilsonGrid4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1503, FullEnergySpectrum4D: 36864:✔ [10013/10798] Built Aperanton.FullEnergySpectrum4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1504, MixedDomainFields4D: 36881:✔ [10019/10798] Built Aperanton.MixedDomainFields4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1505, OnePhysicalTorusSequence4D: 37074:✔ [10716/10798] Built Aperanton.OnePhysicalTorusSequence4D (989s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,8 @@
+the set 1220wt52: the root build of 2026-12-20 02:31:43 at HEAD f443a2c465 plus the module and its root line
+CB_RC=0
+37105:✔ [10935/10936] Built Aperanton (20s)
+37106:Build completed successfully (10936 jobs).
+error lines in the build: 0
+root 1643, AConjugationStableRingOfWilsonPhaseFunctionsWithQuadraticError4D: 37104:✔ [10934/10936] Built Aperanton.AConjugationStableRingOfWilsonPhaseFunctionsWithQuadraticError4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MonopoleFreeCosetIsingAndThinVortexFreeze4D/MonopoleFreeCosetIsingAndThinVortexFreeze4DForged3.lean:31:2: error: Type mismatch
+  gks_first_walshNonneg_exp
+has type
+  IsWalshNonneg H → IsWalshNonneg fun σ ↦ Real.exp (H σ)
+but is expected to have type
+  IsWalshNonneg fun σ ↦ Real.exp (H σ)
+LEAN_RC=1

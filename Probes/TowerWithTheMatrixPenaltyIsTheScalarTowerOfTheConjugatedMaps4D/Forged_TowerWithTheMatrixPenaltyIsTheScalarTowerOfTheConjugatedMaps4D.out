@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D/Forged_TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.lean:27:2: error: Type mismatch
+  (jn_cQ_mul_jn_cQd_le ht ht1 M c T k).left
+has type
+  jn (opLevelNorm (levelIdx M)) t k (k + 1) (cQ M c T k) * jn (opLevelNorm (levelIdx M)) t (k + 1) k (cQd M c T k) ≤
+    49 / 100
+but is expected to have type
+  jn (opLevelNorm (levelIdx M)) t k (k + 1) (cQ M c T k) * jn (opLevelNorm (levelIdx M)) t (k + 1) k (cQd M c T k) ≤
+    48 / 100
+LEAN_RC=1

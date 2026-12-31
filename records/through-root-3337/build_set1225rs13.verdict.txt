@@ -1,0 +1,8 @@
+AnExactTwoLoopAdvanceBetweenTheFirstCrossingsOfSuccessiveWilsonBoxes4D. start 2026-12-25 23:08:53 at 7f7fdcd487
+CB_RC=0 (lake build Aperanton.AnExactTwoLoopAdvanceBetweenTheFirstCrossingsOfSuccessiveWilsonBoxes4D)
+✔ [10528/10528] Built Aperanton.AnExactTwoLoopAdvanceBetweenTheFirstCrossingsOfSuccessiveWilsonBoxes4D (26s)
+Build completed successfully (10528 jobs).
+2691 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs13.out)
+Axiom probe LEAN_RC=0. 9 answers. 9 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs13.fg.lean.
+SHA256 5dbb556247f708350fc633b84c75a18a8ed996e25c96676cc5e558b6e4c87c90

@@ -1,0 +1,7 @@
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeldProbe.kat1_su2_tiltSlope_second_deriv_and_slack1200' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeldProbe.kat2_su2_rescaled_carrier_casimir_mismatch_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,151 @@
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.linkSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.siteFour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.linkSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.siteFour_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.sqrt_first_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.sqrt_second_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.sqrt_dev_le_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.dev_le_of_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.two_sum_three_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.sum_dev_sq_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.linkSq_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.siteFour_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.rotDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.flatDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.rotSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.flatSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.flatSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.norm_rotate_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.abs_linkSq_rot_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.cross_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.wide_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.thin_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.rotErr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.abs_cross_link_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.sum_dev_mul_rotErr_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.sum_links_const_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.abs_cross_energy_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.siteFour_le_of_sum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.exists_unit_mul_eq_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.sum_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.exists_least_letters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.boxSum_le_of_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.cross_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.wide_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.thin_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.thin_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.re_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.norm_trial_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.incSum_le_of_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.siteFour_thin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.letter_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.arcOf_turn_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.linkSq_wide_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.sq_norm_le_siteFour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.trialSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.trial_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.cross_least_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.cross_energy_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfOneCubeOverTheFourPointsOfAParallelogram4D.one_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

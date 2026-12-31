@@ -1,0 +1,34 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SignedBoundaryActionDuhamelAndGaussCancelHoffB4D/SignedBoundaryActionDuhamelAndGaussCancelHoffB4DForged3.lean:133:4: error: Application type mismatch: The argument
+  hzero_gf
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      max R₀ 1 < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ∀ W ∈ roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R,
+            |duhamelDomCov SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                  (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W) 1
+                  (combFixedConfig4D (twoLoopTorusSide M₁ K m) W) 0
+                  (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq 0)
+                  (domBdryActionCenteredDiff4D su2FaithfulCarrierRSGT.wilsonPlaq (twoLoopTorusSide M₁ K m)
+                    (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W)
+                    (combFixedConfig4D (twoLoopTorusSide M₁ K m) W))| ≤
+              C_dip / (β_sc m ^ 2 * ↑R ^ 3) + C_lin / (β_sc m * ↑R ^ 4) * Φ_lin m R W
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      max R₀ 1 < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ∀ W ∈ roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R,
+            |duhamelDomCov SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                  (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W) 1
+                  (combFixedConfig4D (twoLoopTorusSide M₁ K m) W) 0
+                  (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq 0)
+                  (domBdryActionCenteredDiff4D su2FaithfulCarrierRSGT.wilsonPlaq (twoLoopTorusSide M₁ K m)
+                    (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W)
+                    (combFixedConfig4D (twoLoopTorusSide M₁ K m) W))| ≤
+              C_dip / (β_sc m ^ 2 * ↑R ^ 4) + C_lin / (β_sc m * ↑R ^ 4) * Φ_lin m R W
+in the application
+  hoffB_hlfFree_of_combFixed_zeroEndpoint_and_covVariation su2FaithfulCarrierRSGT R₀ hℓ hC_mgf hC_lin hC_quad hM_ext hδ₀
+    huv_pos huv_le1 hK_top hβ_top Φ_lin Φ_quad hΦ_lin_meas hΦ_quad_meas hΦ_lin_bdd hΦ_quad_bdd hzero_gf
+LEAN_RC=1

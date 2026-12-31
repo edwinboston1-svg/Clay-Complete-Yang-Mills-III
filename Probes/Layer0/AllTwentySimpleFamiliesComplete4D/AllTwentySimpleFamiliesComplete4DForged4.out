@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/AllTwentySimpleFamiliesComplete4D/AllTwentySimpleFamiliesComplete4DForged4.lean:22:51: error: Application type mismatch: The argument
+  so3IsCompactConnectedSimpleLieGroup
+has type
+  ClayYangMillsDefs.IsCompactConnectedSimpleLieGroup (SONGroup 3)
+but is expected to have type
+  ClayYangMillsDefs.IsCompactConnectedSimpleLieGroup (LatticeGaugeModel4D.SU2Group × LatticeGaugeModel4D.SU2Group)
+in the application
+  IsEmpty.false so3IsCompactConnectedSimpleLieGroup
+LEAN_RC=1

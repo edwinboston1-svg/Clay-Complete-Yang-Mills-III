@@ -1,0 +1,23 @@
+Set 1227held9200, root 3020. 2026-12-27T19:42:45-05:00. Initial build tree 548c2b1005b6431cb6758cfc5eb68cc930922fdc.
+Module TheProjectedSignedWilsonScoreOnFlatCubesAtEveryHeldExterior4D
+Signed score on the small energy event at every exterior of a filling containing the free edges. No estimate on its complement.
+CB_RC=0
+✔ [10713/10713] Built Aperanton.TheProjectedSignedWilsonScoreOnFlatCubesAtEveryHeldExterior4D (28s)
+Build completed successfully (10713 jobs).
+LAKE_RC=0
+Joined entire candidate root with no omissions plus all three additions, LEAN_RC=0, base d419f19f1828de4b9bad1df74913f1f435a5903f.
+Axioms on the built module, 10 replies restricted to propext, Classical.choice, Quot.sound, or none. LEAN_RC=0.
+Negative controls against the imports, LEAN_RC=1. Four type mismatches. Increased exterior multiplier, doubled toll and rate, omitted denominator.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/held/forged.lean:42:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/held/forged.lean:53:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/held/forged.lean:67:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/held/forged.lean:86:2: error: Type mismatch
+6a1a9d0ea260036993526813447112e4646441b938a04ea39e53ed94cdc5e90c *LEAN/aperanton/Aperanton/TheProjectedSignedWilsonScoreOnFlatCubesAtEveryHeldExterior4D.lean
+a683e01c4e7b019b9bae96d6581455adca94504566479e7b9609698da4ba0ec1 *LEAN/aperanton/Probes/TheProjectedSignedWilsonScoreOnFlatCubesAtEveryHeldExterior4D/Axioms_TheProjectedSignedWilsonScoreOnFlatCubesAtEveryHeldExterior4D.lean
+9e2bc416c4723aa9334c725a636e2090108005806b647e2c3c4b98aa105b2b5b *LEAN/aperanton/Probes/TheProjectedSignedWilsonScoreOnFlatCubesAtEveryHeldExterior4D/Axioms_TheProjectedSignedWilsonScoreOnFlatCubesAtEveryHeldExterior4D.out
+ecf9fbb4d6e7e21a3d738fad36b52fcb4cea8d9a24b59662d404b8b16ab78d33 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/pair/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/pair/joined.out
+a75eea78578bf532223f17eb1feea311faebed7fabe4e55e8eb261fbf54a8a13 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/held/forged.lean
+7edc2dbf179183a21b1699b7c2f30e307d2b26ae789c212ca36ba8a91fe4d175 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/held/forged.out
+926c00dfffd22bef82f51a049bf46182ff019f4e61a6eaaf7aa5a2992880df5a */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/pair/build.out
+659783da668f3cf6f573d61079003e254ccdbddae3069abfcf3951754d7d3885 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheProjectedSignedWilsonScoreOnFlatCubesAtEveryHeldExterior4D.olean

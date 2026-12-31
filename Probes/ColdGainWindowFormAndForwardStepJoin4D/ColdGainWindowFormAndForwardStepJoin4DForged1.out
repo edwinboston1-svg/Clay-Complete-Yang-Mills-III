@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdGainWindowFormAndForwardStepJoin4D/ColdGainWindowFormAndForwardStepJoin4DForged1.lean:14:80: error: Type mismatch
+  h
+has type
+  ColdGainOn A β₁
+but is expected to have type
+  WindowForwardStep A
+LEAN_RC=1

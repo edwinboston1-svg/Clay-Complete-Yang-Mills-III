@@ -1,0 +1,20 @@
+'Aperanton.CubicPhaseCollapsesAtThreeAndCoherenceIsNotTheResource.third_difference_cube' depends on axioms: [propext]
+'Aperanton.CubicPhaseCollapsesAtThreeAndCoherenceIsNotTheResource.third_difference_quadratic' depends on axioms: [propext]
+'Aperanton.CubicPhaseCollapsesAtThreeAndCoherenceIsNotTheResource.cube_eq_self_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicPhaseCollapsesAtThreeAndCoherenceIsNotTheResource.six_eq_zero_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicPhaseCollapsesAtThreeAndCoherenceIsNotTheResource.cube_ne_self_five' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CubicPhaseCollapsesAtThreeAndCoherenceIsNotTheResource.cube_ne_self_seven' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CubicPhaseCollapsesAtThreeAndCoherenceIsNotTheResource.six_ne_zero_five' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CubicPhaseCollapsesAtThreeAndCoherenceIsNotTheResource.six_ne_zero_seven' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CubicPhaseCollapsesAtThreeAndCoherenceIsNotTheResource.pow_prime_eq_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

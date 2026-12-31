@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D/Forged_CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.lean:36:2: error: Type mismatch
+  htrue
+has type
+  (κ * boxProbExpect (D + 1) a b u fun x => (x 0 - m) ^ 3) =
+    (-((boxProbExpect (D + 1) a b u fun x => (x 0 - m) ^ 2 * (du x - κ * x 0)) -
+            (boxProbExpect (D + 1) a b u fun x => (x 0 - m) ^ 2) *
+              boxProbExpect (D + 1) a b u fun x => du x - κ * x 0) +
+        ((faceWeight D a b u b - faceWeight D a b u a) / boxIterIntegral (D + 1) a b fun x => Real.exp (-u x)) *
+          boxProbExpect (D + 1) a b u fun x => (x 0 - m) ^ 2) -
+      ((b - m) ^ 2 * faceWeight D a b u b - (a - m) ^ 2 * faceWeight D a b u a) /
+        boxIterIntegral (D + 1) a b fun x => Real.exp (-u x)
+but is expected to have type
+  (κ * boxProbExpect (D + 1) a b u fun x => (x 0 - m) ^ 3) =
+    -((boxProbExpect (D + 1) a b u fun x => (x 0 - m) ^ 2 * (du x - κ * x 0)) -
+        (boxProbExpect (D + 1) a b u fun x => (x 0 - m) ^ 2) * boxProbExpect (D + 1) a b u fun x => du x - κ * x 0)
+LEAN_RC=1

@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IteratedDressedDescentAndPostBulkWindowUNB4D/IteratedDressedDescentAndPostBulkWindowUNB4DForged2.lean:27:26: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  0 < β
+but is expected to have type
+  30 ≤ β
+in the application
+  su2_postBulk_negTrace_exp_le_and_so3_blind_foil.right.right.right.right (0, plane01_4D) rfl (le_refl 2) rfl
+    (le_refl 2) 2 (Fin.ne_of_val_ne (Nat.succ_ne_zero 1))
+    (Fin.ne_of_val_ne (Nat.succ_ne_succ_iff.mpr (Nat.succ_ne_zero 0))) (Nat.le_add_left 2 2) hβ_bad
+LEAN_RC=1

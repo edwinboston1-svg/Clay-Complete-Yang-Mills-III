@@ -1,0 +1,8 @@
+the set 1220gq: the root build of 2026-12-20 00:45:22 at HEAD e1e419b0e2 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10898/10899] Built Aperanton (17s)
+37106:Build completed successfully (10899 jobs).
+error lines in the build: 0
+root 1606, StatementOfTheTargetFromOneTorusSequencePerGroupWithItsGreatestGap4D: 37104:✔ [10897/10899] Built Aperanton.StatementOfTheTargetFromOneTorusSequencePerGroupWithItsGreatestGap4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 2 questions, 2 answers, 2 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

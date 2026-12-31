@@ -1,0 +1,47 @@
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.rough_le_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.certOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.measurable_certOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.NearAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.step_slots_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.step_certOf_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.step_costs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.one_le_certOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.certOf_start_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.mean_le_of_plan_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.sum_joins_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.sum_insert_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.sum_trees_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.sum_chains_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.sum_family_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.RareAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.ForgetsAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.rareAt_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.forgetsAt_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.forgets_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.RareAt.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.ForgetsAt.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.nearAt_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.rough_family_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.exchange_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeWithNumbersOfEachLevel4D.exchange_levels_both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

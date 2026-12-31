@@ -1,0 +1,8 @@
+the set 1214eg: the root build of 2026-12-16 00:43:53 at HEAD a63f56db95 plus the modules and their root lines
+CB_RC=0
+37057:✔ [10684/10685] Built Aperanton (16s)
+37058:Build completed successfully (10685 jobs).
+error lines in the build: 0
+root 1392, VolumeFreeComparisonPerturbationAndBulkCancellation4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

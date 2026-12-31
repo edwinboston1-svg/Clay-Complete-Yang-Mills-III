@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TopOfTheGaussianTowerSettlesAtAGeometricRate4D/Forged_TopOfTheGaussianTowerSettlesAtAGeometricRate4D.lean:27:2: error: Type mismatch
+  (inv_descend κ Q Qd b hb hQd k H h).right
+has type
+  (descend κ Q Qd b k H)⁻¹ = push κ Q Qd (fun j => constHom (↑(b j))⁻¹) k H⁻¹
+but is expected to have type
+  (descend κ Q Qd b k H)⁻¹ = push κ Q Qd (fun j => constHom (↑(b j))⁻¹) k H
+LEAN_RC=1

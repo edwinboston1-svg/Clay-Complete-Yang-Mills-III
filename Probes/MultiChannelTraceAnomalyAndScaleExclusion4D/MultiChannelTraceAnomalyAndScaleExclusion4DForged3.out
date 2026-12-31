@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelTraceAnomalyAndScaleExclusion4D/MultiChannelTraceAnomalyAndScaleExclusion4DForged3.lean:36:11: error: Application type mismatch: The argument
+  hc_bad
+has type
+  0 ≤ c_anom
+but is expected to have type
+  c_anom ≠ 0
+in the application
+  trace_anomaly_obstruction_and_spectral_positivity c_anom hc_bad
+LEAN_RC=1

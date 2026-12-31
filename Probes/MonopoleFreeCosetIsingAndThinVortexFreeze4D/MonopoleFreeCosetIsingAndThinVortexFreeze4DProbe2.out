@@ -1,0 +1,19 @@
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4DProbe2.unbent_forged1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4DProbe2.unbent_forged2_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4DProbe2.unbent_forged3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4DProbe2.unbent_forged4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4DProbe2.k_mfci1c_mfci1d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4DProbe2.k_join_mfci1c_mfci2c' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

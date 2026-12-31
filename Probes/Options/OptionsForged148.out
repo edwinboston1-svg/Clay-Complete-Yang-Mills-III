@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged148.lean:18:40: error: Application type mismatch: The argument
+  hkq
+has type
+  k ≤ ↑q
+but is expected to have type
+  k < ↑q
+in the application
+  plaqCubeCellField_notNegHalf s hq hk0 hkq
+LEAN_RC=1

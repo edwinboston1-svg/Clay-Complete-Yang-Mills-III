@@ -1,0 +1,22 @@
+'Aperanton.PredictiveAngular4D.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.scale_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.joint_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.posterior_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.localRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.local_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.three_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.star_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.cell_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.finite_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.flagged_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.dual_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.finiteTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PredictiveAngular4D.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.staple_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarsePlaquetteIsPaidByTheNoiseOfItsSidesAndTheFramesOfItsCorners4D.charPlaq_mul_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

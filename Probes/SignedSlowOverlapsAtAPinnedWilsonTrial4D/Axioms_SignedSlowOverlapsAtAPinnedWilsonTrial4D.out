@@ -1,0 +1,58 @@
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.direction_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.direction_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.direction_fast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.lines_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.lines_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.projected_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.lines_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.step_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.traverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.product_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.signed_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.missing_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.register' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.shell_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.redraw_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.uniform_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.localized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

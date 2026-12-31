@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelOSReconstruction4D/MultiChannelOSReconstruction4DForged4.lean:27:2: error: Type mismatch
+  mcOS_hcont hmc x
+has type
+  Tendsto (fun ε ↦ ((mcOSData hmc).S x) (((mcOSData hmc).shift ε) x)) (𝓝[>] 0) (𝓝 (((mcOSData hmc).S x) x))
+but is expected to have type
+  Tendsto (fun ε ↦ ((mcOSData hmc).S x) (((mcOSData hmc).shift ε) x)) atTop (𝓝 (((mcOSData hmc).S x) x))
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BlockedWeightSchurExtraction4D/BlockedWeightSchurExtraction4DForged2.lean:33:80: error: Application type mismatch: The argument
+  hβ_hi_bad
+has type
+  β ≤ 2 * β_target
+but is expected to have type
+  β ≤ β_target
+in the application
+  bareWilson_mem_schurUVTargetBall G L M₀ hβ_lo hβ_hi_bad
+LEAN_RC=1

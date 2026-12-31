@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelEuclideanWardOPEAndCP104D/MultiChannelEuclideanWardOPEAndCP104DForged2.lean:36:48: error: Application type mismatch: The argument
+  hu1_bad
+has type
+  0 ≤ euclidNorm4 u₁
+but is expected to have type
+  euclidNorm4 u₁ = 1
+in the application
+  clayComplete_ope_identity_uv_isotropy Q u₁ u₂ hu1_bad
+LEAN_RC=1

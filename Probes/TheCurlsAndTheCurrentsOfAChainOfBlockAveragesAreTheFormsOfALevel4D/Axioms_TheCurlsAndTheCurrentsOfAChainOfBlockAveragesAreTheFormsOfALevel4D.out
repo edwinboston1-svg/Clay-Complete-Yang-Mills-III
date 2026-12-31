@@ -1,0 +1,63 @@
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.inv_le_mul_inv_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.nearWeights_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.slopedWeights_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.cellOf' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.levelWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.exp_cell_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.inv_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.wNormSq_eq_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.ChainIndex' does not depend on any axioms
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.chainForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.chainPlace' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.chainForm_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.chainForm_inr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.sum_chainForm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.plaqSum_eq_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.chainNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.avgConst_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.chainForm_null' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.chainForm_fall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.chainForm_sees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.levelForms_of_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCurlsAndTheCurrentsOfAChainOfBlockAveragesAreTheFormsOfALevel4D.exists_levelForms_offset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

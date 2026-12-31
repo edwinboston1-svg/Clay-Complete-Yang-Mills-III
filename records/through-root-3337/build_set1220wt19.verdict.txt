@@ -1,0 +1,8 @@
+the set 1220wt19: the root build of 2026-12-20 01:40:39 at HEAD 70f3c34891 plus the module and its root line
+CB_RC=0
+37105:✔ [10917/10918] Built Aperanton (21s)
+37106:Build completed successfully (10918 jobs).
+error lines in the build: 0
+root 1625, AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D: 37104:✔ [10916/10918] Built Aperanton.AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D (17s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

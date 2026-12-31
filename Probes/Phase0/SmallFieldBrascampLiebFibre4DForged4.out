@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Phase0/SmallFieldBrascampLiebFibre4DForged4.lean:22:5: error: Application type mismatch: The argument
+  (doubled_cover_log_det_diff_le K hTh hTf hq0 hq1 heig_h heig_f hc).right.right
+has type
+  |2 * (-(1 / 2) * Real.log (c • (1 - cyclicLocalMat L_c K)).det) -
+        -(1 / 2) * Real.log (c • (1 - cyclicLocalMat (2 * L_c) K)).det| ≤
+    2 * ↑(Fintype.card Unit) * q ^ L_c / (1 - q)
+but is expected to have type
+  |2 * (-(1 / 2) * Real.log (c • (1 - cyclicLocalMat L_c K)).det) -
+        -(1 / 2) * Real.log (c • (1 - cyclicLocalMat (2 * L_c) K)).det| ≤
+    1 * ↑(Fintype.card Unit) * q ^ L_c / (1 - q)
+in the application
+  id (doubled_cover_log_det_diff_le K hTh hTf hq0 hq1 heig_h heig_f hc).right.right
+LEAN_RC=1

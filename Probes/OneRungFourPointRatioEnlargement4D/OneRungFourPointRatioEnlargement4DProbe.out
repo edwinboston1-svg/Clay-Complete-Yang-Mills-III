@@ -1,0 +1,7 @@
+'Aperanton.OneRungFourPointRatioEnlargement4D.stepSetIntegral_fourPoint_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungFourPointRatioEnlargement4D.stepSetCondExpect_two_sided_of_fourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

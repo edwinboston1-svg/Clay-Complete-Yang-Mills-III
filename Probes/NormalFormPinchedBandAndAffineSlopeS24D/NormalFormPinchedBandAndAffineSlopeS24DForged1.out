@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NormalFormPinchedBandAndAffineSlopeS24D/NormalFormPinchedBandAndAffineSlopeS24DForged1.lean:29:2: error: Type mismatch
+  htrue
+has type
+  ¬Tendsto (fun x => 1) atTop atTop
+but is expected to have type
+  Tendsto (fun x => 1) atTop atTop
+LEAN_RC=1

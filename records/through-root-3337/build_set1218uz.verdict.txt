@@ -1,0 +1,16 @@
+the changed texts of 3 module(s): the root build of 2026-12-18 23:43:39 at HEAD 97fcb728f3 plus the changes, 1505 root lines
+modules: KantorovichDobrushinAndS3Hessian4D CrossoverColdWindowKantorovichEngine4D CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D
+  KantorovichDobrushinAndS3Hessian4D: base blob 6438e6cc605508aa110a0bde3206bcbda3cf461c, entered text sha256 01d0585844097ebfaa14b1696f17faaeaa7cbf8fa3f0b79b60685fa14a458ba6, 781 lines; 36096:✔ [9966/10798] Built Aperanton.KantorovichDobrushinAndS3Hessian4D (21s)
+    warning lines in the build that name it: 0
+  CrossoverColdWindowKantorovichEngine4D: base blob 3c2c9891831704eb595dd11ef45fad4182d78ba5, entered text sha256 a2d85d49083e1f1dc36baeb907f43b304ea43ce3498ed34c8493f9e899f78eff, 2559 lines; 37105:✔ [10742/10798] Built Aperanton.CrossoverColdWindowKantorovichEngine4D (25s)
+    warning lines in the build that name it: 0
+  CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D: base blob 967f7597df044bd20e0503a636e7847c31840e90, entered text sha256 138dc963f5cafdb0a2eb411927cdd47f798f9ebf425cbc0056e08233ac73f51f, 2560 lines; 37106:✔ [10790/10798] Built Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D (19s)
+    warning lines in the build that name it: 0
+CB_RC=0
+37107:✔ [10797/10798] Built Aperanton (16s)
+37108:Build completed successfully (10798 jobs).
+modules built in this build: 3
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_KantorovichDobrushinAndS3Hessian4D: LEAN_RC=0, 11 asked, 11 on axioms (all inside the three), 0 on none; Axioms_CrossoverColdWindowKantorovichEngine4D: LEAN_RC=0, 52 asked, 51 on axioms (all inside the three), 1 on none; Axioms_CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D: LEAN_RC=0, 98 asked, 98 on axioms (all inside the three), 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]
+the text of root 1407 compiled again alone before the build (set_1218uz/recheck_1407.lean, a copy of the working text, sha256 a2d85d49083e1f1dc36baeb907f43b304ea43ce3498ed34c8493f9e899f78eff): ended 2026-12-18 23:40:35, LEAN_RC=0, error lines 0, warning lines 0, at HEAD 97fcb728f3, against the library's text of root 1293 at blob 6438e6cc605508aa110a0bde3206bcbda3cf461c

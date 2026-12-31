@@ -1,0 +1,20 @@
+Probes/Options/CompanionSpecsProbe.lean:62:36: error: unexpected token 'ᵀ'; expected ')', ',' or ':'
+Probes/Options/CompanionSpecsProbe.lean:76:18: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Probes/Options/CompanionSpecsProbe.lean:77:18: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Probes/Options/CompanionSpecsProbe.lean:76:18: warning: Unused tactic linter: `simp` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probes/Options/CompanionSpecsProbe.lean:77:18: warning: Unused tactic linter: `simp` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Aperanton.Probes.CompanionSpecs.k50_equal_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.CompanionSpecs.k50_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.CompanionSpecs.k51_two_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Probes/Options/CompanionSpecsProbe.lean:95:14: error(lean.unknownIdentifier): Unknown constant `Aperanton.Probes.CompanionSpecs.k51_matrix`
+'Aperanton.Probes.CompanionSpecs.k52_concentrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.CompanionSpecs.k53_su2' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=1

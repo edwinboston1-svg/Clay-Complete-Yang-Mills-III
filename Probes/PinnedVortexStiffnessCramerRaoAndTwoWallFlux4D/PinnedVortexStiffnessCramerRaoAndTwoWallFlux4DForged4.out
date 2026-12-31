@@ -1,0 +1,25 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D/PinnedVortexStiffnessCramerRaoAndTwoWallFlux4DForged4.lean:36:59: error: Application type mismatch: The argument
+  h11
+has type
+  ∀ (B : ℝ),
+    ∃ β L,
+      ∃ (hL : NeZero L),
+        ∃ n,
+          B ≤ β ∧
+            0 ≤ β ∧
+              11 ≤ n ∧
+                SectorCold (secH SU2Group su2FundRep β L su2Twist) (secF SU2Group su2FundRep β L su2Twist) 0 (1 / 160) ∧
+                  HasTwoWallSlabFactorization SU2Group (charPlaq SU2Group su2FundRep) β (boxHalf4D L) su2Twist n 3
+but is expected to have type
+  ∀ (B : ℝ),
+    ∃ β L,
+      ∃ (hL : NeZero L),
+        ∃ n,
+          B ≤ β ∧
+            0 ≤ β ∧
+              12 ≤ n ∧
+                SectorCold (secH SU2Group su2FundRep β L su2Twist) (secF SU2Group su2FundRep β L su2Twist) 0 (1 / 160) ∧
+                  HasTwoWallSlabFactorization SU2Group (charPlaq SU2Group su2FundRep) β (boxHalf4D L) su2Twist n 3
+in the application
+  su2_twoWall_twelveSlabs_unboundedCold_of_neutralCold160 h11
+LEAN_RC=1

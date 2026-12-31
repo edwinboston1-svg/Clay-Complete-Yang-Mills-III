@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AllArityVladimirovSpectrumCondition4D/AllArityVladimirovSpectrumCondition4DForged1.lean:47:4: error: Application type mismatch: The argument
+  hsupp_abs
+has type
+  ∀ (q : EuclideanSpace ℝ (Fin (m + 1) × Fin 4)),
+    (𝓕 ((SchwartzMap.compCLMOfContinuousLinearEquiv ℂ (toEucN (m + 1)).symm) F)) q ≠ 0 →
+      δ ≤ 2 * Real.pi * |inner ℝ q ((toEucN (m + 1)) (stepShiftVec m j₀ η))|
+but is expected to have type
+  ∀ (q : EuclideanSpace ℝ (Fin (m + 1) × Fin 4)),
+    (𝓕 ((SchwartzMap.compCLMOfContinuousLinearEquiv ℂ (toEucN (m + 1)).symm) F)) q ≠ 0 →
+      δ ≤ 2 * Real.pi * inner ℝ q ((toEucN (m + 1)) (stepShiftVec m j₀ η))
+in the application
+  tubeBoundaryWightman_eq_zero_of_gapFourier_offCone hT_holo hT_poly hη j₀ hδ F hsupp_abs
+LEAN_RC=1

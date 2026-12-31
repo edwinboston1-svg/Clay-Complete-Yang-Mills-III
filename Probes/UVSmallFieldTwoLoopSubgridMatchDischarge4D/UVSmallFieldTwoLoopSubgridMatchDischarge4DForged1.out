@@ -1,0 +1,19 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSmallFieldTwoLoopSubgridMatchDischarge4D/UVSmallFieldTwoLoopSubgridMatchDischarge4DForged1.lean:39:2: error: Type mismatch
+  (unalignedCoarseRounding_singleLogDepth_pos_floor_foil one_pos Nat.one_pos one_pos ?m.109 one_pos).right.right
+has type
+  ¬Tendsto
+      (fun r =>
+        have s₁ := movingOctaveSel 1 1 (logSubgridDepth r) r;
+        have a₁ := twoLoopSpacing 1 1 s₁;
+        twoLoopMatchWeight (51 / 121) 1 r *
+          |twoLoopModelRadial 1 (51 / 121) 1 (r + a₁ / 2) - twoLoopModelRadial 1 (51 / 121) 1 r|)
+      (𝓝[>] 0) (𝓝 0)
+but is expected to have type
+  Tendsto
+    (fun r =>
+      let s₁ := movingOctaveSel 1 1 (logSubgridDepth r) r;
+      let a₁ := twoLoopSpacing 1 1 s₁;
+      twoLoopMatchWeight (51 / 121) 1 r *
+        |twoLoopModelRadial 1 (51 / 121) 1 (r + a₁ / 2) - twoLoopModelRadial 1 (51 / 121) 1 r|)
+    (𝓝[>] 0) (𝓝 0)
+LEAN_RC=1

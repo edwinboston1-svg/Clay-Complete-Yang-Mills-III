@@ -1,0 +1,602 @@
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.Obs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.symmetry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.left_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.right_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.left_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.right_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.left_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.right_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.left_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.right_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.energy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.energy_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.energy_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.energy_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.energy_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.eq_zero_of_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.dot_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.dot_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.move_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.draw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.swap_draw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.reads_draw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.draw_fixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.fewer_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.absorb_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.absorb_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.draw_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.draw_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.draw_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.draw_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.residual_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.best_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.rad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.shifted_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.face_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.cubeMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.one_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.layer_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.cube_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.cube_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.dropSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.drop_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.drop_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.redraw_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.local_draw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.closure_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.pinned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.hidden' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.evenSite' does not depend on any axioms
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.next_site' depends on axioms: [propext, Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.retained_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.retained_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.refresh_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.refresh_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.hidden_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.hidden_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.odd_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.outside_draw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.join_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.split_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc_away' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inc_later' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.odd_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.noise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.cost_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.charge_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.earlier_erased' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.later_erased' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.other_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.fit_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.fit_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.bridge_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.cost_and_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.nearWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.nearError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.odd_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.next_odd_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.near_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.oldError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.old_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.bridge_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.old_minus_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.old_error_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.innerPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inner_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.theta_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.reverse_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inner_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.equal_drop_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.IsRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.load' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.penalty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.dot_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.sum_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.separated_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inner_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inner_row_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inner_bessel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inner_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.local_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.formCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.real_duality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.row_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.bath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.bath_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.defect_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.bath_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.bath_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.bath_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.bath_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.bath_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.path_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.path_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.path_step_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.path_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.heads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.lagForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.lag_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.lag_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.decay_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.lag_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.decay_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.decay_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.decay_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.decay_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.decay_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.decay_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.time_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.decay_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.lag_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.signed_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.defect_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.row_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.row_dot_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.trial_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.InnerInput' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.inner_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.predictor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.forcing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.predictor_noise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.twoLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.twoLoss_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.twoLoss_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.two_head_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.relaxation_of_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.hidden_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.record_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.record_next_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.noise_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.other_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.atSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.delta_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.edge_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.jump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.edge_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.edge_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.record_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.start_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.end_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.row_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.depth' does not depend on any axioms
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.first' does not depend on any axioms
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.count' does not depend on any axioms
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.count_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.cuts_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.first_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.cuts_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.cuts_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.terminal_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.draw_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.bath_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.input_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.filtered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.filtered_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D.physical_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

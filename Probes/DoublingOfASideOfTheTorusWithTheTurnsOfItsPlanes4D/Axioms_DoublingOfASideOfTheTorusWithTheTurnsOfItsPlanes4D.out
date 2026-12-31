@@ -1,0 +1,115 @@
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.Pl' does not depend on any axioms
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.timePl' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.spacePl' does not depend on any axioms
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.corner' depends on axioms: [propext, Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.IsPlaneWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.cornerPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.cornerPartition_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.plaqPartition_perm_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.permTwist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.permTwist_mem_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.permTwist_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.permTwist_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.corner_mem_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.permPlane4D_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.permPlane4D_of_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.cornerPartition_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.planeLinks' depends on axioms: [propext, Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.eq_cons4' depends on axioms: [propext, Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.cornerPartition_double_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.cornerPartition_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.p01' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.p02' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.p03' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.p12' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.p13' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.p23' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.forall_pl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.six' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.six_p03' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.six_p02' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.six_p23' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.six_p01' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.six_p12' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.six_p13' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.six_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.box1' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.box2' depends on axioms: [propext]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.instNeZeroBox1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.instNeZeroBox2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.torusZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.threeMeans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.cornerPartition_halfBox_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.isPlaneWeight_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.cornerPartition_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.wilsonPartition4D_halfBox_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.su2Sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.su2Sign_mem_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.su2Sign_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.su2TorusZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.su2_halfBox_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.threeMeans_zmod2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfASideOfTheTorusWithTheTurnsOfItsPlanes4D.su2_swapDefect4D_le_torus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

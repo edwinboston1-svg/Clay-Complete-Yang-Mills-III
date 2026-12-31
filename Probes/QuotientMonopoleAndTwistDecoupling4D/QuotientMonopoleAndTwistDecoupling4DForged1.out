@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientMonopoleAndTwistDecoupling4D/QuotientMonopoleAndTwistDecoupling4DForged1.lean:57:59: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  0 ≤ β
+but is expected to have type
+  1 ≤ β
+in the application
+  hsingle hβ_bad
+LEAN_RC=1

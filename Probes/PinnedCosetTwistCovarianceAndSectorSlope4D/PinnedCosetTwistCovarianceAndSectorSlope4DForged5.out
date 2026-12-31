@@ -1,0 +1,21 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedCosetTwistCovarianceAndSectorSlope4D/PinnedCosetTwistCovarianceAndSectorSlope4DForged5.lean:71:36: error: Application type mismatch: The argument
+  hneut_bent
+has type
+  ∀ (k L : ℕ) [inst : NeZero L] (β : ℝ),
+    L = 2 ^ k * (2 * M₀) →
+      lastColdOf G L₀ L ≤ β →
+        swapDefect4D G L₀.carrier.wilsonPlaq β L ≤ 1 / 75 →
+          sectorMean G L₀.carrier.wilsonPlaq β (boxHalf4D L) τ 0 (sitePlaqSum G L₀.carrier.wilsonPlaq 0) -
+              sectorMean G L₀.carrier.wilsonPlaq β (boxFull4D L) τ 0 (sitePlaqSum G L₀.carrier.wilsonPlaq 0) ≤
+            C_neut β * (↑k + 1) / (16 * ↑L ^ 3)
+but is expected to have type
+  ∀ (k L : ℕ) [inst : NeZero L] (β : ℝ),
+    L = 2 ^ k * (2 * M₀) →
+      lastColdOf G L₀ L ≤ β →
+        swapDefect4D G L₀.carrier.wilsonPlaq β L ≤ 1 / 75 →
+          sectorMean G L₀.carrier.wilsonPlaq β (boxHalf4D L) τ 0 (sitePlaqSum G L₀.carrier.wilsonPlaq 0) -
+              sectorMean G L₀.carrier.wilsonPlaq β (boxFull4D L) τ 0 (sitePlaqSum G L₀.carrier.wilsonPlaq 0) ≤
+            C_neut β * (↑k + 1) / (16 * ↑L ^ 4)
+in the application
+  unboundedCold_of_neutralShift_and_oneSided_pinnedCoset G L₀ C hτ0 hτc hM₀ hCn_cont hCv_cont hneut_bent
+LEAN_RC=1

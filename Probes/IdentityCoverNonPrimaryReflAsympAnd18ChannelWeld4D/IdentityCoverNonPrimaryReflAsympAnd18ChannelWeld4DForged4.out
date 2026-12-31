@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D/IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4DForged4.lean:81:62: error: Application type mismatch: The argument
+  hn_bent
+has type
+  1 ≤ n
+but is expected to have type
+  2 ≤ n
+in the application
+  canonicalReflWiredTower4D_laws_and_sun_weylDiff_nonzero n hn_bent
+LEAN_RC=1

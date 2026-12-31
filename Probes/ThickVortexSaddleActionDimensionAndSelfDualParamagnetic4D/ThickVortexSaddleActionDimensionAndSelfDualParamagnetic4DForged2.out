@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D/ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4DForged2.lean:23:69: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  β ≤ 0
+but is expected to have type
+  0 < β
+in the application
+  u1_harmonic_spinWave_decoupling_and_oneLoop_zero_foil.right.left hβ_bad
+LEAN_RC=1

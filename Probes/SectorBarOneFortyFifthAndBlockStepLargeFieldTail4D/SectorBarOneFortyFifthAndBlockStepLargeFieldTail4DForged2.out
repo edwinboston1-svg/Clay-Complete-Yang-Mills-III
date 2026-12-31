@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SectorBarOneFortyFifthAndBlockStepLargeFieldTail4D/SectorBarOneFortyFifthAndBlockStepLargeFieldTail4DForged2.lean:29:55: error: Application type mismatch: The argument
+  hθβ_bad
+has type
+  θ ≤ 2 * β
+but is expected to have type
+  θ ≤ β
+in the application
+  su2_klineLargeField_coarseAverage_le_exp50 hN hβ hθ0 hθβ_bad
+LEAN_RC=1

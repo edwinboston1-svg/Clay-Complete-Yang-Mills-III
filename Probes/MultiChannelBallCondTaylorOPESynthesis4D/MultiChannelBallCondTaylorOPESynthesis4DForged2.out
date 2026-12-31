@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelBallCondTaylorOPESynthesis4D/MultiChannelBallCondTaylorOPESynthesis4DForged2.lean:40:64: error: Application type mismatch: The argument
+  hγ
+has type
+  0 ≤ γ_lf
+but is expected to have type
+  0 < γ_lf
+in the application
+  pow_inv_twoLoopSpacing_mul_exp_pairBallRadius_tendsto_zero hℓ hγ
+LEAN_RC=1

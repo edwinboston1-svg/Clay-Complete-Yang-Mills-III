@@ -1,0 +1,52 @@
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.loop_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.cleanOn_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.siteRest_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.cannotSaveOver_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.LowOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.lowOver_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.overNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.payNumber_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.overNumber_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.small_of_closing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.trivial_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.quat_sub_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.apart_le_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.WindowAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.closeSq_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.near_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPairsThatCannotSaveOverTheActionOfALevelAreOneInOneGauge4D.two_pairs_one_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

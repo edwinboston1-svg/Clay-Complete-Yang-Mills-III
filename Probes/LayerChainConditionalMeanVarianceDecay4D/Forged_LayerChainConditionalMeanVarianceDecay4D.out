@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LayerChainConditionalMeanVarianceDecay4D/Forged_LayerChainConditionalMeanVarianceDecay4D.lean:25:2: error: Type mismatch
+  condMeanV_variance_decay hlt hκ hℓ hlam hBc hh hhb hh_lip 0 C (fun k hk => absurd hk (Nat.not_lt_zero k))
+    (fun k hk => absurd hk (Nat.not_lt_zero k)) hCC
+has type
+  (boxProbExpect (D 0) a b (fun y => C y + layeredExteriorV D a b A B 0 t y) fun y => condMeanV D a b A B t h 0 y ^ 2) -
+      boxProbExpect (D 0) a b (fun y => C y + layeredExteriorV D a b A B 0 t y) (condMeanV D a b A B t h 0) ^ 2 ≤
+    (ℓ ^ 2 / (ℓ ^ 2 + κ ^ 2)) ^ 0 * (lam ^ 2 / κ)
+but is expected to have type
+  (boxProbExpect (D 0) a b (fun y => C y + layeredExteriorV D a b A B 0 t y) fun y => condMeanV D a b A B t h 0 y ^ 2) -
+      boxProbExpect (D 0) a b (fun y => C y + layeredExteriorV D a b A B 0 t y) (condMeanV D a b A B t h 0) ^ 2 ≤
+    (ℓ ^ 2 / (ℓ ^ 2 + κ ^ 2)) ^ 1 * (lam ^ 2 / κ)
+LEAN_RC=1

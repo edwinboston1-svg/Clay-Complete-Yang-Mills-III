@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReflectedMassMeasure4D/ReflectedMassMeasure4DForged4.lean:17:32: error: Application type mismatch: The argument
+  ht
+has type
+  0 ≤ t
+but is expected to have type
+  0 < t
+in the application
+  weight_le_moment_div pts w hw ht
+LEAN_RC=1

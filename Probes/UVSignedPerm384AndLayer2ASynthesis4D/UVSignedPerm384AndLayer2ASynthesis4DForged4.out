@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSignedPerm384AndLayer2ASynthesis4D/UVSignedPerm384AndLayer2ASynthesis4DForged4.lean:47:12: error: Application type mismatch: The argument
+  hrel_bad
+has type
+  ∑ μ, ∑ ν, ∑ ρ, ∑ σ, c₄ μ ν ρ σ * (![1, 1, 0, 0] μ * ![1, 1, 0, 0] ν * ![1, 1, 0, 0] ρ * ![1, 1, 0, 0] σ) =
+    2 * ∑ μ, ∑ ν, ∑ ρ, ∑ σ, c₄ μ ν ρ σ * (![1, 0, 0, 0] μ * ![1, 0, 0, 0] ν * ![1, 0, 0, 0] ρ * ![1, 0, 0, 0] σ)
+but is expected to have type
+  (fun v ↦ ∑ μ, ∑ ν, ∑ ρ, ∑ σ, c₄ μ ν ρ σ * (v μ * v ν * v ρ * v σ)) ![1, 1, 0, 0] =
+    4 * (fun v ↦ ∑ μ, ∑ ν, ∑ ρ, ∑ σ, c₄ μ ν ρ σ * (v μ * v ν * v ρ * v σ)) ![1, 0, 0, 0]
+in the application
+  hf1 hrel_bad
+LEAN_RC=1

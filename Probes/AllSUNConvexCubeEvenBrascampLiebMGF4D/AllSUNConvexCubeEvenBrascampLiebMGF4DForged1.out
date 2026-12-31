@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AllSUNConvexCubeEvenBrascampLiebMGF4D/AllSUNConvexCubeEvenBrascampLiebMGF4DForged1.lean:34:36: error: Application type mismatch: The argument
+  hx_sumball
+has type
+  ∑ i, |x i| ≤ 96 * (1 / 72)
+but is expected to have type
+  ∀ (i : Fin 96), |x i| ≤ 1 / 72
+in the application
+  nonabelian_plaquette_bch_hessian_floor_on_cube one_pos one_pos ?m.229 x hx_sumball
+LEAN_RC=1

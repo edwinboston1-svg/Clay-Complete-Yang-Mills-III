@@ -1,0 +1,8 @@
+ExcitedRowsAndDiagonalEnergyDifferencesOfTheWilsonTransfer4D. start 2026-12-26 03:56:25 at 6ac6dc1763
+CB_RC=0 (lake build Aperanton.ExcitedRowsAndDiagonalEnergyDifferencesOfTheWilsonTransfer4D)
+✔ [10398/10398] Built Aperanton.ExcitedRowsAndDiagonalEnergyDifferencesOfTheWilsonTransfer4D (30s)
+Build completed successfully (10398 jobs).
+2745 registered imports within combined check of 2745. LEAN_RC=0 (rootcheck.set1226rs40.out)
+Axiom probe LEAN_RC=0. 9 answers. 9 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs40.fg.lean in combined control file.
+SHA256 fb34ae3bf7bbc831f229ff9c66f7661ae62819d3f37ef35a168606af9df2fa65

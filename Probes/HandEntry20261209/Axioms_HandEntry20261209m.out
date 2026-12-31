@@ -1,0 +1,10 @@
+'Aperanton.SeamDefectBoundGivesOneColdBoxAtTheEntrance4D.le_lastColdOf_of_seamDefect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeamDefectBoundGivesOneColdBoxAtTheEntrance4D.le_lastColdOf_of_conditioned_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeamDefectBoundGivesOneColdBoxAtTheEntrance4D.unboundedCold_and_stepRow_of_seamDefect_le_and_endpoint_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

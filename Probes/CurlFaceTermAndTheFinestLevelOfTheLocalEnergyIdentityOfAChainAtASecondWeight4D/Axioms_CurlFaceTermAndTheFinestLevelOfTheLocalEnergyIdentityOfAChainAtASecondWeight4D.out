@@ -1,0 +1,37 @@
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.abs_le_add_of_sq_le_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.wNormSq_eq_sum_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.wPair_sub_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.abs_wPair_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.sum_plaq_shift_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.sum_plaq_shift_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.wCurlSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.curlFace_part_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.curlFaceTerm_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.abs_curlFaceTerm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.chain_identity_at_second_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestLevelOfTheLocalEnergyIdentityAtASecondWeight4D.chain_energy_le_at_second_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

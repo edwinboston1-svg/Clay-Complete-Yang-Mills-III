@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D/Forged_OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.lean:26:2: error: Type mismatch
+  stepSetCondExpect_regNonTree_eq_treeGauge G hNf Λ hs hs_conj a β hF_inv Vc U
+has type
+  stepSetCondExpect G s a β (regNonTreeLinkSet hNf Λ) F Vc U =
+    regTreeGaugeCondExpect G hNf Λ s a β F Vc (regOutProj hNf Λ U)
+but is expected to have type
+  stepSetCondExpect G s a β (regNonTreeLinkSet hNf Λ) F Vc U = regTreeGaugeCondExpect G hNf Λ s a β F Vc fun v => U ↑↑v
+LEAN_RC=1

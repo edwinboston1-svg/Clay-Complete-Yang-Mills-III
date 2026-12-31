@@ -1,0 +1,8 @@
+the set 1218uy: the root build of 2026-12-18 23:47:40 at HEAD 11f20d9819 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10798/10799] Built Aperanton (24s)
+37106:Build completed successfully (10799 jobs).
+error lines in the build: 0
+root 1506, CompleteTheoryFromTheSparseGridMinimum4D: 37104:✔ [10772/10799] Built Aperanton.CompleteTheoryFromTheSparseGridMinimum4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

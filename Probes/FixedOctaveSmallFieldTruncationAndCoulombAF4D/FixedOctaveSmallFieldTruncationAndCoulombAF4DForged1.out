@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FixedOctaveSmallFieldTruncationAndCoulombAF4D/FixedOctaveSmallFieldTruncationAndCoulombAF4DForged1.lean:37:33: error: Application type mismatch: The argument
+  hp_bad_le_one
+has type
+  ymExpect4D (SUNGroup 2) su2F.wilsonPlaq 2 (cube4 4) ((globalPlaqSmallFieldEvent su2F 0 4)ᶜ.indicator fun x ↦ 1) ≤ 1
+but is expected to have type
+  ymExpect4D (SUNGroup 2) su2F.wilsonPlaq 2 (cube4 4) ((globalPlaqSmallFieldEvent su2F 0 4)ᶜ.indicator fun x ↦ 1) ≤
+    1 / 2
+in the application
+  smallField_truncation_siteCorr24_and_cov2_bound su2F 0 2 1 hp_bad_le_one
+LEAN_RC=1

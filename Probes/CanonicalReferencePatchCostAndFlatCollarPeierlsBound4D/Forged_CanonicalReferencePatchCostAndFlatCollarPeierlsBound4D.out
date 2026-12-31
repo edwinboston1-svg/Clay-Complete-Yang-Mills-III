@@ -1,0 +1,20 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D/Forged_CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.lean:41:2: error: Type mismatch
+  simple_badCellSet_stepSetCondExpect_le_of_flatCollar L hNf ha hβ Λ B hB hδf hgap hM hMε hθ hθτ hε' hT Vc U hV hflat
+has type
+  stepSetCondExpect G L.carrier.wilsonPlaq a β (regNonTreeLinkSet hNf Λ)
+      ((⋂ z ∈ B, {U' | (Vc, U') ∈ cellBadStepEvent L hNf δ_f δ_w z}).indicator fun x => 1) Vc U ≤
+    (Real.exp 1 * (4 * ↑L.repDim ^ 3 * (1 + a)) ^ (L.repDim * (L.repDim * 2))) ^ (regActiveCoarseLinks Nc Λ).card *
+        Real.exp
+          ((1 + θ) *
+                ((1 + θ) * (β * ↑(regCollarPlaquettes hNf Λ).card * T) +
+                  (1 + τ) *
+                    ((16 * β * ↑(regCollarPlaquettes hNf Λ).card + 112 * a * ↑(regActiveCoarseLinks Nc Λ).card) * ε')) +
+              (1 + τ) *
+                ((16 * β * ↑(regCollarPlaquettes hNf Λ).card + 112 * a * ↑(regActiveCoarseLinks Nc Λ).card) * ε) -
+            ↑B.card * min (β * δ_f) (a * (δ_w / 2 - 128 * δ_f))) *
+      (↑M ^ (L.repDim * (L.repDim * 2))) ^ Fintype.card (Subtype (regNonTreeLinkSet hNf Λ))
+but is expected to have type
+  stepSetCondExpect G L.carrier.wilsonPlaq a β (regNonTreeLinkSet hNf Λ)
+      ((⋂ z ∈ B, {U' | (Vc, U') ∈ cellBadStepEvent L hNf δ_f δ_w z}).indicator fun x => 1) Vc U ≤
+    0
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D/Forged_FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.lean:24:2: error: Type mismatch
+  posRe_vecOp_c0 N hN c s n2 n3 n4
+has type
+  PosRe ((vecOp (complexPhases N) N c s n2 n3 n4).map Jet2.c0)
+but is expected to have type
+  PosRe (-(vecOp (complexPhases N) N c s n2 n3 n4).map Jet2.c0)
+LEAN_RC=1

@@ -1,0 +1,7 @@
+the set 1224ja: the build of the module of 2026-12-26 22:08:03 at HEAD a123e936a6; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D)
+1:✔ [3029/3029] Built Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D (19s)
+2:Build completed successfully (3029 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2885 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224ja.out)
+IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D: probe LEAN_RC=0, 80 questions, 80 answers, 77 with every axiom inside [propext, Classical.choice, Quot.sound], 3 with no axiom

@@ -1,0 +1,5 @@
+'Aperanton.Probes.RungOrbit.k64_zero_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.RungOrbit.k64_zero_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.RungOrbit.k64_zero_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.RungOrbit.k64_su2' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

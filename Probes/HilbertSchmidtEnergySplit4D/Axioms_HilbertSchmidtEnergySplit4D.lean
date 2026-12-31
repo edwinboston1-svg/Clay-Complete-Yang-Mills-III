@@ -1,0 +1,23 @@
+import Aperanton.HilbertSchmidtEnergySplit4D
+
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.div_le_of_le_mul_pos
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.energy_shift_div_form
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.scale_ratio
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.scale_ratio_sq
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.pow_ratio_cancel
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.energy_form_normalize
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.split_slope_real
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.trace_pow_even_add_le
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.trace_shift_add_smul_sq_le
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.comb_trace_shift_energy_sq_le
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.poly_hilbertSchmidt_energy_shift
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.card_plaquette_time_one
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.exp_card_time_one
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.tendsto_gram_pow_trace_one
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.wilsonPartition4D_even_add_le
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.energy_ratio_le_exp_defect
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.wilson_hilbertSchmidt_energy_shift_raw
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.wilson_hilbertSchmidt_energy_shift
+#print axioms Aperanton.HilbertSchmidtEnergySplit4D.mul_defectSlope_le_energy_split
+
+-- DECLARATIONS LISTED 19

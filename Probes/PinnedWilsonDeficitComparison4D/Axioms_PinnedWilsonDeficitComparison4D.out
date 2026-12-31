@@ -1,0 +1,118 @@
+'Aperanton.PinnedWilsonDeficitComparison4D.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.likelihoodInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.correctionInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.trial_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.at_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.levelSweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.parityLevels' does not depend on any axioms
+'Aperanton.PinnedWilsonDeficitComparison4D.parityLevels_mem' depends on axioms: [propext, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.distantLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.pair_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.distantLevels_of_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.levelSweep_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.parityRedraw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.levelSweep_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.levelSweep_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.levelSweep_preserves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.parityRedraw_of_slices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.parity_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.parity_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.parity_joint_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.wallFactors_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.wallMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.wallMean_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.wallMean_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.wallMean_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.wallFactors_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.roughWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_walk_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_walk_prepend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_detour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_connected_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.frozen_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.frozen_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_dense_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_connected_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.rough_tail_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.band_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.certified_deficits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.retained_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.retained_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.localized_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.signed_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.trialCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.weighted_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.constant_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.pivot_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.comparison_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.advance_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.advance_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.transfer_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.transfer_heat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.slowDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.signed_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.retention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.retention_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.retention_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.Band.advance_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.arrival_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.pathPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.path_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.SignedReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.SignedReturn.majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.SignedReturn.prices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.SignedReturn.correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.SignedReturn.majorant_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.SignedReturn.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedWilsonDeficitComparison4D.comparison51' depends on axioms: [propext, Classical.choice, Quot.sound]

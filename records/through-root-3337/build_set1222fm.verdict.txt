@@ -1,0 +1,7 @@
+the set 1222fm: the build of the module of 2026-12-22 05:50:28 at HEAD 06ec9bca29; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.SecondMomentOfAFamilyOfWalksAndSquaresOfSU2OnTheSlice4D)
+15192:✔ [9485/9485] Built Aperanton.SecondMomentOfAFamilyOfWalksAndSquaresOfSU2OnTheSlice4D (18s)
+15193:Build completed successfully (9485 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2017 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222fm.out)
+SecondMomentOfAFamilyOfWalksAndSquaresOfSU2OnTheSlice4D: probe LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

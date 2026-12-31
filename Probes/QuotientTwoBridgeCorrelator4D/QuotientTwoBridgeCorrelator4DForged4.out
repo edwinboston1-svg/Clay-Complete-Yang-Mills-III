@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientTwoBridgeCorrelator4D/QuotientTwoBridgeCorrelator4DForged4.lean:29:49: error: Application type mismatch: The argument
+  hM_bad
+has type
+  L ≤ M
+but is expected to have type
+  L + 2 ≤ M
+in the application
+  plaq_touches_relBoxLink_iff_relBoxPlaq hL hM_bad
+LEAN_RC=1

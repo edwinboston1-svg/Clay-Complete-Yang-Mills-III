@@ -1,0 +1,61 @@
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.abs_tail_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.sum_dir_own' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.abs_backNum_sub_hess_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.abs_back_sub_quadOf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.quadOf_hess_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.co_ex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.coOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.dirOf_coOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.abs_coOf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.linkFamily_canonicalLieBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.moveCo_ex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.moveDir_ex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.norm_ex_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.meanNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.meanErr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.readErr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.mul_num_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.sum_abs_coOf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.abs_back_sub_moveCo_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLinearFormOfACoarseFieldOnAClusterIsTheSecondDerivativeAtItsLift4D.exists_family_abs_mean_nearQuadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

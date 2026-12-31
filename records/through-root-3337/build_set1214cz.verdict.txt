@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-15 14:36:06 at HEAD 09692bf014 plus the changes, 1345 root lines
+modules: RemainingPillarsProved4D
+CB_RC=0
+37037:✔ [10637/10638] Built Aperanton (21s)
+37038:Build completed successfully (10638 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_RemainingPillarsProved4D: LEAN_RC=0, 44 asked, 44 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

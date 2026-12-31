@@ -1,0 +1,69 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FarGeometryOneLemmaHmgfHoffB4D/FarGeometryOneLemmaHmgfHoffB4DForged4.lean:48:51: error: Application type mismatch: The argument
+  hbad
+has type
+  0 ≤ δ_band
+but is expected to have type
+  0 < δ_band
+in the application
+  @And.right (1 ≤ A_G)
+    (∀ {d : ℕ} (F : FaithfulGaugeCarrier G d),
+      F.wilsonPlaq = L.carrier.wilsonPlaq →
+        ∀ {ℓ_conf C_ann₀ M_mgf δ_uv ε₀ δ_band : ℝ},
+          0 < ℓ_conf →
+            1 ≤ C_ann₀ →
+              12 ≤ M_mgf →
+                0 < δ_uv →
+                  δ_uv ≤ 1 →
+                    0 < ε₀ →
+                      0 < δ_band →
+                        ∀ {M₁ : ℕ} [inst : NeZero M₁] {K : ℕ → ℕ},
+                          Tendsto K atTop atTop →
+                            ∀ {β_sc : ℕ → ℝ},
+                              Tendsto β_sc atTop atTop →
+                                FarGeometryIncrementHyp L F ℓ_conf C_ann₀ δ_uv δ_band A_G M₁ K β_sc →
+                                  (∀ᶠ (m : ℕ) in atTop,
+                                      ∀ (R : ℕ),
+                                        1 ≤ R →
+                                          ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+                                            ymExpect4D G F.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                                                ((spanningCutSetGoodEvent4D F ε₀ (twoLoopTorusSide M₁ K m) R).indicator
+                                                  fun U ↦
+                                                  Real.exp
+                                                    ((F.c_R * C_ann₀)⁻¹ * ↑R ^ 4 *
+                                                      |annulusCondCentred G F.wilsonPlaq (β_sc m)
+                                                          (twoLoopTorusSide M₁ K m) R (plaqCubeCellField F.wilsonPlaq) 0
+                                                          U|)) ≤
+                                              M_mgf) ∧
+                                    1 ≤ halfTorusHoffBConst M_mgf C_ann₀ δ_uv ∧
+                                      (∀ (k : ℕ) {δ : ℝ},
+                                          0 < δ →
+                                            ∀ᶠ (m : ℕ) in atTop,
+                                              ∀ y ∈ offDiagShell4D k δ,
+                                                y ∈
+                                                    ballN k
+                                                      (↑(twoLoopTorusSide M₁ K m) * twoLoopSpacing ℓ_conf M₁ m / 4) →
+                                                  |siteCorr F.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                                                        (twoLoopSpacing ℓ_conf M₁ m)
+                                                        (faithfulRescaledCubeField F
+                                                          (canonicalCubeScale F.c_R (twoLoopSpacing ℓ_conf M₁) m)
+                                                          (β_sc m) (cube4 (twoLoopTorusSide M₁ K m)))
+                                                        k y| ≤
+                                                    halfTorusHoffBConst M_mgf C_ann₀ δ_uv ^ k * ↑k.factorial *
+                                                      (1 + δ ^ (-(4 * ↑k + 3)))) ∧
+                                        ∀ (k : ℕ) {δ : ℝ},
+                                          0 < δ →
+                                            ∀ᶠ (m : ℕ) in atTop,
+                                              ∀ y ∈ offDiagShell4D k δ,
+                                                y ∈
+                                                    ballN k
+                                                      (↑(twoLoopTorusSide M₁ K m) * twoLoopSpacing ℓ_conf M₁ m / 4) →
+                                                  |siteCorr F.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                                                        (twoLoopSpacing ℓ_conf M₁ m)
+                                                        (faithfulRescaledCubeField F
+                                                          (canonicalCubeScale F.c_R (twoLoopSpacing ℓ_conf M₁) m)
+                                                          (β_sc m) (cube4 (twoLoopTorusSide M₁ K m)))
+                                                        k y| ≤
+                                                    halfTorusHoffBConst M_mgf C_ann₀ δ_uv ^ k * ↑k.factorial ^ 2 *
+                                                      (1 + δ ^ (-(4 * ↑k + 3))))
+    h d F hplaq ℓ_conf C_ann₀ M_mgf δ_uv ε₀ δ_band hℓ hC₀ hM12 huv_pos huv_le1 hε₀ hbad
+LEAN_RC=1

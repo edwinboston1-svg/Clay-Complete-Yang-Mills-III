@@ -1,0 +1,95 @@
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.FlipKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.FlipKernel.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.FlipKernel.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.FlipKernel.const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.flipKernel_of_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.crossKernel_flipSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.flipTwo' depends on axioms: [propext]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.two_mul_margAniso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.abs_antiDef_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.abs_margAniso_le_of_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.abs_anisoPair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.abs_kerForm_sub_curl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.oneConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.oneFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.oneConst_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.exists_oneFactor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.abs_lifts_sub_curl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.lineDir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.lineExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.lineExp_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.lineDir_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.lineDir_linFlip_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.hasFDerivAt_lineExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.hasFDerivAt_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.fderiv_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.rightDer_line_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.flipKernel_of_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.line_flip_of_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.flipKernel_of_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.levelKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.flipKernel_levelKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectionsOfTheLatticeLeaveOneMarginalNumberInTheQuadraticFormOfALevel4D.abs_margAniso_levelKer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

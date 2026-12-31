@@ -1,0 +1,23 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoarseSymanzikKPMatchAndSelfResettingUNB4D/CoarseSymanzikKPMatchAndSelfResettingUNB4DForged3.lean:32:25: error: Application type mismatch: The argument
+  hreset
+has type
+  ∀ (β_f : ℝ) (N : ℕ),
+    32 * M₀ ≤ N →
+      β_IR ≤ β_f →
+        ∃ β_c,
+          β_f - 2 * Δ ≤ β_c ∧
+            β_c ≤ β_f - Δ ∧
+              swapDefect4D (SUNGroup 3) L.carrier.wilsonPlaq β_f (b_step * N) ≤
+                swapDefect4D (SUNGroup 3) L.carrier.wilsonPlaq β_c N + 1 / 40
+but is expected to have type
+  ∀ (β_f : ℝ) (N : ℕ),
+    32 * M₀ ≤ N →
+      β_IR ≤ β_f →
+        ∃ β_c,
+          β_f - 2 * Δ ≤ β_c ∧
+            β_c ≤ β_f - Δ ∧
+              swapDefect4D (SUNGroup 3) L.carrier.wilsonPlaq β_f (b_step * N) ≤
+                swapDefect4D (SUNGroup 3) L.carrier.wilsonPlaq β_c N + 7 / 720
+in the application
+  (unboundedCold_of_selfResettingStep_without_summability (SUNGroup 3) L).left hM₀ hb hΔ hgap hbase hreset
+LEAN_RC=1

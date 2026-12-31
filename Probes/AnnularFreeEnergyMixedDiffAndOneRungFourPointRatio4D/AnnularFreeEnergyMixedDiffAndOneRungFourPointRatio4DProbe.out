@@ -1,0 +1,7 @@
+'Aperanton.AnnularFreeEnergyMixedDiffProbe.kat1_hole_zero_empty_and_extConst_add_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffProbe.kat2_su2_bufferCleanCutoff_bounds_and_gaugeInv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

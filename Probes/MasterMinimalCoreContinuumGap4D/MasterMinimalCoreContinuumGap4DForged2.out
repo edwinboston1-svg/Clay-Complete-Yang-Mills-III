@@ -1,0 +1,204 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MasterMinimalCoreContinuumGap4D/MasterMinimalCoreContinuumGap4DForged2.lean:115:28: error: Application type mismatch: The argument
+  hUV_bad
+has type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      ∃ C₀,
+        ∃ (_ : 1 ≤ C₀),
+          ∃ c_AF,
+            ∃ (x : 0 ≤ c_AF),
+              ∃ T₀ δ4,
+                ∃ (_ : 0 < δ4),
+                  (∀ (k : ℕ) {δ : ℝ},
+                      0 < δ →
+                        ∀ᶠ (m : ℕ) in atTop,
+                          ∀ y ∈ offDiagShell4D k δ,
+                            y ∈ ballN k (↑(twoLoopTorusSide M₀ K m) * twoLoopSpacing 1 M₀ m / 4) →
+                              |siteCorr (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq
+                                    (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross
+                                      δβ m)
+                                    (cube4 (twoLoopTorusSide M₀ K m)) (twoLoopSpacing 1 M₀ m)
+                                    (rescaledCubeField (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier
+                                      (canonicalCubeScale (killingRatio (sunIsCompactConnectedSimpleLieGroup 2 ⋯))
+                                        (twoLoopSpacing 1 M₀) m)
+                                      (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯)
+                                        β_cross δβ m)
+                                      (cube4 (twoLoopTorusSide M₀ K m)))
+                                    k y| ≤
+                                C₀ ^ k * ↑k.factorial ^ 2 * (1 + δ ^ (-(4 * ↑k + 3)))) ∧
+                    (∀ (k : ℕ) (F_s : ↥(OffDiagSchwartzSubmodule k)),
+                        Tendsto
+                          (fun m ↦
+                            (latticeSchwinger (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq
+                                  (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross δβ
+                                    m)
+                                  (cube4 (twoLoopTorusSide M₀ K m)) (twoLoopSpacing 1 M₀ m)
+                                  (rescaledCubeField (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier
+                                    (canonicalCubeScale (killingRatio (sunIsCompactConnectedSimpleLieGroup 2 ⋯))
+                                      (twoLoopSpacing 1 M₀) m)
+                                    (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross
+                                      δβ m)
+                                    (cube4 (twoLoopTorusSide M₀ K m)))
+                                  k)
+                                ((schwartzO4N k (rot01Orthogonal (3 / 5) (4 / 5) ⋯)) ↑F_s) -
+                              (latticeSchwinger (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq
+                                  (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross δβ
+                                    m)
+                                  (cube4 (twoLoopTorusSide M₀ K m)) (twoLoopSpacing 1 M₀ m)
+                                  (rescaledCubeField (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier
+                                    (canonicalCubeScale (killingRatio (sunIsCompactConnectedSimpleLieGroup 2 ⋯))
+                                      (twoLoopSpacing 1 M₀) m)
+                                    (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross
+                                      δβ m)
+                                    (cube4 (twoLoopTorusSide M₀ K m)))
+                                  k)
+                                ↑F_s)
+                          atTop (𝓝 0)) ∧
+                      (∀ (ε : ℝ),
+                          0 < ε →
+                            ∃ r₀,
+                              0 < r₀ ∧
+                                ∀ (r : ℝ),
+                                  0 < r →
+                                    r ≤ r₀ →
+                                      ∀ {δ : ℝ},
+                                        0 < δ →
+                                          4 * δ ≤ r →
+                                            ∀ᶠ (m : ℕ) in atTop,
+                                              ∀ (x : SpacetimeN 2),
+                                                euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                                                  euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                                                    r ^ 8 * Real.log (1 / r) ^ 2 *
+                                                        |siteCorr
+                                                              (sunIsCompactConnectedSimpleLieGroup 2
+                                                                    ⋯).carrier.wilsonPlaq
+                                                              (twoLoopBetaSchedule (SUNGroup 2)
+                                                                (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross δβ m)
+                                                              (cube4 (twoLoopTorusSide M₀ K m)) (twoLoopSpacing 1 M₀ m)
+                                                              (rescaledCubeField
+                                                                (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier
+                                                                (canonicalCubeScale
+                                                                  (killingRatio
+                                                                    (sunIsCompactConnectedSimpleLieGroup 2 ⋯))
+                                                                  (twoLoopSpacing 1 M₀) m)
+                                                                (twoLoopBetaSchedule (SUNGroup 2)
+                                                                  (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross δβ
+                                                                  m)
+                                                                (cube4 (twoLoopTorusSide M₀ K m)))
+                                                              2 x -
+                                                            twoPointRadialAF c_AF (euclidNorm4 (x 0 - x 1))| ≤
+                                                      ε) ∧
+                        ∀ᶠ (m : ℕ) in atTop,
+                          δ4 ≤
+                            ‖ursellCumulant4
+                                (rescaledCubeFam (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier
+                                  (twoLoopTorusSide M₀ K) (twoLoopSpacing 1 M₀)
+                                  (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross
+                                    δβ)
+                                  (canonicalCubeScale (killingRatio (sunIsCompactConnectedSimpleLieGroup 2 ⋯))
+                                    (twoLoopSpacing 1 M₀))
+                                  m)
+                                T₀‖
+but is expected to have type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      ∃ C₀,
+        ∃ (_ : 1 ≤ C₀),
+          ∃ c_AF,
+            ∃ (x : 0 < c_AF),
+              ∃ T₀ δ4,
+                ∃ (_ : 0 < δ4),
+                  (∀ (k : ℕ) {δ : ℝ},
+                      0 < δ →
+                        ∀ᶠ (m : ℕ) in atTop,
+                          ∀ y ∈ offDiagShell4D k δ,
+                            y ∈ ballN k (↑(twoLoopTorusSide M₀ K m) * twoLoopSpacing 1 M₀ m / 4) →
+                              |siteCorr (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq
+                                    (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross
+                                      δβ m)
+                                    (cube4 (twoLoopTorusSide M₀ K m)) (twoLoopSpacing 1 M₀ m)
+                                    (rescaledCubeField (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier
+                                      (canonicalCubeScale (killingRatio (sunIsCompactConnectedSimpleLieGroup 2 ⋯))
+                                        (twoLoopSpacing 1 M₀) m)
+                                      (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯)
+                                        β_cross δβ m)
+                                      (cube4 (twoLoopTorusSide M₀ K m)))
+                                    k y| ≤
+                                C₀ ^ k * ↑k.factorial ^ 2 * (1 + δ ^ (-(4 * ↑k + 3)))) ∧
+                    (∀ (k : ℕ) (F_s : ↥(OffDiagSchwartzSubmodule k)),
+                        Tendsto
+                          (fun m ↦
+                            (latticeSchwinger (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq
+                                  (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross δβ
+                                    m)
+                                  (cube4 (twoLoopTorusSide M₀ K m)) (twoLoopSpacing 1 M₀ m)
+                                  (rescaledCubeField (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier
+                                    (canonicalCubeScale (killingRatio (sunIsCompactConnectedSimpleLieGroup 2 ⋯))
+                                      (twoLoopSpacing 1 M₀) m)
+                                    (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross
+                                      δβ m)
+                                    (cube4 (twoLoopTorusSide M₀ K m)))
+                                  k)
+                                ((schwartzO4N k (rot01Orthogonal (3 / 5) (4 / 5) ⋯)) ↑F_s) -
+                              (latticeSchwinger (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq
+                                  (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross δβ
+                                    m)
+                                  (cube4 (twoLoopTorusSide M₀ K m)) (twoLoopSpacing 1 M₀ m)
+                                  (rescaledCubeField (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier
+                                    (canonicalCubeScale (killingRatio (sunIsCompactConnectedSimpleLieGroup 2 ⋯))
+                                      (twoLoopSpacing 1 M₀) m)
+                                    (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross
+                                      δβ m)
+                                    (cube4 (twoLoopTorusSide M₀ K m)))
+                                  k)
+                                ↑F_s)
+                          atTop (𝓝 0)) ∧
+                      (∀ (ε : ℝ),
+                          0 < ε →
+                            ∃ r₀,
+                              0 < r₀ ∧
+                                ∀ (r : ℝ),
+                                  0 < r →
+                                    r ≤ r₀ →
+                                      ∀ {δ : ℝ},
+                                        0 < δ →
+                                          4 * δ ≤ r →
+                                            ∀ᶠ (m : ℕ) in atTop,
+                                              ∀ (x : SpacetimeN 2),
+                                                euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                                                  euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                                                    r ^ 8 * Real.log (1 / r) ^ 2 *
+                                                        |siteCorr
+                                                              (sunIsCompactConnectedSimpleLieGroup 2
+                                                                    ⋯).carrier.wilsonPlaq
+                                                              (twoLoopBetaSchedule (SUNGroup 2)
+                                                                (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross δβ m)
+                                                              (cube4 (twoLoopTorusSide M₀ K m)) (twoLoopSpacing 1 M₀ m)
+                                                              (rescaledCubeField
+                                                                (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier
+                                                                (canonicalCubeScale
+                                                                  (killingRatio
+                                                                    (sunIsCompactConnectedSimpleLieGroup 2 ⋯))
+                                                                  (twoLoopSpacing 1 M₀) m)
+                                                                (twoLoopBetaSchedule (SUNGroup 2)
+                                                                  (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross δβ
+                                                                  m)
+                                                                (cube4 (twoLoopTorusSide M₀ K m)))
+                                                              2 x -
+                                                            twoPointRadialAF c_AF (euclidNorm4 (x 0 - x 1))| ≤
+                                                      ε) ∧
+                        ∀ᶠ (m : ℕ) in atTop,
+                          δ4 ≤
+                            ‖ursellCumulant4
+                                (rescaledCubeFam (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier
+                                  (twoLoopTorusSide M₀ K) (twoLoopSpacing 1 M₀)
+                                  (twoLoopBetaSchedule (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross
+                                    δβ)
+                                  (canonicalCubeScale (killingRatio (sunIsCompactConnectedSimpleLieGroup 2 ⋯))
+                                    (twoLoopSpacing 1 M₀))
+                                  m)
+                                T₀‖
+in the application
+  groundedYangMills4D_of_twoLoop_minimal_four_walls (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 (le_refl 2))
+    one_pos hβc hδ_lo hcold hUV_bad
+LEAN_RC=1

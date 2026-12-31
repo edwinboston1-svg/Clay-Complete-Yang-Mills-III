@@ -1,0 +1,184 @@
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.cornerRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.AverageLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.linkNormSq_mix_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.AverageLaw.mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_linFwdTrans_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.linFwdTrans_map_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.cellCentre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.cellCentre_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_cellCentre_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.linkNormSq_stapAvg_add_centre_dbl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.linkNormSq_stapAvg_add_centre_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.stapLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.stapLin_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.linkNormSq_eq_weight_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.averageLaw_stapLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.sum_avgDecimation_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.coarseCurlForm_avgDecimation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_avgConnector_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.linkNormSq_allOffsetsAvg_sub_corner_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.sqrt_linkNormSq_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.sqrt_linkNormSq_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_le_of_sum_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_le_of_linkNormSq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.exists_state_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.chainAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.chainAvg_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_chainAvg_state_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_chainAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.kerCur_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer.kerCur_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer.abs_kerCur_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer.powNorm_kerCur_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.linkNormSq_le_powNorm_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.sum_four_le_powNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer.diffField_kerCur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer.linkNormSq_kerCur_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.coarseCurlForm_le_sum_diffField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer.coarseCurlForm_kerCur_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer.powNorm_four_kerCur_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.pow_le_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer.kerCur_lift_sizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.nearNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.nearNumber_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_chainAvg_kerCur_lift_le_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.two_mul_siteInfDist_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_chainAvg_le_of_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer.weight_mul_abs_kerCur_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer.abs_kerCur_lift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.SlopeKer.abs_kerCur_lift_le_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.farProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.farProfile_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.farNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.farNumber_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.far_powers_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_chainAvg_kerCur_lift_le_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.slopeFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_chainAvg_kerCur_lift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.tendsto_slopeFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.exists_slopeFactor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D.abs_stapledChain_kerCur_gaugedPot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

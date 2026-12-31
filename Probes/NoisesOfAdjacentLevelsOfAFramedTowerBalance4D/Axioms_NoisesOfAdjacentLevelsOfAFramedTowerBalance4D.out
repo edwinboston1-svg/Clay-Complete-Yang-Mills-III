@@ -1,0 +1,61 @@
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.link_algebra_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.frames_pay_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.turns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.turns_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.sum_turns_all_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.exists_frames_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.noises' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.noises_nonneg'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.sum_links_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.noises_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.HasForce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.LeastFor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.first_order_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.balance_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.hasForce_act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.hasForce_noises' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.added' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.added_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.norm_two_force_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NoisesOfAdjacentLevelsOfAFramedTowerBalance4D.sqrt_added_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-15 19:14:17 at HEAD 20fe85b4ea plus the changes, 1370 root lines
+modules: ColdOrbitOfTheWilsonComparison4D
+CB_RC=0
+37046:✔ [10662/10663] Built Aperanton (19s)
+37047:Build completed successfully (10663 jobs).
+modules built in this build: 3
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_ColdOrbitOfTheWilsonComparison4D: LEAN_RC=0, 24 asked, 24 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

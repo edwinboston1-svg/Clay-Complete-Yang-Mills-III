@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.StarFour.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.StarFour.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.StarFour.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]

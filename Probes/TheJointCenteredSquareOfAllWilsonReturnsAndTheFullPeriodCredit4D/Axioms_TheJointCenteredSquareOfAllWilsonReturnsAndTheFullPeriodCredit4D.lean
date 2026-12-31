@@ -1,0 +1,34 @@
+import Aperanton.TheJointCenteredSquareOfAllWilsonReturnsAndTheFullPeriodCredit4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.selected
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.selected_price
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.selected_bound
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.mixed
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.partition
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.return_in_mixed
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.residualKernel
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.loss
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.loss_nonneg
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.loss_eq
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.joint_exact
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.denominatorSurplus
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.surplus_nonneg
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.joint_signed
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.contact_signed
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.endpoint_of_square
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.physical_haar_zero
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.spatial_lower
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.spatial_density_cap
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.diagonal_cap
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.trace_cap
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.density_row
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.repeat_cap
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.both_high
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.tail194
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.outside_cut
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.outside_from_cut
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.band
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.bandPrice
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.outside_high_paid
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.joint_after_tail
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.endpoint_of_band

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FourierFreeBalabanFibreGapAndCert4D/FourierFreeBalabanFibreGapAndCert4DForged2.lean:21:60: error: Application type mismatch: The argument
+  hbad
+has type
+  0 ≤ γ_win
+but is expected to have type
+  ∀ (e i : Fin 2), ∑ p, D_ext p e * Y p i = 0
+in the application
+  openPatch_dual_witness_schur_lower_bound D₀ Y D_ext γ_win hbad
+LEAN_RC=1

@@ -88,6 +88,8 @@ set_option autoImplicit false
 
 namespace Aperanton.MultiChannelEuclideanWardOPEAndCP104D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 open Filter Set Topology MeasureTheory
 open scoped InnerProductSpace BigOperators
 open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
@@ -335,7 +337,7 @@ theorem lattice_renormSymDivStress_box_ward_flux
     intro μ y
     dsimp only [T, embedTag4D, latticeChannelObs4D]
     refine (continuous_const.mul
-      (continuous_plaqStressTensorField C.continuous_wilsonPlaq μ ν y)).add ?_
+      (continuous_plaqStressTensorFieldCov C.continuous_wilsonPlaq μ ν y)).add ?_
     split_ifs
     · exact continuous_const.mul ((continuous_const.mul (hφ_cont k y)).sub continuous_const)
     · exact continuous_const

@@ -1,0 +1,13 @@
+'Aperanton.FinishLineWithTwoPointMatchingAskedWhereItIsRead4D.coverSpanningCutSetLayer2A_of_leadingTwoPointLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineWithTwoPointMatchingAskedWhereItIsRead4D.leadingTwoPointLaw_of_twoLoopMatching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineWithTwoPointMatchingAskedWhereItIsRead4D.clayComplete4D_of_named_statements_with_twoPoint_matching_where_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineWithTwoPointMatchingAskedWhereItIsRead4D.twoPoint_matching_where_read_of_matching_along_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

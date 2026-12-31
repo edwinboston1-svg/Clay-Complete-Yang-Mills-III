@@ -1,0 +1,9 @@
+import Aperanton.FailureOfUnweightedWilsonMoveContractionAtTheOffPlaneEndpointOfSU24D
+
+#print axioms Aperanton.WilsonTiltEndpoint.odd_site
+#print axioms Aperanton.WilsonTiltEndpoint.incident_off
+#print axioms Aperanton.WilsonTiltEndpoint.weight_eq
+#print axioms Aperanton.WilsonTiltEndpoint.moving_one
+#print axioms Aperanton.WilsonTiltEndpoint.slope
+#print axioms Aperanton.WilsonTiltEndpoint.slope_identity
+#print axioms Aperanton.WilsonTiltEndpoint.mean_square

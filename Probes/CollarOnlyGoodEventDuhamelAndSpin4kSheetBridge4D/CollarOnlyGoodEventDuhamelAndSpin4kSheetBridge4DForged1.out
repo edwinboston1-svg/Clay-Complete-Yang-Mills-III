@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D/CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DForged1.lean:87:29: error: Application type mismatch: The argument
+  hβG
+has type
+  0 ≤ β_G
+but is expected to have type
+  β_G ≠ 0
+in the application
+  hdecomp hβG
+LEAN_RC=1

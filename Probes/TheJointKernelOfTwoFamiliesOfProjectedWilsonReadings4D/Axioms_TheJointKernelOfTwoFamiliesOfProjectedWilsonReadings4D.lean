@@ -1,0 +1,4 @@
+import Aperanton.TheJointKernelOfTwoFamiliesOfProjectedWilsonReadings4D
+#print axioms Aperanton.WilsonHaarContraction4D.JointWilsonFrame.kernel_pair
+#print axioms Aperanton.WilsonHaarContraction4D.JointWilsonFrame.joint_price
+#print axioms Aperanton.WilsonHaarContraction4D.JointWilsonFrame.shared_gram

@@ -1,0 +1,8 @@
+TheSlopeComponentOfTheCenteredWilsonEnergyDifferences4D. start 2026-12-26 04:25:40 at ad7c092c6b
+CB_RC=0 (lake build Aperanton.TheSlopeComponentOfTheCenteredWilsonEnergyDifferences4D)
+✔ [10397/10397] Built Aperanton.TheSlopeComponentOfTheCenteredWilsonEnergyDifferences4D (23s)
+Build completed successfully (10397 jobs).
+2752 registered imports within combined check of 2752. LEAN_RC=0 (rootcheck.set1226rs47.out)
+Axiom probe LEAN_RC=0. 13 answers. 13 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs47.fg.lean in combined control file.
+SHA256 94c5296e6633171365d9c7d889072129b2b1288c26dcac821bf75845bb2f7133

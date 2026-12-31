@@ -1,0 +1,120 @@
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.card_le_of_fibres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.AxisPair' does not depend on any axioms
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.card_axis_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.card_pairs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.offsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.mem_offsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.card_offsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.fieldSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.fieldSum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_near_offsets_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.mesh_numbers' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.grid_numbers' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.WallSite' depends on axioms: [propext]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.wallSite_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.OffSite' depends on axioms: [propext]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.offSite_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.mem_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.mem_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.mem_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.AtWall' does not depend on any axioms
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.onPlanes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.mem_onPlanes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.pow_mul_sum_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_off_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.wide_of_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_shell_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_corners_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sq_defect_le_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.card_cell_planes_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_middle_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_part_off_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_part_shell_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_part_middle_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.fieldSum_mesh_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_two_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.planes_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_off_positions_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_shell_positions_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_corner_positions_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D.sum_planes_mesh_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

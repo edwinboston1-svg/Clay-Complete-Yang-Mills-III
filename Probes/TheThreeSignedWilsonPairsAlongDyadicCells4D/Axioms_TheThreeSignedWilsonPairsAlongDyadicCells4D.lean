@@ -1,0 +1,16 @@
+import Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.field
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.signedPair
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.signedPair_eq
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.sector
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.angular
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.shape
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.floorSize
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.floorSize_pos
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.shape_lip
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.shape_eq
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.shape_lower
+#print axioms Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.shape_price

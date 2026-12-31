@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TiltRungLadderCrossoverAndWeakStep4D/TiltRungLadderCrossoverAndWeakStep4DForged1.lean:22:38: error: Application type mismatch: The argument
+  le_refl (b 0)
+has type
+  b 0 ≤ b 0
+but is expected to have type
+  ColdCoupling (swapDefect4D G C.wilsonPlaq) (b 0)
+in the application
+  coldCoupling_of_tiltLadder G C b hb (le_refl (b 0))
+LEAN_RC=1

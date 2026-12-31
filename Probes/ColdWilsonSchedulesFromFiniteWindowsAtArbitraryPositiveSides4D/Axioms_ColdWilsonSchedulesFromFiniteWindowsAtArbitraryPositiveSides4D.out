@@ -1,0 +1,32 @@
+'Aperanton.ColdWilsonWindows4D.decay_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.power_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.all_larger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.center_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.move_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.phase_of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.select_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.schedule_of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.windows_of_cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.cold_iff_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdWilsonWindows4D.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WindowAndSurface4D.annulus_of_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WindowAndSurface4D.su2_from_windows_and_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.kept_squares_mirrors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SwapDefectEnlargement.enlargementLaws_swapDefect4D_char' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EachZoom4D.reached_wilson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EachZoom4D.defect_setting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilsonIntervals4D.ColdSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.idc_jointMomentClause_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2OnTheTargetWithTiedRows4D.rowsTied_of_rowsOfTheTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2OnTheTargetWithTiedRows4D.reducedTowerBoundsOfTower_of_furtherMixing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

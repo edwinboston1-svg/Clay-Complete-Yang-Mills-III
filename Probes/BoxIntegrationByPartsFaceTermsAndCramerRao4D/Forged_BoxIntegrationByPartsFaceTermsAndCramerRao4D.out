@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxIntegrationByPartsFaceTermsAndCramerRao4D/Forged_BoxIntegrationByPartsFaceTermsAndCramerRao4D.lean:30:2: error: Type mismatch
+  htrue
+has type
+  (boxProbExpect (D + 1) a b u fun x => dg x - g x * du x) =
+    ((boxIterIntegral D a b fun xs => g (Fin.cons b xs) * Real.exp (-u (Fin.cons b xs))) -
+        boxIterIntegral D a b fun xs => g (Fin.cons a xs) * Real.exp (-u (Fin.cons a xs))) /
+      boxIterIntegral (D + 1) a b fun x => Real.exp (-u x)
+but is expected to have type
+  (boxProbExpect (D + 1) a b u fun x => dg x - g x * du x) = 0
+LEAN_RC=1

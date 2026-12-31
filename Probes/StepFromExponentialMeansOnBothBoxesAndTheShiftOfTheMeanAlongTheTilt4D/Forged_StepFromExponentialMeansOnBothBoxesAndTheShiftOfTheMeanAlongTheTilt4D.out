@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D/Forged_StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.lean:40:2: error: Type mismatch
+  comparison_step_le_of_weight_bounds_and_two_exp_means hs hy hy' N μh μf h1h h1f hIh hIf hup hlo hWEh hWEf hJf
+has type
+  swapDefect4D G s y' (2 * N) ≤
+    swapDefect4D G s y N +
+      (2 * κh - κf + 2 * Real.log ((∫ (V : Ξh), Real.exp (Eh V) * Wh V ∂μh) / ∫ (V : Ξh), Wh V ∂μh) -
+        Real.log ((∫ (V : Ξf), Real.exp (Ef V) * Wf V ∂μf) / ∫ (V : Ξf), Wf V ∂μf))
+but is expected to have type
+  swapDefect4D G s y' (2 * N) ≤
+    swapDefect4D G s y N +
+      (2 * κh - κf + 2 * Real.log ((∫ (V : Ξh), Real.exp (Eh V) * Wh V ∂μh) / ∫ (V : Ξh), Wh V ∂μh) -
+        2 * Real.log ((∫ (V : Ξf), Real.exp (Ef V) * Wf V ∂μf) / ∫ (V : Ξf), Wf V ∂μf))
+LEAN_RC=1

@@ -1,0 +1,9 @@
+the set 1223tw: the module TimeFollowsFromSpace4D took a newer version of its text in place; the build of 2026-12-23 21:24:11 at HEAD d6b48bb53f, WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.TimeFollowsFromSpace4D Aperanton.ReadingOfABoxBetweenTheEntropiesOfItsLevelsAtItsHeightAndAtTwiceItsHeight4D Aperanton.TwoSheetReadingOfOneSideOfACutWhoseFrameIsFreeFromTheWaysOfItsFlux)
+3817:✔ [9082/9156] Built Aperanton.TimeFollowsFromSpace4D (63s)
+8870:✔ [9155/9156] Built Aperanton.TwoSheetReadingOfOneSideOfACutWhoseFrameIsFreeFromTheWaysOfItsFlux (20s)
+8871:✔ [9156/9156] Built Aperanton.ReadingOfABoxBetweenTheEntropiesOfItsLevelsAtItsHeightAndAtTwiceItsHeight4D (18s)
+8872:Build completed successfully (9156 jobs).
+error lines in the build: 0; warning lines that name one of the modules: 0
+HEAD's root file (2379 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1223tw.out)
+TimeFollowsFromSpace4D: no probe and no forged claim were run.

@@ -1,0 +1,28 @@
+'Aperanton.TwoSidedScalingOfTheFirstWilsonCrossings4D.lower_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedScalingOfTheFirstWilsonCrossings4D.reverseBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedScalingOfTheFirstWilsonCrossings4D.upper_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedScalingOfTheFirstWilsonCrossings4D.lower_scaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedScalingOfTheFirstWilsonCrossings4D.lower_of_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedScalingOfTheFirstWilsonCrossings4D.upper_scaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedScalingOfTheFirstWilsonCrossings4D.slow_forces_large_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedScalingOfTheFirstWilsonCrossings4D.fast_forces_large_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedScalingOfTheFirstWilsonCrossings4D.actual_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

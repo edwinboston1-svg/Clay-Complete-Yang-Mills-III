@@ -1,0 +1,11 @@
+the set 1214ew: the root build of 2026-12-16 15:51:47 at HEAD 41bf40adc4 plus the modules and their root lines
+CB_RC=0
+37102:✔ [10710/10711] Built Aperanton (33s)
+37103:Build completed successfully (10711 jobs).
+error lines in the build: 0
+root 1417, ComparisonOfASystemWithItsDoubleFromTheConnectedCoefficients4D: 36979:✔ [10097/10711] Built Aperanton.ComparisonOfASystemWithItsDoubleFromTheConnectedCoefficients4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1418, ConnectedCoefficientsOfTheGaussianBlocksVanishAtUncoupledUnions4D: 36943:✔ [10068/10711] Built Aperanton.ConnectedCoefficientsOfTheGaussianBlocksVanishAtUncoupledUnions4D (313s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

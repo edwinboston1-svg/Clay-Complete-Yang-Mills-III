@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoarseBallPropagatorSumAndBetaBallWeld4D/CoarseBallPropagatorSumAndBetaBallWeld4DForged2.lean:32:47: error: Application type mismatch: The argument
+  hd
+has type
+  ∀ (α β : Fin 6), |(M_lat - M_cont) α β| ≤ 2 * η_cov
+but is expected to have type
+  ∀ (α β : Fin 6), |(M_lat - M_cont) α β| ≤ η_cov
+in the application
+  sixBySix_twoCycle_trace_perturb_le hB hη hMc hd
+LEAN_RC=1

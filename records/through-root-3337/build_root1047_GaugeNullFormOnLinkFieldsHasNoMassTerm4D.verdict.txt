@@ -1,0 +1,8 @@
+root 1047, GaugeNullFormOnLinkFieldsHasNoMassTerm4D: the root build of 2026-12-10 06:03:03 at HEAD 22e479487c plus the module and its root line
+CB_RC=0
+37140:✔ [10338/10340] Built Aperanton.GaugeNullFormOnLinkFieldsHasNoMassTerm4D (28s)
+37141:✔ [10339/10340] Built Aperanton (33s)
+37142:Build completed successfully (10340 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 18 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

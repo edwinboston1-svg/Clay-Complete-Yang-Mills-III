@@ -1,0 +1,8 @@
+RecoveryOfTheNegativeWilsonSlopeAndHalfBoxVariance4D. start 2026-12-26 02:48:21 at 8cb9a8ce7a
+CB_RC=0 (lake build Aperanton.RecoveryOfTheNegativeWilsonSlopeAndHalfBoxVariance4D)
+✔ [10538/10538] Built Aperanton.RecoveryOfTheNegativeWilsonSlopeAndHalfBoxVariance4D (21s)
+Build completed successfully (10538 jobs).
+2733 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs32.out)
+Axiom probe LEAN_RC=0. 6 answers. 6 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs32.fg.lean.
+SHA256 fb9756923e0a828b8b0a8520dbfc8ce0fafec1cc53a6cb9a10436e6e12ee1402

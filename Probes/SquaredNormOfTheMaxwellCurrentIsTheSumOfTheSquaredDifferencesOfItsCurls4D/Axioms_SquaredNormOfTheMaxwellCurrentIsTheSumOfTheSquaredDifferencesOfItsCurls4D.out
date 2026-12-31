@@ -1,0 +1,66 @@
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.linOrientedCurl_eq_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.linOrientedCurl_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.linOrientedCurl_swap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.linPlaqCurl_eq_linOrientedCurl' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.curlDiff' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.curlDiff_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.curlDiff_swap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.curlDiff_bianchi' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.sum_planes_eq_half_sum_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.curlBack' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.maxwellCur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.sum_inner_sub_eq_sum_inner_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.sum_inner_curlBack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.linkPair_maxwellCur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.eq_maxwellCur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.sum_inner_back_eq_sum_inner_fwd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.gradCurlForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.gradCurlForm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.linkNormSq_maxwellCur_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.sum_inner_curlDiff_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.two_mul_linkNormSq_maxwellCur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.two_mul_linkNormSq_eq_gradCurlForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.gradCurlPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.gradCurlForm_eq_two_mul_gradCurlPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredNormOfTheMaxwellCurrentIsTheSumOfTheSquaredDifferencesOfItsCurls4D.linkNormSq_eq_gradCurlPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

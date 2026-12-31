@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D/IdentityCoverContinuumSO4AndSpectralGapMasterWeld4DForged1.lean:143:28: error: Application type mismatch: The argument
+  hm_CT
+has type
+  0 ≤ m_CT
+but is expected to have type
+  0 < m_CT
+in the application
+  collar_subGaussian_moments_of_combesThomas_and_tail_on_canonicalTower F_sc L F_faith hℓ hγ_lf hm_CT
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedFibreAndCoarseCumulant4D/UVCurvedFibreAndCoarseCumulant4DForged1.lean:44:8: error: Application type mismatch: The argument
+  hsep_bad
+has type
+  ∀ (i j : Fin k), i ≠ j → R i + R j + 1 ≤ torusInfDist M (z i) (z j)
+but is expected to have type
+  ∀ (i j : Fin k), i ≠ j → R i + R j + 3 ≤ torusInfDist M (z i) (z j)
+in the application
+  iterCondExpect_disjoint_pyramids_prod_eq G hs aSeq β₀ z R hsep_bad
+LEAN_RC=1

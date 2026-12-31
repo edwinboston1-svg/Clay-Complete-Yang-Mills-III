@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FiniteGroupColdControl4D/DeltaWall1Forged3.lean:3:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FiniteGroupColdControl4D/DeltaWall1Forged3.lean:8:2: error: Type mismatch
+  simpleLie_no_plaq_gap L one_pos
+has type
+  ∃ g, g ≠ 1 ∧ L.carrier.wilsonPlaq 1 - 1 < L.carrier.wilsonPlaq g
+but is expected to have type
+  ∀ (g : G), g ≠ 1 → L.carrier.wilsonPlaq g ≤ L.carrier.wilsonPlaq 1 - 1
+LEAN_RC=1

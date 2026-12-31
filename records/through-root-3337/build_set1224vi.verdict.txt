@@ -1,0 +1,7 @@
+the set 1224vi: the build of the module of 2026-12-25 06:49:45 at HEAD 4274726e95, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.LatticeStressFieldWithTheSignOfItsDiagonalComponentsChanged4D)
+9359:✔ [9167/9167] Built Aperanton.LatticeStressFieldWithTheSignOfItsDiagonalComponentsChanged4D (17s)
+9360:Build completed successfully (9167 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2577 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224vi.out)
+LatticeStressFieldWithTheSignOfItsDiagonalComponentsChanged4D: no probe and no forged claim were run.

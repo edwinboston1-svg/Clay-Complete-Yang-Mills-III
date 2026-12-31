@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D/IdentityCoverLatticeWardAnomalyAndShortDistDischarge4DForged4.lean:40:54: error: Application type mismatch: The argument
+  hℓ_nn
+has type
+  0 ≤ ℓ_conf
+but is expected to have type
+  0 < ℓ_conf
+in the application
+  anomalyAndOPEKernelAtLatticeLimit_imp_shellWardOPEKernel L F_sc hℓ_nn
+LEAN_RC=1

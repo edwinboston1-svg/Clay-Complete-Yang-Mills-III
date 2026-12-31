@@ -94,6 +94,8 @@ set_option autoImplicit false
 
 namespace Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 open Filter Set Topology MeasureTheory Matrix Finset
 open scoped InnerProductSpace ComplexConjugate
 open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
@@ -756,13 +758,13 @@ theorem idcRawField_subExp_of_polyBoundedMultipliers
               _ = 2 * (killingRatio L)⁻¹ * (a_lat m)⁻¹ ^ 4 := by
                   unfold canonicalCubeScale; ring
           simp only [latticeChannelObs4D, ↓reduceIte]
-          change |base_renorm.Z_2pp_diag m * plaqStressTensorField L.carrier.wilsonPlaq μ μ 0 U +
+          change |base_renorm.Z_2pp_diag m * plaqStressTensorFieldCov L.carrier.wilsonPlaq μ μ 0 U +
               (1 / 4 : ℝ) * (base_renorm.Z_trace_mix m * φ_0pp m 0 U - 0)| ≤ _
           rw [sub_zero]
           have h1 : |base_renorm.Z_2pp_diag m *
-              plaqStressTensorField L.carrier.wilsonPlaq μ μ 0 U| ≤
+              plaqStressTensorFieldCov L.carrier.wilsonPlaq μ μ 0 U| ≤
               8 * C_d * (a_lat m)⁻¹ ^ max q_d 4 := by
-            rw [abs_mul]
+            rw [abs_mul, abs_plaqStressTensorFieldCov]
             calc |base_renorm.Z_2pp_diag m| *
                   |plaqStressTensorField L.carrier.wilsonPlaq μ μ 0 U|
                 ≤ (C_d * (a_lat m)⁻¹ ^ q_d) * 8 :=
@@ -789,7 +791,7 @@ theorem idcRawField_subExp_of_polyBoundedMultipliers
         · obtain ⟨C_o, q_o, hCo0, hZo⟩ := hpoly.2.2.1
           refine hpoly_bound (8 * C_o) q_o (by positivity) (Eventually.of_forall fun m U ↦ ?_)
           simp only [latticeChannelObs4D, hμν, ↓reduceIte, add_zero]
-          rw [abs_mul]
+          rw [abs_mul, abs_plaqStressTensorFieldCov]
           calc |base_renorm.Z_2pp_off m| *
                 |plaqStressTensorField L.carrier.wilsonPlaq μ ν 0 U|
               ≤ (C_o * (a_lat m)⁻¹ ^ q_o) * 8 :=

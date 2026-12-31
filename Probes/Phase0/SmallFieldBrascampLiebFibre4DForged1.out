@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Phase0/SmallFieldBrascampLiebFibre4DForged1.lean:11:5: error: Application type mismatch: The argument
+  (coverSite4D_wilsonAction4D_eq_two_mul s β V).right.left
+has type
+  wilsonAction4D s β (pullbackConfig4D V) = 2 * wilsonAction4D s β V
+but is expected to have type
+  wilsonAction4D s β (pullbackConfig4D V) = 3 * wilsonAction4D s β V
+in the application
+  id (coverSite4D_wilsonAction4D_eq_two_mul s β V).right.left
+LEAN_RC=1

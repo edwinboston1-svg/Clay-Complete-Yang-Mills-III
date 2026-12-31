@@ -1,0 +1,4 @@
+'Aperanton.ConcentricBallCentredOneRungMeanBetaFree4D.concentricBlockBall_stepSetCondExpect_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

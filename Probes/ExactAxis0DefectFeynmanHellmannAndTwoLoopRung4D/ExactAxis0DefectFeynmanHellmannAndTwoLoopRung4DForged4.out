@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D/ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4DForged4.lean:36:86: error: Application type mismatch: The argument
+  u1FundRep4D
+has type
+  ContUnitaryRep Circle 1
+but is expected to have type
+  FaithfulGaugeCarrier Circle 1
+in the application
+  @twoLoopStep_cold_rung_of_plaquette_shift Circle i1 i2 i3 i4 i5 i6 i7 i8 1 u1FundRep4D
+LEAN_RC=1

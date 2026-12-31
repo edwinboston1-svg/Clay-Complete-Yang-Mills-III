@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AxisSwapSymmetryGapAndKlineGradedKPDischarge4D/AxisSwapSymmetryGapAndKlineGradedKPDischarge4DForged4.lean:40:57: error: Application type mismatch: The argument
+  hη_bad
+has type
+  2 * η_h + η_f ≤ 1 / 40
+but is expected to have type
+  2 * η_h + η_f ≤ 11 / 720
+in the application
+  (klineZeroWire_antiCheat_requires_fineCold_4D (sunFaithfulGaugeCarrier 3 (Nat.le_succ 2))).right 1 hβ1 hη_bad
+LEAN_RC=1

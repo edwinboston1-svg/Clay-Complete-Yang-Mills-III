@@ -1,0 +1,22 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulQuarticHessianAndMandatoryCover4D/FaithfulQuarticHessianAndMandatoryCover4DForged1.lean:165:20: error: Application type mismatch: The argument
+  hElf_h_bad
+has type
+  ∫ (U : Link4D (boxHalf4D M₀) → SUNGroup 3), |E_lf_h U| ∂linkHaar4D (SUNGroup 3) (boxHalf4D M₀) ≤
+    1 / 1280 *
+      (1 *
+        dressedPartition4D (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq 1 0 (boxHalf4D M₀) fun U' ↦
+          localPatchAction4D (shortPolymerToPatch4D sharpReblockPatchRadius ⋯ W_h) U' +
+            ∑ Γ_c, reblockPolymerActivity ⋯ (sharpReblockPatchRadius + 1) (fun γ ↦ W_h γ U') Γ_c)
+but is expected to have type
+  ∫ (U : Link4D (boxHalf4D M₀) → SUNGroup 3), |E_lf_h U| ∂linkHaar4D (SUNGroup 3) (boxHalf4D M₀) ≤
+    1 / 5120 *
+      (1 *
+        dressedPartition4D (SUNGroup 3) F₃.wilsonPlaq 1 0 (boxHalf4D M₀) fun U' ↦
+          localPatchAction4D (shortPolymerToPatch4D sharpReblockPatchRadius ⋯ W_h) U' +
+            ∑ Γ_c, reblockPolymerActivity ⋯ (sharpReblockPatchRadius + 1) (fun γ ↦ W_h γ U') Γ_c)
+in the application
+  nonWrappingPolymer_to_generalRangeExitTube (SUNGroup 3) F₃ sharpReblockPatchRadius M₀ hr₀ hM₀ 1 1 2 0 1 0 1 1 h1 h2 h3
+    h4 h1 h5 [] (fun x h ↦ False.elim (List.not_mem_nil h)) W_h K_h W_f E_lf_h E_lf_f hW_h_cont hW_f_cont hE_h_cont
+    hE_f_cont hW_h_emp hW_f_emp hΦ_gi hpatch_match hloc_h hshift_h hloc_f hshift_f hWK_h hK_shift hK_site hRw_h_bd
+    hRw_f_bd hdens_h hdens_f hElf_h_bad
+LEAN_RC=1

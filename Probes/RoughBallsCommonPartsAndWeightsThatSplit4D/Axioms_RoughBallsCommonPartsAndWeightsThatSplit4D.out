@@ -1,0 +1,37 @@
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.rough_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.le_min_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.min_le_min_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.ballMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.measurable_ballMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.mass_eq_ballMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.fibre_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.lintegral_mul_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.near_of_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.lmarginal_union_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.lmarginal_congr_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughBallsCommonPartsAndWeightsThatSplit4D.given_eq_of_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

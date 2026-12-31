@@ -1,0 +1,8 @@
+the set 1227u3: built with 1 other module(s) by one lake build of 2026-12-27, landed at HEAD fed776e0ae (build_turns_1735.out)
+CB_RC=0 (lake build of 5 targets)
+15192:✔ [9484/9488] Built Aperanton.TracesAroundThePlaquettesOfAnEvenTorusAgainstTheIntegralsAtItsSites4D (108s)
+18178:Build completed successfully (10264 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim, on the built module: A3 OK forged_site_bound_with_the_first_power: errors=1 type mismatches=1 other messages=0, LEAN_RC=1
+a root file with the lines of all 2 built modules (3004 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.turns_1735.out); roots of HEAD left out because they have no compiled file here: 0 
+TracesAroundThePlaquettesOfAnEvenTorusAgainstTheIntegralsAtItsSites4D: probe LEAN_RC=0, 60 questions, 60 answers, 57 with every axiom inside [propext, Classical.choice, Quot.sound], 3 with no axiom

@@ -1,0 +1,4 @@
+import Aperanton.TheFourUpdatePartOfBothOrderedWindingAndOctagonContacts4D
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonWindow.coverage
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonWindow.upper
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonWindow.image

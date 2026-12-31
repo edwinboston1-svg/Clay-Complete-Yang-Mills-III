@@ -1,0 +1,7 @@
+the set 1222dp: the build of the module of 2026-12-22 11:24:23 at HEAD f801bda284; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.HaarIntegralOfAProductOfCharactersOnSU2ByItsFirstFactorAtEveryNumberOfFactors4D)
+15192:✔ [9481/9481] Built Aperanton.HaarIntegralOfAProductOfCharactersOnSU2ByItsFirstFactorAtEveryNumberOfFactors4D (18s)
+15193:Build completed successfully (9481 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2056 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222dp.out)
+HaarIntegralOfAProductOfCharactersOnSU2ByItsFirstFactorAtEveryNumberOfFactors4D: probe LEAN_RC=0, 22 questions, 22 answers, 22 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

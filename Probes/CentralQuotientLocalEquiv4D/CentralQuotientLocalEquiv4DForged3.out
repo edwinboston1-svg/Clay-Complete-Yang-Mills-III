@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CentralQuotientLocalEquiv4D/CentralQuotientLocalEquiv4DForged3.lean:39:70: error: Application type mismatch: The argument
+  F_sc.faithful
+has type
+  Function.Injective F_sc.rep.ρ
+but is expected to have type
+  Function.Injective L_sc.carrier.rep.ρ
+in the application
+  Exists.intro L_sc F_sc.faithful
+LEAN_RC=1

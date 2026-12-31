@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PrekopaLeindlerAndHaarJacobianLogConcavity4D/PrekopaLeindlerAndHaarJacobianLogConcavity4DForged4.lean:32:73: error: Application type mismatch: The argument
+  hu₃_bad
+has type
+  SimpleLieMatrixReduction4D.frobNorm (↑u₃ - 1) ^ 2 ≤ 40 * ε_p
+but is expected to have type
+  SimpleLieMatrixReduction4D.frobNorm (↑u₃ - 1) ^ 2 ≤ 4 * ε_p
+in the application
+  unitary_three_plaq_prod_frob_sq_le_36 u₁ u₂ u₃ hε hu₁ hu₂ hu₃_bad
+LEAN_RC=1

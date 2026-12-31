@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SoftBlockClosedFormAndMismatchCarriesTheSlope4D/Forged_SoftBlockClosedFormAndMismatchCarriesTheSlope4D.lean:44:2: error: Type mismatch
+  htrue
+has type
+  |2 * ∑ c, g_h c - ∑ c, g_f c| ≤ |defectSlope s β (2 ^ r * M_b)| + (↑(Fintype.card ι_h) + ↑(Fintype.card ι_f) / 2) * K₀
+but is expected to have type
+  |2 * ∑ c, g_h c - ∑ c, g_f c| ≤ (↑(Fintype.card ι_h) + ↑(Fintype.card ι_f) / 2) * K₀
+LEAN_RC=1

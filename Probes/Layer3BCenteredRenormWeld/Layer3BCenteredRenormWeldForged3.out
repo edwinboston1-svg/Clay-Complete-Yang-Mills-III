@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer3BCenteredRenormWeld/Layer3BCenteredRenormWeldForged3.lean:333:57: error: Application type mismatch: The argument
+  hβc
+has type
+  oneLoopBetaSlope4D G L ≤ β_cross
+but is expected to have type
+  2 * oneLoopBetaSlope4D G L ≤ β_cross
+in the application
+  @layer3B_clayComplete_of_mcFullyCenteredRenorm_and_ward_ope linearOPERemainderExponent4D G inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵
+    inst✝⁴ inst✝³ inst✝² inst✝¹ L d_F F_faith ℓ_conf hℓ M₀ inst✝ β_cross hβc
+LEAN_RC=1

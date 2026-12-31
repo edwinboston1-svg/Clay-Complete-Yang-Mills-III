@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelOSReconstruction4D/MultiChannelOSReconstruction4DForged1.lean:26:30: error: Application type mismatch: The argument
+  hW0_bad
+has type
+  ∀ (αs : Fin 0 → ι) (F : SchwartzMap (SpacetimeN 0) ℂ), (W_mix 0 αs) F = 2 * F 0
+but is expected to have type
+  ∀ (αs : Fin 0 → ι) (F : SchwartzMap (SpacetimeN 0) ℂ), (W_mix 0 αs) F = F 0
+in the application
+  mcGNSVacuum_norm W_mix hpos hW0_bad
+LEAN_RC=1

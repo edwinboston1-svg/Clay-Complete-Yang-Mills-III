@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TaperedTypicalOutsideAndCoareaDrift4D/TaperedTypicalOutsideAndCoareaDrift4DForged4.lean:20:63: error: Application type mismatch: The argument
+  hm_bad
+has type
+  1 ≤ m
+but is expected to have type
+  2 ≤ m
+in the application
+  massive_yukawa_scale_pin_and_z2_choir_volume_fibre.right.right.right.right.right hm_bad
+LEAN_RC=1

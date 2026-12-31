@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneRungWideSliceMeanNearReferencePickupWithRingWeight4D/Forged_OneRungWideSliceMeanNearReferencePickupWithRingWeight4D.lean:26:2: error: Type mismatch
+  stepSetCondExpect_near_const_of_inner_on_event G hs a β S_a S hsub hF_m hF_b hc hε hE Vc hclose U
+has type
+  |stepSetCondExpect G s a β S F Vc U - c| ≤ ε + 2 * B * stepSetCondExpect G s a β S (Eᶜ.indicator fun x => 1) Vc U
+but is expected to have type
+  |stepSetCondExpect G s a β S F Vc U - c| ≤ ε
+LEAN_RC=1

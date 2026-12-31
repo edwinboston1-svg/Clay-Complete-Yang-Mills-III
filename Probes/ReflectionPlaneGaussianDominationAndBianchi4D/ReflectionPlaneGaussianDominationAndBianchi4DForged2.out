@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReflectionPlaneGaussianDominationAndBianchi4D/ReflectionPlaneGaussianDominationAndBianchi4DForged2.lean:28:84: error: Application type mismatch: The argument
+  hθ1_weak
+has type
+  ∀ (e : E), θ e ≤ 1
+but is expected to have type
+  ∀ (e : E), θ e < 1
+in the application
+  reflectionPlane_gaussian_domination_joint_mgf μ c hc F hFm hF0 hFM a ha hZ0 θ hθ0 hθ1_weak
+LEAN_RC=1

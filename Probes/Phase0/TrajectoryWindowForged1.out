@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Phase0/TrajectoryWindowForged1.lean:19:13: error: Application type mismatch: The argument
+  hK
+has type
+  traj bt x₀ K = X
+but is expected to have type
+  traj bt x₀ K = X + 1
+in the application
+  And.intro hK
+LEAN_RC=1

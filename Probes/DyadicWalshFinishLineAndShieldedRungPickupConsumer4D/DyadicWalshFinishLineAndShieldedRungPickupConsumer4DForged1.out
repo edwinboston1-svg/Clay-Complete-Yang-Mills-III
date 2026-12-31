@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DyadicWalshFinishLineAndShieldedRungPickupConsumer4D/DyadicWalshFinishLineAndShieldedRungPickupConsumer4DForged1.lean:37:2: error: Type mismatch
+  htrue
+has type
+  0 < ∫ (u_in : { x // True } → SU2Group), 1 ∂trajSetHaar SU2Group (cube4 2) 1 fun x => True
+but is expected to have type
+  (∫ (u_in : { x // True } → SU2Group), 1 ∂trajSetHaar SU2Group (cube4 2) 1 fun x => True) ≤ 0
+LEAN_RC=1

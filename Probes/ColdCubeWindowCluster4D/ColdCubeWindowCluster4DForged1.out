@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdCubeWindowCluster4D/ColdCubeWindowCluster4DForged1.lean:50:46: error: Application type mismatch: The argument
+  hcold_bad
+has type
+  swapDefect4D G (charPlaq G R) β N₀ ≤ 1 / 8
+but is expected to have type
+  swapDefect4D G (charPlaq G R) β N₀ ≤ 1 / 80
+in the application
+  coldCube_window_variance_cluster G R hβ hN₀ hcold_bad
+LEAN_RC=1

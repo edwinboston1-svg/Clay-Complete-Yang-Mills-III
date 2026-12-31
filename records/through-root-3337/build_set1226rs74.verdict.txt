@@ -1,0 +1,8 @@
+TheSignedWilsonRatioThroughTheSixthMomentOfTheFirstBlockedWeightOfSU24D. start 2026-12-26 17:29:53 09677b9b22.
+CB_RC=0 (lake build Aperanton.TheSignedWilsonRatioThroughTheSixthMomentOfTheFirstBlockedWeightOfSU24D)
+✔ [10329/10329] Built Aperanton.TheSignedWilsonRatioThroughTheSixthMomentOfTheFirstBlockedWeightOfSU24D (34s)
+Build completed successfully (10329 jobs).
+2832 registered imports checked together at 09677b9b22 plus the new module. LEAN_RC=0. Import list SHA256 1dc76777de92170ec493b68555612189d2ccf3b69be41016899c548853522b4a
+Axiom probe LEAN_RC=0. 6 answers. 6 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the first-level bound 67/500 is replaced with 67/1000.
+SHA256 ce65142ab3f332386fff031084c6dab46a463ba23eede9f508780715bae07f4a

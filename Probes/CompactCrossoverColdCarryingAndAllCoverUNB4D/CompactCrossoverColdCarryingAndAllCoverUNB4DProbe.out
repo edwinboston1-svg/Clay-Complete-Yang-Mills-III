@@ -1,0 +1,7 @@
+'Aperanton.CompactCrossoverColdCarryingAndAllCoverProbe.kat1_su3_simplyConnected_dobrushin_and_so3_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCrossoverColdCarryingAndAllCoverProbe.kat2_uvTwoLoopEntranceThreshold_dominates_anchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

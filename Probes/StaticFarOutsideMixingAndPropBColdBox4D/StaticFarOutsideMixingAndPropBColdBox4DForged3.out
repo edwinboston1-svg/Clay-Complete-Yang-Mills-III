@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StaticFarOutsideMixingAndPropBColdBox4D/StaticFarOutsideMixingAndPropBColdBox4DForged3.lean:61:23: error: Application type mismatch: The argument
+  hp_bad_weak
+has type
+  p_bad ≤ 1 / (15360 * β * ↑L ^ 3)
+but is expected to have type
+  p_bad ≤ 1 / (30720 * β * ↑L ^ 3)
+in the application
+  (propBPrime_swapDefect4D_le_of_typicalOutside_osc hL hs zero_le_one hb hβ hΩ_nn hp_nn htyp).right rfl hΩ_bar
+    hp_bad_weak
+LEAN_RC=1

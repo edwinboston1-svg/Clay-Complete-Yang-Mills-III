@@ -1,0 +1,8 @@
+SignedPairsOfTheWilsonTransferSpectrum4D. start 2026-12-26 03:45:23 at 36c3f975cd
+CB_RC=0 (lake build Aperanton.SignedPairsOfTheWilsonTransferSpectrum4D)
+✔ [10395/10395] Built Aperanton.SignedPairsOfTheWilsonTransferSpectrum4D (19s)
+Build completed successfully (10395 jobs).
+2743 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs38.out)
+Axiom probe LEAN_RC=0. 16 answers. 16 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs38.fg.lean.
+SHA256 0cbfd4738024f540d91a2c5c80e6ed4b428a19c5cfb173db637fedfe2007e5a0

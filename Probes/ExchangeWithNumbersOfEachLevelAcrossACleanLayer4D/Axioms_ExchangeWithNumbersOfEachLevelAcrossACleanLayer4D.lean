@@ -1,0 +1,32 @@
+import Aperanton.ExchangeWithNumbersOfEachLevelAcrossACleanLayer4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.rough_le_prod
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.slots
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.certOf
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.costs
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.measurable_certOf
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.NearAt
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.step_slots_le
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.step_certOf_le
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.step_costs_le
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.one_le_certOf
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.certOf_start_le
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.mean_le_of_plan_prod
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.sum_joins_prod_le
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.sum_insert_prod_le
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.sum_trees_prod_le
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.sum_chains_prod_le
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.sum_family_prod_le
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.RareAt
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.ForgetsAt
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.rareAt_const
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.forgetsAt_const
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.forgets_top
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.RareAt.mono
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.ForgetsAt.mono
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.nearAt_next
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.rough_family_prod
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.exchange_levels
+#print axioms Aperanton.ExchangeWithNumbersOfEachLevel4D.exchange_levels_both

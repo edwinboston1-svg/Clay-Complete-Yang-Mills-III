@@ -1,0 +1,15 @@
+'Aperanton.TowerStatementWithGrowingCurvature4D.FreeBaseTowerClassWithGrowthAtScheduleLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerStatementWithGrowingCurvature4D.FreeBaseTowerClassWithGrowthAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerStatementWithGrowingCurvature4D.withGrowth_of_typed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerStatementWithGrowingCurvature4D.primitiveAtLatticeLimit_of_freeBaseTowerClassWithGrowth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerStatementWithGrowingCurvature4D.mixed_of_one_free_tower_with_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

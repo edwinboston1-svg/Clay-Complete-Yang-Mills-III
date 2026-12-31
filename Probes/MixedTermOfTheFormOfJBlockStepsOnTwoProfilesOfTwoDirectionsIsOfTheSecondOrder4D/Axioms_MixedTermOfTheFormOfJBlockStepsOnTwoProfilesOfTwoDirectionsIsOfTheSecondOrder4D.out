@@ -1,0 +1,42 @@
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.linkPair_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.linkPair_smul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.curlPair_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.curlPair_smul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.coarseCurlForm_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.linkPair_two_profileLap_eq_curlPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.linkNormSq_two_profileFieldE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.coarseCurlForm_two_profileFieldE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.curlLossConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.iterBlockSchurForm4D_two_profiles_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.iterBlockSchurForm4D_two_profiles_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.iterBlockSchurForm4D_add_two_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.iterBlockSchurForm4D_sub_two_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedTermOfTheFormOfJBlockStepsOnTwoProfilesOfTwoDirectionsIsOfTheSecondOrder4D.abs_polarOf_two_profiles_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

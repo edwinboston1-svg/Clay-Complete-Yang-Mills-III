@@ -1,0 +1,8 @@
+root 1082, LastColdOneStepMatchingFromTheTwoLadderComparison4D: the root build of 2026-12-10 13:53:09 at HEAD 848f378a6d plus the module and its root line
+CB_RC=0
+37140:✔ [10373/10375] Built Aperanton.LastColdOneStepMatchingFromTheTwoLadderComparison4D (24s)
+37141:✔ [10374/10375] Built Aperanton (23s)
+37142:Build completed successfully (10375 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 2 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+the set 1220cvg: the root build of 2026-12-20 10:45:08 -05:00 at HEAD f50440fec9 plus the module and its root line
+CB_RC=0
+✔ [11006/11007] Built Aperanton (17s)
+Build completed successfully (11007 jobs).
+error lines in the build: 0
+root 1714, CovariantGradientGapOnTypicalSU2WilsonFields4D: ✔ [10267/10267] Built Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 54 questions, 54 answers, 54 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

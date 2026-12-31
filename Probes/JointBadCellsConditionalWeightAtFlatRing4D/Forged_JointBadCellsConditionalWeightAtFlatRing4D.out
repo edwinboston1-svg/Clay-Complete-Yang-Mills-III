@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/JointBadCellsConditionalWeightAtFlatRing4D/Forged_JointBadCellsConditionalWeightAtFlatRing4D.lean:44:2: error: Type mismatch
+  simple_jointBadCells_stepSetCondExpect_le L hNf ha hβ Θ Γ hΓ hdisj hδf hgap hM hMε hθ hθτ hε' hT Vc U hV hflat
+has type
+  stepSetCondExpect G L.carrier.wilsonPlaq a β (regNonTreeLinkSet hNf Θ)
+      ((⋂ i, ⋃ z ∈ Γ i, {U' | (Vc, U') ∈ cellBadStepEvent L hNf δ_f δ_w z}).indicator fun x => 1) Vc U ≤
+    (∏ i, ↑(Γ i).card) *
+      flatCollarPeierlsBound L.repDim a β θ τ ε ε' T (min (β * δ_f) (a * (δ_w / 2 - 128 * δ_f))) M
+        (regActiveCoarseLinks Nc Θ).card (regCollarPlaquettes hNf Θ).card
+        (Fintype.card (Subtype (regNonTreeLinkSet hNf Θ))) (Fintype.card ι)
+but is expected to have type
+  stepSetCondExpect G L.carrier.wilsonPlaq a β (regNonTreeLinkSet hNf Θ)
+      ((⋂ i, ⋃ z ∈ Γ i, {U' | (Vc, U') ∈ cellBadStepEvent L hNf δ_f δ_w z}).indicator fun x => 1) Vc U ≤
+    0
+LEAN_RC=1

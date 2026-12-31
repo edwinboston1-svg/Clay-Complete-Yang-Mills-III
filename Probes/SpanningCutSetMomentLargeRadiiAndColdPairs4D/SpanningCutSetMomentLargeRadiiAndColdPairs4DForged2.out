@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetMomentLargeRadiiAndColdPairs4D/SpanningCutSetMomentLargeRadiiAndColdPairs4DForged2.lean:54:58: error: Application type mismatch: The argument
+  hcold_bad
+has type
+  ∀ᶠ (m : ℕ) in atTop, 1 / 80 ≤ swapDefect4D G F.wilsonPlaq (β_sc m) (dyadicConfBase M₁ m)
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop, swapDefect4D G F.wilsonPlaq (β_sc m) (dyadicConfBase M₁ m) ≤ 1 / 80
+in the application
+  spanningCutSet_hmgf_of_coldPairs F hℓ hδ hpairs K β_sc hcold_bad
+LEAN_RC=1

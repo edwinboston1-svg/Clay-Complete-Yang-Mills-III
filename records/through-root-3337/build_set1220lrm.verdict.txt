@@ -1,0 +1,8 @@
+the set 1220lrm: the root build of 2026-12-20 17:38:22 -05:00 at HEAD 74b0656040 plus the module and its root line
+CB_RC=0
+✔ [11115/11116] Built Aperanton (18s)
+Build completed successfully (11116 jobs).
+error lines in the build: 0
+root 1823, LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D: ✔ [10358/10358] Built Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 17 questions, 17 answers, 17 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

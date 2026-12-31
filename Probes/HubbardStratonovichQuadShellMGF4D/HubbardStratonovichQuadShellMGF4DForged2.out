@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HubbardStratonovichQuadShellMGF4D/HubbardStratonovichQuadShellMGF4DForged2.lean:28:45: error: Application type mismatch: The argument
+  hw_bad
+has type
+  ∑ j, w j = 1 / 2
+but is expected to have type
+  ∑ j, w j = 1
+in the application
+  discrete_exp_weighted_sum_le one_pos hw_nn hw_bad
+LEAN_RC=1

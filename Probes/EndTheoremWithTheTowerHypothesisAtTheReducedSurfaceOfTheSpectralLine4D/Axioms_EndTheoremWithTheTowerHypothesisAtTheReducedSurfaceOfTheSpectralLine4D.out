@@ -1,0 +1,12 @@
+'Aperanton.EndTheoremWithTheTowerHypothesisAtTheReducedSurface4D.ReducedTowerBoundsAtSchedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremWithTheTowerHypothesisAtTheReducedSurface4D.reducedTowerBoundsAtSchedule_of_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremWithTheTowerHypothesisAtTheReducedSurface4D.complete_on_one_torus_sequence_of_annulus_orders_and_reduced_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremWithTheTowerHypothesisAtTheReducedSurface4D.complete_of_cold_schedule_annulus_orders_and_reduced_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D/NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4DForged1.lean:39:77: error: Application type mismatch: The argument
+  h_bad
+has type
+  ∀ (B : ℝ),
+    ∃ β L,
+      ∃ (hL : NeZero L),
+        B ≤ β ∧
+          0 ≤ β ∧
+            SectorCold (secH SU2Group su2FundRep β L su2SignTwists.τ) (secF SU2Group su2FundRep β L su2SignTwists.τ) 0
+                (1 / 160) ∧
+              1 / 325 ≤ fluxSum SU2Group (charPlaq SU2Group su2FundRep) β (boxHalf4D L) su2SignTwists.τ
+but is expected to have type
+  NeutralColdFluxPointHyp SU2Group su2FundRep su2SignTwists
+in the application
+  unboundedCold_of_neutralColdFluxPointHyp SU2Group su2FundRep su2SignTwists h_bad
+LEAN_RC=1

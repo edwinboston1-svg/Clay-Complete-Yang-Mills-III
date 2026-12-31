@@ -1,0 +1,137 @@
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.behind' does not depend on any axioms
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.ahead_behind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.behind_ahead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.oneBack' does not depend on any axioms
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.prev' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.shift_prev' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.one_ne_zero_zmod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.prev_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.shift_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.norm_boxLine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.pullWords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.pullLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.norm_pullWords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.norm_pullLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.pullWords_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.framedLine_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.pullWord_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.pullWord_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.sum_behind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.oneBack_le' does not depend on any axioms
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.wordMean_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.wordMean_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.noise_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.frameCost_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.linkNoise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.siteCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.cornerEnergy_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.linkNoise_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.siteCost_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.prev_pt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.sum_window_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.sum_window_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.siteCost_le_of_cannotSave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.card_sites_cubeBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.midBlock_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.frameCost_le_of_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.inner_star_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.regular_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.one_sub_inner_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.cornerEnergy_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.Within' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.within_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.within_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.within_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.within_prev' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.within_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.parts_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.energy_le_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.corner_le_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFramesOfAPairThatCannotSaveInAWindowOfABlockStepAreRegular4D.exists_regular_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

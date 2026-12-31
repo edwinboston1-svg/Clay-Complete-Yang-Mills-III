@@ -1,0 +1,7 @@
+Probes/HandEntry20261209/Forged14_BlockKernelKeptByAChangeOfOneCoarseLink.lean:25:2: error: Type mismatch
+  htrue
+has type
+  stapledBlockKer G s a U (Function.update V ℓ g) = stapledBlockKer G s a U V * linkKerRatio G s a ℓ (V ℓ) g U
+but is expected to have type
+  stapledBlockKer G s a U (Function.update V ℓ g) = stapledBlockKer G s a U V
+LEAN_RC=1

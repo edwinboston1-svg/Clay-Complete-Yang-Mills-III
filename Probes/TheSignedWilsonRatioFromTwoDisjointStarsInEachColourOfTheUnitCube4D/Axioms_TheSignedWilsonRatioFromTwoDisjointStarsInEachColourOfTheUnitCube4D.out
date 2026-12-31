@@ -1,0 +1,9 @@
+'Aperanton.WilsonInverseStep.unit_defect_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.star_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.spin_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.star_first_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.star_first_side_64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.star_first_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.signed_window_stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.no_hot_level_stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

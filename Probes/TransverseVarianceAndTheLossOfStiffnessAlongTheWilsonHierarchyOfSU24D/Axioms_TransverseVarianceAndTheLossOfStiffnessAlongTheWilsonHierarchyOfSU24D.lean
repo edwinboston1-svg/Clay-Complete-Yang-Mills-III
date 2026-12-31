@@ -1,0 +1,26 @@
+import Aperanton.TransverseVarianceAndTheLossOfStiffnessAlongTheWilsonHierarchyOfSU24D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonZoomStiffness.transverse
+#print axioms Aperanton.WilsonZoomStiffness.transverse_nonneg
+#print axioms Aperanton.WilsonZoomStiffness.continuous_transverse
+#print axioms Aperanton.WilsonZoomStiffness.side
+#print axioms Aperanton.WilsonZoomStiffness.transverse_variance
+#print axioms Aperanton.WilsonZoomStiffness.convex_arccos_sq_sub
+#print axioms Aperanton.WilsonZoomStiffness.Stiff
+#print axioms Aperanton.WilsonZoomStiffness.transverse_gain
+#print axioms Aperanton.WilsonZoomStiffness.intermediate_variance
+#print axioms Aperanton.WilsonZoomStiffness.convolution_gain
+#print axioms Aperanton.WilsonZoomStiffness.remaining
+#print axioms Aperanton.WilsonZoomStiffness.remaining_nonneg
+#print axioms Aperanton.WilsonZoomStiffness.remaining_le
+#print axioms Aperanton.WilsonZoomStiffness.remaining_le_sub
+#print axioms Aperanton.WilsonZoomStiffness.zoom_loss
+#print axioms Aperanton.WilsonZoomStiffness.clock
+#print axioms Aperanton.WilsonZoomStiffness.clock_drop
+#print axioms Aperanton.WilsonZoomStiffness.clock_linear
+#print axioms Aperanton.WilsonZoomStiffness.wilson_stiff
+#print axioms Aperanton.WilsonZoomStiffness.wilson_stiff_along
+#print axioms Aperanton.WilsonZoomStiffness.wilson_paid_of_clock
+#print axioms Aperanton.WilsonZoomStiffness.wilson_paid_linear

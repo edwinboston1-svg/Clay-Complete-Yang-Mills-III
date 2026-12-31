@@ -1,0 +1,101 @@
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.price_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.price_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.price_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.toll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.toll_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.toll_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.step_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.angle_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.price_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.paired_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.one_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.many_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.grid' does not depend on any axioms
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.grid_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.face' depends on axioms: [propext, Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.edge' depends on axioms: [propext, Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.own_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.other_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.sum_face_le_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.continuous_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.laplace_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.rate_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.flat_cube_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.frame_input_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.signed_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceSchwingerDyson4D.stapleSum_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkForceSchwingerDyson4D.su2_plaq_sq_add_quarter_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressSliceAndWard4D.ymExpect4D_linkMul_schwingerDyson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.cell_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.place_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.raw_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

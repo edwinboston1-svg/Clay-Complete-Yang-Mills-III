@@ -1,0 +1,61 @@
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.response_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.test_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.test_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.weight_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.signedCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.steep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.boundary_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.flux_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.signedCost_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.signedCost_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.signedCost_forcing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.signed_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.base_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.nonlinear_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D.spike_on_short_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

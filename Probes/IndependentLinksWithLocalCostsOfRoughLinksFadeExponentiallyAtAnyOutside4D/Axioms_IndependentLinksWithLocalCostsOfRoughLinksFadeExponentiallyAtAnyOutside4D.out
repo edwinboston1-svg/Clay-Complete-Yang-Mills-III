@@ -1,0 +1,235 @@
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.StepIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.mem_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.subset_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.cluster_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.cluster_minimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.mem_or_of_mem_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.cluster_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.cluster_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.edgeOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.roughIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.Levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.Levels.lev_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.Levels.edgeOf_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.Levels.card_roughIn_add_card_edgeOf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.Levels.exists_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.Levels.le_card_roughIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.Levels.exists_thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.shapeOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.Levels.shapeOf_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.two_pow_card_le_mul_card_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.Levels.two_pow_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.sum_image_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.badSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.mem_badSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.TermsNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.measurableSet_badSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.LocalCosts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.CleanUpTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.costLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.LocalCosts.measurable_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.costLaw_shape_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.LocalCosts.costLaw_univ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.LocalCosts.isFiniteMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.LocalCosts.costLaw_real_univ_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.costLaw_real_shape_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.costLaw_thin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.sum_Ico_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.costLaw_reach_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.costLaw_rough_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.fstF' does not depend on any axioms
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.sndF' does not depend on any axioms
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.badPair' does not depend on any axioms
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.costPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.swapOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.swapOn_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.swapOn_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.swapOn_swapOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.badSet_swapOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.hullOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.mem_hullOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.lev_le_of_mem_hullOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.measurable_fstF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.measurable_sndF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.measurable_swapOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.measurePreserving_swapOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.LocalCosts.pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.CleanUpTo.pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.measurableSet_badPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.prod_badPair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.costPair_swapOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.LocalCosts.integral_costLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.integral_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.abs_integral_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.RareRough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.RareLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.costMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.RareRough.reach_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.real_univ_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.LocalCosts.integrable_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.RareRough.abs_costMean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.RareRough.abs_costCov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.freeCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.LocalCosts.free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.RareLaw.free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.prod_freeCost_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.RareRough.mass_free_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.RareRough.charged_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.RareRough.abs_costMean_sub_integral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentLinksWithLocalCostsOfRoughLinksFadeExponentiallyAtAnyOutside4D.pi_withDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

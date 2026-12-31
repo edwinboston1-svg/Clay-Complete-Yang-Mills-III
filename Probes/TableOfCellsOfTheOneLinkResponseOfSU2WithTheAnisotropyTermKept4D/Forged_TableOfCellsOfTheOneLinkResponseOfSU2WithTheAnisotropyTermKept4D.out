@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D/Forged_TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.lean:23:2: error: Type mismatch
+  num_bound_kept hκ0 hκ ha hb hab hv0 hv4 hvA hvan
+has type
+  Tfun3 κ a b v ≤ 2819 / 10000
+but is expected to have type
+  Tfun3 κ a b v ≤ 2818 / 10000
+LEAN_RC=1

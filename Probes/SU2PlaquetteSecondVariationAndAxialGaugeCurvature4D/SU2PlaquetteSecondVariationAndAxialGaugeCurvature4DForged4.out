@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D/SU2PlaquetteSecondVariationAndAxialGaugeCurvature4DForged4.lean:27:42: error: Application type mismatch: The argument
+  hg_bad
+has type
+  ∀ (k : Fin 4), qnormSq4 (g k) ≤ 1
+but is expected to have type
+  ∀ (k : Fin 4), qnormSq4 (g k) = 1
+in the application
+  plaqDeficitCurve_gauge_invariant U g hU hg_bad
+LEAN_RC=1

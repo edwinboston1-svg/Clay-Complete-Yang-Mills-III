@@ -1,0 +1,13 @@
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedColdProbe.probe_su2_su3_affine_rate_and_degZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedColdProbe.probe_su2_truncationFree_degMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedColdProbe.probe_su2_lowWindow_defectDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedColdProbe.probe_su2_lowWindow_S2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

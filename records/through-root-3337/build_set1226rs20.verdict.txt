@@ -1,0 +1,8 @@
+SpatialTransferAndWedgeBoosts4D. start 2026-12-26 00:29:27 at 3e123d7dfd
+CB_RC=0 (lake build Aperanton.SpatialTransferAndWedgeBoosts4D)
+✔ [10299/10300] Built Aperanton.SpatialTransferAndWedgeBoosts4D (19s)
+Build completed successfully (10300 jobs).
+2709 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs20.out)
+Axiom probe LEAN_RC=0. 4 answers. 4 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs20.fg.lean.
+SHA256 756841f53a57032404a4cb92c39071378f8cc14941720516125d610c47cec731

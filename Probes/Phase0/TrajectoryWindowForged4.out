@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Phase0/TrajectoryWindowForged4.lean:18:56: error: Application type mismatch: The argument
+  hρc_forged
+has type
+  ρ ≤ c + 1
+but is expected to have type
+  ρ ≤ c
+in the application
+  trajectory_in_window bt a f Xmin c ρ F h1 h3 ha hf hρ hρc_forged
+LEAN_RC=1

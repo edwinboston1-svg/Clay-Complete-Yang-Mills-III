@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiMapSecondMomentTwist4D/MultiMapSecondMomentTwist4DForged2.lean:24:54: error: Application type mismatch: The argument
+  β
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  ∀ (u : SUNGroup 2), charPlaq (SUNGroup 2) (sunFundRep 2) (su2NegOneSUN * u) = -charPlaq (SUNGroup 2) (sunFundRep 2) u
+of sort `Prop` in the application
+  fourDim_disjointStack_twistRatio_quadratic (SUNGroup 2) su2NegOneSUN_center su2NegOneSUN_mul_self
+    (continuous_charPlaq (SUNGroup 2) (sunFundRep 2)) β
+LEAN_RC=1

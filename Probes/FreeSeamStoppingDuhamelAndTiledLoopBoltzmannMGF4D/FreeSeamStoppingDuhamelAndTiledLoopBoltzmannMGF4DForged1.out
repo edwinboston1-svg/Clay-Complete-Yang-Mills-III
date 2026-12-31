@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4D/FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4DForged1.lean:59:36: error: Application type mismatch: The argument
+  hΦ_refl
+has type
+  ∀ (u_in : Subtype (domIntLinkPred M D) → G), Φ (patchDomLinks M D u_in W) = Φ (patchDomLinks M D u_in W)
+but is expected to have type
+  ∀ (u_in : Subtype (domIntLinkPred M D) → G) (W₁ W₂ : Link4D (cube4 M) → G),
+    Φ (patchDomLinks M D u_in W₁) = Φ (patchDomLinks M D u_in W₂)
+in the application
+  freeSeam_zero_decoupling_and_exact_ftc_diff hs β D hΦ W hΦ_refl
+LEAN_RC=1

@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KLineSchwingerPullbackAndHStepDischarge4D/KLineSchwingerPullbackAndHStepDischarge4DForged2.lean:75:6: error: Application type mismatch: The argument
+  hδ2_bad
+has type
+  δ_2 ≤ 1
+but is expected to have type
+  δ_2 < 1
+in the application
+  ymExpect4D_markovPullback_eq_eff_and_scaleFree_logRatio_transfer (SUNGroup 3)
+    (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su3IsCompactConnectedSimpleLieGroup.carrier) β_f β_c K hK_cont
+    hK_nn hK_markov O hO_cont hB_nn hO_bd Ω_c hΩ_meas hc0_pos hη_nn hδ1_nn hδ1_lt hδ2_nn hδ2_bad
+LEAN_RC=1

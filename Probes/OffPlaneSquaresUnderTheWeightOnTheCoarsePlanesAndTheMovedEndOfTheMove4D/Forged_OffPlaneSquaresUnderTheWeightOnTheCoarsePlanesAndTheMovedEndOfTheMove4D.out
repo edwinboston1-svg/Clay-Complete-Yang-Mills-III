@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D/Forged_OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.lean:34:45: error: Application type mismatch: The last
+  hf
+argument has type
+  Continuous f
+but is expected to have type
+  OffPlane p
+in the application
+  integral_hol_mul_of_offPlane hNf hf hΦc hΦ hf
+LEAN_RC=1

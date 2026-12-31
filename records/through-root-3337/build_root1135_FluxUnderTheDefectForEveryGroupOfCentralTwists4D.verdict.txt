@@ -1,0 +1,8 @@
+root 1135, FluxUnderTheDefectForEveryGroupOfCentralTwists4D: the root build of 2026-12-10 19:18:51 at HEAD caadedaaae plus the module and its root line
+CB_RC=0
+37140:✔ [10426/10428] Built Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D (17s)
+37141:✔ [10427/10428] Built Aperanton (16s)
+37142:Build completed successfully (10428 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 27 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

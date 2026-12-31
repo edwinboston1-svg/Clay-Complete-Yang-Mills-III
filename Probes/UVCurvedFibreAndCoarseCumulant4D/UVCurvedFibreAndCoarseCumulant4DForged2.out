@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedFibreAndCoarseCumulant4D/UVCurvedFibreAndCoarseCumulant4DForged2.lean:46:2: error: Type mismatch
+  (pyrCondExpect_discharges_htail_hfib2_hfib4 G hs aSeq β₀ hR σ hsep F hF_cont hF_loc1 ψ hB_nn hε_nn V hψ_bdd
+          hpyr).right.left
+    i j hij
+has type
+  |iterCondCov2 G s aSeq β₀ (cube4 M) r (F i) (F j) V| ≤ 4 * ε_pyr ^ 2
+but is expected to have type
+  |iterCondCov2 G s aSeq β₀ (cube4 M) r (F i) (F j) V| ≤ 2 * ε_pyr ^ 2
+LEAN_RC=1

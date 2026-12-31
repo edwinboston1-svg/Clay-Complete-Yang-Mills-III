@@ -1,0 +1,85 @@
+Set 1227signed9200. 2026-12-27T23:40:43-05:00, master 7db1f851d1be00b67246103646cb5ac5a973d0d6 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10918 jobs).
+LAKE_RC=0
+All 3061 imports together. LEAN_RC=0. Root base 7db1f851d1be00b67246103646cb5ac5a973d0d6.
+a65a5f3fc95bdae63ad4719ba2986a9cb20f8bf6ec88e471b3efa305d68af5ce */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group201/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group201/joined.out
+fca2b41e0f32e1fe7597f2660d366237a3a1530bf37dd81fe8463edd96bf996a */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group201/build.out
+Root 3058. TheFlaggedEnergyOfASingleSharedWilsonReading4D
+Full-trace six-staple oscillation and mixture comparison. Flagged mean, geometric reciprocal, integrated posterior squared error. No bound on the finite moments.
+✔ [10597/10607] Built Aperanton.TheFlaggedEnergyOfASingleSharedWilsonReading4D (35s)
+Built import. 15 public names and 2 inputs, 17 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 4 type mismatches, LEAN_RC=1. Exact reciprocal at finite order, zero joint error, missing flag mean and wrong signed pairing.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/an/forged.lean:7:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/an/forged.lean:14:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/an/forged.lean:23:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/an/forged.lean:31:2: error: Type mismatch
+ab5a213acfc4009a673d647aede674af6d579fe2168276fb4f61ee92ee48cf00 *LEAN/aperanton/Aperanton/TheFlaggedEnergyOfASingleSharedWilsonReading4D.lean
+902b4b4ee98bc384ddc3f782bcf619ba1f473fed40ce1d1bb5c1fd05dd867d3c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/an/forged.lean
+13de065bd784cc33de1f1b187e6cfc38606f5168b19514dbf2697c91ff3b5e2c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/an/forged.out
+8c0e6cda811bba15bff0f737a165e758b2c60ee7d16528332dd9c71d6233bdec *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheFlaggedEnergyOfASingleSharedWilsonReading4D.olean
+Root 3059. ExactShortTestsOfTheSignedPredictionOnAWilsonStrip4D
+Active and frozen equations, linear propagation and exact paired output. No estimate of the physical score.
+✔ [10588/10598] Built Aperanton.ExactShortTestsOfTheSignedPredictionOnAWilsonStrip4D (12s)
+Built import. 30 public names and 0 inputs, 30 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 6 type mismatches, LEAN_RC=1. Zero invariant, altered multiplier, stronger gradient, larger mixed interaction, smaller final cost and loss of the residual.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/lf/forged.lean:12:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/lf/forged.lean:20:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/lf/forged.lean:25:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/lf/forged.lean:32:33: error: Application type mismatch: The argument
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/lf/forged.lean:44:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/lf/forged.lean:58:2: error: Type mismatch
+027f82ce92eff25a499cc42ed51c7fa01d56441aadd712a8c6dffe7516ebdeef *LEAN/aperanton/Aperanton/ExactShortTestsOfTheSignedPredictionOnAWilsonStrip4D.lean
+ecaa467ebc898bc29add5f6c0e4831b291b35f04b2fd934910debb72d09014a0 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/lf/forged.lean
+0961bbfcf3862f6c0f98af84ae05a95fe5d35cbe8531447f8902e1899a9e9f33 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/lf/forged.out
+7f2b75e12cfac7ed44ea1ab7daf16afea21745924e40e98bf5c4e2d4d0011da7 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/ExactShortTestsOfTheSignedPredictionOnAWilsonStrip4D.olean
+Root 3060. ColdWilsonSchedulesFromFiniteWindowsAtArbitraryPositiveSides4D
+Arbitrary-side amplification and exact finite-window equivalence for the cold schedule. Existence is open. Conditional tied-row SU(2) endpoint with one signed surface.
+✔ [10904/10918] Built Aperanton.ColdWilsonSchedulesFromFiniteWindowsAtArbitraryPositiveSides4D (24s)
+Built import. 15 public names and 8 inputs, 23 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 8 type mismatches, LEAN_RC=1. Sharpened bar, weaker power premise, moved onset, every schedule, strict zero difference, reduced range, all intercept ranges, unconditional contradiction.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ph/forged.lean:9:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ph/forged.lean:13:21: error: Application type mismatch: The argument
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ph/forged.lean:21:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ph/forged.lean:25:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ph/forged.lean:29:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ph/forged.lean:34:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ph/forged.lean:38:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ph/forged.lean:41:2: error: Type mismatch
+40ad4fa9b0171caac9e887cfe49cd5e0e5d68d3c77392268f1f00199b6b56b86 *LEAN/aperanton/Aperanton/ColdWilsonSchedulesFromFiniteWindowsAtArbitraryPositiveSides4D.lean
+ad142aa425010d1200dedd92b289a5b628c7192741f7e871f77fab9fd7325fe5 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ph/forged.lean
+71def21ac638c1fe5e116654bbf45d39ae34063ab5789e39c44707ad6296e6d7 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ph/forged.out
+cb1f096437baa54a425ac111d2f806560299248d905efdae87559ea83ea75eff *LEAN/aperanton/.lake/build/lib/lean/Aperanton/ColdWilsonSchedulesFromFiniteWindowsAtArbitraryPositiveSides4D.olean
+Root 3061. UniformHealingOfTheMarkedWilsonChainAndThePriceAtTheFinestHeldField4D
+Marked forward corner healing, conditional on the finest field, then with actual free fine balls at every held exterior. Region transfer, low norm and path spread. No depth-uniform posterior estimate. Improved 53/100 incidence is outside this module.
+✔ [10918/10918] Built Aperanton.UniformHealingOfTheMarkedWilsonChainAndThePriceAtTheFinestHeldField4D (30s)
+Built import. 125 public names and 14 inputs, 139 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 15 type mismatches, LEAN_RC=1. False transform and cost, doubled healing rate, missing repair buffer, missing fine cost, wrong all-radius constant and smaller decimal endpoint.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:12:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:15:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:18:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:22:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:25:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:30:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:34:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:39:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:51:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:67:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:79:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:82:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:120:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:128:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean:134:2: error: Type mismatch
+19a8ceaba4d6f8969ee241d6fac653053339d93f37a2359b079aee055db3fb2f *LEAN/aperanton/Aperanton/UniformHealingOfTheMarkedWilsonChainAndThePriceAtTheFinestHeldField4D.lean
+f02b5aeae941022db033409dc78d38319065ddaf48184484a98f346217c25669 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.lean
+09bbd7f25a4ed59c10873b2a5663c2af2fd7e55e5e2268bbc33a26aeac12fc27 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/uh/forged.out
+4fbc8fcb64d2812ae7e1bbf6ac54d2700257c113d73ad72d712777a33e272b29 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/UniformHealingOfTheMarkedWilsonChainAndThePriceAtTheFinestHeldField4D.olean
+0623b251dc0b6d788029876b44d7b96b257a91d43a3f6c0ecfb4d8cf4eaa741b *LEAN/aperanton/Probes/TheFlaggedEnergyOfASingleSharedWilsonReading4D/Axioms_TheFlaggedEnergyOfASingleSharedWilsonReading4D.lean
+856665ecff0daf1ac6223e14ad52b7786c81eb516ca9a4f7bee0977404bfa852 *LEAN/aperanton/Probes/TheFlaggedEnergyOfASingleSharedWilsonReading4D/Axioms_TheFlaggedEnergyOfASingleSharedWilsonReading4D.out
+5df36959e33848f606910f31a181b33248e6d7916f5f8b6cfd05b267f9e895d7 *LEAN/aperanton/Probes/ExactShortTestsOfTheSignedPredictionOnAWilsonStrip4D/Axioms_ExactShortTestsOfTheSignedPredictionOnAWilsonStrip4D.lean
+f6026f3c382502534d7411139cbf5d177e7684172ddfdb96f568eaf2b8e91f14 *LEAN/aperanton/Probes/ExactShortTestsOfTheSignedPredictionOnAWilsonStrip4D/Axioms_ExactShortTestsOfTheSignedPredictionOnAWilsonStrip4D.out
+aa3a8cb091d8b62ca9fe011af930dd4e5db7e935216346bf4549542eda3c8042 *LEAN/aperanton/Probes/ColdWilsonSchedulesFromFiniteWindowsAtArbitraryPositiveSides4D/Axioms_ColdWilsonSchedulesFromFiniteWindowsAtArbitraryPositiveSides4D.lean
+761a3b26a871e2965c8b9ba67eaf7ee8043c50e21a0e755098adaabfcac683ad *LEAN/aperanton/Probes/ColdWilsonSchedulesFromFiniteWindowsAtArbitraryPositiveSides4D/Axioms_ColdWilsonSchedulesFromFiniteWindowsAtArbitraryPositiveSides4D.out
+f4e16a4f4c2803890263142ad9a1c005ac06034519c1c217c9b1eccd873c9284 *LEAN/aperanton/Probes/UniformHealingOfTheMarkedWilsonChainAndThePriceAtTheFinestHeldField4D/Axioms_UniformHealingOfTheMarkedWilsonChainAndThePriceAtTheFinestHeldField4D.lean
+94781b14a493967a3d8565c503a80a485f0a30689e838fe2f43df3827082cca7 *LEAN/aperanton/Probes/UniformHealingOfTheMarkedWilsonChainAndThePriceAtTheFinestHeldField4D/Axioms_UniformHealingOfTheMarkedWilsonChainAndThePriceAtTheFinestHeldField4D.out

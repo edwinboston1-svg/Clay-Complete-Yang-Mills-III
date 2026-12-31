@@ -1,0 +1,13 @@
+Root 3249 on f8bd97780125cda70900a44fae823969df945453. Bound the eight one-free-edge neighbours of the polynomial endpoint on the actual shared-link law.
+The residual upper bound, full H12/F12 endpoint and mass gap remain open.
+TARGETS_RC=0 (lake build on the eight one-free-edge neighbours)
+Build completed successfully (10350 jobs).
+COMBINED_RC=0 for 3249 imports, byte matched to the registered file.
+AGGREGATE_RC=0 (lake build Aperanton)
+Build completed successfully (12562 jobs).
+PROBE_RC=0 on 11 named declarations. Only propext, Classical.choice and Quot.sound allowed. 6 exact arithmetic checks.
+CONTROL_RC=1 with six type mismatches as expected. Alter the count, selected price, threshold, ratio or coupling.
+4e4d9a906ebd28848cd6c224c42e21b17c1e377924ba624b312afc4e73b78cfb *Aperanton.lean
+24d60dbf139648227014347bf564f500258966952076f98927450f89c86aebad *Aperanton/TheEightFoldedNeighboursOfAPlaquetteInTheSignedWilsonSquare4D.lean
+c82e89153e064a7de2500909674c86de41567626714f73137e9693baf22955dd *Probes/TheEightFoldedNeighboursOfAPlaquetteInTheSignedWilsonSquare4D/Axioms_TheEightFoldedNeighboursOfAPlaquetteInTheSignedWilsonSquare4D.lean
+5ebf4e85ad84bf55e94d2244f33b3f475dc0b1d1bf12d31b55c16c4eaf664248 *Probes/TheEightFoldedNeighboursOfAPlaquetteInTheSignedWilsonSquare4D/Axioms_TheEightFoldedNeighboursOfAPlaquetteInTheSignedWilsonSquare4D.out

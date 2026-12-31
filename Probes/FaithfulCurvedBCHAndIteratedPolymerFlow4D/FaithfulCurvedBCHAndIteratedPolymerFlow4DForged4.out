@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulCurvedBCHAndIteratedPolymerFlow4D/FaithfulCurvedBCHAndIteratedPolymerFlow4DForged4.lean:56:2: error: Type mismatch
+  iterated_reblock_banach_le_two_sup m hδ K_step ΔK hK_top hstep_pt hΔ_bd
+has type
+  polymerBanachNorm (sharpNonTreeCTRate aBlockUV / 2) (torusSpan4D (boxFull4D L_c)) (K_step 0) ≤ 2 * δ_max
+but is expected to have type
+  polymerBanachNorm (sharpNonTreeCTRate aBlockUV / 2) (torusSpan4D (boxFull4D L_c)) (K_step 0) ≤ δ_max
+LEAN_RC=1

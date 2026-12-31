@@ -1,0 +1,19 @@
+'Aperanton.CommutingTuplesAndFlatSectorsOfTheQuaternionGroup.card_commuting_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CommutingTuplesAndFlatSectorsOfTheQuaternionGroup.card_quaternion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CommutingTuplesAndFlatSectorsOfTheQuaternionGroup.card_commuting_pairs_quaternion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CommutingTuplesAndFlatSectorsOfTheQuaternionGroup.card_commuting_triples_quaternion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CommutingTuplesAndFlatSectorsOfTheQuaternionGroup.flat_orbits_three_torus_quaternion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CommutingTuplesAndFlatSectorsOfTheQuaternionGroup.flat_orbits_two_torus_quaternion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

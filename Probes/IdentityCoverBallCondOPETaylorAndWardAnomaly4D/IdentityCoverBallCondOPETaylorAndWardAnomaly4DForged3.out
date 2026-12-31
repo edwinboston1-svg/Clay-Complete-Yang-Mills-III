@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverBallCondOPETaylorAndWardAnomaly4D/IdentityCoverBallCondOPETaylorAndWardAnomaly4DForged3.lean:55:43: error: Application type mismatch: The argument
+  htriv
+has type
+  True
+but is expected to have type
+  IsPolyRenormTower4D (L.carrier.wilsonPlaq 1) (↑L.repDim) (↑d_F) ℓ_conf M₁ base
+in the application
+  idc_nonScalar_hB_sub_of_loopSup L F_faith hℓ M₁ β_cross δβ K base p_uv htriv
+LEAN_RC=1

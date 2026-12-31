@@ -1,0 +1,72 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SmallFieldLaplaceCoulombAndIROctaveStability4D/SmallFieldLaplaceCoulombAndIROctaveStability4DForged6.lean:146:39: error: Application type mismatch: The argument
+  hquartic_pinch_bent
+has type
+  ∀ (q_uv : ℕ) (ε : ℝ),
+    0 < ε →
+      ∃ r_q,
+        0 < r_q ∧
+          ∀ (r : ℝ),
+            0 < r →
+              r ≤ r_q →
+                ∀ {δ : ℝ},
+                  0 < δ →
+                    4 * δ ≤ r →
+                      ∀ (x : SpacetimeN 2),
+                        euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                          euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                            r ^ 8 *
+                                |smallFieldCondSiteCorr SU2Group F_sc
+                                      (1 /
+                                        √(faithfulTwoLoopBetaSchedule F_sc β_cross δβ
+                                            (movingOctaveSel ℓ_conf M₁ q_uv r)))
+                                      (faithfulTwoLoopBetaSchedule F_sc β_cross δβ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                      (fixedOctaveSide M₁ q_uv)
+                                      (twoLoopSpacing ℓ_conf M₁ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                      (faithfulRescaledCubeField F_sc
+                                        (canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁)
+                                          (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                        (faithfulTwoLoopBetaSchedule F_sc β_cross δβ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                        (cube4 (fixedOctaveSide M₁ q_uv)))
+                                      2 x -
+                                    gaussianCurvWickSiteCorr4D d_sc F_sc.c_R
+                                      (simpleLieDim su2IsCompactConnectedSimpleLieGroup)
+                                      (faithfulTwoLoopBetaSchedule F_sc β_cross δβ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                      (M_lat q_uv r x)| ≤
+                              ε
+but is expected to have type
+  ∀ (q_uv : ℕ) (ε : ℝ),
+    0 < ε →
+      ∃ r_q,
+        0 < r_q ∧
+          ∀ (r : ℝ),
+            0 < r →
+              r ≤ r_q →
+                ∀ {δ : ℝ},
+                  0 < δ →
+                    4 * δ ≤ r →
+                      ∀ (x : SpacetimeN 2),
+                        euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                          euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                            r ^ 8 * Real.log (1 / r) ^ 2 *
+                                |smallFieldCondSiteCorr SU2Group F_sc
+                                      (1 /
+                                        √(faithfulTwoLoopBetaSchedule F_sc β_cross δβ
+                                            (movingOctaveSel ℓ_conf M₁ q_uv r)))
+                                      (faithfulTwoLoopBetaSchedule F_sc β_cross δβ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                      (fixedOctaveSide M₁ q_uv)
+                                      (twoLoopSpacing ℓ_conf M₁ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                      (faithfulRescaledCubeField F_sc
+                                        (canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁)
+                                          (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                        (faithfulTwoLoopBetaSchedule F_sc β_cross δβ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                        (cube4 (fixedOctaveSide M₁ q_uv)))
+                                      2 x -
+                                    gaussianCurvWickSiteCorr4D d_sc F_sc.c_R
+                                      (simpleLieDim su2IsCompactConnectedSimpleLieGroup)
+                                      (faithfulTwoLoopBetaSchedule F_sc β_cross δβ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                      (M_lat q_uv r x)| ≤
+                              ε
+in the application
+  sflc_master_hLat_af_sc_and_hv_floor_weld su2IsCompactConnectedSimpleLieGroup F_sc su2IsCompactConnectedSimpleLieGroup
+    rfl hℓ hK_top aSeq hβc hB_nn hδ_lo hδ_abs M_lat hη_uv_nn hη_uv_zero hprop_uv hquartic_pinch_bent
+LEAN_RC=1

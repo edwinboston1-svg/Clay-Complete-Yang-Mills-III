@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WeitzenbockLatticeGreenTent4D/WeitzenbockLatticeGreenTent4DForged2.lean:33:2: error: Type mismatch
+  sum_mul_lapZ4_eq_sum_lapZ4_mul g u
+has type
+  (∀ x ∉ boxZ4 K, u x = 0) → ∑ x ∈ boxZ4 (K + 1), g x * lapZ4 u x = ∑ x ∈ boxZ4 (K + 1), lapZ4 g x * u x
+but is expected to have type
+  ∑ x ∈ boxZ4 (K + 1), g x * lapZ4 u x = ∑ x ∈ boxZ4 (K + 1), lapZ4 g x * u x
+LEAN_RC=1

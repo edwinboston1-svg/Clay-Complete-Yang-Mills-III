@@ -1,0 +1,43 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverCollarVacuumAndBallTaylorDischarge4D/IdentityCoverCollarVacuumAndBallTaylorDischarge4DForged5.lean:88:20: error: Application type mismatch: The argument
+  hev_mgf_tail
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ballCondExpect SU2Group F_sc.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+          (2 * uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m) + 1) 0
+          ((G_loc m (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))).indicator fun U ↦
+            Real.exp
+              (intrinsicCollarWeibullVar SU2Group F_sc.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))
+                (idcRawField su2IsCompactConnectedSimpleLieGroup F_faith ℓ_conf M₁ β_cross δβ K
+                  (polyClampedCenteredTower4D su2IsCompactConnectedSimpleLieGroup F_faith ℓ_conf M₁ β_cross δβ K d_poly
+                    base_renorm)
+                  p_uv α m)
+                c_col (p_uv α) L_w U))
+          1 ≤
+        max 1 M_mgf ∧
+      ymExpect4D SU2Group F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+          ((G_loc m (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m)))ᶜ.indicator fun x ↦ 1) ≤
+        C_lf_1 * Real.exp (-(γ_lf * ↑(uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))))
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    (∀ (W : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → SU2Group),
+        ballCondExpect SU2Group F_sc.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+            (2 * uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m) + 1) 0
+            ((G_loc m (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))).indicator fun U ↦
+              Real.exp
+                (intrinsicCollarWeibullVar SU2Group F_sc.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                  (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))
+                  (idcRawField su2IsCompactConnectedSimpleLieGroup F_faith ℓ_conf M₁ β_cross δβ K
+                    (polyClampedCenteredTower4D su2IsCompactConnectedSimpleLieGroup F_faith ℓ_conf M₁ β_cross δβ K
+                      d_poly base_renorm)
+                    p_uv α m)
+                  c_col (p_uv α) L_w U))
+            W ≤
+          max 1 M_mgf) ∧
+      ymExpect4D SU2Group F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+          ((G_loc m (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m)))ᶜ.indicator fun x ↦ 1) ≤
+        C_lf_1 * Real.exp (-(γ_lf * ↑(uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))))
+in the application
+  coldVacuum_shift_of_collarDiff_mgf_and_tail F_sc su2IsCompactConnectedSimpleLieGroup F_faith hℓ hγ_lf M₁ β_cross δβ
+    β_sc K d_poly p_uv L_w base_renorm α G_loc hG_meas hδ_pos hev_mgf_tail
+LEAN_RC=1

@@ -1,0 +1,7 @@
+the set 1224xo: the build of the module of 2026-12-24 11:45:36 at HEAD 6de382461a, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D)
+18059:✔ [9951/9951] Built Aperanton.MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D (20s)
+18060:Build completed successfully (9951 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2511 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224xo.out)
+MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D: no probe and no forged claim were run.

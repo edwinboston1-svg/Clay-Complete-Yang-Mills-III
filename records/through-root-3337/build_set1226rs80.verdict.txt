@@ -1,0 +1,8 @@
+MeanSquareContractionOfProductsOnArbitrarySetsOfWilsonLinksAtLargeCoupling4D. start 2026-12-26 18:54:17 dd0aa39941.
+CB_RC=0 (lake build Aperanton.MeanSquareContractionOfProductsOnArbitrarySetsOfWilsonLinksAtLargeCoupling4D)
+✔ [10251/10251] Built Aperanton.MeanSquareContractionOfProductsOnArbitrarySetsOfWilsonLinksAtLargeCoupling4D (23s)
+Build completed successfully (10251 jobs).
+2844 registered imports checked together at f46bf87531 plus the new module. LEAN_RC=0. Import list SHA256 6a219c7af71b6b9e21a4492e0837e5db04a909919bcbe96ca549364e44d88ce0
+Axiom probe LEAN_RC=0. 2 answers. 2 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when 7/180 is replaced by 1/36 for arbitrary sets of links.
+SHA256 7a79724fa24fd79d99e5acd1c9a0c08e74d79ba36e1ae2f91404310839464d59

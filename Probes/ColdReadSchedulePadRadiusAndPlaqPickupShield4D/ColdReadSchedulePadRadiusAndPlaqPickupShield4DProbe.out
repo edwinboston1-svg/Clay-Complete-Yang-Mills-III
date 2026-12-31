@@ -1,0 +1,10 @@
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShieldProbe.probe_lie_walshSite_blockOrigin_and_oddCorner_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShieldProbe.probe_lie_twoCase_allRung_shield_and_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShieldProbe.probe_linearChartCap_numeric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

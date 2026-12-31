@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxMeanResponseAndGaussianKernelStiffnessSandwich4D/Forged_BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.lean:33:49: error: Type mismatch
+  htrue
+has type
+  κ₀ * α / (κ₀ + α) * ∑ i, c i ^ 2 ≤ Dv
+but is expected to have type
+  α * ∑ i, c i ^ 2 ≤ Dv
+LEAN_RC=1

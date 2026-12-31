@@ -1,0 +1,16 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4D/CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4DProbe.lean:50:86: error: unsolved goals
+H :
+  ∀ (f g h : ℝ → ℝ) (a s₀ w B : ℝ),
+    (∀ (t : ℝ), HasDerivAt f (g t) t) →
+      (∀ (t : ℝ), HasDerivAt g (h t) t) →
+        f 0 ≤ a →
+          g 0 ≤ s₀ → 0 ≤ s₀ → 0 ≤ w → a + s₀ + w / 2 ≤ B → (∀ t ∈ Set.Icc 0 1, f t ≤ B → h t ≤ w) → f 1 ≤ a + s₀ + w / 2
+t : ℝ
+⊢ t ^ 2 * 2 + ((fun x => x) * fun x => x) t = t ^ 2 * 3
+LEAN_RC=1

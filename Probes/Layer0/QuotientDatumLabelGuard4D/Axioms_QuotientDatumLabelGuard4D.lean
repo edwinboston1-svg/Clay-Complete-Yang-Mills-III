@@ -1,0 +1,14 @@
+import Aperanton.QuotientDatumLabelGuard4D
+
+#print axioms Aperanton.QuotientDatumLabelGuard4D.so3Relabelled
+#print axioms Aperanton.QuotientDatumLabelGuard4D.so3Relabelled_pi1Order
+#print axioms Aperanton.QuotientDatumLabelGuard4D.so3_library_pi1Order
+#print axioms Aperanton.QuotientDatumLabelGuard4D.so3Relabelled_wilsonPlaq
+#print axioms Aperanton.QuotientDatumLabelGuard4D.so3Relabelled_swapDefect4D
+#print axioms Aperanton.QuotientDatumLabelGuard4D.so3Relabelled_ymExpect4D
+#print axioms Aperanton.QuotientDatumLabelGuard4D.pi1Order_not_determined_by_group
+#print axioms Aperanton.QuotientDatumLabelGuard4D.root_not_determined_by_group
+#print axioms Aperanton.QuotientDatumLabelGuard4D.labelOnly_reaches_so3
+#print axioms Aperanton.QuotientDatumLabelGuard4D.labelOnly_unboundedCold_reaches_so3
+
+-- DECLARATIONS LISTED 10

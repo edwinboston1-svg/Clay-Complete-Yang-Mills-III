@@ -1,0 +1,393 @@
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.LinkPath' does not depend on any axioms
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.RunsFrom' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.RunsFrom.append' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.revPath' does not depend on any axioms
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.RunsFrom.rev' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.length_revPath' depends on axioms: [propext]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.mem_revPath' depends on axioms: [propext]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.runsOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.runsOver_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.runsOver_revPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathHol' depends on axioms: [propext]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathHol_gauge' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathHol_congr' depends on axioms: [propext]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.continuous_pathHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathLetters' does not depend on any axioms
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathLetters_append' depends on axioms: [propext]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.fixedSize_pathLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.wordCount_pathLetters_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.wordCount_pathLetters_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.letterCount_pathLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.starWord_pathLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.fieldWordVal_pathLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.fieldWordVal_pathLetters_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.PathTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.sum_pathWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.card_pathTerms_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.sum_abs_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.length_pathWord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.fixedSize_pathWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.wordCount_pathWord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.wordCount_pathWord_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.letterCount_pathWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.fieldWordVal_pathWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.fieldWordVal_pathWord_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.linkExponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.contDiff_linkExponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.contDiff_linkExponent_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.contDiff_linkExponent_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.abs_rightDers_linkExponent_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.linkExponent_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.linkFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.contDiff_linkFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.linkFree_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.jointPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.contDiff_jointPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.jointPotential_eq_linkLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.stepFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.contDiff_stepFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.exp_neg_stepFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.stepFree_eq_stepPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.rightDers_jointPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.abs_rightDers_coarse_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.crude_stepFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathMean_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.carriesMove_pathMean_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.moveInvariant_stepFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.stepFree_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.gaugeFun_stepFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.jointPotential_gauge_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.stepFree_treeLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.chainKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.chainPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.chainFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.jointPotential_eq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.treeFrozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.contDiff_chainKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.contDiff_chainPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.chainFree_eq_paramFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.chainFree_treeFrozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.levelPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.levelPot_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.ladderPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.levelPot_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.ladderPot_eq_levelPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.ladderPot_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.ladderPot_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.contDiff_levelPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.contDiff_ladderPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.levelPot_eq_chainFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.levelPot_eq_paramFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.ladderPot_eq_paramFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.gaugeFun_levelPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.gaugeFun_ladderPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.stepPath' does not depend on any axioms
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.runsFrom_stepPath' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.fwdPath' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.runsFrom_fwdPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.stapledPath' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.runsFrom_stapledPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.stapledWord_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.length_stapledPath_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.fwdPath_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.stapledPath_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.stapledPath_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.sum_runsOver_stapledPath_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.flipSite_backSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.flipLink_flipLink' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.flipLinkEquiv' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.flipLink_fst' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.shift_flipLink' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.flipPath' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.RunsFrom.flip' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.runsOver_flipPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.siteInfDist_flipSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.fieldWordVal_flipField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.viewPath' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.length_viewPath_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.mem_viewPath' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.runsOver_viewPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.runsFrom_viewPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.viewPath_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.sum_runsOver_viewPath_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.viewAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.shareWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.shareWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.sum_shareWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.mixAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.flipMean_eq_sum_views' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathMean_viewAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathMean_mixAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.ladderPot_mixAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.pathAct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.nearBlocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.block_mem_nearBlocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.linkAction_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.lpair_pathMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.exp_linkLog_pathMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.exp_neg_stepFree_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.ladderWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.ladderWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.levelWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.levelWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.ladderWeight_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.continuous_ladderWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.ladderWeight_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.levelWeight_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepsWithAnyAverageOverWeightedPathsOfLinksAndTheirFreeEnergies4D.linkKernel_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

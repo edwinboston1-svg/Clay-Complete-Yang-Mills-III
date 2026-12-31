@@ -1,0 +1,16 @@
+Roots 3257 to 3258 on f32a655a930821dc0f800a90002a7beb64d159e6. Bound the squared spatial density and both orders of the tail from degree 106 on the actual polynomial law.
+The residual upper bound, full H12/F12 endpoint and mass gap remain open.
+TARGETS_RC=0 (lake build on the integrated density and full ordered cost)
+Build completed successfully (10356 jobs).
+COMBINED_RC=0 for 3258 imports, byte matched to the registered file.
+AGGREGATE_RC=0 (lake build Aperanton)
+Build completed successfully (12571 jobs).
+PROBE_RC=0 on 11 named declarations. Only propext, Classical.choice and Quot.sound allowed. 6 exact arithmetic checks.
+CONTROL_RC=1 with ten type mismatches as expected. Alter the face cost, cutoff, multiplicity, threshold, ratio or coupling.
+5da815b39ad24f930c15f571c9e837598b6cc182740662bb12d541f78cb3fefc *Aperanton.lean
+41bbef2ce17750d3a728265cd51eb4b8f1d4c747c12853b701f6e8f50063ed00 *Aperanton/ThreeOrderedSetsOfFreshLinksInTheSquareOfThePolynomialWilsonDensity4D.lean
+d751648b4e8aa37ca4af14e122fe383af0e4cafaccf1faa1474fc21dd677208c *Probes/ThreeOrderedSetsOfFreshLinksInTheSquareOfThePolynomialWilsonDensity4D/Axioms_ThreeOrderedSetsOfFreshLinksInTheSquareOfThePolynomialWilsonDensity4D.lean
+bc7a60f080c1329da786864d54eb0a16a105a86748a30426e8ddc386e26fed17 *Probes/ThreeOrderedSetsOfFreshLinksInTheSquareOfThePolynomialWilsonDensity4D/Axioms_ThreeOrderedSetsOfFreshLinksInTheSquareOfThePolynomialWilsonDensity4D.out
+3845b85f33fbb5777fb68cdcbc37ba81c3efca5d3728584261c004179f8f284a *Aperanton/BothOrdersOfTheWilsonSpinTailFromTheIntegratedDensitySquare4D.lean
+3c3f285ac57f75df8ea26c5b19e602e3406c7479f89787011e0d94061206c621 *Probes/BothOrdersOfTheWilsonSpinTailFromTheIntegratedDensitySquare4D/Axioms_BothOrdersOfTheWilsonSpinTailFromTheIntegratedDensitySquare4D.lean
+914960867bae8957f2da7838aa63dbffeef582109688ac45d63ec6f858303059 *Probes/BothOrdersOfTheWilsonSpinTailFromTheIntegratedDensitySquare4D/Axioms_BothOrdersOfTheWilsonSpinTailFromTheIntegratedDensitySquare4D.out

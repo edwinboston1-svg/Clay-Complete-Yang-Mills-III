@@ -1,0 +1,4 @@
+import Aperanton.TheTotalChargeOfTheWindingPairsLeftInTheWilsonWindow4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindBalance.charge
+#print axioms Aperanton.WilsonHaarContraction4D.WindBalance.exact_price
+#print axioms Aperanton.WilsonHaarContraction4D.WindBalance.endpoint_of_rest

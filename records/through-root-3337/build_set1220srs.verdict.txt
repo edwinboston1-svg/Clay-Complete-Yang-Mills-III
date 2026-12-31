@@ -1,0 +1,8 @@
+the set 1220srs: the root build of 2026-12-20 14:29:44 -05:00 at HEAD 693969932b plus the module and its root line
+CB_RC=0
+✔ [11053/11054] Built Aperanton (23s)
+Build completed successfully (11054 jobs).
+error lines in the build: 0
+root 1761, PersistenceUnderConditionalWilsonResamplingSchedules4D: ✔ [10293/10293] Built Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D (28s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 39 questions, 39 answers, 39 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,9 @@
+'Aperanton.ColdBaseScheduleProbe2.k_c3_schedule_from_unb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdBaseScheduleProbe2.k_c4_schedule_from_unb_su2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdBaseSchedule4D.dyad_rate_of_cold_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdBaseSchedule4D.rate_of_base_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdBaseSchedule4D.exp_neg_gap_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdBaseSchedule4D.unboundedCold_cold_base_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,32 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CellCenterInversionAndColdBallOddMultipoleKillHoffB4D/CellCenterInversionAndColdBallOddMultipoleKillHoffB4DForged2.lean:115:4: error: Application type mismatch: The argument
+  hdom_ball_bridge
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      max R₀ 1 < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ∀ W ∈ roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R,
+            |domCondExpect SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                    (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W)
+                    (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq 0) 1 -
+                  domCondExpect SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                    (torusInfBall4D (twoLoopTorusSide M₁ K m) 0 R)
+                    (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq 0) 1| ≤
+              C_br / (β_sc m * ↑R ^ 3)
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      max R₀ 1 < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ∀ W ∈ roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R,
+            |domCondExpect SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                    (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W)
+                    (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq 0) 1 -
+                  domCondExpect SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                    (torusInfBall4D (twoLoopTorusSide M₁ K m) 0 R)
+                    (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq 0) 1| ≤
+              C_br / (β_sc m * ↑R ^ 4)
+in the application
+  hoffB_hlfFree_of_combFixed_ballBridge_and_evenColdBallShift su2FaithfulCarrierRSGT R₀ hℓ hC_mgf hC_lin hM_ext hδ₀
+    huv_pos huv_le1 hK_top hβ_top Φ_ext hΦ_ext_meas hΦ_ext_bdd hsigned_gf hext_mgf hdom_ball_bridge
+LEAN_RC=1

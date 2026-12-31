@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/CrossLayerLogRateAndCenteredSynthesisWeld4DForged3.lean:33:54: error: Application type mismatch: The argument
+  hTB_bad
+has type
+  ε_tap * ↑24 ≤ 1 / 2 * 1 * (1 - 2 * (2 * ↑24 + 1) / (200 + 1))
+but is expected to have type
+  ε_tap * ↑24 < 1 / 2 * 1 * (1 - 2 * (2 * ↑24 + 1) / (200 + 1))
+in the application
+  exists_exitSide_of_taperedTypicalBoundary_rate 2 417 8 24 hr₀ hβ hC hB hc hγ hθ hv hTB_bad
+LEAN_RC=1

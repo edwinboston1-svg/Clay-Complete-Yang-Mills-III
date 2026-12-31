@@ -1,0 +1,22 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RoughStoppingDomainStrongMarkov4D/RoughStoppingDomainStrongMarkov4DForged4.lean:60:43: error: Application type mismatch: The argument
+  hlf_flat
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D G_sc F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R)ᶜ.indicator fun x ↦ 1) ≤
+            C_lf
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D G_sc F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R)ᶜ.indicator fun x ↦ 1) ≤
+            C_lf * Real.exp (-(γ_lf * ↑R))
+in the application
+  faithful_hoffB_of_stoppingDom_subexp_mgf_and_spanTail F_sc hℓ hC_mgf hM_mgf hC_lf hγ_lf huv_pos huv_le1 hK_top β_sc
+    hmgf_shell hlf_flat
+LEAN_RC=1

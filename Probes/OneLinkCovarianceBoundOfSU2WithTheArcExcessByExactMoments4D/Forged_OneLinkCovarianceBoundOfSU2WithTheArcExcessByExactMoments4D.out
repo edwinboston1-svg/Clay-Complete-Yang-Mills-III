@@ -1,0 +1,49 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneLinkCovarianceBoundOfSU2WithTheArcExcessByExactMoments4D/Forged_OneLinkCovarianceBoundOfSU2WithTheArcExcessByExactMoments4D.lean:54:2: error: Type mismatch
+  frame_bound_exact hB hB1 hkp
+has type
+  ∃ κ a b v,
+    0 ≤ κ ∧
+      0 ≤ a ∧
+        0 ≤ b ∧
+          a ^ 2 + b ^ 2 = 1 ∧
+            kp = κ * a ∧
+              2 * √(qn B₀) = κ * b ∧
+                κ = 2 * √(qn (↑(kp / 2) • 1 + B₀)) ∧
+                  0 < v ∧
+                    v ≤ 1 / 4 ∧
+                      1 ≤ (κ ^ 2 + 4) * v ^ 2 + 3 * v ∧
+                        1 ≤ (4 + κ ^ 2 / √(36 + κ ^ 2)) * v ∧
+                          2 / 3 * κ ^ 2 * v ^ 2 + 4 * v ≤ 1 ∧
+                            1 + κ ^ 2 / 8 + κ ^ 4 / 192 ≤ ∫ (g : SU2Group), dens B₀ kp g ∂μH ∧
+                              (∫ (g : SU2Group), dens B₀ kp g ∂μH) *
+                                    ∫ (g : SU2Group), (sc g + exc B₀ g) * sc g * dens B₀ kp g ∂μH -
+                                  (∫ (g : SU2Group), (sc g + exc B₀ g) * dens B₀ kp g ∂μH) *
+                                    ∫ (g : SU2Group), sc g * dens B₀ kp g ∂μH ≤
+                                (∫ (g : SU2Group), dens B₀ kp g ∂μH) ^ 2 *
+                                    (v + a * b ^ 3 * κ ^ 2 * v ^ 2 -
+                                      (κ ^ 2 * v ^ 2 - 1 + 4 * v) * (a * (a - 3 / 2 * b * (a ^ 2 - b ^ 2)))) +
+                                  kp * xpoly (shc (κ * b) - 1) (lamK kp) / Real.pi
+but is expected to have type
+  ∃ κ a b v,
+    0 ≤ κ ∧
+      0 ≤ a ∧
+        0 ≤ b ∧
+          a ^ 2 + b ^ 2 = 1 ∧
+            kp = κ * a ∧
+              2 * √(qn B₀) = κ * b ∧
+                κ = 2 * √(qn (↑(kp / 2) • 1 + B₀)) ∧
+                  0 < v ∧
+                    v ≤ 1 / 4 ∧
+                      1 ≤ (κ ^ 2 + 4) * v ^ 2 + 3 * v ∧
+                        1 ≤ (4 + κ ^ 2 / √(36 + κ ^ 2)) * v ∧
+                          2 / 3 * κ ^ 2 * v ^ 2 + 4 * v ≤ 1 ∧
+                            1 + κ ^ 2 / 8 + κ ^ 4 / 191 ≤ ∫ (g : SU2Group), dens B₀ kp g ∂μH ∧
+                              (∫ (g : SU2Group), dens B₀ kp g ∂μH) *
+                                    ∫ (g : SU2Group), (sc g + exc B₀ g) * sc g * dens B₀ kp g ∂μH -
+                                  (∫ (g : SU2Group), (sc g + exc B₀ g) * dens B₀ kp g ∂μH) *
+                                    ∫ (g : SU2Group), sc g * dens B₀ kp g ∂μH ≤
+                                (∫ (g : SU2Group), dens B₀ kp g ∂μH) ^ 2 *
+                                    (v + a * b ^ 3 * κ ^ 2 * v ^ 2 -
+                                      (κ ^ 2 * v ^ 2 - 1 + 4 * v) * (a * (a - 3 / 2 * b * (a ^ 2 - b ^ 2)))) +
+                                  kp * xpoly (shc (κ * b) - 1) (lamK kp) / Real.pi
+LEAN_RC=1

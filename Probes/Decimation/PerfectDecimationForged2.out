@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Decimation/PerfectDecimationForged2.lean:25:2: error: Type mismatch
+  su2_decimated_interdep h3 hE ht
+has type
+  Measure.Interdep (probHaar SU2Group) (decimatedWeight (charPlaq SU2Group su2FundRep) t) (decimC t)
+but is expected to have type
+  Measure.Interdep (probHaar SU2Group) (decimatedWeight (charPlaq SU2Group su2FundRep) t) fun x y =>
+    if x = y then 0 else cDir t * ↑(∑ a, triPlaq ↑a ↑x ↑y) + cMed t / 2 * ↑(∑ a, medPlaq ↑a ↑x ↑y)
+LEAN_RC=1

@@ -1,0 +1,83 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StatementOfTheTargetFromOneTorusSequencePerGroupWithItsGreatestGap4D/Forged_StatementOfTheTargetFromOneTorusSequencePerGroupWithItsGreatestGap4D.lean:83:44: error: Application type mismatch: The argument
+  hall
+has type
+  ∀ (G : Type) [inst : Group G] [inst_1 : TopologicalSpace G] [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G]
+    [inst_4 : T2Space G] [inst_5 : SecondCountableTopology G] [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G],
+    Nonempty (IsCompactConnectedSimpleLieGroup G) →
+      ∃ L G_sc x x_1,
+        ∃ (x_2 : IsTopologicalGroup G_sc) (x_3 : CompactSpace G_sc) (x_4 : T2Space G_sc) (x_5 :
+          SecondCountableTopology G_sc),
+          ∃ x_6,
+            ∃ (x_7 : BorelSpace G_sc) (x_8 : SimplyConnectedSpace G_sc),
+              ∃ L_sc d_sc F_sc π_G,
+                ∃ (hπG_ker_fin : (↑π_G.ker).Finite),
+                  ∃ ℓ_conf,
+                    ∃ (_ : 0 < ℓ_conf),
+                      ∃ M₁,
+                        ∃ (x_9 : NeZero M₁),
+                          ∃ β_sc₁,
+                            ∃ (_ : 2 * faithfulOneLoopSlope F_sc ≤ β_sc₁),
+                              ∃ δβ_sc₁,
+                                ∃ (_ : ∀ (m : ℕ), -faithfulOneLoopSlope F_sc ≤ δβ_sc₁ m),
+                                  ∃ β_cross,
+                                    ∃ (_ : 2 * oneLoopBetaSlope4D G L ≤ β_cross),
+                                      ∃ δβ_G,
+                                        ∃ (_ : ∀ (m : ℕ), -oneLoopBetaSlope4D G L ≤ δβ_G m) (_ :
+                                          Tendsto δβ_G atTop (𝓝 0)),
+                                          ∃ Δβ_1loop K,
+                                            ∃ (_hK : ∀ (m : ℕ), K m ≤ m),
+                                              ∃ d_F F_faith,
+                                                (∀ (m : ℕ),
+                                                    swapDefect4D G_sc F_sc.wilsonPlaq
+                                                        (faithfulTwoLoopBetaSchedule F_sc β_sc₁ δβ_sc₁ m)
+                                                        (dyadicConfBase M₁ m) ≤
+                                                      1 / 80) ∧
+                                                  (∀ (m : ℕ),
+                                                      ⋯ + Δβ_1loop = faithfulTwoLoopBetaSchedule F_sc β_sc₁ δβ_sc₁ m) ∧
+                                                    CoverSubExpMGFLayer2AHyp L_sc F_sc ℓ_conf M₁ K
+                                                        (faithfulTwoLoopBetaSchedule F_sc β_sc₁ δβ_sc₁) ∧
+                                                      (∃ r_UV_3A, ⋯) ∧
+                                                        MixedBoundsForCarrier L_sc F_sc π_G L ℓ_conf Δβ_1loop M₁ β_cross
+                                                          δβ_G (faithfulTwoLoopBetaSchedule F_sc β_sc₁ δβ_sc₁) K F_faith
+but is expected to have type
+  ∀ (G : Type) [inst : Group G] [inst_1 : TopologicalSpace G] [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G]
+    [inst_4 : T2Space G] [inst_5 : SecondCountableTopology G] [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G],
+    Nonempty (IsCompactConnectedSimpleLieGroup G) →
+      ∃ L G_sc x x_1,
+        ∃ (x_2 : IsTopologicalGroup G_sc) (x_3 : CompactSpace G_sc) (x_4 : T2Space G_sc) (x_5 :
+          SecondCountableTopology G_sc),
+          ∃ x_6,
+            ∃ (x_7 : BorelSpace G_sc) (x_8 : SimplyConnectedSpace G_sc),
+              ∃ L_sc d_sc F_sc π_G,
+                ∃ (hπG_ker_fin : (↑π_G.ker).Finite),
+                  ∃ ℓ_conf,
+                    ∃ (_ : 0 < ℓ_conf),
+                      ∃ M₁,
+                        ∃ (x_9 : NeZero M₁),
+                          ∃ β_sc₁,
+                            ∃ (_ : 2 * faithfulOneLoopSlope F_sc ≤ β_sc₁),
+                              ∃ δβ_sc₁,
+                                ∃ (_ : ∀ (m : ℕ), -faithfulOneLoopSlope F_sc ≤ δβ_sc₁ m),
+                                  ∃ β_cross,
+                                    ∃ (_ : 2 * oneLoopBetaSlope4D G L ≤ β_cross),
+                                      ∃ δβ_G,
+                                        ∃ (_ : ∀ (m : ℕ), -oneLoopBetaSlope4D G L ≤ δβ_G m) (_ :
+                                          Tendsto δβ_G atTop (𝓝 0)),
+                                          ∃ Δβ_1loop K,
+                                            ∃ (_hK : ∀ (m : ℕ), m ≤ K m),
+                                              ∃ d_F F_faith,
+                                                (∀ (m : ℕ),
+                                                    swapDefect4D G_sc F_sc.wilsonPlaq
+                                                        (faithfulTwoLoopBetaSchedule F_sc β_sc₁ δβ_sc₁ m)
+                                                        (dyadicConfBase M₁ m) ≤
+                                                      1 / 80) ∧
+                                                  (∀ (m : ℕ),
+                                                      ⋯ + Δβ_1loop = faithfulTwoLoopBetaSchedule F_sc β_sc₁ δβ_sc₁ m) ∧
+                                                    CoverSubExpMGFLayer2AHyp L_sc F_sc ℓ_conf M₁ K
+                                                        (faithfulTwoLoopBetaSchedule F_sc β_sc₁ δβ_sc₁) ∧
+                                                      (∃ r_UV_3A, ⋯) ∧
+                                                        MixedBoundsForCarrier L_sc F_sc π_G L ℓ_conf Δβ_1loop M₁ β_cross
+                                                          δβ_G (faithfulTwoLoopBetaSchedule F_sc β_sc₁ δβ_sc₁) K F_faith
+in the application
+  statement_of_one_torus_sequence_per_group hall
+LEAN_RC=1

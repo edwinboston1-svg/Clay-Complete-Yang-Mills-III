@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OptimalBarKlineBulkCancelAndAllSimpleUNB4D/OptimalBarKlineBulkCancelAndAllSimpleUNB4DForged2.lean:44:65: error: Application type mismatch: The argument
+  hθ_bent
+has type
+  θ ≤ 2 * β
+but is expected to have type
+  θ ≤ β
+in the application
+  (unconditional_bar45_and_allSimple_klineTail_4D (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 (Nat.le_refl 2))
+        (sunFaithfulGaugeCarrier 2 (Nat.le_refl 2))).right
+    L a ε hβ1 hθ0 hθ_bent
+LEAN_RC=1

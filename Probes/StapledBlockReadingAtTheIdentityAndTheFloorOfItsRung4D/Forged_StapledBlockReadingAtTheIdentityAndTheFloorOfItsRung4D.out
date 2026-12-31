@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D/Forged_StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.lean:23:2: error: Type mismatch
+  sum_stapledTransport_le X
+has type
+  ∑ y, ∑ μ, frobNormSqC (stapledTransport X y μ) ≤ 16 * flatFeynmanForm X
+but is expected to have type
+  ∑ y, ∑ μ, frobNormSqC (stapledTransport X y μ) ≤ 15 * flatFeynmanForm X
+LEAN_RC=1

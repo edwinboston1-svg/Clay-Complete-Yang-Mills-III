@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.WindTable.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindTable.totals' depends on axioms: [propext]
+'Aperanton.WilsonHaarContraction4D.WindTable.funded' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,103 @@
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.update_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.update_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.lmarginal_eq_lintegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.lmarginal_withDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.siteAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.linkAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.cell_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.kindEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.Slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.slotCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.coarseAt_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.slotCell_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.onSlots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.cellsFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.cellsFrom_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.cellsFrom_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.measurePreserving_onSlots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.measurePreserving_cellsFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.stepCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.stepCells_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.stepCells_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.siteDensity_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.cellWeight_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.stepSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.mem_stepSet_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.mem_stepSet_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.stepCells_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.coarseAt_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.cellsFrom_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.prod_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.pull_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.prod_turnFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.lmarginal_cellLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AChanceForABlockStepIsOneForTheCellsOfATowerOfOneStep4D.chance_on_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

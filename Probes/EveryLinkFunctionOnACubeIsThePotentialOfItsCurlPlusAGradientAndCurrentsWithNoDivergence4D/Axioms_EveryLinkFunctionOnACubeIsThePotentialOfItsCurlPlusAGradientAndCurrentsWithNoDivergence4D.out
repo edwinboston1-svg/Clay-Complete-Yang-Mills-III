@@ -1,0 +1,56 @@
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.axisPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.lineAvg_sub3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.lineAvg_sub3_fun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.prim_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.fwdDiff_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.fwdDiff_cone_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.fwdDiff_cone_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.fwdDiff_cone_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.fwdDiff_cone_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.pot1_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.pot2_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.pot3_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.link_eq_pot_add_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.sum_mul_shift_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.sum_mul_fwdDiff_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.sum_mul_fwdDiff_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.pair_eq_pair_pot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeHomotopyAndCurrentsWithNoDivergence4D.sq_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

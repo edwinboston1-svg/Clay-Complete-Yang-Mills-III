@@ -1,0 +1,103 @@
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.norm_add_four_sq_add_edges_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.sum_site_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.sum_norm_sq_sheet_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.sum_site_curl_allOffsetsAvg_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.inPlaneGrad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.ownDiffSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.coarseCurlForm_allOffsetsAvg_add_inPlaneGrad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.norm_sum_sq_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.sum_norm_sq_curlBack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.inPlaneGrad_eq_sum_ownDiffSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.linkNormSq_maxwellCur_le_inPlaneGrad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.coarseCurlForm_allOffsetsAvg_add_maxwellCur_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.coarseCurlForm_allOffsetsAvg_add_current_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.coarseCurlForm_seqAvg_add_currents_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.coarseCurlForm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.sum_currents_seqAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.sum_planes_sqrt_curl_pow_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.two_pow_le_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.sum_quarter_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.sum_levels_sqrt_curl_pow_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.sum_cube_le_sqrt_mul_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.sum_levels_curl_cube_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.linkNormSq_stapAvg_sub_allOffsetsAvg_le_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.sq_add_three_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.linkNormSq_add_three_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.exists_grad_stapAvg_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.exists_split_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.chainCompliance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.chainCompliance_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.chainCompliance_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.exists_split_of_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.coarseCurlForm_level_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.coarseCurlForm_level_le_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxesOfAllLevelsOfTheSixteenOffsetAverageAndAStepThatKeepsTheCurlForm4D.coarseCurlForm_level_le_euclidean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,8 @@
+the set 1224nc: built with 3 other module(s) by one lake build of 2026-12-27, landed at HEAD 68f87a52c7 (build_b19a.out)
+CB_RC=0 (lake build of 4 targets)
+6176:✔ [9084/9089] Built Aperanton.TowerOfBlockStepsWithASideAndARadiusForEachStep4D (59s)
+18200:Build completed successfully (10598 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (proofplan_1219/ro/mg/zw.fg.lean): LEAN_RC=1, one error, a type mismatch, no warning
+HEAD's root file with the lines of all 4 built modules (3003 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.b19a.out)
+TowerOfBlockStepsWithASideAndARadiusForEachStep4D: probe LEAN_RC=0, 77 questions, 77 answers, 77 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

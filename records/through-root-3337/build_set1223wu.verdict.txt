@@ -1,0 +1,7 @@
+the set 1223wu: the build of the module of 2026-12-23 19:26:10 at HEAD 64942c3f25, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.AnnulusMomentBoundsInThePlaceOfTheExponentialMomentClauseOfTheSecondPremise4D)
+17682:✔ [9620/9620] Built Aperanton.AnnulusMomentBoundsInThePlaceOfTheExponentialMomentClauseOfTheSecondPremise4D (23s)
+17683:Build completed successfully (9620 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2371 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1223wu.out)
+AnnulusMomentBoundsInThePlaceOfTheExponentialMomentClauseOfTheSecondPremise4D: no probe and no forged claim were run.

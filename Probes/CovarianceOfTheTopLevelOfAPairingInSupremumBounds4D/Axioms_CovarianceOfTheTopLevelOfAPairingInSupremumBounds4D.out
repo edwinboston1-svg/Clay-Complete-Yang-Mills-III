@@ -1,0 +1,7 @@
+'Aperanton.CovarianceOfTheTopLevelOfAPairingInSupremumBounds4D.abs_average_le_average_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheTopLevelOfAPairingInSupremumBounds4D.levelCov_top_abs_le_sup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

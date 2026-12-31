@@ -1,0 +1,25 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D/CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4DForged2.lean:110:24: error: Type mismatch
+  hbad
+has type
+  0 < ?m.406 →
+    ∃ J_B C_B,
+      J_B.Infinite ∧
+        0 < C_B ∧
+          ∀ k ∈ J_B,
+            ∀ (β : ℝ),
+              lastColdOf G L (2 ^ k * M) ≤ β →
+                β ≤ ?m.406 →
+                  swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 80 →
+                    virialTraceShiftDensity G L.carrier.wilsonPlaq β (2 ^ k * M) ≤ C_B / (96 * ↑(2 ^ k * M) ^ 4)
+but is expected to have type
+  0 < B✝ →
+    ∃ J_B C_B,
+      J_B.Infinite ∧
+        0 < C_B ∧
+          ∀ k ∈ J_B,
+            ∀ (β : ℝ),
+              lastColdOf G L (2 ^ k * M) ≤ β →
+                β ≤ B✝ →
+                  swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 75 →
+                    virialTraceShiftDensity G L.carrier.wilsonPlaq β (2 ^ k * M) ≤ C_B / (96 * ↑(2 ^ k * M) ^ 4)
+LEAN_RC=1

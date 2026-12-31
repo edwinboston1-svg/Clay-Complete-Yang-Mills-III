@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D/Forged_StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.lean:22:2: error: Type mismatch
+  htrue
+has type
+  stapledPathHolonomy (exitMove hNf W U) ℓ η σ =
+    stapledPathHolonomy U ℓ η σ *
+      (fwdTransPath U (CovariantSoftBlockStep4D.dblSite4D (shiftSite4D ℓ.1 ℓ.2)) η σ * W ℓ *
+        (fwdTransPath U (CovariantSoftBlockStep4D.dblSite4D (shiftSite4D ℓ.1 ℓ.2)) η σ)⁻¹)
+but is expected to have type
+  stapledPathHolonomy (exitMove hNf W U) ℓ η σ = stapledPathHolonomy U ℓ η σ * W ℓ
+LEAN_RC=1

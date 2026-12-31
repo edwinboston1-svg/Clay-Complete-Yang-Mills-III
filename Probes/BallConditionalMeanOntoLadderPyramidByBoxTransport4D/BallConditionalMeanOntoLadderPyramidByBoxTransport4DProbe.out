@@ -1,0 +1,8 @@
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.ymExpect4D_weight_mul_exp_ballCondExpect_le_iterTowerExpect4D_pyrCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.ymExpect4D_annulusCondCentred_mgf_and_compl_of_pyramid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_box' depends on axioms: [propext, Quot.sound]
+LEAN_RC=0

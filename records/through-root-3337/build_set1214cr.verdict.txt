@@ -1,0 +1,11 @@
+the set 1214cr: the root build of 2026-12-15 13:15:40 at HEAD 0997a52e84 plus the modules and their root lines
+CB_RC=0
+37038:✔ [10633/10634] Built Aperanton (28s)
+37039:Build completed successfully (10634 jobs).
+error lines in the build: 0
+root 1340, HardPartsProved4D: 71:✔ [9078/10634] Built Aperanton.HardPartsProved4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 21 questions, 21 answers, 21 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1341, RemainingPillarsProved4D: 70:✔ [9075/10634] Built Aperanton.RemainingPillarsProved4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 43 questions, 43 answers, 43 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

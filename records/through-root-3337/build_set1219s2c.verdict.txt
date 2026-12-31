@@ -1,0 +1,8 @@
+the set 1219s2c: the root build of 2026-12-19 18:09:25 at HEAD aca9ef658e plus the module and its root line
+CB_RC=0
+37105:✔ [10846/10847] Built Aperanton (18s)
+37106:Build completed successfully (10847 jobs).
+error lines in the build: 0
+root 1554, SU2CentredStapleCoercivity4D: 37104:✔ [10845/10847] Built Aperanton.SU2CentredStapleCoercivity4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 14 questions, 14 answers, 14 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

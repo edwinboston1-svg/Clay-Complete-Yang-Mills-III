@@ -1,0 +1,74 @@
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.sgn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.sgn_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.sgn_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.sgn_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.sgn_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.abs_sgn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.sgn_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.spinChar_negOne_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.spinChar_su2Sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.pair_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.pair_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.pair_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.wind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.prod_spinChar_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.coef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.coef_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.plaqInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.classInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.classSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.classSite_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.abs_classInt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.cls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.cutTorus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.cutW_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.prod_cutW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.cutTorus_eq_cls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.Dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.cls_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.Dom.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.signMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.mean_cls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.Dom.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.Dom.apply_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.update_p03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.update_p02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.update_p23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.update_p01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.update_p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.update_p13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.sum_zmod2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.six_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.mean_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.mean_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.mean_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.allMeans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.threeMeans_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.threeMeans_le_of_dom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.threeMeans_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.twBoltzmann_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.tendsto_cutTorus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.threeMeans_su2TorusZ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.su2_halfBox_le_of_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusOfSU2FromTheWindingClasses4D.su2_swapDefect4D_le_of_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

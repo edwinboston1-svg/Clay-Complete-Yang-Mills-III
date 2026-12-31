@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxAveragedCubeVarianceAndColdTopHoffB4D/BoxAveragedCubeVarianceAndColdTopHoffB4DForged2.lean:37:37: error: Application type mismatch: The argument
+  h_bent
+has type
+  #Q ≤ 256
+but is expected to have type
+  Q.Nonempty
+in the application
+  ymExpect4D_boxAveragedCubeField_eq_fieldMean SU2Group hs β h_bent
+LEAN_RC=1

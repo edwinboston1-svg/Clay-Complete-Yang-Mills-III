@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RadialTwoPointAndStressWard4D/RadialTwoPointAndStressWard4DForged1.lean:57:24: error: Application type mismatch: The argument
+  hLat_forged
+has type
+  ∀ (F : ↥(OffDiagSchwartzSubmodule 2)),
+    Tendsto (fun m ↦ (latticeSchwinger s (β_lat m) (cube4 (N_lat m)) (a_lat m) (φ_lat m) 2) ↑F) atTop (𝓝 ((S 2) F + 1))
+but is expected to have type
+  ∀ (F : ↥(OffDiagSchwartzSubmodule 2)),
+    Tendsto (fun m ↦ (latticeSchwinger s (β_lat m) (cube4 (N_lat m)) (a_lat m) (φ_lat m) 2) ↑F) atTop (𝓝 ((S 2) F))
+in the application
+  latticeSchwinger2_tendsto_twoPointRadial s N_lat a_lat β_lat φ_lat hC₀ hlaws ho4 hreal hLat_forged
+LEAN_RC=1

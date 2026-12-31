@@ -1,0 +1,21 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Spin4kAndQuotientBridgeIIDuhamelCollar4D/Spin4kAndQuotientBridgeIIDuhamelCollar4DForged4.lean:98:38: error: Application type mismatch: The argument
+  hcold_one
+has type
+  ∀ (m : ℕ),
+    swapDefect4D (Spin4kGroup 2) (spin4kDiracFaithfulCarrier 2 ⋯).wilsonPlaq
+        (1 * twoLoopBetaSchedule (Spin4kGroup 2) (spin4kIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross δβ m +
+          identityHasenfratzShift (spin4kDiracFaithfulCarrier 2 ⋯) (spin4kIsCompactConnectedSimpleLieGroup 2 ⋯))
+        (dyadicConfBase M₁ m) ≤
+      1 / 80
+but is expected to have type
+  ∀ (m : ℕ),
+    swapDefect4D (Spin4kGroup 2) (spin4kDiracFaithfulCarrier 2 ⋯).wilsonPlaq
+        (killingCouplingRatio (spin4kDiracFaithfulCarrier 2 ⋯) (spin4kIsCompactConnectedSimpleLieGroup 2 ⋯) *
+            twoLoopBetaSchedule (Spin4kGroup 2) (spin4kIsCompactConnectedSimpleLieGroup 2 ⋯) β_cross δβ m +
+          identityHasenfratzShift (spin4kDiracFaithfulCarrier 2 ⋯) (spin4kIsCompactConnectedSimpleLieGroup 2 ⋯))
+        (dyadicConfBase M₁ m) ≤
+      1 / 80
+in the application
+  (spin4k_pureRepChangeBridgeII_and_layer3A_transfer 2 le_rfl).right.right.right.right.right hℓ
+    (fun {M₁} [NeZero M₁] {β_cross} ↦ hpure) hβc hδ_lo hδ_zero K hK_top hcold_one
+LEAN_RC=1

@@ -1,0 +1,21 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OffDiagZeroContactSchwingerDyson4D/OffDiagZeroContactSchwingerDyson4DForged3.lean:73:60: error: Type mismatch
+  hzero_offDiag
+has type
+  0 < ?m.277 →
+    ∀ (k : ℕ),
+      R_loc * a_lat k < ?m.277 →
+        ∀ y ∈ offDiagShell4D (m_ord + 1) ?m.277,
+          y ∈ ballN (m_ord + 1) (↑(N_lat k) * a_lat k / 4) →
+            latticeMixedSiteCorr s (β_G k) (cube4 (N_lat k)) (a_lat k) (m_ord + 1)
+                (Function.update (base_φ k) i₀ (E_sd k)) y ≤
+              0
+but is expected to have type
+  0 < δ✝ →
+    ∀ (k : ℕ),
+      R_loc * a_lat k < δ✝ →
+        ∀ y ∈ offDiagShell4D (m_ord + 1) δ✝,
+          y ∈ ballN (m_ord + 1) (↑(N_lat k) * a_lat k / 4) →
+            latticeMixedSiteCorr s (β_G k) (cube4 (N_lat k)) (a_lat k) (m_ord + 1)
+                (Function.update (base_φ k) i₀ (E_sd k)) y =
+              0
+LEAN_RC=1

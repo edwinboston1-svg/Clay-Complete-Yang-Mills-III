@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientDuhamelAndTwoBridgeDischarge4D/QuotientDuhamelAndTwoBridgeDischarge4DForged4.lean:24:2: error: Type mismatch
+  (su2_so3_unshifted_quarticTadpole_nonzero_foil one_pos).left
+has type
+  -(5 / 16) ≠ 0
+but is expected to have type
+  -(5 / 16) = 0
+LEAN_RC=1

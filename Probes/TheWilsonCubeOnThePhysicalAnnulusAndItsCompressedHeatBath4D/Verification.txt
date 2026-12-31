@@ -1,0 +1,9 @@
+Aperanton.TheWilsonCubeOnThePhysicalAnnulusAndItsCompressedHeatBath4D
+Checked 2026-12-27T05:43:18-05:00 using LEAN_NUM_THREADS=1
+Module built by lake build. Zero warnings naming this module.
+Elaborated the committed root plus this import. Ran the probe separately on the module.
+Checked 69 declarations, 0 free of axioms and 69 limited to propext, Classical.choice, Quot.sound.
+Negative control. Offering lift_bound with 255 in place of 256 gave one type mismatch.
+The source control uses its original exponent 24. The extended comparison is a paper proof.
+Module blob fe515995e446b42ba4d4fbcae7ca4ba24d733f07
+Base root blob ada4d6bf04ca40bec2970da93121464d8a5f8447

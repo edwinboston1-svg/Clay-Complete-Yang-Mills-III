@@ -1,0 +1,5 @@
+'Aperanton.WilsonHaarContraction4D.SpareLinks.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SpareLinks.two_spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SpareLinks.first_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SpareLinks.second_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SpareLinks.walk_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+TheVarianceSharedByWilsonArcsAtOneFixedCut4D. start 2026-12-26 08:27:20 at 6681946dfb
+CB_RC=0 (lake build Aperanton.TheVarianceSharedByWilsonArcsAtOneFixedCut4D)
+✔ [10654/10654] Built Aperanton.TheVarianceSharedByWilsonArcsAtOneFixedCut4D (25s)
+Build completed successfully (10654 jobs).
+2785 registered imports within combined check of 2785. LEAN_RC=0 (rootcheck.set1226rs61.out)
+Axiom probe LEAN_RC=0. 26 answers. 26 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs61.fg.lean in combined control file.
+SHA256 3849245ef220a96672751a89dca5ccac06c1e5eac6fb0a5c3333bce0cedaa874

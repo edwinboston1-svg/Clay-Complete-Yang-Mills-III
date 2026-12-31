@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IteratedDressedDescentAndPostBulkWindowUNB4D/IteratedDressedDescentAndPostBulkWindowUNB4DForged1.lean:24:52: error: Application type mismatch: The argument
+  hcold_bent
+has type
+  swapDefect4D (SUNGroup 3) L.carrier.wilsonPlaq 108 2 ≤ 1 / 40
+but is expected to have type
+  swapDefect4D (SUNGroup 3) L.carrier.wilsonPlaq 108 2 ≤ 1 / 80
+in the application
+  unboundedCold_iff_postBulk_compact_window_divergent_slopes (SUNGroup 3) L (Nat.zero_lt_succ 1) hcold_bent
+LEAN_RC=1

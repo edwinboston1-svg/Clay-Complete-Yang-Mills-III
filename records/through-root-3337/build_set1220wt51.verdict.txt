@@ -1,0 +1,8 @@
+the set 1220wt51: the root build of 2026-12-20 02:13:13 at HEAD 663ce8177d plus the module and its root line
+CB_RC=0
+37105:✔ [10928/10929] Built Aperanton (18s)
+37106:Build completed successfully (10929 jobs).
+error lines in the build: 0
+root 1636, QuadraticDoublingRemainderForWilsonPhaseProducts4D: 37104:✔ [10927/10929] Built Aperanton.QuadraticDoublingRemainderForWilsonPhaseProducts4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

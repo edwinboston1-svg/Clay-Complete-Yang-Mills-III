@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxIterIntegralProductMeasureBridge4D/Forged_BoxIterIntegralProductMeasureBridge4D.lean:11:2: error: Type mismatch
+  boxIterIntegral_eq_setIntegral hab D hf
+has type
+  boxIterIntegral D a b f = ∫ (x : Fin D → ℝ) in boxSet D a b, f x
+but is expected to have type
+  boxIterIntegral D a b f = ∫ (x : Fin D → ℝ) in boxSet D a b, 2 * f x
+LEAN_RC=1

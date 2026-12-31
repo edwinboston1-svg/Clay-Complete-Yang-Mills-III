@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4DForged3.lean:35:29: error: Application type mismatch: The argument
+  hcold_bent
+has type
+  swapDefect4D SU2Group (charPlaq SU2Group R) β N ≤ 1 / 2
+but is expected to have type
+  swapDefect4D SU2Group (charPlaq SU2Group R) β N ≤ 1 / 80
+in the application
+  doubledFirst_leftEndpoint_full_and_halfTime_le SU2Group R hβ N hcold_bent
+LEAN_RC=1

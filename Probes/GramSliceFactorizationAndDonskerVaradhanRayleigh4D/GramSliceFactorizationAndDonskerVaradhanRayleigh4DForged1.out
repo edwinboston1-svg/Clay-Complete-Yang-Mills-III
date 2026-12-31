@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GramSliceFactorizationAndDonskerVaradhanRayleigh4D/GramSliceFactorizationAndDonskerVaradhanRayleigh4DForged1.lean:39:2: error: Type mismatch
+  (gramFactoredRayleigh_div_gramEig_eq_spatial_add_deg SU3Group M su3FundRep hβ).right.left hi
+has type
+  gramFactoredRayleigh SU3Group M su3FundRep β K i / gramEig SU3Group M su3FundRep β K i =
+    gramModeSpatialMean SU3Group M su3FundRep β K i + gramModeDegMean SU3Group M su3FundRep β K i / β
+but is expected to have type
+  gramFactoredRayleigh SU3Group M su3FundRep β K i / gramEig SU3Group M su3FundRep β K i =
+    gramModeSpatialMean SU3Group M su3FundRep β K i
+LEAN_RC=1

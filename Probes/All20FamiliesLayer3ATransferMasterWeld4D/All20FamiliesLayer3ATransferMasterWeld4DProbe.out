@@ -1,0 +1,62 @@
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.isCyclicSCTag20' does not depend on any axioms
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.card_all20_three_way_layer3A_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.pullbackFaithfulCarrierOfBijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.pullbackFaithfulCarrierOfBijective_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.simplyConnected_faithful_layer3A_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.nineCyclicSC_families_layer3A_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.spin4k_chiral_vs_dirac_ratios_and_bridgeI_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.bridgeIIPlaqSupBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.sheetTamed_and_bridgeII_measurable_and_sup_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.MinimalLayer3AGoodEventHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.hlayer3A_transfer_of_minimal_goodEvent_hyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.all20_universalCover_layer3A_master_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.spanningCutSet_fourLayer_clayComplete4D_of_minimal_layer3A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.centralCover_clusterFree_clayComplete4D_of_minimal_layer3A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4D.su2_and_so3_concrete_layer3A_dichotomy_and_j2_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4DProbe.k1_three_way_partition_and_sample_tags' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4DProbe.k2_su2_and_so3_concrete_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4DProbe.k3_forged1_countermodel_spin8_not_cyclicSC_and_ratio_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4DProbe.k4_forged2_countermodel_so3_pullback_not_faithful' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4DProbe.k5_forged3_countermodel_su2_so3_shift_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesLayer3ATransferMasterWeld4DProbe.k6_forged4_countermodel_zero_confScale_collapses_spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

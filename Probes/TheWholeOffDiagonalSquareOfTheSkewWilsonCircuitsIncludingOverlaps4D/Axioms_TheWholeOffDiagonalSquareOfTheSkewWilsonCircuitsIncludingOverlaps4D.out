@@ -1,0 +1,6 @@
+'Aperanton.WilsonHaarContraction4D.SkewBound.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewBound.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewBound.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewBound.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewBound.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewBound.endpoint_of_left' depends on axioms: [propext, Classical.choice, Quot.sound]

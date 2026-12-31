@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GlobalAllArityTubePolyBound4D/GlobalAllArityTubePolyBound4DForged3.lean:18:2: error: Type mismatch
+  exp_neg_I_boundedIm_refutes_global_tubePolyBound.right.right
+has type
+  ¬HasTubePolyBound 1 fun ζ ↦ Complex.exp (-Complex.I * ζ 0 0)
+but is expected to have type
+  HasTubePolyBound 1 fun ζ ↦ Complex.exp (-Complex.I * ζ 0 0)
+LEAN_RC=1

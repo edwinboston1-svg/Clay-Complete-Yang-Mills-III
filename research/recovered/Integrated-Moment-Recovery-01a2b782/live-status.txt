@@ -1,0 +1,25 @@
+2026-12-27 08:09:31 EST
+master
+44ee826683728cb3e2be97c8acbbc54749d63b3e
+44ee826683 Wilson comparison at arbitrary exterior links on a complete free window
+dddda8d65a Aperanton. The six staple radius and the signed Wilson score across buffered layers
+a6b92dcbd4 Wilson rare pairs and the cost hidden by the opposite slice
+dcaf26369a Wilson action at a retained display, a fixed wall and one common list
+7d50903b7b Wilson period pair on the second interval, a relative estimate before any spin cutoff
+Committed import count and blob
+2927
+e20b51d97549a8d808c9e4c4fb6e8d409a469d12
+Working import count
+2927
+CLAY_COMPLETE_4D_SLOT=STAND-IN-REFUSED
+CLAY_STATEMENT_4D=OPEN
+Named target search in Lean source
+git grep rc=1 (1 means no match across the specified names)
+Recovered module names among live imports
+import grep rc=1
+Lean directory lock present
+Lean named lock present
+Lean queue entries listed
+18
+Commit after inspection
+44ee826683728cb3e2be97c8acbbc54749d63b3e

@@ -1,0 +1,8 @@
+the set 1221t160: the root build of 2026-12-20 22:10:47 at HEAD e4826d312c plus the module and its root line
+CB_RC=0
+37105:✔ [11184/11185] Built Aperanton (21s)
+37106:Build completed successfully (11185 jobs).
+error lines in the build: 0
+root 1892, PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D: 37104:✔ [11183/11185] Built Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 62 questions, 62 answers, 62 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

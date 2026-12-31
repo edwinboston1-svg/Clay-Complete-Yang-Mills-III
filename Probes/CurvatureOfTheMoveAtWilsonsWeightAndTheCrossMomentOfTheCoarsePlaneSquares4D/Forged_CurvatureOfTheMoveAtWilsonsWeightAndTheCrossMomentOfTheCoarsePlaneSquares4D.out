@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D/Forged_CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D.lean:38:75: error: Application type mismatch: The argument
+  hS
+has type
+  ∀ (v : Site4D Nf) (U : Link4D Nf → G), plaqSum g ((shiftConfig v) U) = plaqSum g U
+but is expected to have type
+  ∀ (v : Site4D Nf) (U : Link4D Nf → G), coarsePlaneSum Nc g ((shiftConfig v) U) = coarsePlaneSum Nc g U
+in the application
+  ymExpect4D_coarsePlaneSum_mul hNf hs β hf (continuous_coarsePlaneSum hg) hS
+LEAN_RC=1

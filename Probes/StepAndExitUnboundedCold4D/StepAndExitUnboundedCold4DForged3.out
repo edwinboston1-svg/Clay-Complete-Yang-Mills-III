@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StepAndExitUnboundedCold4D/StepAndExitUnboundedCold4DForged3.lean:46:79: error: Application type mismatch: The argument
+  hbad
+has type
+  0 ≤ c_lo
+but is expected to have type
+  0 < c_lo
+in the application
+  coldBox_and_unboundedCold_of_step_and_exit G F r₀ hr₀ hBΦ hC_rect hfloor_nn hbad
+LEAN_RC=1

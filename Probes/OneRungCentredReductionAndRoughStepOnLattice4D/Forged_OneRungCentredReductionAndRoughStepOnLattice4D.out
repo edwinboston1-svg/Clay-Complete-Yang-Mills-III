@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneRungCentredReductionAndRoughStepOnLattice4D/Forged_OneRungCentredReductionAndRoughStepOnLattice4D.lean:10:2: error: Type mismatch
+  abs_le_of_centred_residual h1 h2 h3
+has type
+  |A| ≤ e + (c * eM + c * eT)
+but is expected to have type
+  |A| ≤ e
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientDuhamelAndTwoBridgeDischarge4D/QuotientDuhamelAndTwoBridgeDischarge4DForged3.lean:51:51: error: Application type mismatch: The argument
+  hΨ_bad
+has type
+  Measurable Ψ
+but is expected to have type
+  Continuous Ψ
+in the application
+  ymExpect4D_sheetTamed_sub_faithful_eq_intervalIntegral_plaqCov F_sc π_G hs_cont β_G α β_sc hΨ_bad
+LEAN_RC=1

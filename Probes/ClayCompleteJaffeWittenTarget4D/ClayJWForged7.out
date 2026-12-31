@@ -1,0 +1,28 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged7.lean:11:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged7.lean:26:2: error: Type mismatch
+  (lambdaYM_unique_and_twoLoop_ratio jw2).right.right
+has type
+  ¬Tendsto
+      (fun m ↦
+        core.β_lat m -
+            oneLoopBetaSlope4D SU3Group su3IsCompactConnectedSimpleLieGroup *
+              Real.log (1 / (2 * jw2.Λ_YM * core.a_lat m)) -
+          oneLoopBetaSlope4D SU3Group su3IsCompactConnectedSimpleLieGroup *
+              (Hyperbaino.ymBeta1 ↑su3IsCompactConnectedSimpleLieGroup.quotientDatum.root.dualCoxeter /
+                (2 * Hyperbaino.ymBeta0 ↑su3IsCompactConnectedSimpleLieGroup.quotientDatum.root.dualCoxeter ^ 2)) *
+            Real.log (Real.log (1 / (2 * jw2.Λ_YM * core.a_lat m))))
+      atTop (𝓝 0)
+but is expected to have type
+  Tendsto
+    (fun m ↦
+      core.β_lat m -
+          oneLoopBetaSlope4D SU3Group su3IsCompactConnectedSimpleLieGroup *
+            Real.log (1 / (2 * jw2.Λ_YM * core.a_lat m)) -
+        oneLoopBetaSlope4D SU3Group su3IsCompactConnectedSimpleLieGroup *
+            (Hyperbaino.ymBeta1 ↑su3IsCompactConnectedSimpleLieGroup.quotientDatum.root.dualCoxeter /
+              (2 * Hyperbaino.ymBeta0 ↑su3IsCompactConnectedSimpleLieGroup.quotientDatum.root.dualCoxeter ^ 2)) *
+          Real.log (Real.log (1 / (2 * jw2.Λ_YM * core.a_lat m))))
+    atTop (𝓝 0)
+LEAN_RC=1

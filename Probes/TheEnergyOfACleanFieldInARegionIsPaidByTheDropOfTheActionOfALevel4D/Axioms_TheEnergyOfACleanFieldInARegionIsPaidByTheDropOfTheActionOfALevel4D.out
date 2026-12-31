@@ -1,0 +1,10 @@
+'Aperanton.TheEnergyOfACleanFieldInARegionIsPaidByTheDropOfTheActionOfALevel4D.abs_rest_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyOfACleanFieldInARegionIsPaidByTheDropOfTheActionOfALevel4D.exchangeError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEnergyOfACleanFieldInARegionIsPaidByTheDropOfTheActionOfALevel4D.energy_le_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,14 @@
+import Aperanton.AllTheParallelWindingRowsOfTheUnshiftedWilsonTransfer4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.close
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.five
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.meanLine
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.mean_energy
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.near_limit
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.far_limit
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.parallel
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.polynomial
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.four_walks
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.signed_square
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.signed_return
+#print axioms Aperanton.WilsonHaarContraction4D.ParallelRows.endpoint_of_paid_tail

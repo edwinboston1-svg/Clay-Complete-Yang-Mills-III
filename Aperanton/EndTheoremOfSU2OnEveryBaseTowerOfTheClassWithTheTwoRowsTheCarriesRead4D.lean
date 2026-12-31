@@ -92,6 +92,8 @@ set_option autoImplicit false
 
 namespace Aperanton.EndTheoremOfSU2OnEveryBaseTowerOfTheClass4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 noncomputable section
 
 section RawFieldsAndFloors
@@ -238,7 +240,7 @@ theorem idcRawField_stress_offDiag_eq
           (twoLoopBetaSchedule G L β_cross δβ j) (cube4 (twoLoopTorusSide M₁ K j)))
         (freeBaseRenorm4D L F_faith M₁ β_cross δβ K T) (embedTag4D (.stress2pp μ ν)) m y W =
       (if μ = ν then (freeBaseRenorm4D L F_faith M₁ β_cross δβ K T).Z_2pp_diag m
-          else T.Z_2pp_off m) * plaqStressTensorField L.carrier.wilsonPlaq μ ν y W +
+          else T.Z_2pp_off m) * plaqStressTensorFieldCov L.carrier.wilsonPlaq μ ν y W +
         (if μ = ν then (1 / 4 : ℝ) *
             ((freeBaseRenorm4D L F_faith M₁ β_cross δβ K T).Z_trace_mix m *
                 rescaledCubeField L.carrier
@@ -250,7 +252,7 @@ theorem idcRawField_stress_offDiag_eq
   unfold idcRawField
   rw [ite_eq_left_iff.mpr fun h ↦ absurd hsw' h, hm, hobs,
     ite_eq_right_iff.mpr fun h ↦ absurd h hμν, ite_eq_right_iff.mpr fun h ↦ absurd h hμν,
-    add_zero]
+    add_zero, plaqStressTensorFieldCov_of_ne L.carrier.wilsonPlaq hμν]
 
 /-- **Two towers with one pseudoscalar multiplier at a level have one raw field of the
 pseudoscalar tag at that level**, from the two switch levels on, at exponents that agree at

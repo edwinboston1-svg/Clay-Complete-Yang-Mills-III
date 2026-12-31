@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsFirstPart4D/Forged_TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsFirstPart4D.lean:21:2: error: Type mismatch
+  strip_0 hκ1 hκ2 ha0 ha1 h
+has type
+  Tfun4 κ a b v ≤ 667 / 2500
+but is expected to have type
+  Tfun4 κ a b v ≤ 666 / 2500
+LEAN_RC=1

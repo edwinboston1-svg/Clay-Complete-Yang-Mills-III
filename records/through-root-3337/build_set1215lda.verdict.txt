@@ -1,0 +1,8 @@
+the set 1215lda: the root build of 2026-12-15 17:52:03 at HEAD ba955becae plus the modules and their root lines
+CB_RC=0
+37044:✔ [10657/10658] Built Aperanton (34s)
+37045:Build completed successfully (10658 jobs).
+error lines in the build: 0
+root 1365, AssemblyLimitDataOnTheComplexNumbers4D: 3262:✔ [9128/10658] Built Aperanton.AssemblyLimitDataOnTheComplexNumbers4D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 27 questions, 27 answers, 27 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

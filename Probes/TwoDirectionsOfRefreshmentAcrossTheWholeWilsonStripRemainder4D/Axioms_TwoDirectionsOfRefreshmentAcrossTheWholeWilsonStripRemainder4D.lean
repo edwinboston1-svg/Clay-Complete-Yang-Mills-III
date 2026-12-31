@@ -1,0 +1,4 @@
+import Aperanton.TwoDirectionsOfRefreshmentAcrossTheWholeWilsonStripRemainder4D
+#print axioms Aperanton.WilsonHaarContraction4D.StripChord.exact_bill
+#print axioms Aperanton.WilsonHaarContraction4D.StripChord.coupled
+#print axioms Aperanton.WilsonHaarContraction4D.StripChord.strip

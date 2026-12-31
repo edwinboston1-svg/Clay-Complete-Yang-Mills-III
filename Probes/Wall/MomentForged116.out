@@ -1,0 +1,9 @@
+MomentForged116.lean:20:24: error: Application type mismatch: The argument
+  hr
+has type
+  r < y.δ
+but is expected to have type
+  r < x.δ
+in the application
+  @moment_le S hS ho4 x r k hk hr
+LEAN_RC=1

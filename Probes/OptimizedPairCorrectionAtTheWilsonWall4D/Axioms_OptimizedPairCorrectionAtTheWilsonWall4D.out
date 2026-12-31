@@ -1,0 +1,49 @@
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.total_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.total_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.potential_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.weighted_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.cost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.response_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.force_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.total_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.potential_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.variance_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.force_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.force_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimizedPairCorrectionAtTheWilsonWall4D.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

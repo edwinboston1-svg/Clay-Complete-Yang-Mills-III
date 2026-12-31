@@ -1,0 +1,6 @@
+import Aperanton.CovarianceOfTheTopLevelOfAPairingInSupremumBounds4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.CovarianceOfTheTopLevelOfAPairingInSupremumBounds4D.abs_average_le_average_abs
+#print axioms Aperanton.CovarianceOfTheTopLevelOfAPairingInSupremumBounds4D.levelCov_top_abs_le_sup

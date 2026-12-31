@@ -1,0 +1,14 @@
+the set 1214fa: the root build of 2026-12-16 18:53:04 at HEAD 1abdfe3deb plus the modules and their root lines
+CB_RC=0
+37103:✔ [10721/10722] Built Aperanton (32s)
+37104:Build completed successfully (10722 jobs).
+error lines in the build: 0
+root 1427, ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D: 70:✔ [9076/10722] Built Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D (246s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 19 questions, 19 answers, 19 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1428, LocalWeightsNearOneAsAGasOfClustersAndTheTailsOfTheirConnectedCoefficients4D: 36979:✔ [10177/10722] Built Aperanton.LocalWeightsNearOneAsAGasOfClustersAndTheTailsOfTheirConnectedCoefficients4D (29s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 13 questions, 13 answers, 13 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1429, SwapDefectOfTheWilsonLatticeAtSmallCouplingFromTheGasOfClusters4D: 36980:✔ [10195/10722] Built Aperanton.SwapDefectOfTheWilsonLatticeAtSmallCouplingFromTheGasOfClusters4D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 13 questions, 13 answers, 13 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

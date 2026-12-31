@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelChainWindow4D/MultiChannelChainWindow4DForged2.lean:66:46: error: Application type mismatch: The argument
+  hgauge
+has type
+  ∀ (α : ι) (σ : Site4D N) (U : Link4D N → G), φ α σ (gaugeTransform4D (fun x => 1) U) = φ α σ U
+but is expected to have type
+  ∀ (α : ι) (σ : Site4D N) (γ : Site4D N → G) (U : Link4D N → G), φ α σ (gaugeTransform4D γ U) = φ α σ U
+in the application
+  mc_rung R hβ hN₀ hcold k M hM hN ha φ hcont hgauge
+LEAN_RC=1

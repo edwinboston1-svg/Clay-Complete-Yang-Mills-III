@@ -1,0 +1,234 @@
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.matrixPlaq_le_repDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.stapledLinkDeficit_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.stapledLinkAct_eq_mul_sub_stapledLinkDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.continuous_stapledLinkDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.continuous_stapledLinkDeficit_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.continuous_stapledLinkDeficit_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.sum_canonicalLieBasis_stapledFibrePair_sq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.sum_canonicalLieBasis_weighted_second_variation_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.sum_canonicalLieBasis_freeEnergy_hessianTrace_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.stapledLinkAct_exitMove_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.simpleLie_exists_noncommuting_basis_generator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.fourDim_band_crossing_of_pos_decrement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.abelian_zero_decrement_stalls_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.fiveDim_doubling_diverges_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.twoHundredFiftySix_mul_softAlpha_softTailSharpness_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.baseCellsOsc_softTailTopWindow_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.unboundedCold_of_softTailTopWindow_pinnedMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.oneColdBox_S2_of_softTailTopWindow_pinnedMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.condExpectGood4D_and_cumulant4_boxAxialGauge_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.maurey_box_fourth_moment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.perturbedProb_cumulant4_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.faithfulTwoLoop_rg_telescope_to_octave_and_superlog_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.spanningCutSetCondPlanarSquareBox_of_smallFieldGaussianTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.hUrs_faithfulTwoLoop_twoLoop_and_lastCold_of_smallFieldGaussianTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.wickEdgeProdKernelN_o4Invariant_and_contDiffAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.sixBySix_fourCycle_trace_perturb_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.smallField_midpoint_propagator_and_beta_rate_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.centralDiff24Face_vs_oneSided_symbol_parity_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.spanningCutSetFiniteModeO4Midpoint_of_smallFieldWick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.hmid_faithfulTwoLoop_twoLoop_and_lastCold_of_smallFieldWick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.coarsePairTwoLoopEffLog_sub_twoLoopLog_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.coarsePairTwoLoopModel_weighted_diff_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.unalignedCoarseRounding_singleLogDepth_pos_floor_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.spanningCutSetLogSubgridTwoLoopCoarse_of_smallFieldSubgridRG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.hmatch_twoLoopSchedule_of_smallFieldSubgridRG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.uvWindow_and_J0_twoLoopSchedule_of_wave2_smallField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.abs_trajCondExpectW_diff_le_of_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.pyrCondExpect_sub_lower_wideSliceRefPickup_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.stepSetCondExpect_near_wideSliceRefPickup_of_eq_cube4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.pyrCondExpect_finestSlice_shield_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.trajCondExpect_exp_abs_le_of_shield_and_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.trajCondExpect_signed_exp_le_step_of_roughProb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.foil_roughProb_breaks_exp_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.uvWindow_mgf_and_compl_of_walshRungTerms_public' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.clayComplete4D_of_lastCold_twoLoopLaw_and_walshRungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.clayComplete4D_of_dyadicLadderEndpoints_anchor_and_walshRungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.clayComplete4D_of_dyadicLadderEndpoints_strictColdBox_and_walshRungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.transMove_blockSite_of_true' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.plaquetteHolonomy4D_transMove_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.plaquetteHolonomy4D_transMove_exitFst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.plaquetteHolonomy4D_transMove_exitSnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.plaquetteHolonomy4D_transMove_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.abs_charPlaq_transMove_secondDifference_exitFst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.abs_charPlaq_transMove_secondDifference_exitSnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.wilsonAction4D_transMove_secondDifference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.continuous_transPlaqTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.stapled_integratedSlice_secondDifference_le_plaquetteClasses_add_carrierTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.abs_charPlaq_sub_le_frobNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.pairClose_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.pairClose_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.pairClose_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.pairClose_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.pairClose_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.pairClose_charPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.pairClose_condStepHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.pairClose_fwdTransPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.pairClose_stapledPathHolonomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.pathTurnDist_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.pairClose_stapledWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.stapledLinkAct_rightMove_sub_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.stapledLinkAct_rightMove_pair_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.stapled_integratedSlice_secondDifference_le_of_rightMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.continuous_smoothLiftMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.measurePreserving_smoothLiftMove_linkHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.stapled_integratedSlice_secondDifference_le_of_smoothLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.modeModulus_of_scalarModulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockKernel_stiffness_lower_of_scalarModulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.stapledChart_blockKernel_stiffness_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

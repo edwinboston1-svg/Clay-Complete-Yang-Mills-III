@@ -1,0 +1,64 @@
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.ClosedWord' does not depend on any axioms
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.oneCell' does not depend on any axioms
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.twoCells' does not depend on any axioms
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.allCells' does not depend on any axioms
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.oneCell_closed' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.twoCells_closed' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.allCells_closed' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.IsTile' does not depend on any axioms
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.isTile_closed' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.wordsMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.heightMap_wordsMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.heightBox' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.wordsMap_mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.wordsMap_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.wordsMap_admitted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.TileNumbers' does not depend on any axioms
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.tileMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.wordsValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.tileNumbers_pos' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.run_closed' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.axis_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.tileAbs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.abs_tileMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.tileAbs_le_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.abs_le_tileAbs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.abs_run_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.tileMean_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D.abs_runs_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

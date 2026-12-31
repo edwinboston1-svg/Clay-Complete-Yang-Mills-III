@@ -1,0 +1,22 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D/SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DForged1.lean:81:17: error: Application type mismatch: The argument
+  hβ_top
+has type
+  ∀ (m : ℕ), 0 ≤ β_m m
+but is expected to have type
+  Tendsto β_m atTop atTop
+in the application
+  @And.right
+    (∀ {β_m : ℕ → ℝ},
+      Tendsto β_m atTop atTop →
+        ∀ {M_m n_m : ℕ → ℕ} [inst : ∀ (m : ℕ), NeZero (M_m m)],
+          (∀ (m : ℕ), M_m m = 2 * n_m m) →
+            ∀ {a_m : ℕ → ℝ},
+              Tendsto (fun m ↦ |a_m m|⁻¹ ^ 8 * Real.log (β_m m) ^ 4 / β_m m ^ 4) atTop (𝓝 0) →
+                Tendsto (fun m ↦ plaqQuarticDefectVar F_sc L π_G (β_m m) (M_m m) (a_m m)) atTop (𝓝 0))
+    (∀ {β_m : ℕ → ℝ},
+      Tendsto β_m atTop atTop →
+        ∀ {M_m n_m : ℕ → ℕ} [inst : ∀ (m : ℕ), NeZero (M_m m)],
+          (∀ (m : ℕ), M_m m = 2 * n_m m) →
+            ∀ (a : ℝ), Tendsto (fun m ↦ plaqQuarticDefectVar F_sc L π_G (β_m m) (M_m m) a) atTop (𝓝 0))
+    (plaqQuarticDefectVar_tendsto_zero_evenBox F_sc L π_G hπG_cont π hπ_cont hπ_surj hπ_ker_fin hcompat) β_m hβ_top
+LEAN_RC=1

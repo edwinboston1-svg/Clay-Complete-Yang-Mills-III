@@ -1,0 +1,7 @@
+the set 1224wx: the build of the module of 2026-12-25 03:45:26 at HEAD 6807142bc9, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.ConjunctsFortyOneAndFortyTwoForTheFourKindTowerOfSU2FromTheTwoCarries4D)
+18175:✔ [10365/10365] Built Aperanton.ConjunctsFortyOneAndFortyTwoForTheFourKindTowerOfSU2FromTheTwoCarries4D (21s)
+18176:Build completed successfully (10365 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2566 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224wx.out)
+ConjunctsFortyOneAndFortyTwoForTheFourKindTowerOfSU2FromTheTwoCarries4D: no probe and no forged claim were run.

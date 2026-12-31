@@ -1,0 +1,13 @@
+'Aperanton.StepLawFromTheEntryBoxAndTheMatchingAlongTheTwoLoopStep4D.hasDerivAt_twoLoopStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepLawFromTheEntryBoxAndTheMatchingAlongTheTwoLoopStep4D.abs_twoLoopStep_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepLawFromTheEntryBoxAndTheMatchingAlongTheTwoLoopStep4D.lastColdOf_twoLoopSteps_of_entryBox_and_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepLawFromTheEntryBoxAndTheMatchingAlongTheTwoLoopStep4D.summableTwoLoopSteps_of_entryBoxAndMatching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

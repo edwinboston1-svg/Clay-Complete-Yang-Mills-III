@@ -1,0 +1,130 @@
+import Aperanton.WalshPyramidBumpWeightedMomentsAndDyadicFinishLineWeld4D
+
+set_option autoImplicit false
+
+open Filter Set Topology MeasureTheory Finset
+open scoped BigOperators
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
+open Aperanton.ClayCompleteJaffeWittenTarget4D
+open Aperanton.LatticeGaugeModel4D Aperanton.Peristrophe
+open Aperanton.CompactSimpleGaugeData4D Aperanton.SimpleLieMatrixReduction4D
+open Aperanton.SimpleLieKillingCasimir4D Aperanton.CarrierSmallBallRate4D
+open Aperanton.SUNCompactSimpleLieGroup4D
+open Aperanton.SimplyConnectedHeatKernelBridge4D Aperanton.SwapDefectEnlargement
+open Aperanton.ContinuumRungBridge4D Aperanton.ContinuumO4Restoration4D
+open Aperanton.TwoLoopRescaledSchedule4D Aperanton.RescaledScheduleGroundedBridge4D
+open Aperanton.RescaledOffDiagShellBound4D
+open Aperanton.FaithfulRescaledCubeField4D Aperanton.UVOctaveScales4D
+open Aperanton.UVCurvedFibreAndCoarseCumulant4D
+open Aperanton.UVMultiscalePolymerDescent4D
+open Aperanton.CovariantStapledBlockGauge4D Aperanton.CovariantSoftBlockStep4D
+open Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D
+open Aperanton.LadderDisjointSetsMarginalWeightRule4D
+open Aperanton.FinestSliceConditionalMeanIsOneRungMean4D
+open Aperanton.PyramidFinestSliceIntegratedWeight4D
+open Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D
+open Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D
+open Aperanton.BadCellSetPeierlsBoundAtReferencePatch4D
+open Aperanton.SharpNonTreeCombesThomas4D
+open Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D
+open Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D
+open Aperanton.BallConditionalJensenAndAllOrderMoments4D
+open Aperanton.NestedBallMartingaleMGFAndShellVariance4D
+open Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D
+open Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D
+open Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D
+open Aperanton.SubExpMGFFourLayerMasterWeld4D
+open Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D
+open Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D
+open Aperanton.UnboundedCold Aperanton.FrequentCompactWindowNeutralFluxUNB4D
+open Aperanton.ColdGainOneTargetWeakCoupling4D Aperanton.ColdGainWindowFormAndForwardStepJoin4D
+open Aperanton.UVPlanarSquareGoodEventUrsellFloor4D
+open Aperanton.UVMidpointO4KernelAndSymanzikRestoration4D
+open Aperanton.UVLogSubgridTwoLoopTwoPointMatch4D
+open Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D
+open Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D
+open Aperanton.UVTwistedStapledTwoLoopIncrement4D
+open Aperanton.CompactCrossoverColdCarryingAndAllCoverUNB4D
+open Aperanton.CompactWindowFreeLandingColdGainAndTwoStageWeld4D
+open Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D
+open Aperanton.CompactWindowColdGainFromOneColdBoxAboveTheWindow4D
+open Aperanton.FinishLineFourStructuresFromStatementsAlongReadSchedules4D
+open Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D
+open Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D
+open Aperanton.FinishLineFromRungTermsOfThePyramid4D
+open Aperanton.IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4D
+open Aperanton.IdentityCoverLayer3BBridgeDischarge4D
+open Aperanton.IdentityCoverClusterDischarge4D
+open Aperanton.FreeBaseTowerClassLayer3BReduction4D
+open Aperanton.OneRungNestedSetsClassTower4D
+open Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D
+open Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D
+open Aperanton.All20FamiliesCentralCoverFreeTowerAndUVWindowWeld4D
+open Aperanton.CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D
+open Aperanton.SingleAsymptoticFreedomCorrelatorClayWeld4D
+open Aperanton.CorrelatorAsymptoticFreedomTarget4D
+open Aperanton.ClaySpecLatticeVariance4D
+open Aperanton.KoteckyPreissSymanzikDress4D
+open Aperanton.PerturbativeUVDriftCone4D
+open Aperanton.All20FamiliesSpanningCutSetAndHlfFreeHoffB4D
+open Aperanton.SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D
+open Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D
+open Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D
+open Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D
+open Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D
+open Aperanton.OneRungWideSliceMeanNearReferencePickupWithRingWeight4D
+open Aperanton.RegionalBlockStepDensityRatioAndConditionalWeight4D
+open Aperanton.BlockStepDensityRatioAndCrudeConditionalWeight4D
+open Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D
+open Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D
+open Aperanton.SimpleLieSharpRateAndE8Group4D
+open Aperanton.GroundedYangMillsSimplyConnected4D
+open Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D
+open Aperanton.OneRungShieldWithPocketsAtEveryOutside4D
+open Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D
+open Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D
+open Aperanton.ColdGainOneTargetWeakCoupling4D
+open Aperanton.ColdGainWindowFormAndForwardStepJoin4D
+open Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D
+open Aperanton.FinishLineFromEndpointBoundsAndOneColdBox4D
+open Aperanton.StapledLinkKernelPathDeficitTwoSided4D
+open Aperanton.SwapDefectEnlargement Aperanton.Klitys
+open Aperanton.UVCompositeOperatorLocalization4D
+open Aperanton.SUNCompactSimpleLieGroup4D
+open Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D
+open Aperanton.WalshPyramidBumpWeightedMomentsAndDyadicFinishLineWeld4D
+
+/- KNOWN ANSWERS. -/
+
+/-- At `SU(2)` on the box of side 3: a configuration shifted by a site and back is itself. -/
+theorem probe_su2_shift_roundtrip (v : Site4D (cube4 3)) (W : Link4D (cube4 3) → SU2Group) :
+    shiftConfig (-v) (shiftConfig v W) = W :=
+  shiftConfig_neg_shiftConfig_site v W
+
+/-- The statement along the read schedules gives the statement in the window on each schedule:
+    the form in which the welds call it. -/
+theorem probe_alongSchedules_gives_window
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) {d : ℕ} (F_sc : FaithfulGaugeCarrier G d)
+    (ℓ_conf : ℝ) (M₀ : ℕ)
+    (hw : WalshPyramidBumpMomentsAlongReadSchedulesHyp L F_sc ℓ_conf M₀)
+    {M₁ : ℕ} [NeZero M₁] (K : ℕ → ℕ) (β_sc : ℕ → ℝ) (hK : Tendsto K atTop atTop)
+    (hsched : ColdReadSchedule L F_sc M₀ M₁ β_sc) :
+    WalshPyramidBumpMomentsUVWindowHyp F_sc ℓ_conf M₁ K β_sc :=
+  hw K β_sc hK hsched
+
+/- AXIOMS: each set must be inside `propext`, `Classical.choice`, `Quot.sound`. -/
+
+#print axioms continuous_shiftConfig_site
+#print axioms shiftConfig_neg_shiftConfig_site
+#print axioms anySite_pyramid_bumpMoments_origin_annulusCondCentred_mgf
+#print axioms WalshPyramidBumpMomentsUVWindowHyp
+#print axioms WalshPyramidBumpMomentsAlongReadSchedulesHyp
+#print axioms uvWindow_mgf_and_compl_of_walshPyramidBumpMoments
+#print axioms clayComplete4D_of_lastCold_twoLoopLaw_and_walshPyramidBumpMoments
+#print axioms clayComplete4D_of_dyadicLadderEndpoints_anchor_and_walshPyramidBumpMoments
+#print axioms clayComplete4D_of_dyadicLadderEndpoints_strictColdBox_and_walshPyramidBumpMoments
+#print axioms probe_su2_shift_roundtrip
+#print axioms probe_alongSchedules_gives_window

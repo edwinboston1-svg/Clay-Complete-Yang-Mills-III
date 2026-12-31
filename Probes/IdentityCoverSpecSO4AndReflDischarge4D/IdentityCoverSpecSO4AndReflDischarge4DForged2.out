@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverSpecSO4AndReflDischarge4D/IdentityCoverSpecSO4AndReflDischarge4DForged2.lean:127:45: error: Application type mismatch: The argument
+  hshift_bad
+has type
+  ∀ (α : FullChannelIdx4D),
+    ∀ᶠ (m : ℕ) in atTop,
+      ∀ (x : Site4D (cube4 (N_lat m))) (U : Link4D (cube4 (N_lat m)) → SU2Group),
+        -θ_sign α * φ α m (cellRefl0 x) (reflLinkConfig0 U) = φ α m (x + idxSite (cube4 (N_lat m)) (v_refl α)) U
+but is expected to have type
+  ∀ (α : FullChannelIdx4D),
+    ∀ᶠ (m : ℕ) in atTop,
+      ∀ (x : Site4D (cube4 (N_lat m))) (U : Link4D (cube4 (N_lat m)) → SU2Group),
+        θ_sign α * φ α m (cellRefl0 x) (reflLinkConfig0 U) = φ α m (x + idxSite (cube4 (N_lat m)) (v_refl α)) U
+in the application
+  hrefl_sc_asymp_of_shift_refl_and_shell_bound N_lat a_lat β_lat ha_pos ha_zero hIR
+    (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su2IsCompactConnectedSimpleLieGroup.carrier) φ hφ_cont θ_sign
+    v_refl M_shell hM_shell hshift_bad
+LEAN_RC=1

@@ -1,0 +1,38 @@
+Set 1229returns9200. 2026-12-29T06:23:54-05:00, master 35f2d19b240bb3c3f9a26566ae4481fd4b910ad0 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10727 jobs).
+LAKE_RC=0
+All 3229 imports together. LEAN_RC=0. Root base 35f2d19b240bb3c3f9a26566ae4481fd4b910ad0.
+fa92a2075c3491d49a4fc2a6cbb5ed5ddafcf2cd2ae8dbb836d505ce900aa16f */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7990/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7990/joined.out
+1414fc5555ce97ede570dc9e7438b8490d2c1e839698da8a3643bf9b1472c9b2 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7990/build.out
+Root 3229. TwoSuccessiveWilsonReturnsAtEachDepthOfTheFiveWalls4D
+The two-return difference has at most the original delayed price. Twice that difference pays it up to a vanishing normalized cost per origin. An additive plateau plus fifth-power spectral tail suffices at the actual finite widths. No spectral representation is needed for the finite signed test. Its uniform estimate remains open.
+✔ [10727/10727] Built Aperanton.TwoSuccessiveWilsonReturnsAtEachDepthOfTheFiveWalls4D (22s)
+Built import. 22 public names and 127 inputs, 149 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Explicit printing and reducible transparency for signature tests.
+Controls. 15 original signatures accepted and 15 altered conclusions rejected with type mismatches, LEAN_RC=1.
+Altered powers, depth, return weights, spectral widths, fee and final coefficient.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:43:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:48:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:54:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:59:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:64:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:70:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:79:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:90:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:96:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:106:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:117:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:161:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:171:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:180:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean:193:20: error: Type mismatch
+390cfb4861ffde9a016923ea33e09a71e47b5d1f7c3176be738e635afafcde72 *LEAN/aperanton/Aperanton/TwoSuccessiveWilsonReturnsAtEachDepthOfTheFiveWalls4D.lean
+28023c487a1917ef690b756764399b624460932f996853d8c33c102542956462 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/good.out
+98ae7de94d8e68829c3966cedb808180a71d8fe7ce905885f7ab862312b962b7 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.lean
+112b88f17585cb26cd177c3d88f9faf9a23d39d6ca9886d0ddbdd94f02cf7a96 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7990/forged.out
+76fdbadf1fa45e35a73a553bf0cc1f2cd728ce513d2b1de07c8a570743570b82 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TwoSuccessiveWilsonReturnsAtEachDepthOfTheFiveWalls4D.olean
+1945203cd8d1b6ee40366622421dfa3fbd17277c7ab2e3f516365062bf69f1e9 *LEAN/aperanton/Probes/TwoSuccessiveWilsonReturnsAtEachDepthOfTheFiveWalls4D/Axioms_TwoSuccessiveWilsonReturnsAtEachDepthOfTheFiveWalls4D.lean
+ba12501dc0b416478b2eb0cac08beeb2169f8c226a46407b34599852595af9b2 *LEAN/aperanton/Probes/TwoSuccessiveWilsonReturnsAtEachDepthOfTheFiveWalls4D/Axioms_TwoSuccessiveWilsonReturnsAtEachDepthOfTheFiveWalls4D.out

@@ -1,0 +1,31 @@
+/-- The two scale inequalities at the simultaneous endpoint 16c
+    after division by c and dropping the first nonnegative slack. -/
+theorem infeasible_endpoint (S L : ℝ) (hs : 0 < S)
+    (hL : 4*S ≤ 2*L) (hS : 5*L ≤ 8*S) : False := by
+  linarith
+
+/-- Decrease the available distance by the buffer, one integer step
+    and the extra newly revealed bad cluster. -/
+theorem tail_distance (S L g : ℝ) (hs : 0 ≤ S)
+    (hb : 32*(S+1) ≤ L) (hg : L/2 ≤ g) :
+    g/2 ≤ g-S-1-6*S := by
+  linarith
+
+/-- Absorb the near and far exponential prefactors in Theorem B. -/
+theorem shell_margins (S L D c f : ℝ)
+    (hs : 0 ≤ S) (hb : 32*(S+1) ≤ L)
+    (hd : D = S+L/2+1) (hc : 0 < c) (hf : 32*c ≤ f) :
+    c*(3*L/2+4*D) ≤ 4*c*L ∧
+    c*(L+4*D) - (f/2-c)*L/2 ≤ -f*L/8 ∧
+    c*(L+2*D) ≤ 3*c*L := by
+  have hL : 0 ≤ L := by linarith
+  have a := mul_le_mul_of_nonneg_left hb hc.le
+  have d := congrArg (fun t : ℝ => c*t) hd
+  have h := mul_le_mul_of_nonneg_right hf hL
+  dsimp at d
+  refine ⟨?_,?_,?_⟩ <;> nlinarith
+
+/-- Constant reproduction after an assigned cell and buffer convention. -/
+theorem close_tv (R B : ℝ) (h : R ≤ R/2+B) : R ≤ 2*B := by
+  linarith
+

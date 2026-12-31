@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WilsonFlowStiffnessAuditAndSingleBlockSchur4D/WilsonFlowStiffnessAuditAndSingleBlockSchur4DForged2.lean:26:42: error: Application type mismatch: The argument
+  horth_weak
+has type
+  ∀ (r : Fin 1) (j i : Fin 2), 0 ≤ ∑ p, D_nbr r p j * Y p i
+but is expected to have type
+  ∀ (r : Fin 1) (j i : Fin 2), ∑ p, D_nbr r p j * Y p i = 0
+in the application
+  allM0_singleBlock_covering_dualWitness_schur_coercivity D₀ Y D_nbr nbr curl c_fib γ_win hcurl horth_weak
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1219wk: the root build of 2026-12-19 10:29:26 at HEAD 5ad29cace5 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10803/10804] Built Aperanton (16s)
+37106:Build completed successfully (10804 jobs).
+error lines in the build: 0
+root 1511, TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D: 37036:✔ [10231/10804] Built Aperanton.TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D (17s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,98 @@
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.wilson_integral_two_slices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.closed_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.closed_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.three_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.arc_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.tilt_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.circle_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.cuts' depends on axioms: [propext, Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.integral_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.shifted_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.tilt_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.contrast_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.contrast_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.contrast_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.contrast_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.axisLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.axisLoss_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.contrast_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.first_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.moved_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.first_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.seam_on_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.seam_exterior_slab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.reading_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.projected_seam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.axisLoss_eq_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.seam_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.midpoint_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D.slope_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

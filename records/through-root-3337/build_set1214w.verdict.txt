@@ -1,0 +1,8 @@
+the set 1214w: the root build of 2026-12-14 19:22:32 at HEAD c6077064ca plus the modules and their root lines
+CB_RC=0
+37032:✔ [10616/10617] Built Aperanton (17s)
+37033:Build completed successfully (10617 jobs).
+error lines in the build: 0
+root 1324, StandingWaveOfTheBoxRelativeToTheUprightConfiguration4D: 35675:✔ [9899/10617] Built Aperanton.StandingWaveOfTheBoxRelativeToTheUprightConfiguration4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

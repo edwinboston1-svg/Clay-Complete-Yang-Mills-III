@@ -1,0 +1,31 @@
+'Aperanton.VacuumReweightingOfTheTwoPhysicalCutsOfTheWilsonCircle4D.ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumReweightingOfTheTwoPhysicalCutsOfTheWilsonCircle4D.ratio_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumReweightingOfTheTwoPhysicalCutsOfTheWilsonCircle4D.endpoint_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumReweightingOfTheTwoPhysicalCutsOfTheWilsonCircle4D.weighted_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumReweightingOfTheTwoPhysicalCutsOfTheWilsonCircle4D.ratio_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumReweightingOfTheTwoPhysicalCutsOfTheWilsonCircle4D.likelihood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumReweightingOfTheTwoPhysicalCutsOfTheWilsonCircle4D.likelihood_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumReweightingOfTheTwoPhysicalCutsOfTheWilsonCircle4D.wilson_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumReweightingOfTheTwoPhysicalCutsOfTheWilsonCircle4D.wilson_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumReweightingOfTheTwoPhysicalCutsOfTheWilsonCircle4D.signed_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

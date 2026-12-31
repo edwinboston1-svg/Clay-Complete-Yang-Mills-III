@@ -1,0 +1,18 @@
+'Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.exact_late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.late_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.actual_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.retention' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.tail_mask' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActualWilsonRowBoundsAfterTheLastCoveredRadius4D.all_later' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossingFormsCorrelatorClayWeld4D/CrossingFormsCorrelatorClayWeld4DForged5.lean:110:30: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      (∀ (m : ℕ), m ≤ K m) →
+        CoverFarGeometryTwoLoopLayer2AHyp L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ℓ_conf (A_G + 1) M₀ K
+          (dyadicLastColdSchedule G L M₀)
+but is expected to have type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      (∀ (m : ℕ), m ≤ K m) →
+        CoverFarGeometryTwoLoopLayer2AHyp L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ℓ_conf A_G ?m.412 K
+          (dyadicLastColdSchedule G L ?m.412)
+in the application
+  h F_faith hℓ hM (fun {B} ↦ hfreq) hbad
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1214fn: the root build of 2026-12-17 03:48:15 at HEAD b16d8f1929 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10745/10746] Built Aperanton (24s)
+37106:Build completed successfully (10746 jobs).
+error lines in the build: 0
+root 1453, ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D: 37104:✔ [10744/10746] Built Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D (159s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 15 questions, 15 answers, 15 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

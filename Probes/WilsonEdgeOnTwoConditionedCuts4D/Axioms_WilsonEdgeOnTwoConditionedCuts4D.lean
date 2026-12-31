@@ -1,0 +1,43 @@
+import Aperanton.WilsonEdgeOnTwoConditionedCuts4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.twoDraws
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.twoDraws_eq
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.space
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.box
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.Config
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.Slice
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.sides
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.cuts
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.away
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.same_cuts
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.cuts_cont
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.off_cuts
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.straight
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.straight_cont
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.observe
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.observe_cont
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.bridge
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.bridge_cont
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.bridge_pos
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.shortZ
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.longZ
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.likelihood
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.likelihood_pos
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.density_change
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.likelihood_exterior
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.cutReading
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.reading_exterior
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.WireLaw
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.conditional_normalization
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.wireMean
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.forgotten
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.forgotten_exterior
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.covariance
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.after_folding
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.joined
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.three_against_one
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.onCuts
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.pullback
+#print axioms Aperanton.WilsonEdgeOnTwoConditionedCuts4D.normalized

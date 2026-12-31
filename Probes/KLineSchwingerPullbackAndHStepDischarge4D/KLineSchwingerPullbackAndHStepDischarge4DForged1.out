@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KLineSchwingerPullbackAndHStepDischarge4D/KLineSchwingerPullbackAndHStepDischarge4DForged1.lean:69:6: error: Application type mismatch: The argument
+  hK_markov2
+has type
+  ∀ (U : Link4D N_f → SUNGroup 3), ∫ (V : Link4D N_c → SUNGroup 3), K U V ∂linkHaar4D (SUNGroup 3) N_c = 2
+but is expected to have type
+  ∀ (U : Link4D N_f → SUNGroup 3), ∫ (V : Link4D N_c → SUNGroup 3), K U V ∂linkHaar4D (SUNGroup 3) N_c = 1
+in the application
+  ymExpect4D_markovPullback_eq_eff_and_scaleFree_logRatio_transfer (SUNGroup 3)
+    (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su3IsCompactConnectedSimpleLieGroup.carrier) β_f β_c K hK_cont
+    hK_nn hK_markov2
+LEAN_RC=1

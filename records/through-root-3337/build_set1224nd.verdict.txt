@@ -1,0 +1,8 @@
+the set 1224nd: built with 3 other module(s) by one lake build of 2026-12-27, landed at HEAD b71bf31e2b (build_b19a.out)
+CB_RC=0 (lake build of 4 targets)
+18199:✔ [10598/10598] Built Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStepOverWilsonsWeight4D (61s)
+18200:Build completed successfully (10598 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (proofplan_1219/ro/mg/zt.fg.lean): LEAN_RC=1, one error, a type mismatch, no warning
+HEAD's root file with the lines of all 4 built modules (3003 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.b19a.out)
+ExchangeOnTheLawOfATowerWithASideForEachStepOverWilsonsWeight4D: probe LEAN_RC=0, 53 questions, 53 answers, 53 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

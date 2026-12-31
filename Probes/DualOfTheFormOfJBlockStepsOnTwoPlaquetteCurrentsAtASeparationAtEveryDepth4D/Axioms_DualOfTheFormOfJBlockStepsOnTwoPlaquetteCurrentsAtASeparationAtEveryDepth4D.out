@@ -1,0 +1,80 @@
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.coordStep_self' depends on axioms: [propext, Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.dblSite4D_add_intCast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.dblIter' depends on axioms: [propext, Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.fineBlock4D_dblIter' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.dblIter_add_intCast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.ReadsCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.AffineNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.AffineNear.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.readsCoord_profilePairSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.affineNear_profilePairSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.linkPair_pull_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.closedNull_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.tailWithin_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.norm_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.linkNormSq_level_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.flux_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.liftProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.readsCoord_liftProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.affineNear_liftProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.unitCurl_liftProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.closedNull_of_plaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.tailWithin_of_plaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.four_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.linkNormSq_of_plaq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.linPlaqCurl_profile_of_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.infNormZ4_two_pow_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.level_error_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsOnTwoPlaquetteCurrents4D.exists_level_pairing_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

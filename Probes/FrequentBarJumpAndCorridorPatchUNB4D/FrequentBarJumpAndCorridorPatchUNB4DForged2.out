@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FrequentBarJumpAndCorridorPatchUNB4D/FrequentBarJumpAndCorridorPatchUNB4DForged2.lean:43:24: error: Application type mismatch: The argument
+  hδ_bad
+has type
+  0 ≤ δ
+but is expected to have type
+  0 < δ
+in the application
+  unboundedCold_of_bar_step_frequently SU2Group su2IsCompactConnectedSimpleLieGroup
+    (of_decide_eq_true (id (Eq.refl true))) hδ_bad
+LEAN_RC=1

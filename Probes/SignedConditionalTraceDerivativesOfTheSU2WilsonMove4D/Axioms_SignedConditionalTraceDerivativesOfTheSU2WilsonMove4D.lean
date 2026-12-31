@@ -1,0 +1,13 @@
+import Aperanton.SignedConditionalTraceDerivativesOfTheSU2WilsonMove4D
+
+#print axioms Aperanton.WilsonTraceDerivative.moving_zero
+#print axioms Aperanton.WilsonTraceDerivative.derivative_cond
+#print axioms Aperanton.WilsonTraceDerivative.face_cont
+#print axioms Aperanton.WilsonTraceDerivative.move_sum
+#print axioms Aperanton.WilsonTraceDerivative.impact_eq
+#print axioms Aperanton.WilsonTraceDerivative.derivative_move
+#print axioms Aperanton.WilsonTraceDerivative.derivative_move_zero
+#print axioms Aperanton.WilsonTraceDerivative.derivative_expansion
+#print axioms Aperanton.WilsonTraceDerivative.impact_mixed
+#print axioms Aperanton.WilsonTraceDerivative.signed_word
+#print axioms Aperanton.WilsonTraceDerivative.word_large

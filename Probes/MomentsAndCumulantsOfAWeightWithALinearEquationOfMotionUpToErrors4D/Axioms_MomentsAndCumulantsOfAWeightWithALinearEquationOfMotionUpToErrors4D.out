@@ -1,0 +1,200 @@
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.bddMeas_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.potMean_linDer_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.picks' does not depend on any axioms
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.length_picks' depends on axioms: [propext]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.length_of_mem_picks' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.wickSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.listProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.listProd_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.contDiff_listProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.linDer_listProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_listSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.listSum_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.wickConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.wickConst_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.prod_range_getD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.sum_range_getD_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.getD_one_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.list_prod_le_mean_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_listProd_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.bddMeas_listSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.bddMeas_listProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.bddMeas_abs_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.MomentLe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.potMean_listSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potMean_prod_le_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.momentLe_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potMean_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potMean_mul_listProd_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potMean_listProd_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.moment_add_le_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.momentLe_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.momentLe_of_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.LinearMotion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.linearMotion_of_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potMean_listProd_sub_wickSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.near_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.threeCycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.wickSum_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.wickSum_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.wickSum_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.wickSum_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.mean_of_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potCov_squares_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potCum3_squares_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potCumFour_squares_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.bddMeas_finsetSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.linear_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.potCov_mul_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.potCov_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.potCumFour_mul_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.potCumFour_rotate_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.potCumFour_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.potCov_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.bddMeas_of_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potCov_le_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potCum3_le_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potCumFour_le_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.sqObs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_weighted_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.bddMeas_sqObs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.momentLe_sqObs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potCov_sqObs_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potCumFour_sqObs_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.NearQuad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.NearQuad.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.NearQuad.quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potCov_nearQuad_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsAndCumulantsOfAWeightWithALinearEquationOfMotionUpToErrors4D.abs_potCumFour_nearQuad_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

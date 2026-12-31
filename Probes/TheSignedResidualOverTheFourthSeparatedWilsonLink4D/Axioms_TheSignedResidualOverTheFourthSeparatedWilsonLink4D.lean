@@ -1,0 +1,8 @@
+import Aperanton.TheSignedResidualOverTheFourthSeparatedWilsonLink4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedDifference.response
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedDifference.fourth_energy
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedDifference.fourth_deviation
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedDifference.aggregate
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedDifference.rectangle
+#print axioms Aperanton.WilsonHaarContraction4D.SeparatedDifference.corner

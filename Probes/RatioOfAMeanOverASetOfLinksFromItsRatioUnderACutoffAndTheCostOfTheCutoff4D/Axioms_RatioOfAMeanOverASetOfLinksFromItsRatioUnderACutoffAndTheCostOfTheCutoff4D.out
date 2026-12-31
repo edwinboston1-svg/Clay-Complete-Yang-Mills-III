@@ -1,0 +1,7 @@
+'Aperanton.RatioOfAMeanOverASetOfLinksFromItsRatioUnderACutoffAndTheCostOfTheCutoff4D.stepSetCondExpectW_of_cutoff_ratio_and_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfAMeanOverASetOfLinksFromItsRatioUnderACutoffAndTheCostOfTheCutoff4D.stepSetCondExpectW_two_sided_of_cutoff_ratio_and_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

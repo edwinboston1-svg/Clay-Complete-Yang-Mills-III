@@ -1,0 +1,8 @@
+root 1088, TwoLoopStepLawUnderARegularChangeOfCoupling4D: the root build of 2026-12-10 15:28:09 at HEAD 29ba0d4279 plus the module and its root line
+CB_RC=0
+37140:✔ [10379/10381] Built Aperanton.TwoLoopStepLawUnderARegularChangeOfCoupling4D (33s)
+37141:✔ [10380/10381] Built Aperanton (18s)
+37142:Build completed successfully (10381 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 3 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

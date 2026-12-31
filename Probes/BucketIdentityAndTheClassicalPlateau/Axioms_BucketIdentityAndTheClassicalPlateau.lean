@@ -1,0 +1,18 @@
+import Aperanton.BucketIdentityAndTheClassicalPlateau
+
+set_option autoImplicit false
+
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_all
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_one
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_two
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_two'
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_two''
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_one'
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_one''
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.bucket
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_entropy_one
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_entropy_two
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_entropy_all
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.plateau
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.jump
+#print axioms Aperanton.BucketIdentityAndTheClassicalPlateau.jump_sub_plateau

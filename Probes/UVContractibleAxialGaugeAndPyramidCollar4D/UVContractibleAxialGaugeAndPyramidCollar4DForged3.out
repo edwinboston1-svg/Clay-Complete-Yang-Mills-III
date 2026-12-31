@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVContractibleAxialGaugeAndPyramidCollar4D/UVContractibleAxialGaugeAndPyramidCollar4DForged3.lean:27:12: error: Application type mismatch: The argument
+  hRM_bad
+has type
+  R ≤ 2
+but is expected to have type
+  R + 1 < 2
+in the application
+  hf hRM_bad
+LEAN_RC=1

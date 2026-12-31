@@ -1,0 +1,47 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HopfLiouvilleBianchi4D/StrophalosProbe.lean:21:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+liouville_csc_sq_cancellation_and_ground_state_exact : ∀ (r α : ℝ),
+  (Real.sin α ≠ 0 → (Real.cos α / Real.sin α) ^ 2 - 1 / Real.sin α ^ 2 = -1) ∧
+    HasDerivAt (psiGround r) (psiGroundDeriv1 r α) α ∧
+      HasDerivAt (psiGroundDeriv1 r) (psiGroundDeriv2 r α) α ∧
+        -psiGroundDeriv2 r α + liouvillePot0 r α * psiGround r α = 0
+hopf_jacobi_identity_and_integral_spectral_gap_ge_two : ∀ (r : ℝ) {ℓ : ℕ},
+  1 ≤ ℓ →
+    ∀ (g g' : ℝ → ℝ),
+      (∀ (α : ℝ), HasDerivAt g (g' α) α) →
+        Continuous g' →
+          have ψ := fun α ↦ psiGround r α * g α;
+          have ψ' := fun α ↦ psiGroundDeriv1 r α * g α + psiGround r α * g' α;
+          have hopfBar := fun α ↦ ↑(ℓ * (ℓ + 1)) * (Real.exp (r / 2 * Real.cos α) * g α) ^ 2;
+          ∫ (α : ℝ) in 0..Real.pi, ψ' α ^ 2 + liouvillePot0 r α * ψ α ^ 2 =
+              ∫ (α : ℝ) in 0..Real.pi, (psiGround r α * g' α) ^ 2 ∧
+            0 ≤ ∫ (α : ℝ) in 0..Real.pi, (psiGround r α * g' α) ^ 2 ∧
+              2 * ∫ (α : ℝ) in 0..Real.pi, ψ α ^ 2 ≤
+                ∫ (α : ℝ) in 0..Real.pi, ψ' α ^ 2 + liouvillePot0 r α * ψ α ^ 2 + hopfBar α
+@pure_gauge_zero_curl_and_bianchi_3cube_identity : ∀ {N : ℕ} (φ : (Fin 4 → ZMod N) → ℝ)
+  (θ : (Fin 4 → ZMod N) → Fin 4 → ℝ) (x : Fin 4 → ZMod N) (μ ν ρ : Fin 4),
+  d1Plaq (d0Grad φ) x μ ν = 0 ∧
+    d1Plaq θ (shiftSite μ x) ν ρ - d1Plaq θ x ν ρ + (d1Plaq θ (shiftSite ν x) ρ μ - d1Plaq θ x ρ μ) +
+        (d1Plaq θ (shiftSite ρ x) μ ν - d1Plaq θ x μ ν) =
+      0
+@hodge_lorenz_4d_cross_cancellation : ∀ {N : ℕ} [inst : NeZero N] (θ : (Fin 4 → ZMod N) → Fin 4 → ℝ),
+  plaqCurlEnergy θ + lorenzDivEnergy θ = fullGradEnergy θ
+'Aperanton.StrophalosProbe.kst1_antipode_and_gershgorin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StrophalosProbe.kst2_hopf_gap_at_r60_and_hodge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HopfLiouvilleBianchi4D.ricci_be_antipode_sign_flip_and_peak_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HopfLiouvilleBianchi4D.liouville_csc_sq_cancellation_and_ground_state_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HopfLiouvilleBianchi4D.hopf_jacobi_identity_and_integral_spectral_gap_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HopfLiouvilleBianchi4D.pure_gauge_zero_curl_and_bianchi_3cube_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HopfLiouvilleBianchi4D.hodge_lorenz_4d_cross_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

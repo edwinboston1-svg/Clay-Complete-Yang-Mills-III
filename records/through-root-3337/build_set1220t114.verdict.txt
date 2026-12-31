@@ -1,0 +1,8 @@
+the set 1220t114: the root build of 2026-12-20 18:30:43 at HEAD 83934a0bf5 plus the module and its root line
+CB_RC=0
+37105:✔ [11130/11131] Built Aperanton (23s)
+37106:Build completed successfully (11131 jobs).
+error lines in the build: 0
+root 1838, HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D: 37104:✔ [11129/11131] Built Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 12 questions, 12 answers, 12 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ExteriorBandChessboardCutoff4D/ExteriorBandChessboardCutoff4DForged1.lean:23:31: error: Application type mismatch: The argument
+  ht_bad
+has type
+  t ≤ 1
+but is expected to have type
+  t ≤ 1 / 2
+in the application
+  unitRamp_of_le_half ht_bad
+LEAN_RC=1

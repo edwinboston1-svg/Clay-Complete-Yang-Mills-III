@@ -1,0 +1,32 @@
+import Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D
+
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.Column
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.Column.mk
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.Column.data
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.Column.x
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.Column.y
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.Column.z
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.Column.w
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.splitValue
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.multiplier
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.positive_line
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.split_identity
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.multiplier_pos
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.rowCost
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.rowCost_ge
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.multiplier_le
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.ratio
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.cost
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.cost_nonneg
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.ratio_pos
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.ratio_le
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.exponential_cost
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.small_cost
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.schedule
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.mean
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.den_pos
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.mean_abs
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.mean_change
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.product_error
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.covariance
+#print axioms Aperanton.NormalizedWilsonColumnCutsAtOneTrial4D.covariance_change

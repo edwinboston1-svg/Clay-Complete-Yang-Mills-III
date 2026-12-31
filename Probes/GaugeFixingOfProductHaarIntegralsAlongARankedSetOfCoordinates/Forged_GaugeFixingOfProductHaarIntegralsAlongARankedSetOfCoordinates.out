@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates/Forged_GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.lean:32:68: error: Application type mismatch: The argument
+  hord
+has type
+  ∀ e ∈ A, ∀ e' ∈ A, e' ≠ e → rank e' ≤ rank e → own e ≠ src e'
+but is expected to have type
+  ∀ e ∈ A, ∀ e' ∈ A, e' ≠ e → rank e' ≤ rank e → own e ≠ src e' ∧ own e ≠ tgt e'
+in the application
+  integral_eq_integral_fixOn_of_act src tgt hH hinv own rank A hown hord
+LEAN_RC=1

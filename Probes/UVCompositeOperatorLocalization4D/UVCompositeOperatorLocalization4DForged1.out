@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCompositeOperatorLocalization4D/UVCompositeOperatorLocalization4DForged1.lean:56:30: error: Application type mismatch: The argument
+  hδ_bad
+has type
+  0 ≤ δ
+but is expected to have type
+  0 < δ
+in the application
+  (rescaled_hoffB_linear_factorial_of_simple L hℓ hC_ann huv_pos huv_le1 hK_top β_lat hann_uv).right k hδ_bad
+LEAN_RC=1

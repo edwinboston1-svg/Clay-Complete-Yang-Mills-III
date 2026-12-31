@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetMomentCouplingRadii4D/SpanningCutSetMomentCouplingRadii4DForged2.lean:52:8: error: Application type mismatch: The argument
+  hplaq
+has type
+  F.wilsonPlaq = F.wilsonPlaq
+but is expected to have type
+  F.wilsonPlaq = L.carrier.wilsonPlaq
+in the application
+  h F hplaq
+LEAN_RC=1

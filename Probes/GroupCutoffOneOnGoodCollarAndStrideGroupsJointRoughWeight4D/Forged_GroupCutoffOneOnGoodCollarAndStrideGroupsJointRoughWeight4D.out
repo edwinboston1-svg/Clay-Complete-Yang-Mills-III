@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D/Forged_GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.lean:31:2: error: Type mismatch
+  cleanBallGroupCutoff4D_eq_one_of_goodCells L hNf z₀ n hδf hδw hdel hrsf hrplaq hralign Vc U hgood
+has type
+  cleanBallGroupCutoff4D L hNf z₀ n Vc r_sf r_plaq r_align U = 1
+but is expected to have type
+  cleanBallGroupCutoff4D L hNf z₀ n Vc r_sf r_plaq r_align U = 0
+LEAN_RC=1

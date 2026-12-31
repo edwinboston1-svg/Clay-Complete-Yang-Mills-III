@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelCurvedUVAndOPEDischarge4D/MultiChannelCurvedUVAndOPEDischarge4DForged6.lean:61:4: error: Application type mismatch: The argument
+  tendsto_const_nhds
+has type
+  Tendsto (fun x => 0) atTop (𝓝 0)
+but is expected to have type
+  Tendsto (fun x => 0) atTop atTop
+in the application
+  { M := fun x => 0, hzero_ge := ?m.4, hatTop := ⋯ }
+LEAN_RC=1

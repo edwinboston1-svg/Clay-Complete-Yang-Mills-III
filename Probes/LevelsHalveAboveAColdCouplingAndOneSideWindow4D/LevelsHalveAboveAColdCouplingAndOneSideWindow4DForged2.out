@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LevelsHalveAboveAColdCouplingAndOneSideWindow4D/LevelsHalveAboveAColdCouplingAndOneSideWindow4DForged2.lean:22:54: error: Application type mismatch: The argument
+  le_refl β₁
+has type
+  β₁ ≤ β₁
+but is expected to have type
+  ColdCoupling (swapDefect4D G C.wilsonPlaq) β₁
+in the application
+  unboundedCold_of_levelsHalve_at_one_side G C hβ₁ hδ (le_refl β₁)
+LEAN_RC=1

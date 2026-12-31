@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetMomentCouplingRadii4D/SpanningCutSetMomentCouplingRadii4DForged3.lean:52:41: error: Application type mismatch: The argument
+  hrange
+has type
+  4 * A_G * (1 + Real.log β) * ↑R ^ 4 ≤ F.c_R * C_ann₀ * ↑L.repDim * β ^ 2
+but is expected to have type
+  4 * A_G * (1 + Real.log β) * ↑R ^ 4 ≤ F.c_R * C_ann₀ * ↑L.repDim * β
+in the application
+  h F hplaq ε₀ hC₀ hMmgf n M hMn hβ hR hrange
+LEAN_RC=1

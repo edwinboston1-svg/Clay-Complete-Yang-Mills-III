@@ -1,0 +1,88 @@
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.aligned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.star_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.star_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.star_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.tilted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.tilted_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.aligned_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.aligned_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.star_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.averaged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.star_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.raw_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.raw_pin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.average_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.parent_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.divide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.trial_forecast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.both_forecasts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.activeFaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.active_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.active_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.active_forecast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.active_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.active_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.score_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformTrialDensityComparisonForTheWilsonStar4D.zero_currents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

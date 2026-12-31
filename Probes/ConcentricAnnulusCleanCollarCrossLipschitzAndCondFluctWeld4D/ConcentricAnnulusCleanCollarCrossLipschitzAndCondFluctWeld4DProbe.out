@@ -1,0 +1,10 @@
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzProbe.kat1_su2_clean_contraction_ratio_beta_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzProbe.kat2_frustrated_quadratic_bed_and_zero_a_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzProbe.kat3_su2_innerPot_indep_and_weld_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HelfferSjostrandZeroVarianceBEL4D/HelfferSjostrandZeroVarianceBEL4DForged1.lean:34:25: error: Application type mismatch: The argument
+  hW0_bad
+has type
+  ∀ (U : (Link4D fun x ↦ 2) → SUNGroup 3), 0 ≤ W0 U
+but is expected to have type
+  ∀ (ω : (Link4D fun x ↦ 2) → SUNGroup 3), 0 < W0 ω
+in the application
+  interiorFieldDeformation_variational_minU_iff_zeroVar (linkHaar4D (SUNGroup 3) fun x ↦ 2) W0 (fun x ↦ 0) hW0_bad
+LEAN_RC=1

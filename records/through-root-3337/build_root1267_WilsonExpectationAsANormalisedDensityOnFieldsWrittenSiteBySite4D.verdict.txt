@@ -1,0 +1,8 @@
+root 1267, WilsonExpectationAsANormalisedDensityOnFieldsWrittenSiteBySite4D: the root build of 2026-12-13 02:37:24 at HEAD dd83e32e1e plus the module and its root line
+CB_RC=0
+36988:✔ [10558/10560] Built Aperanton.WilsonExpectationAsANormalisedDensityOnFieldsWrittenSiteBySite4D (16s)
+36989:✔ [10559/10560] Built Aperanton (16s)
+36990:Build completed successfully (10560 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 4 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

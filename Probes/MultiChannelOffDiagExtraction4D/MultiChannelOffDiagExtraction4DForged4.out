@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelOffDiagExtraction4D/MultiChannelOffDiagExtraction4DForged4.lean:17:34: error: Application type mismatch: The argument
+  h_bad
+has type
+  List.Sublist w v
+but is expected to have type
+  List.Sublist v w
+in the application
+  plaqWordRadius_mono_sublist v w h_bad
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UnimodalCoverAndWeakenedStepTransition4D/UnimodalCoverAndWeakenedStepTransition4DForged1.lean:37:43: error: Application type mismatch: The argument
+  hN_bad
+has type
+  4 ≤ N
+but is expected to have type
+  5 ≤ N
+in the application
+  sun_ge5_three_distinct_strict_localMax N hN_bad
+LEAN_RC=1

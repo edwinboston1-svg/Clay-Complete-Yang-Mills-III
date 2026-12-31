@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelOffDiagExtraction4D/MultiChannelOffDiagExtraction4DForged2.lean:43:10: error: Application type mismatch: The argument
+  hcont_bad
+has type
+  ∀ (α : ι) (m : ℕ) (x : Site4D (cube4 (N_lat m))), Measurable (φ_m α m x)
+but is expected to have type
+  ∀ (α : ι) (m : ℕ) (x : Site4D (cube4 (N_lat m))), Continuous[Pi.topologicalSpace, _] (φ_m α m x)
+in the application
+  exists_subseq_mixed_offDiag_limit N_lat a_lat β_lat ha_pos ha_zero hIR hs φ_m hcont_bad
+LEAN_RC=1

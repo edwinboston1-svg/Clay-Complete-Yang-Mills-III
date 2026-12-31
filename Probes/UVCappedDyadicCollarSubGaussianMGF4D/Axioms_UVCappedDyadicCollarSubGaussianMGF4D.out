@@ -1,0 +1,22 @@
+'Aperanton.UVCappedDyadicCollarSubGaussianMGF4D.uvCappedCollarRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCappedDyadicCollarSubGaussianMGF4D.uvCappedCollar_sep_and_dyadic_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCappedDyadicCollarSubGaussianMGF4D.exp_bounded_rem_le_exp_half_add_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCappedDyadicCollarSubGaussianMGF4D.tower_step_subgaussian_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCappedDyadicCollarSubGaussianMGF4D.exterior_condIndep_collars_subgaussian_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCappedDyadicCollarSubGaussianMGF4D.min_uv_cap_inv_pow_le_shell_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCappedDyadicCollarSubGaussianMGF4D.ymExpect4D_uvCapped_exterior_subgaussian_and_su2_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

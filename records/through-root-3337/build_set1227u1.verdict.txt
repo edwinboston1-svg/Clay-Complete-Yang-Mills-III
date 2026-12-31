@@ -1,0 +1,8 @@
+the set 1227u1: built with 4 other module(s) by one lake build of 2026-12-27, landed at HEAD 29cc17d09a (build_turns_2103.out)
+CB_RC=0 (lake build of 5 targets)
+8190:✔ [9119/9126] Built Aperanton.EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D (31s)
+18180:Build completed successfully (10271 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim, on the built module: A1 OK forged_chain_without_the_mean_over_the_turns: errors=1 type mismatches=1 other messages=0, LEAN_RC=1
+a root file with the lines of all 5 built modules (3033 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.turns_2103.out); roots of HEAD left out because they have no compiled file here: 0 
+EvenChainsOfKernelsUnderAFiniteGroupOfTurns4D: probe LEAN_RC=0, 42 questions, 42 answers, 41 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

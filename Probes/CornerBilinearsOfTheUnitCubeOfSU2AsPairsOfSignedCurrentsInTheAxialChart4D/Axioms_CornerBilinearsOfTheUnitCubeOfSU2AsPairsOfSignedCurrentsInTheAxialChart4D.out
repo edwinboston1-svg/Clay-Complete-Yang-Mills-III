@@ -1,0 +1,37 @@
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.baseCorner' does not depend on any axioms
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.base_left' does not depend on any axioms
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.base_right' does not depend on any axioms
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.base_else' does not depend on any axioms
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.shift_apply_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.shift_apply_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.site_ff' depends on axioms: [propext, Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.site_tf' depends on axioms: [propext, Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.site_ft' depends on axioms: [propext, Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.site_tt' depends on axioms: [propext, Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.cornerPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.cornerTile' depends on axioms: [propext, Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.cornerPath_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.corner_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.two_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.corner_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.reading_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.corner_bilinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CornerBilinearsOfTheUnitCubeAsPairsOfSignedCurrents4D.corner_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

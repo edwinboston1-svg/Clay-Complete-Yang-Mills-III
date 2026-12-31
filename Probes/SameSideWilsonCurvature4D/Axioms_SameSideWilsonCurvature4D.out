@@ -1,0 +1,4 @@
+'Aperanton.SameSideWilsonCurvature4D.slab_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SameSideWilsonCurvature4D.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SameSideWilsonCurvature4D.abs_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

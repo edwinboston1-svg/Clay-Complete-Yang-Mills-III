@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged13.lean:9:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged13.lean:13:2: error: Type mismatch
+  u2_refused_by_cp9_faithful C
+has type
+  C.rep.ρ ≠ fun u ↦ ↑u
+but is expected to have type
+  C.rep.ρ = fun u ↦ ↑u
+LEAN_RC=1

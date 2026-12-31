@@ -1,0 +1,124 @@
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.rowCurl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.linOrientedCurl_rowCurl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.sum_inner_self_sub_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.sum_comm3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.linkPair_rowCurl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.fineOffset_allFalse' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.blockSite4D_allFalse' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.fineOffset_update' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.blockSite4D_add_unitSite_of_false' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.fineOffset_eq_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.sum_curlJump_mask_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.clearTwo' does not depend on any axioms
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.clearTwo_comm' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.clearTwo_update_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.clearTwo_allFalse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.maskAnd4D_allFalse' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.triLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.linOrientedCurl_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.ribbonTerm_lift_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.ribbonTerm_lift_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.ribbonTerm_lift_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.norm_sq_ribbonTerm_lift_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.sum_norm_sq_ribbonTerm_lift_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.sum_ribDiff3_lift_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.sum_ribDiff_lift_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.liftRem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.linkNormSq_liftRem_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.linStapledAvg_lift_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.stapAvg_lift_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.coarseCurlForm_potential_pull_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.coarseCurlForm_potential_pull_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.lowGeom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.lowGeom_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.lowGeom_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.lowGeom_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.lowGeom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.potChain_value_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.isPotential_value_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.isPotential_iterBlockSchurForm4D_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.isPotential_iterBlockSchurForm4D_two_sided_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.lowConst_at_seventeen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.isPotential_real_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.isPotential_euclidean_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValueOfTheChainOfACurrentIsTheCurlFormOfItsPotentialWithinItsSquaredNorm4D.exists_isPotential_real_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

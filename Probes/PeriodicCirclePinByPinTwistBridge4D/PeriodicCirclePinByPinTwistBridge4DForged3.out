@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PeriodicCirclePinByPinTwistBridge4D/PeriodicCirclePinByPinTwistBridge4DForged3.lean:23:76: error: Application type mismatch: The argument
+  hZ₀_bad
+has type
+  0 ≤ Z₀
+but is expected to have type
+  0 < Z₀
+in the application
+  pinByPin_defect_le_of_negLog_oscillation hZ₀_bad
+LEAN_RC=1

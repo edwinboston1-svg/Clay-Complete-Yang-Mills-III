@@ -1,0 +1,8 @@
+root 1139, CorrelatorFormOfTheMatchingFinishLine4D: the root build of 2026-12-10 19:35:58 at HEAD 79b729348e plus the module and its root line
+CB_RC=0
+37140:✔ [10430/10432] Built Aperanton.CorrelatorFormOfTheMatchingFinishLine4D (17s)
+37141:✔ [10431/10432] Built Aperanton (16s)
+37142:Build completed successfully (10432 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 5 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

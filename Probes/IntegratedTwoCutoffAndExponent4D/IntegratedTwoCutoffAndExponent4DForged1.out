@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IntegratedTwoCutoffAndExponent4D/IntegratedTwoCutoffAndExponent4DForged1.lean:42:11: error: Application type mismatch: The argument
+  hbad
+has type
+  η_X + η_Ξ ≤ 1
+but is expected to have type
+  η_X + η_Ξ ≤ 1 / 4
+in the application
+  hf hbad
+LEAN_RC=1

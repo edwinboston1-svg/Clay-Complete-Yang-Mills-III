@@ -1,0 +1,20 @@
+the set 1214dv: the root build of 2026-12-15 21:29:06 at HEAD 54aabb7395 plus the modules and their root lines
+CB_RC=0
+37061:✔ [10675/10676] Built Aperanton (21s)
+37062:Build completed successfully (10676 jobs).
+error lines in the build: 0
+root 1379, BoxFluctuation: 36969:✔ [10131/10676] Built Aperanton.BoxFluctuation (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1380, WilsonSixPairs: 36968:✔ [10108/10676] Built Aperanton.WilsonSixPairs (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 12 questions, 12 answers, 12 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1381, FiniteWilsonCost: 37060:✔ [10674/10676] Built Aperanton.FiniteWilsonCost (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1382, OSSupport: 3276:✔ [9132/10676] Built Aperanton.OSSupport (242s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 17 questions, 17 answers, 17 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1383, PositiveTimeMillennium4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 39 questions, 39 answers, 39 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

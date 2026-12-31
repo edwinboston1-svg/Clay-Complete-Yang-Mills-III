@@ -1,0 +1,8 @@
+root 1279, TestsCarriedByDistinctPointsAreLimitsOfSumsOfSeparatedTensors4D: the root build of 2026-12-13 07:44:56 at HEAD 8e298173aa plus the module and its root line
+CB_RC=0
+36988:✔ [10570/10572] Built Aperanton.TestsCarriedByDistinctPointsAreLimitsOfSumsOfSeparatedTensors4D (20s)
+36989:✔ [10571/10572] Built Aperanton (15s)
+36990:Build completed successfully (10572 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 33 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

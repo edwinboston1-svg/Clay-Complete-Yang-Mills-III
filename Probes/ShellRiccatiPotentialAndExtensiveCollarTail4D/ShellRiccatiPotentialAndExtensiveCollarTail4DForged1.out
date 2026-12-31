@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ShellRiccatiPotentialAndExtensiveCollarTail4D/ShellRiccatiPotentialAndExtensiveCollarTail4DForged1.lean:41:10: error: Application type mismatch: The argument
+  hM_bad
+has type
+  r ≤ M
+but is expected to have type
+  8 * r + 8 ≤ M
+in the application
+  @h hM_bad
+LEAN_RC=1

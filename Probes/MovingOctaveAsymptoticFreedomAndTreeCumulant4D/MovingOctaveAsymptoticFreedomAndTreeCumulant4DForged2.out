@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MovingOctaveAsymptoticFreedomAndTreeCumulant4D/MovingOctaveAsymptoticFreedomAndTreeCumulant4DForged2.lean:33:75: error: Application type mismatch: The last
+  hδ
+argument has type
+  0 < δ
+but is expected to have type
+  x ∈ OffDiagSchwingerCompactness4D.offDiagShell4D 4 δ
+in the application
+  treeVertexBallInt4D_and_latSum4D_upper_of_offDiagShell hδ ha hR hδ
+LEAN_RC=1

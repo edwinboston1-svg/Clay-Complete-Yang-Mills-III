@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StepAndExitUnboundedCold4D/StepAndExitUnboundedCold4DForged1.lean:47:10: error: Application type mismatch: The argument
+  hXbad
+has type
+  ExitX G F r₀ B_Φ C_rect β_floor (β_target + 1) M₀
+but is expected to have type
+  ExitX G F r₀ B_Φ C_rect β_floor β_target M₀
+in the application
+  coldBox_and_unboundedCold_of_step_and_exit G F r₀ hr₀ hBΦ hC_rect hfloor_nn hc_lo hfl_t M₀ (fun {β_bare} ↦ hS) hXbad
+LEAN_RC=1

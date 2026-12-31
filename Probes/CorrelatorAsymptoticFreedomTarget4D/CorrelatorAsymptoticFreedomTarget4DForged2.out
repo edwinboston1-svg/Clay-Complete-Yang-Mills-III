@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorAsymptoticFreedomTarget4D/CorrelatorAsymptoticFreedomTarget4DForged2.lean:24:46: error: Application type mismatch: The argument
+  hbad
+has type
+  CorrTwoLoopAsymptotic4D G L Q.jw2_asymptotic_freedom.c_AF Λ fun r ↦ 2 * Q.jw2_asymptotic_freedom.twoPointRadial r
+but is expected to have type
+  CorrTwoLoopAsymptotic4D G L Q.jw2_asymptotic_freedom.c_AF Λ Q.jw2_asymptotic_freedom.twoPointRadial
+in the application
+  clayCompleteCorrelator_of_latticeTyped Q hΛ hbad
+LEAN_RC=1

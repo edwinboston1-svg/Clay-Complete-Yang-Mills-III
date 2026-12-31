@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelMeshContraction4D/MultiChannelMeshContraction4DForged2.lean:39:35: error: Application type mismatch: The argument
+  hk
+has type
+  Tendsto k atTop atTop
+but is expected to have type
+  ∀ (m : ℕ), m ≤ k m
+in the application
+  growth_of_subExp_twoLoop hℓ M₁ k hk
+LEAN_RC=1

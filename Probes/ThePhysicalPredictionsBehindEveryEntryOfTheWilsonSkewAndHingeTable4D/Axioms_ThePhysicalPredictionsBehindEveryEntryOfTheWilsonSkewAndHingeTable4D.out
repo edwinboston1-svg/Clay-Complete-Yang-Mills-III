@@ -1,0 +1,4 @@
+'Aperanton.WilsonHaarContraction4D.SkewCost.in_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewCost.covered_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewCost.read_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewCost.price' depends on axioms: [propext, Classical.choice, Quot.sound]

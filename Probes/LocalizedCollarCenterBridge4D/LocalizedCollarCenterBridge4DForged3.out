@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LocalizedCollarCenterBridge4D/LocalizedCollarCenterBridge4DForged3.lean:50:62: error: Application type mismatch: The argument
+  hB_bad
+has type
+  True
+but is expected to have type
+  0 ≤ B_good
+in the application
+  local_centerCochain_relBox_collar_cancel_and_goodEvent_le π_G hπG_cont hs_cont β z₀ hΦG_cont hF_cont hF_ext hG_meas
+    hG_ext hB_bad
+LEAN_RC=1

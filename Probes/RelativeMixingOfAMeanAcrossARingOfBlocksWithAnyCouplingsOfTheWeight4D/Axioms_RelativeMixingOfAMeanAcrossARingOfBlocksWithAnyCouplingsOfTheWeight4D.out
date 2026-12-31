@@ -1,0 +1,73 @@
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.insideOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.outsideOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.measurable_insideOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.measurable_outsideOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.insideOf_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.outsideOf_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.insideOf_glue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.outsideOf_glue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.IsCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.ringCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.isCutoff_ringCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.ringCutoff_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.chartMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.continuous_chartPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.regTreeGaugeIntegral_chartSet_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.setIntegral_weight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.setIntegral_weight_mul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.regTreeGaugeIntegral_ringCutoff_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.cutoff_products_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.ChartFourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.relativeW_of_fourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.RingData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.chartFourPoint_of_ringData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingAcrossARingOfBlocksWithAnyCouplings4D.relativeW_of_ringData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

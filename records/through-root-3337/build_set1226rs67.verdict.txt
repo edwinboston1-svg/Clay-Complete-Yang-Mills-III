@@ -1,0 +1,8 @@
+SignedCancellationOfComplementaryWilsonCuts4D. start 2026-12-26 14:05:05 at 5b39e67817
+CB_RC=0 (lake build Aperanton.SignedCancellationOfComplementaryWilsonCuts4D)
+✔ [10660/10660] Built Aperanton.SignedCancellationOfComplementaryWilsonCuts4D (39s)
+Build completed successfully (10660 jobs).
+2806 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs67.out)
+Axiom probe LEAN_RC=0. 22 answers. 22 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch when the complement sign is reversed.
+SHA256 e3413b734073706a6afbb0fb3b6a3052358617047bac9a5942dc8abed09fb0f2

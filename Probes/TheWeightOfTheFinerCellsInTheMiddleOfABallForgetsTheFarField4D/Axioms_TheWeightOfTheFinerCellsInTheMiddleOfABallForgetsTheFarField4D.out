@@ -1,0 +1,59 @@
+'Aperanton.FinerWeightInTheMiddleOfABall4D.abs_log_sub_log_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.squash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.squash_width_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.squash_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.exp_eq_squash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.log_exp_mean_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.abs_log_exp_mean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.abs_chain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.Numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.expo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.expo_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.prod_expo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.measurable_of_expo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.finerLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.finer_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.LogPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.LogPair.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.LogPair.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.Touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.dist_le_of_touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.eq_of_touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.Moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.eq_of_not_touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.drift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.driftReads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.mem_driftReads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.drift_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.dist_le_of_mem_driftReads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.measurable_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.finerLog_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.Finer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.step_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.onLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.onLine_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.onLine_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.onLine_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.onLine_of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.norm_onLine_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.put_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.same_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.moves_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.LogLipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.mixed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinerWeightInTheMiddleOfABall4D.abs_finerLog_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

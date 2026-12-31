@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D/LevelsHalveFromZeroCouplingRefutedAndSecondLevel4DForged3.lean:21:43: error: Application type mismatch: The argument
+  h1
+has type
+  βs 0 = 1
+but is expected to have type
+  βs 0 = 0
+in the application
+  levelsHalve_walk_hypothesis_false G C βs h1
+LEAN_RC=1

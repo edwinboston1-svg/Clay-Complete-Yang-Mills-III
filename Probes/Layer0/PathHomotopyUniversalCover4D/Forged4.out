@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/PathHomotopyUniversalCover4D/Forged4.lean:26:37: error: Application type mismatch: The last
+  h1
+argument has type
+  φ 1 = 0
+but is expected to have type
+  ∀ (a b : ↥(univProj L).ker), φ (a * b) = φ a + φ b
+in the application
+  no_real_hom_on_univProj_ker L φ h1 h1
+LEAN_RC=1

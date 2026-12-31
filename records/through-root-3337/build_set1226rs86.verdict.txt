@@ -1,0 +1,8 @@
+UniformWeightedContractionWithGrowingVisitCountsUnderTheTiltedSU2WilsonLaw4D. start 2026-12-26 19:43:14 d185fce394.
+CB_RC=0 (lake build Aperanton.UniformWeightedContractionWithGrowingVisitCountsUnderTheTiltedSU2WilsonLaw4D)
+✔ [10301/10301] Built Aperanton.UniformWeightedContractionWithGrowingVisitCountsUnderTheTiltedSU2WilsonLaw4D (45s)
+Build completed successfully (10301 jobs).
+2862 imports through this entry. Checked in the joint root file based on 3385500d70 with this module. LEAN_RC=0. Import prefix SHA256 ec44cf3dd6e35c5d2223661136779e5fe27c1246842ae5f915637a255bb026ab
+Axiom probe LEAN_RC=0. 34 answers. 34 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when D + 1 at most allowance beta is replaced with D at most allowance beta.
+SHA256 99ab47057bbc8dad0ba14c64dc28f276c9d05b18a9fbceea4f0fe5186d1e749f

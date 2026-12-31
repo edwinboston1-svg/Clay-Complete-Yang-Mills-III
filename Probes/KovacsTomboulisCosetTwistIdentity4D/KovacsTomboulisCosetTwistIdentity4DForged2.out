@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KovacsTomboulisCosetTwistIdentity4D/KovacsTomboulisCosetTwistIdentity4DForged2.lean:37:52: error: Application type mismatch: The argument
+  hy_bad
+has type
+  y ≤ 1
+but is expected to have type
+  y < 1
+in the application
+  fluxSum_le_of_cutoff_cosetTwistRatio_ge SU2Group ⊥ (continuous_charPlaq SU2Group su2FundRep) 0 (boxHalf4D 2) su2Twist
+    su2Twist_zero hy_bad
+LEAN_RC=1

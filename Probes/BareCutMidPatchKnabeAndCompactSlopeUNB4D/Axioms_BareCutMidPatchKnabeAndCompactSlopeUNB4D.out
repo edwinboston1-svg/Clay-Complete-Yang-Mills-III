@@ -1,0 +1,31 @@
+'Aperanton.BareCutMidPatchKnabeAndCompactSlopeUNB4D.unboundedCold_of_plain_cutMidSlab_heatBath_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BareCutMidPatchKnabeAndCompactSlopeUNB4D.unboundedCold_of_bareDressedCutMid_patch_knabe_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BareCutMidPatchKnabeAndCompactSlopeUNB4D.patch_operatorSq_of_pointwise_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BareCutMidPatchKnabeAndCompactSlopeUNB4D.variableOverlap_subspace_heatBath_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BareCutMidPatchKnabeAndCompactSlopeUNB4D.barePlaq_patch_overlap_card_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BareCutMidPatchKnabeAndCompactSlopeUNB4D.knabe_gaugeInv_bareCutMidSlab_poincare_thirtySix_div_m' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BareCutMidPatchKnabeAndCompactSlopeUNB4D.swapDefect4D_cold_of_bareCutMidSlab_patch_thirtySix_div_m' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BareCutMidPatchKnabeAndCompactSlopeUNB4D.unboundedCold_of_bareCutMidSlab_patch_thirtySix_div_m' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BareCutMidPatchKnabeAndCompactSlopeUNB4D.beta_zero_bareCutMidSlab_poincare_and_patch37_nonvacuity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BareCutMidPatchKnabeAndCompactSlopeUNB4D.su2_su3_barePatch_knabe_and_pureGauge_contrast_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

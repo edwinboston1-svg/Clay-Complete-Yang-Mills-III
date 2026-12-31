@@ -1,0 +1,7 @@
+'Aperanton.GeneratorFormIffOneSidedRatesDistinctLevels4D.generatorFormAt_of_oneSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeneratorFormIffOneSidedRatesDistinctLevels4D.generatorFormAt_iff_oneSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

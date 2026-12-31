@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KlineBlockStepToGradedKPDressedEntrance4D/KlineBlockStepToGradedKPDressedEntrance4DForged1.lean:27:21: error: Application type mismatch: The argument
+  hε_bad
+has type
+  0 ≤ ε
+but is expected to have type
+  0 < ε
+in the application
+  (klineSmallFieldEvent4D_meas_pos_and_neg_empty (SUNGroup 2) (sunFundRep 2) (boxFull4D 1)).left hε_bad
+LEAN_RC=1

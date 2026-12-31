@@ -1,0 +1,10 @@
+'Aperanton.GaugeFormSchurComplementProbe.kat1_degenerate_zero_gaugeForm_mgf_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementProbe.kat2_2d_degenerate_psd_exact_matrix_schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementProbe.kat3_trilinear_const_and_grad_two_to_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

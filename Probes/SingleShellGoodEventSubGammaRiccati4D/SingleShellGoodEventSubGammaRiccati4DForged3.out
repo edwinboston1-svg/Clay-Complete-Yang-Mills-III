@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SingleShellGoodEventSubGammaRiccati4D/SingleShellGoodEventSubGammaRiccati4DForged3.lean:45:10: error: Application type mismatch: The argument
+  hinc_bad
+has type
+  ballCondExpect G s β M (2 * r) z (fun U ↦ Real.exp (t * ballIncrement G s β M r (2 * r) z Φ U)) W ≤
+    Real.exp ((C_sh / ↑r ^ 4) ^ 2 * t ^ 2 + 2 * Φ_cost W)
+but is expected to have type
+  ballCondExpect G s β M (2 * r) z (fun U ↦ Real.exp (2 * t * ballIncrement G s β M r (2 * r) z Φ U)) W ≤
+    Real.exp ((C_sh / ↑r ^ 4) ^ 2 * t ^ 2 + 2 * Φ_cost W)
+in the application
+  h hinc_bad
+LEAN_RC=1

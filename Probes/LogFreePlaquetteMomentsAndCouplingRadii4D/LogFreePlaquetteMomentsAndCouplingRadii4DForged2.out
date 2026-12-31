@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LogFreePlaquetteMomentsAndCouplingRadii4D/LogFreePlaquetteMomentsAndCouplingRadii4DForged2.lean:36:33: error: Application type mismatch: The argument
+  hs_bad
+has type
+  ∀ (u : SU2Group), s u ≤ s 1 + 4
+but is expected to have type
+  ∀ (u : SU2Group), s u ≤ s 1
+in the application
+  @plaqDeficit_moments_of_const_exp_bound SU2Group inferInstance inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance (cube4 4) inferInstance s hs hs_bad
+LEAN_RC=1

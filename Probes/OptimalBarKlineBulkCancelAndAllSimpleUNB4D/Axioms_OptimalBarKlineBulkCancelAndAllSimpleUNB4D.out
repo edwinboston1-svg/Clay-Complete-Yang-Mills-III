@@ -1,0 +1,34 @@
+'Aperanton.OptimalBarKlineBulkCancelAndAllSimpleUNB4D.boxHalf4D_mul_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalBarKlineBulkCancelAndAllSimpleUNB4D.boxFull4D_mul_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalBarKlineBulkCancelAndAllSimpleUNB4D.card_plaq_and_link_full_eq_two_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalBarKlineBulkCancelAndAllSimpleUNB4D.swapDefect4D_mul_three_eq_klineBlocked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalBarKlineBulkCancelAndAllSimpleUNB4D.kline_bulk_freeEnergy_cancels_in_swapDefect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalBarKlineBulkCancelAndAllSimpleUNB4D.kline_pointwise_coarse_comparison_swapDefect4D_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalBarKlineBulkCancelAndAllSimpleUNB4D.kline_fortyEight_step_cold_of_slack_seven_sevenTwentieths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalBarKlineBulkCancelAndAllSimpleUNB4D.kline_iterated_fortyEight_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalBarKlineBulkCancelAndAllSimpleUNB4D.clayComplete4D_of_eventuallyBar45_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalBarKlineBulkCancelAndAllSimpleUNB4D.faithfulCarrier_klineLargeField_tail_evenCoarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalBarKlineBulkCancelAndAllSimpleUNB4D.unconditional_bar45_and_allSimple_klineTail_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

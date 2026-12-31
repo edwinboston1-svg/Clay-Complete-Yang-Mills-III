@@ -1,0 +1,12 @@
+'Aperanton.MeasurementDividesTheBondAndPrimeDimension.thickness_dvd' depends on axioms: [propext, Quot.sound]
+'Aperanton.MeasurementDividesTheBondAndPrimeDimension.thickness_attains' depends on axioms: [propext, Quot.sound]
+'Aperanton.MeasurementDividesTheBondAndPrimeDimension.thickness_prime' depends on axioms: [propext, Quot.sound]
+'Aperanton.MeasurementDividesTheBondAndPrimeDimension.card_divisors_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasurementDividesTheBondAndPrimeDimension.composite_same_rank_different_thickness' does not depend on any axioms
+'Aperanton.MeasurementDividesTheBondAndPrimeDimension.partial_cut' does not depend on any axioms
+'Aperanton.MeasurementDividesTheBondAndPrimeDimension.card_divisors_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

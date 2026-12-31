@@ -1,0 +1,58 @@
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.downward_exp_recursion_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.downward_exp_recursion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.cov_bound_arith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.haarBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.haarBlock_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.haarBlock_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.continuous_haarBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.abs_haarBlock_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.haarBlock_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.haarBlock_readsTreeGaugeOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.haarBlock_patchLinks_of_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.levelMean_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.levelMean_le_of_le_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.exceptNorm_le_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.levelNorm_towerBlock_sub_haarBlock_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.levelNorm_towerBlock_sub_haarBlock_far_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.levelNorm_towerBlock_sub_haarBlock_inside_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.abs_levelCov_le_of_local_functions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelFromTheMixingNumbersOfTheLevelsAboveAlongTheHaarBlocks4D.abs_levelCov_le_of_towers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,637 @@
+@uncentered_bridgeII_twoPoint_shift_tendsto_atTop_foil : ∀ {G_sc G : Type} [inst : Group G_sc]
+  [inst_1 : TopologicalSpace G_sc] [inst_2 : IsTopologicalGroup G_sc] [inst_3 : CompactSpace G_sc] [T2Space G_sc]
+  [SecondCountableTopology G_sc] [inst_6 : MeasurableSpace G_sc] [inst_7 : BorelSpace G_sc] [inst_8 : Group G]
+  [inst_9 : TopologicalSpace G] [inst_10 : IsTopologicalGroup G] [inst_11 : CompactSpace G] [inst_12 : T2Space G]
+  [inst_13 : SecondCountableTopology G] [inst_14 : MeasurableSpace G] [inst_15 : BorelSpace G] {d_sc : ℕ}
+  (F_sc : FaithfulGaugeCarrier G_sc d_sc) (L : IsCompactConnectedSimpleLieGroup G) (π_G : G_sc →* G)
+  (π : G_sc →* ↥(carrierRange L)),
+  Continuous ⇑π_G →
+    ∀ (hπ_cont : Continuous ⇑π) (hπ_surj : Function.Surjective ⇑π) (hπG_ker_fin : (↑π_G.ker).Finite)
+      (hπ_ker_fin : (↑π.ker).Finite) {ℓ_conf : ℝ},
+      0 < ℓ_conf →
+        ∀ {M₁ : ℕ} [inst_16 : NeZero M₁] {β_cross : ℝ},
+          2 * ClayCompleteJaffeWittenTarget4D.oneLoopBetaSlope4D G L ≤ β_cross →
+            ∀ {δβ : ℕ → ℝ},
+              (∀ (m : ℕ), -ClayCompleteJaffeWittenTarget4D.oneLoopBetaSlope4D G L ≤ δβ m) →
+                Tendsto δβ atTop (𝓝 0) →
+                  ∀ (K : ℕ → ℕ) (y_seq : ℕ → SpacetimeN 2) {c₀ : ℝ},
+                    0 < c₀ →
+                      ∀ (k : ℕ),
+                        (∀ᶠ (m : ℕ) in atTop,
+                            c₀ / twoLoopBetaSchedule G L β_cross δβ m ^ k ≤
+                              |ClaySpecLatticeVariance4D.fieldMean F_sc.wilsonPlaq
+                                    (UVOctaveScales4D.killingCouplingRatio F_sc L *
+                                        twoLoopBetaSchedule G L β_cross δβ m +
+                                      QuotientHasenfratzAndBridgeDischarge4D.hasenfratzOneLoopShift F_sc L π hπ_cont
+                                        hπ_surj hπ_ker_fin)
+                                    (cube4 (twoLoopTorusSide M₁ K m))
+                                    (ContinuumO4Restoration4D.plaqCubeCellField (L.carrier.wilsonPlaq ∘ ⇑π_G)) -
+                                  ClaySpecLatticeVariance4D.fieldMean
+                                    (QuotientContinuumUniversality4D.sheetTamedCoverPlaq F_sc π_G L.carrier.wilsonPlaq
+                                      (twoLoopBetaSchedule G L β_cross δβ m)
+                                      (NonTrivialCenterBridgeCollarAndDuhamelMatch4D.superAlphaSchedule
+                                        (centralKernelPlaqGap F_sc π_G) (twoLoopSpacing ℓ_conf M₁) m))
+                                    (twoLoopBetaSchedule G L β_cross δβ m) (cube4 (twoLoopTorusSide M₁ K m))
+                                    (ContinuumO4Restoration4D.plaqCubeCellField (L.carrier.wilsonPlaq ∘ ⇑π_G))|) →
+                          Tendsto
+                            (fun m =>
+                              have this := ⋯;
+                              |siteCorr F_sc.wilsonPlaq
+                                    (UVOctaveScales4D.killingCouplingRatio F_sc L *
+                                        twoLoopBetaSchedule G L β_cross δβ m +
+                                      QuotientHasenfratzAndBridgeDischarge4D.hasenfratzOneLoopShift F_sc L π hπ_cont
+                                        hπ_surj hπ_ker_fin)
+                                    (cube4 (twoLoopTorusSide M₁ K m)) (twoLoopSpacing ℓ_conf M₁ m)
+                                    (ClaySpecLatticeVariance4D.aff
+                                      (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₁) m)
+                                      (ClaySpecLatticeVariance4D.fieldMean
+                                        (QuotientContinuumUniversality4D.sheetTamedCoverPlaq F_sc π_G ⋯ ⋯ ⋯)
+                                        (twoLoopBetaSchedule G L β_cross δβ m) (cube4 (twoLoopTorusSide M₁ K m))
+                                        (ContinuumO4Restoration4D.plaqCubeCellField ⋯))
+                                      (ContinuumO4Restoration4D.plaqCubeCellField (⋯ ∘ ⋯)))
+                                    2 (y_seq m) -
+                                  siteCorr F_sc.wilsonPlaq
+                                    (UVOctaveScales4D.killingCouplingRatio F_sc L *
+                                        twoLoopBetaSchedule G L β_cross δβ m +
+                                      QuotientHasenfratzAndBridgeDischarge4D.hasenfratzOneLoopShift F_sc L π hπ_cont
+                                        hπ_surj hπ_ker_fin)
+                                    (cube4 (twoLoopTorusSide M₁ K m)) (twoLoopSpacing ℓ_conf M₁ m)
+                                    (ClaySpecLatticeVariance4D.aff
+                                      (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₁) m)
+                                      (ClaySpecLatticeVariance4D.fieldMean F_sc.wilsonPlaq (⋯ + ⋯)
+                                        (cube4 (twoLoopTorusSide M₁ K m))
+                                        (ContinuumO4Restoration4D.plaqCubeCellField ⋯))
+                                      (ContinuumO4Restoration4D.plaqCubeCellField (⋯ ∘ ⋯)))
+                                    2 (y_seq m)|)
+                            atTop atTop
+@poly_meanShift_refutes_separatedShell_and_combesThomas_s8 : ∀ {G_sc G : Type} [inst : Group G_sc]
+  [inst_1 : TopologicalSpace G_sc] [inst_2 : IsTopologicalGroup G_sc] [inst_3 : CompactSpace G_sc]
+  [inst_4 : T2Space G_sc] [inst_5 : SecondCountableTopology G_sc] [inst_6 : MeasurableSpace G_sc]
+  [inst_7 : BorelSpace G_sc] [inst_8 : Group G] [inst_9 : TopologicalSpace G] [inst_10 : IsTopologicalGroup G]
+  [inst_11 : CompactSpace G] [inst_12 : T2Space G] [inst_13 : SecondCountableTopology G] [inst_14 : MeasurableSpace G]
+  [inst_15 : BorelSpace G] {d_sc : ℕ} (F_sc : FaithfulGaugeCarrier G_sc d_sc) (L : IsCompactConnectedSimpleLieGroup G)
+  (π_G : G_sc →* G) (π : G_sc →* ↥(carrierRange L)) (hπG_cont : Continuous ⇑π_G),
+  Function.Surjective ⇑π_G →
+    π_G.ker ≤ Subgroup.center G_sc →
+      ∀ (hπ_cont : Continuous ⇑π) (hπ_surj : Function.Surjective ⇑π) (hπG_ker_fin : (↑π_G.ker).Finite)
+        (hπ_ker_fin : (↑π.ker).Finite),
+        Function.Injective L.carrier.rep.ρ →
+          ∀ {ℓ_conf : ℝ},
+            0 < ℓ_conf →
+              ∀ {M₁ : ℕ} [inst_16 : NeZero M₁] {β_cross : ℝ},
+                2 * ClayCompleteJaffeWittenTarget4D.oneLoopBetaSlope4D G L ≤ β_cross →
+                  ∀ {δβ : ℕ → ℝ},
+                    (∀ (m : ℕ), -ClayCompleteJaffeWittenTarget4D.oneLoopBetaSlope4D G L ≤ δβ m) →
+                      Tendsto δβ atTop (𝓝 0) →
+                        ∀ {K : ℕ → ℕ},
+                          Tendsto K atTop atTop →
+                            (∀ (m : ℕ),
+                                swapDefect4D G_sc F_sc.wilsonPlaq
+                                    (UVOctaveScales4D.killingCouplingRatio F_sc L *
+                                        twoLoopBetaSchedule G L β_cross δβ m +
+                                      QuotientHasenfratzAndBridgeDischarge4D.hasenfratzOneLoopShift F_sc L π hπ_cont
+                                        hπ_surj hπ_ker_fin)
+                                    (dyadicConfBase M₁ m) ≤
+                                  1 / 80) →
+                              ∀ {c₀ : ℝ},
+                                0 < c₀ →
+                                  ∀ (k : ℕ),
+                                    (∀ᶠ (m : ℕ) in atTop,
+                                        c₀ / twoLoopBetaSchedule G L β_cross δβ m ^ k ≤
+                                          |ClaySpecLatticeVariance4D.fieldMean F_sc.wilsonPlaq ⋯
+                                                (cube4 (twoLoopTorusSide M₁ K m)) ⋯ -
+                                              ClaySpecLatticeVariance4D.fieldMean ⋯ ⋯ (cube4 (twoLoopTorusSide M₁ K m))
+                                                ⋯|) →
+                                      ¬GrowingNearRadiusCollarBridgeIIHyp F_sc L π_G π hπG_cont hπ_cont hπ_surj
+                                            hπG_ker_fin hπ_ker_fin ℓ_conf ∧
+                                        ¬SeparatedShellCollarBridgeIIHyp F_sc L π_G π hπG_cont hπ_cont hπ_surj
+                                              hπG_ker_fin hπ_ker_fin ℓ_conf ∧
+                                          ¬CombesThomasGoodEventCollarHyp F_sc L π_G π hπG_cont hπ_cont hπ_surj
+                                              hπG_ker_fin hπ_ker_fin ℓ_conf
+@tCenteredActionField : {Ω : Type u_1} →
+  {ι : Type u_2} → [inst : MeasurableSpace Ω] → Measure Ω → (Ω → ℝ) → (Ω → ℝ) → ℝ → (ι → Ω → ℝ) → ι → ℝ → Ω → ℝ
+@tCenteredBridgeCellField : {G_sc : Type u_1} →
+  [inst : Group G_sc] →
+    [inst_1 : TopologicalSpace G_sc] →
+      [IsTopologicalGroup G_sc] →
+        [CompactSpace G_sc] →
+          [T2Space G_sc] →
+            [SecondCountableTopology G_sc] →
+              [inst : MeasurableSpace G_sc] →
+                [BorelSpace G_sc] →
+                  (G_sc → ℝ) →
+                    (G_sc → ℝ) →
+                      (G_sc → ℝ) →
+                        ℝ → ℝ → ℝ → {M : ℕ} → [NeZero M] → Site4D (cube4 M) → ℝ → (Link4D (cube4 M) → G_sc) → ℝ
+@hasDerivAt_tCenteredActionExpect_prod_and_ftc : ∀ {Ω : Type u_1} [inst : MeasurableSpace Ω] (μ : Measure Ω)
+  [IsProbabilityMeasure μ] {A₀ A₁ : Ω → ℝ},
+  AEStronglyMeasurable A₀ μ →
+    AEStronglyMeasurable A₁ μ →
+      ∀ {B₀ B₁ : ℝ},
+        (∀ (ω : Ω), |A₀ ω| ≤ B₀) →
+          (∀ (ω : Ω), |A₁ ω| ≤ B₁) →
+            ∀ (Z : ℝ) (n : ℕ) (φ : Fin n → Ω → ℝ) (B_φ : ℝ),
+              (∀ (i : Fin n), AEStronglyMeasurable (φ i) μ) →
+                (∀ (i : Fin n) (ω : Ω), |φ i ω| ≤ B_φ) →
+                  (∀ (i : Fin n) (t : ℝ), duhamelActionExpect μ A₀ A₁ (tCenteredActionField μ A₀ A₁ Z φ i t) t = 0) ∧
+                    (∀ (t : ℝ),
+                        HasDerivAt
+                          (fun s =>
+                            duhamelActionExpect μ A₀ A₁ (fun ω => ∏ i, tCenteredActionField μ A₀ A₁ Z φ i s ω) s)
+                          (duhamelActionCov μ A₀ A₁ (fun ω => ∏ i, tCenteredActionField μ A₀ A₁ Z φ i t ω) t -
+                            ∑ j,
+                              duhamelActionExpect μ A₀ A₁
+                                  (fun ω => ∏ i ∈ Finset.univ.erase j, tCenteredActionField μ A₀ A₁ Z φ i t ω) t *
+                                duhamelActionCov μ A₀ A₁ (tCenteredActionField μ A₀ A₁ Z φ j t) t)
+                          t) ∧
+                      duhamelActionExpect μ A₀ A₁ (fun ω => ∏ i, tCenteredActionField μ A₀ A₁ Z φ i 1 ω) 1 -
+                            duhamelActionExpect μ A₀ A₁ (fun ω => ∏ i, tCenteredActionField μ A₀ A₁ Z φ i 0 ω) 0 =
+                          ∫ (t : ℝ) in 0..1,
+                            duhamelActionCov μ A₀ A₁ (fun ω => ∏ i, tCenteredActionField μ A₀ A₁ Z φ i t ω) t -
+                              ∑ j,
+                                duhamelActionExpect μ A₀ A₁
+                                    (fun ω => ∏ i ∈ Finset.univ.erase j, tCenteredActionField μ A₀ A₁ Z φ i t ω) t *
+                                  duhamelActionCov μ A₀ A₁ (tCenteredActionField μ A₀ A₁ Z φ j t) t ∧
+                        (n = 2 →
+                          ∀ (t : ℝ),
+                            ∑ j,
+                                duhamelActionExpect μ A₀ A₁
+                                    (fun ω => ∏ i ∈ Finset.univ.erase j, tCenteredActionField μ A₀ A₁ Z φ i t ω) t *
+                                  duhamelActionCov μ A₀ A₁ (tCenteredActionField μ A₀ A₁ Z φ j t) t =
+                              0)
+@siteCorr_sheetTamed_sub_faithful_eq_tCentered_plaqCov_integral : ∀ {G_sc G : Type} [inst : Group G_sc]
+  [inst_1 : TopologicalSpace G_sc] [inst_2 : IsTopologicalGroup G_sc] [inst_3 : CompactSpace G_sc]
+  [inst_4 : T2Space G_sc] [inst_5 : SecondCountableTopology G_sc] [inst_6 : MeasurableSpace G_sc]
+  [inst_7 : BorelSpace G_sc] [inst_8 : Group G] [inst_9 : TopologicalSpace G] [inst_10 : IsTopologicalGroup G]
+  [inst_11 : CompactSpace G] [inst_12 : T2Space G] [inst_13 : SecondCountableTopology G] [inst_14 : MeasurableSpace G]
+  [inst_15 : BorelSpace G] {d_sc : ℕ} (F_sc : FaithfulGaugeCarrier G_sc d_sc) (L : IsCompactConnectedSimpleLieGroup G)
+  (π_G : G_sc →* G) [inst_16 : Fintype ↥π_G.ker],
+  Continuous ⇑π_G →
+    π_G.ker ≤ Subgroup.center G_sc →
+      ∀ (Z β_G α β_sc : ℝ) {M : ℕ} [inst_17 : NeZero M] (a : ℝ) (n : ℕ) (y : SpacetimeN n),
+        have s_pull := L.carrier.wilsonPlaq ∘ ⇑π_G;
+        have s_tamed := QuotientContinuumUniversality4D.sheetTamedCoverPlaq F_sc π_G L.carrier.wilsonPlaq β_G α;
+        have A₀ := wilsonAction4D F_sc.wilsonPlaq β_sc;
+        have A₁ := wilsonAction4D s_tamed β_G;
+        have x_y := fun i => idxSite (cube4 M) (cellIdx a n y i);
+        have φ_t := fun i t U => tCenteredBridgeCellField F_sc.wilsonPlaq s_tamed s_pull Z β_sc β_G (x_y i) t U;
+        siteCorr s_tamed β_G (cube4 M) a
+              (ClaySpecLatticeVariance4D.aff Z
+                (ClaySpecLatticeVariance4D.fieldMean s_tamed β_G (cube4 M)
+                  (ContinuumO4Restoration4D.plaqCubeCellField s_pull))
+                (ContinuumO4Restoration4D.plaqCubeCellField s_pull))
+              n y -
+            siteCorr F_sc.wilsonPlaq β_sc (cube4 M) a
+              (ClaySpecLatticeVariance4D.aff Z
+                (ClaySpecLatticeVariance4D.fieldMean F_sc.wilsonPlaq β_sc (cube4 M)
+                  (ContinuumO4Restoration4D.plaqCubeCellField s_pull))
+                (ContinuumO4Restoration4D.plaqCubeCellField s_pull))
+              n y =
+          ∫ (t : ℝ) in 0..1,
+            ∑ p,
+              (duhamelActionCovPair (linkHaar4D G_sc (cube4 M)) A₀ A₁ (fun U => ∏ i, φ_t i t U)
+                  (fun U => bridgeIIPlaqActionDiff F_sc π_G L.carrier.wilsonPlaq β_G α β_sc (plaquetteHolonomy4D U p))
+                  t -
+                ∑ j,
+                  duhamelActionExpect (linkHaar4D G_sc (cube4 M)) A₀ A₁ (fun U => ∏ i ∈ Finset.univ.erase j, φ_t i t U)
+                      t *
+                    duhamelActionCovPair (linkHaar4D G_sc (cube4 M)) A₀ A₁ (φ_t j t)
+                      (fun U =>
+                        bridgeIIPlaqActionDiff F_sc π_G L.carrier.wilsonPlaq β_G α β_sc (plaquetteHolonomy4D U p))
+                      t)
+@hlayer3A_transfer_of_tCentered_dyadic_combesThomas : ∀ {G_sc G : Type} [inst : Group G_sc]
+  [inst_1 : TopologicalSpace G_sc] [inst_2 : IsTopologicalGroup G_sc] [inst_3 : CompactSpace G_sc]
+  [inst_4 : T2Space G_sc] [inst_5 : SecondCountableTopology G_sc] [inst_6 : MeasurableSpace G_sc]
+  [inst_7 : BorelSpace G_sc] [inst_8 : Group G] [inst_9 : TopologicalSpace G] [inst_10 : IsTopologicalGroup G]
+  [inst_11 : CompactSpace G] [inst_12 : T2Space G] [inst_13 : SecondCountableTopology G] [inst_14 : MeasurableSpace G]
+  [inst_15 : BorelSpace G] {d_sc : ℕ} (F_sc : FaithfulGaugeCarrier G_sc d_sc) (L : IsCompactConnectedSimpleLieGroup G)
+  (π_G : G_sc →* G) (π : G_sc →* ↥(carrierRange L)),
+  Continuous ⇑π_G →
+    Function.Surjective ⇑π_G →
+      π_G.ker ≤ Subgroup.center G_sc →
+        Measure.map (⇑π_G) (probHaar G_sc) = probHaar G →
+          ∀ (hπ_cont : Continuous ⇑π) (hπ_surj : Function.Surjective ⇑π) (hπG_ker_fin : (↑π_G.ker).Finite)
+            (hπ_ker_fin : (↑π.ker).Finite),
+            (∀ (u : G_sc), π u = (carrierOnto L) (π_G u)) →
+              Function.Injective L.carrier.rep.ρ →
+                ∀ {ℓ_conf ε₀ C_ct γ_ct : ℝ},
+                  0 < ℓ_conf →
+                    0 < ε₀ →
+                      0 < C_ct →
+                        0 < γ_ct →
+                          (∀ {M R R_cut : ℕ} [inst_16 : NeZero M],
+                              1 ≤ R →
+                                R + 2 ≤ R_cut →
+                                  ∀ (z : Site4D (cube4 M)) {s_loc : G_sc → ℝ},
+                                    Continuous s_loc →
+                                      ∀ (β_loc B_f B_s : ℝ),
+                                        0 ≤ B_f →
+                                          0 ≤ B_s →
+                                            (∀ (v : G_sc), |s_loc v| ≤ B_s) →
+                                              ∀ {f_in : (Link4D (cube4 M) → G_sc) → ℝ}, Continuous f_in → ⋯) →
+                            ∀ {M₁ : ℕ} [inst_16 : NeZero M₁] {β_cross : ℝ},
+                              2 * ClayCompleteJaffeWittenTarget4D.oneLoopBetaSlope4D G L ≤ β_cross →
+                                ∀ {δβ : ℕ → ℝ},
+                                  (∀ (m : ℕ), -ClayCompleteJaffeWittenTarget4D.oneLoopBetaSlope4D G L ≤ δβ m) →
+                                    Tendsto δβ atTop (𝓝 0) →
+                                      ∀ (K : ℕ → ℕ),
+                                        Tendsto K atTop atTop →
+                                          (∀ (m : ℕ),
+                                              swapDefect4D G_sc F_sc.wilsonPlaq ⋯ (dyadicConfBase M₁ m) ≤ 1 / 80) →
+                                            ((∃ z, ⋯) → ∃ L_box, ⋯) → (∀ ⦃n : ℕ⦄, ⋯) → ⋯ → ⋯
+spin4k_hlayer3A_transfer_of_tCentered_dyadic_combesThomas : ∀ (k : ℕ) (hk : 2 ≤ k) {ℓ_conf ε₀ C_ct γ_ct : ℝ},
+  0 < ℓ_conf →
+    0 < ε₀ →
+      0 < C_ct →
+        0 < γ_ct →
+          (∀ {M R R_cut : ℕ} [inst : NeZero M],
+              1 ≤ R →
+                R + 2 ≤ R_cut →
+                  ∀ (z : Site4D (cube4 M)) {s_loc : Spin4kGroup k → ℝ},
+                    Continuous s_loc →
+                      ∀ (β_loc B_f B_s : ℝ),
+                        0 ≤ B_f →
+                          0 ≤ B_s →
+                            (∀ (v : Spin4kGroup k), |s_loc v| ≤ B_s) →
+                              ∀ {f_in : (Link4D (cube4 M) → Spin4kGroup k) → ℝ},
+                                Continuous f_in →
+                                  (∀ (U₁ U₂ : Link4D (cube4 M) → Spin4kGroup k),
+                                      (∀ (e : Link4D (cube4 M)),
+                                          UVCompositeOperatorLocalization4D.ballLinkPred M 1 z e → U₁ e = U₂ e) →
+                                        f_in U₁ = f_in U₂) →
+                                    (∀ (U : Link4D (cube4 M) → Spin4kGroup k), |f_in U| ≤ B_f) →
+                                      ∀
+                                        W ∈
+                                          Spin4kAndQuotientBridgeIIDuhamelCollar4D.shiftedSpanningCutSetGoodEvent4D
+                                            (spin4kDiracFaithfulCarrier k hk) ε₀ M R_cut z,
+                                        ∀ τ ∈ Icc 0 1,
+                                          ∀ q ∈ Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballCollarPlaqFinset M R z,
+                                            |duhamelActionCovPair
+                                                  (UVCompositeOperatorLocalization4D.ballLinkHaar (Spin4kGroup k) M R z)
+                                                  (fun u_in =>
+                                                    Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballBulkAction s_loc β_loc
+                                                        M R z u_in +
+                                                      Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballCollarAction s_loc
+                                                        β_loc M R z (fun x => 1) u_in)
+                                                  (fun u_in =>
+                                                    Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballBulkAction s_loc β_loc
+                                                        M R z u_in +
+                                                      Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballCollarAction s_loc
+                                                        β_loc M R z W u_in)
+                                                  (fun u_in =>
+                                                    f_in
+                                                      (UVCompositeOperatorLocalization4D.patchBallLinks M R z u_in
+                                                        fun x => 1))
+                                                  (fun u_in =>
+                                                    β_loc *
+                                                      (s_loc
+                                                          (plaquetteHolonomy4D
+                                                            (UVCompositeOperatorLocalization4D.patchBallLinks M R z u_in
+                                                              W)
+                                                            q) -
+                                                        s_loc
+                                                          (plaquetteHolonomy4D
+                                                            (UVCompositeOperatorLocalization4D.patchBallLinks M R z u_in
+                                                              fun x => 1)
+                                                            q)))
+                                                  τ| ≤
+                                              C_ct * B_f * (1 + |β_loc| * B_s) * Real.exp (-(γ_ct * ↑R))) →
+            ∀ {M₁ : ℕ} [inst : NeZero M₁] {β_cross : ℝ},
+              2 *
+                    ClayCompleteJaffeWittenTarget4D.oneLoopBetaSlope4D (Spin4kGroup k)
+                      (spin4kIsCompactConnectedSimpleLieGroup k hk) ≤
+                  β_cross →
+                ∀ {δβ : ℕ → ℝ},
+                  (∀ (m : ℕ),
+                      -ClayCompleteJaffeWittenTarget4D.oneLoopBetaSlope4D (Spin4kGroup k)
+                            (spin4kIsCompactConnectedSimpleLieGroup k hk) ≤
+                        δβ m) →
+                    Tendsto δβ atTop (𝓝 0) →
+                      ∀ (K : ℕ → ℕ),
+                        Tendsto K atTop atTop →
+                          (∀ (m : ℕ),
+                              swapDefect4D (Spin4kGroup k) (spin4kDiracFaithfulCarrier k hk).wilsonPlaq
+                                  (UVOctaveScales4D.killingCouplingRatio (spin4kDiracFaithfulCarrier k hk)
+                                        (spin4kIsCompactConnectedSimpleLieGroup k hk) *
+                                      twoLoopBetaSchedule (Spin4kGroup k) (spin4kIsCompactConnectedSimpleLieGroup k hk)
+                                        β_cross δβ m +
+                                    Spin4kAndQuotientBridgeIIDuhamelCollar4D.identityHasenfratzShift
+                                      (spin4kDiracFaithfulCarrier k hk) (spin4kIsCompactConnectedSimpleLieGroup k hk))
+                                  (dyadicConfBase M₁ m) ≤
+                                1 / 80) →
+                            ((∃ z, z ≠ 1) →
+                                ∃ L_box,
+                                  ∀ ⦃n : ℕ⦄,
+                                    2 ≤ n →
+                                      ∀ {δ : ℝ},
+                                        0 < δ →
+                                          ∃ ε_col,
+                                            Tendsto ε_col atTop (𝓝 0) ∧
+                                              ∀ᶠ (m : ℕ) in atTop,
+                                                ∀ y ∈ OffDiagSchwingerCompactness4D.offDiagShell4D n δ,
+                                                  y ∈
+                                                      OffDiagOSDatum.ballN n
+                                                        (↑(twoLoopTorusSide M₁ K m) * twoLoopSpacing ℓ_conf M₁ m / 4) →
+                                                    |siteCorr
+                                                            (semiSpin4kIsCompactConnectedSimpleLieGroup k
+                                                                  hk).carrier.wilsonPlaq
+                                                            (twoLoopBetaSchedule (SemiSpin4kGroup k)
+                                                              (semiSpin4kIsCompactConnectedSimpleLieGroup k hk) β_cross
+                                                              δβ m)
+                                                            (cube4 (twoLoopTorusSide M₁ K m))
+                                                            (twoLoopSpacing ℓ_conf M₁ m)
+                                                            (rescaledCubeField
+                                                              (semiSpin4kIsCompactConnectedSimpleLieGroup k hk).carrier
+                                                              (canonicalCubeScale
+                                                                (killingRatio
+                                                                  (semiSpin4kIsCompactConnectedSimpleLieGroup k hk))
+                                                                (twoLoopSpacing ℓ_conf M₁) m)
+                                                              (twoLoopBetaSchedule (SemiSpin4kGroup k)
+                                                                (semiSpin4kIsCompactConnectedSimpleLieGroup k hk)
+                                                                β_cross δβ m)
+                                                              (cube4 (twoLoopTorusSide M₁ K m)))
+                                                            n y -
+                                                          siteCorr
+                                                            (QuotientContinuumUniversality4D.sheetTamedCoverPlaq
+                                                              (spin4kDiracFaithfulCarrier k hk) (semiSpin4kCover k)
+                                                              (semiSpin4kIsCompactConnectedSimpleLieGroup k
+                                                                    hk).carrier.wilsonPlaq
+                                                              (twoLoopBetaSchedule (SemiSpin4kGroup k)
+                                                                (semiSpin4kIsCompactConnectedSimpleLieGroup k hk)
+                                                                β_cross δβ m)
+                                                              (NonTrivialCenterBridgeCollarAndDuhamelMatch4D.superAlphaSchedule
+                                                                (centralKernelPlaqGap (spin4kDiracFaithfulCarrier k hk)
+                                                                  (semiSpin4kCover k))
+                                                                (twoLoopSpacing ℓ_conf M₁) m))
+                                                            (twoLoopBetaSchedule (SemiSpin4kGroup k)
+                                                              (semiSpin4kIsCompactConnectedSimpleLieGroup k hk) β_cross
+                                                              δβ m)
+                                                            (cube4 (twoLoopTorusSide M₁ K m))
+                                                            (twoLoopSpacing ℓ_conf M₁ m)
+                                                            (ClaySpecLatticeVariance4D.aff
+                                                              (canonicalCubeScale
+                                                                (killingRatio
+                                                                  (semiSpin4kIsCompactConnectedSimpleLieGroup k hk))
+                                                                (twoLoopSpacing ℓ_conf M₁) m)
+                                                              (ClaySpecLatticeVariance4D.fieldMean
+                                                                (QuotientContinuumUniversality4D.sheetTamedCoverPlaq
+                                                                  (spin4kDiracFaithfulCarrier k hk) (semiSpin4kCover k)
+                                                                  (semiSpin4kIsCompactConnectedSimpleLieGroup k
+                                                                        hk).carrier.wilsonPlaq
+                                                                  (twoLoopBetaSchedule (SemiSpin4kGroup k)
+                                                                    (semiSpin4kIsCompactConnectedSimpleLieGroup k hk)
+                                                                    β_cross δβ m)
+                                                                  (NonTrivialCenterBridgeCollarAndDuhamelMatch4D.superAlphaSchedule
+                                                                    (centralKernelPlaqGap
+                                                                      (spin4kDiracFaithfulCarrier k hk)
+                                                                      (semiSpin4kCover k))
+                                                                    (twoLoopSpacing ℓ_conf M₁) m))
+                                                                (twoLoopBetaSchedule (SemiSpin4kGroup k)
+                                                                  (semiSpin4kIsCompactConnectedSimpleLieGroup k hk)
+                                                                  β_cross δβ m)
+                                                                (cube4 (twoLoopTorusSide M₁ K m))
+                                                                (ContinuumO4Restoration4D.plaqCubeCellField
+                                                                  ((semiSpin4kIsCompactConnectedSimpleLieGroup k
+                                                                          hk).carrier.wilsonPlaq ∘
+                                                                    ⇑(semiSpin4kCover k))))
+                                                              (ContinuumO4Restoration4D.plaqCubeCellField
+                                                                ((semiSpin4kIsCompactConnectedSimpleLieGroup k
+                                                                        hk).carrier.wilsonPlaq ∘
+                                                                  ⇑(semiSpin4kCover k))))
+                                                            n y| ≤
+                                                      48 * ↑(L_box + 1) ^ 3 * ε_col m +
+                                                        |canonicalCubeScale
+                                                                (killingRatio
+                                                                  (semiSpin4kIsCompactConnectedSimpleLieGroup k hk))
+                                                                (twoLoopSpacing ℓ_conf M₁) m| ^
+                                                            n *
+                                                          (6 * ↑L_box ^ 4 * ↑(Fintype.card ↥(semiSpin4kCover k).ker) *
+                                                            Real.exp
+                                                              (-(NonTrivialCenterBridgeCollarAndDuhamelMatch4D.superAlphaSchedule
+                                                                    (centralKernelPlaqGap
+                                                                      (spin4kDiracFaithfulCarrier k hk)
+                                                                      (semiSpin4kCover k))
+                                                                    (twoLoopSpacing ℓ_conf M₁) m *
+                                                                  (centralKernelPlaqGap
+                                                                      (spin4kDiracFaithfulCarrier k hk)
+                                                                      (semiSpin4kCover k) /
+                                                                    2))))) →
+                              (∀ ⦃n : ℕ⦄,
+                                  2 ≤ n →
+                                    ∀ {δ : ℝ},
+                                      0 < δ →
+                                        ∃ ε_near,
+                                          (∀ (m : ℕ), 0 ≤ ε_near m) ∧
+                                            Tendsto ε_near atTop (𝓝 0) ∧
+                                              ∀ᶠ (m : ℕ) in atTop,
+                                                ∀ y ∈ OffDiagSchwingerCompactness4D.offDiagShell4D n δ,
+                                                  y ∈
+                                                      OffDiagOSDatum.ballN n
+                                                        (↑(twoLoopTorusSide M₁ K m) * twoLoopSpacing ℓ_conf M₁ m / 4) →
+                                                    have this := ⋯;
+                                                    let N_m := twoLoopTorusSide M₁ K m;
+                                                    have a_m := twoLoopSpacing ℓ_conf M₁ m;
+                                                    let L_ss := semiSpin4kIsCompactConnectedSimpleLieGroup k hk;
+                                                    have hp_ss := ⋯;
+                                                    have β_Gm :=
+                                                      twoLoopBetaSchedule (SemiSpin4kGroup k) L_ss β_cross δβ m;
+                                                    have β_scm :=
+                                                      UVOctaveScales4D.killingCouplingRatio
+                                                            (spin4kDiracFaithfulCarrier k hk) L_ss *
+                                                          β_Gm +
+                                                        QuotientHasenfratzAndBridgeDischarge4D.hasenfratzOneLoopShift
+                                                          (spin4kDiracFaithfulCarrier k hk) L_ss
+                                                          (semiSpin4kCarrierHom k hk) ⋯ ⋯ ⋯;
+                                                    have s_tm :=
+                                                      QuotientContinuumUniversality4D.sheetTamedCoverPlaq
+                                                        (spin4kDiracFaithfulCarrier k hk) (semiSpin4kCover k)
+                                                        L_ss.carrier.wilsonPlaq β_Gm
+                                                        (NonTrivialCenterBridgeCollarAndDuhamelMatch4D.superAlphaSchedule
+                                                          (centralKernelPlaqGap (spin4kDiracFaithfulCarrier k hk)
+                                                            (semiSpin4kCover k))
+                                                          (twoLoopSpacing ℓ_conf M₁) m);
+                                                    have A₀ :=
+                                                      wilsonAction4D (spin4kDiracFaithfulCarrier k hk).wilsonPlaq β_scm;
+                                                    have A₁ := wilsonAction4D s_tm β_Gm;
+                                                    have Z_Gm :=
+                                                      canonicalCubeScale (killingRatio L_ss) (twoLoopSpacing ℓ_conf M₁)
+                                                        m;
+                                                    have x_y := fun i => idxSite (cube4 N_m) (cellIdx a_m n y i);
+                                                    have φ_t := fun i t U =>
+                                                      tCenteredBridgeCellField
+                                                        (spin4kDiracFaithfulCarrier k hk).wilsonPlaq s_tm
+                                                        (L_ss.carrier.wilsonPlaq ∘ ⇑(semiSpin4kCover k)) Z_Gm β_scm β_Gm
+                                                        (x_y i) t U;
+                                                    ∀ t ∈ Icc 0 1,
+                                                      ∀ (p : Plaquette4D (cube4 N_m)),
+                                                        QuotientCurvedCollarAndDuhamelClosure4D.plaqMinSiteDist N_m x_y
+                                                              p <
+                                                            cogsDyadicRadius m →
+                                                          |⋯ - ⋯| ≤
+                                                            ε_near m /
+                                                              ↑(QuotientCurvedCollarAndDuhamelClosure4D.plaqMinSiteDist
+                                                                      N_m x_y p +
+                                                                    1) ^
+                                                                6) →
+                                (∀ ⦃n : ℕ⦄,
+                                    2 ≤ n →
+                                      ∀ {δ : ℝ},
+                                        0 < δ →
+                                          ∃ ε_far,
+                                            (∀ (m : ℕ), 0 ≤ ε_far m) ∧
+                                              Tendsto ε_far atTop (𝓝 0) ∧
+                                                ∀ᶠ (m : ℕ) in atTop,
+                                                  ∀ y ∈ OffDiagSchwingerCompactness4D.offDiagShell4D n δ,
+                                                    y ∈
+                                                        OffDiagOSDatum.ballN n
+                                                          (↑(twoLoopTorusSide M₁ K m) * twoLoopSpacing ℓ_conf M₁ m /
+                                                            4) →
+                                                      have this := ⋯;
+                                                      let N_m := twoLoopTorusSide M₁ K m;
+                                                      have a_m := twoLoopSpacing ℓ_conf M₁ m;
+                                                      let L_ss := semiSpin4kIsCompactConnectedSimpleLieGroup k hk;
+                                                      have hp_ss := ⋯;
+                                                      have β_Gm :=
+                                                        twoLoopBetaSchedule (SemiSpin4kGroup k) L_ss β_cross δβ m;
+                                                      have β_scm :=
+                                                        UVOctaveScales4D.killingCouplingRatio
+                                                              (spin4kDiracFaithfulCarrier k hk) L_ss *
+                                                            β_Gm +
+                                                          QuotientHasenfratzAndBridgeDischarge4D.hasenfratzOneLoopShift
+                                                            (spin4kDiracFaithfulCarrier k hk) L_ss
+                                                            (semiSpin4kCarrierHom k hk) ⋯ ⋯ ⋯;
+                                                      have s_tm :=
+                                                        QuotientContinuumUniversality4D.sheetTamedCoverPlaq
+                                                          (spin4kDiracFaithfulCarrier k hk) (semiSpin4kCover k)
+                                                          L_ss.carrier.wilsonPlaq β_Gm
+                                                          (NonTrivialCenterBridgeCollarAndDuhamelMatch4D.superAlphaSchedule
+                                                            (centralKernelPlaqGap (spin4kDiracFaithfulCarrier k hk)
+                                                              (semiSpin4kCover k))
+                                                            (twoLoopSpacing ℓ_conf M₁) m);
+                                                      have A₀ :=
+                                                        wilsonAction4D (spin4kDiracFaithfulCarrier k hk).wilsonPlaq
+                                                          β_scm;
+                                                      have A₁ := wilsonAction4D s_tm β_Gm;
+                                                      have Z_Gm :=
+                                                        canonicalCubeScale (killingRatio L_ss)
+                                                          (twoLoopSpacing ℓ_conf M₁) m;
+                                                      have x_y := fun i => idxSite (cube4 N_m) (cellIdx a_m n y i);
+                                                      have φ_t := fun i t U =>
+                                                        tCenteredBridgeCellField
+                                                          (spin4kDiracFaithfulCarrier k hk).wilsonPlaq s_tm
+                                                          (L_ss.carrier.wilsonPlaq ∘ ⇑(semiSpin4kCover k)) Z_Gm β_scm
+                                                          β_Gm (x_y i) t U;
+                                                      ∀ t ∈ Icc 0 1,
+                                                        ∀ (p : Plaquette4D (cube4 N_m)),
+                                                          cogsDyadicRadius m ≤
+                                                              QuotientCurvedCollarAndDuhamelClosure4D.plaqMinSiteDist
+                                                                N_m x_y p →
+                                                            |⋯| ≤ ε_far m / ⋯) →
+                                  ∃ r_UV_3A,
+                                    0 < r_UV_3A ∧
+                                      ∀ {n : ℕ},
+                                        2 ≤ n →
+                                          ∀ {δ : ℝ},
+                                            0 < δ →
+                                              δ ≤ r_UV_3A →
+                                                ∃ ε_seq,
+                                                  Tendsto ε_seq atTop (𝓝 0) ∧
+                                                    ∀ᶠ (m : ℕ) in atTop,
+                                                      ∀ y ∈ OffDiagSchwingerCompactness4D.offDiagShell4D n δ,
+                                                        y ∈
+                                                            OffDiagOSDatum.ballN n
+                                                              (↑(twoLoopTorusSide M₁ K m) * twoLoopSpacing ℓ_conf M₁ m /
+                                                                4) →
+                                                          |siteCorr
+                                                                  (spin4kIsCompactConnectedSimpleLieGroup k
+                                                                        hk).carrier.wilsonPlaq
+                                                                  (twoLoopBetaSchedule (Spin4kGroup k)
+                                                                    (spin4kIsCompactConnectedSimpleLieGroup k hk)
+                                                                    β_cross δβ m)
+                                                                  (cube4 (twoLoopTorusSide M₁ K m))
+                                                                  (twoLoopSpacing ℓ_conf M₁ m)
+                                                                  (rescaledCubeField
+                                                                    (spin4kIsCompactConnectedSimpleLieGroup k
+                                                                        hk).carrier
+                                                                    (canonicalCubeScale
+                                                                      (killingRatio
+                                                                        (spin4kIsCompactConnectedSimpleLieGroup k hk))
+                                                                      (twoLoopSpacing ℓ_conf M₁) m)
+                                                                    (twoLoopBetaSchedule (Spin4kGroup k)
+                                                                      (spin4kIsCompactConnectedSimpleLieGroup k hk)
+                                                                      β_cross δβ m)
+                                                                    (cube4 (twoLoopTorusSide M₁ K m)))
+                                                                  n y -
+                                                                siteCorr (spin4kDiracFaithfulCarrier k hk).wilsonPlaq
+                                                                  (UVOctaveScales4D.killingCouplingRatio
+                                                                        (spin4kDiracFaithfulCarrier k hk)
+                                                                        (spin4kIsCompactConnectedSimpleLieGroup k hk) *
+                                                                      twoLoopBetaSchedule (Spin4kGroup k)
+                                                                        (spin4kIsCompactConnectedSimpleLieGroup k hk)
+                                                                        β_cross δβ m +
+                                                                    Spin4kAndQuotientBridgeIIDuhamelCollar4D.identityHasenfratzShift
+                                                                      (spin4kDiracFaithfulCarrier k hk)
+                                                                      (spin4kIsCompactConnectedSimpleLieGroup k hk))
+                                                                  (cube4 (twoLoopTorusSide M₁ K m))
+                                                                  (twoLoopSpacing ℓ_conf M₁ m)
+                                                                  (faithfulRescaledCubeField
+                                                                    (spin4kDiracFaithfulCarrier k hk)
+                                                                    (QuotientContinuumUniversality4D.killingAmplitudeRatio
+                                                                        (spin4kDiracFaithfulCarrier k hk)
+                                                                        (spin4kIsCompactConnectedSimpleLieGroup k hk) *
+                                                                      canonicalCubeScale
+                                                                        (spin4kDiracFaithfulCarrier k hk).c_R
+                                                                        (twoLoopSpacing ℓ_conf M₁) m)
+                                                                    (UVOctaveScales4D.killingCouplingRatio
+                                                                          (spin4kDiracFaithfulCarrier k hk)
+                                                                          (spin4kIsCompactConnectedSimpleLieGroup k
+                                                                            hk) *
+                                                                        twoLoopBetaSchedule (Spin4kGroup k)
+                                                                          (spin4kIsCompactConnectedSimpleLieGroup k hk)
+                                                                          β_cross δβ m +
+                                                                      Spin4kAndQuotientBridgeIIDuhamelCollar4D.identityHasenfratzShift
+                                                                        (spin4kDiracFaithfulCarrier k hk)
+                                                                        (spin4kIsCompactConnectedSimpleLieGroup k hk))
+                                                                    (cube4 (twoLoopTorusSide M₁ K m)))
+                                                                  n y| ≤
+                                                            ε_seq m
+@clayComplete4D_of_tCentered_dyadic_combesThomas : ∀ {G_sc G : Type} [inst : Group G_sc]
+  [inst_1 : TopologicalSpace G_sc] [inst_2 : IsTopologicalGroup G_sc] [inst_3 : CompactSpace G_sc]
+  [inst_4 : T2Space G_sc] [inst_5 : SecondCountableTopology G_sc] [inst_6 : MeasurableSpace G_sc]
+  [inst_7 : BorelSpace G_sc] [inst_8 : SimplyConnectedSpace G_sc] [inst_9 : Group G] [inst_10 : TopologicalSpace G]
+  [inst_11 : IsTopologicalGroup G] [inst_12 : CompactSpace G] [inst_13 : T2Space G]
+  [inst_14 : SecondCountableTopology G] [inst_15 : MeasurableSpace G] [inst_16 : BorelSpace G]
+  (L_sc : IsCompactConnectedSimpleLieGroup G_sc) {d_sc : ℕ} (F_sc : FaithfulGaugeCarrier G_sc d_sc)
+  (L : IsCompactConnectedSimpleLieGroup G) (π_G : G_sc →* G) (π : G_sc →* ↥(carrierRange L)),
+  Continuous ⇑π_G →
+    Function.Surjective ⇑π_G →
+      π_G.ker ≤ Subgroup.center G_sc →
+        Measure.map (⇑π_G) (probHaar G_sc) = probHaar G →
+          ∀ (hπ_cont : Continuous ⇑π) (hπ_surj : Function.Surjective ⇑π) (hπG_ker_fin : (↑π_G.ker).Finite)
+            (hπ_ker_fin : (↑π.ker).Finite),
+            (∀ (u : G_sc), π u = (carrierOnto L) (π_G u)) →
+              Function.Injective L.carrier.rep.ρ →
+                ∀ {ℓ_conf ε₀ C_ct γ_ct : ℝ},
+                  0 < ℓ_conf →
+                    0 < ε₀ →
+                      0 < C_ct →
+                        0 < γ_ct →
+                          (∀ {M R R_cut : ℕ} [inst_17 : NeZero M],
+                              1 ≤ R →
+                                R + 2 ≤ R_cut →
+                                  ∀ (z : Site4D (cube4 M)) {s_loc : G_sc → ℝ},
+                                    Continuous s_loc →
+                                      ∀ (β_loc B_f B_s : ℝ), 0 ≤ B_f → 0 ≤ B_s → (∀ (v : G_sc), |s_loc v| ≤ B_s) → ⋯) →
+                            ∀ {M₀ : ℕ} [NeZero M₀] {β_sc₀ : ℝ},
+                              2 * GroundedYangMillsSimplyConnected4D.faithfulOneLoopSlope F_sc ≤ β_sc₀ →
+                                ∀ {δβ_sc : ℕ → ℝ},
+                                  (∀ (m : ℕ), -GroundedYangMillsSimplyConnected4D.faithfulOneLoopSlope F_sc ≤ δβ_sc m) →
+                                    Tendsto δβ_sc atTop (𝓝 0) →
+                                      (∀ (m : ℕ),
+                                          swapDefect4D G_sc F_sc.wilsonPlaq
+                                              (GroundedYangMillsSimplyConnected4D.faithfulTwoLoopBetaSchedule F_sc β_sc₀
+                                                δβ_sc m)
+                                              (dyadicConfBase M₀ m) ≤
+                                            1 / 80) →
+                                        (∀ {M₁ : ℕ} [inst_18 : NeZero M₁], ⋯) → (∀ {M₁ : ℕ}, ⋯) → ⋯ → ⋯
+LEAN_RC=0

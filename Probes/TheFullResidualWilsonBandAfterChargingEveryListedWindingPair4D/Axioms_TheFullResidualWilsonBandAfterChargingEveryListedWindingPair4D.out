@@ -1,0 +1,4 @@
+'Aperanton.WilsonHaarContraction4D.WindStratum.degree_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindStratum.physical_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindStratum.exact_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindStratum.signed_image' depends on axioms: [propext, Classical.choice, Quot.sound]

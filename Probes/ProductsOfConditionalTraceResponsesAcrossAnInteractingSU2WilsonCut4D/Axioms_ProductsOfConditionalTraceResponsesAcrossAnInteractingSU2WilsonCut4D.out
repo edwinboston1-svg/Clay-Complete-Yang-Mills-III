@@ -1,0 +1,11 @@
+'Aperanton.WilsonConditionalResponse.response_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConditionalResponse.local_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConditionalResponse.wilson_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConditionalResponse.response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConditionalResponse.mixed_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConditionalResponse.mixed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConditionalResponse.wilson_mixed_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConditionalResponse.wilson_cut_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConditionalResponse.wilson_cut_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConditionalResponse.signed_cut_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

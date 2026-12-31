@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelChainWindow4D/MultiChannelChainWindow4DForged1.lean:66:19: error: Application type mismatch: The argument
+  hcold
+has type
+  swapDefect4D G (charPlaq G R) β N₀ ≤ 1 / 8
+but is expected to have type
+  swapDefect4D G (charPlaq G R) β N₀ ≤ 1 / 80
+in the application
+  mc_rung R hβ hN₀ hcold
+LEAN_RC=1

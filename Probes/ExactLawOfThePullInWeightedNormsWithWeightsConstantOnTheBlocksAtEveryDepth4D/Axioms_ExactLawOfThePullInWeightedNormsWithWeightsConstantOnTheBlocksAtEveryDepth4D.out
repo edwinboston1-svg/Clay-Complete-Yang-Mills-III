@@ -1,0 +1,55 @@
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wNormSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wLongSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wNormEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wNormEnd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wNormSq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wLongSq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wFlux_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.sum_weight_back_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.sum_weight_mul_backDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.pull_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.step_cornerSite_of_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.step_cornerSite_of_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wNormSq_pull_eq_dbl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wLongSq_pull_eq_dbl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wFlux_pull_eq_dbl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.fineBlock4D_cornerSite' depends on axioms: [propext, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wNormSq_pull_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wLongSq_pull_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wFlux_pull_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.levelWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.levelWeight_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.weighted_pull_level_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wNormSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wNormEnd_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wLongSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.wLongSq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactLawOfThePullInWeightedNorms4D.weighted_pull_level_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

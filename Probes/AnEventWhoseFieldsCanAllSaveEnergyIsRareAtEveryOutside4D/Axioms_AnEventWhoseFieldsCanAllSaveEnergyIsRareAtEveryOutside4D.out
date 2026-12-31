@@ -1,0 +1,81 @@
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.exists_level_of_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.exists_least_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.setMean_le_of_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.setMean_le_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.exists_nhds_fourLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.card_plaquettes_reading_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.abs_sum_plaquettes_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.exists_const_of_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.fieldPlaq' depends on axioms: [propext]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.InnerOf' does not depend on any axioms
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.boxSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.innerOf_bounds' depends on axioms: [propext]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.innerOf_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.innerOf_bounds_step' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.fieldPlaq_eq_of_out' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.under' depends on axioms: [propext, Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.above' depends on axioms: [propext, Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.down' depends on axioms: [propext, Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.fieldOver' depends on axioms: [propext, Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.BallLink' depends on axioms: [propext, Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.under_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.under_add_single' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.ballLink_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.under_above' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.above_mem' depends on axioms: [propext, Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.above_under' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.down_fieldOver' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.down_off' depends on axioms: [propext, Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.down_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.plaquette_down' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.fieldPlaq_fieldOver' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.sum_down_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.card_ballLink_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.CanSave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.canSave_torus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEventWhoseFieldsCanAllSaveEnergyIsRareAtEveryOutside4D.exists_chance_le_of_canSave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

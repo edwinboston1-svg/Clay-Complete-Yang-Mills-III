@@ -1,0 +1,10 @@
+Aperanton.SignedPosteriorErrorsOnATwoLayerWilsonCollar4D
+Checked 2026-12-27T08:48:57-05:00 using LEAN_NUM_THREADS=1
+Built both modules with lake build. No warning naming either new module.
+Elaborated the committed root with both imports and the declaration probes appended.
+Checked 204 declarations, 4 free of axioms and 200 limited to propext, Classical.choice, Quot.sound.
+Negative control. Reversing the sign of the inner posterior cross term in theta_signed gave a type mismatch.
+The terminal relaxation conclusion assumes a trial budget. The uniform Wilson budget remains open.
+Module blob a1afc67b911e72c9e2c4813e73f8ac8361730fe4
+Base root blob 242c01ef10934a4021f5b10284bcb079874e5777
+Checked root blob a5a309afe1c99c6df3b10625ed2dbd9b525669f4

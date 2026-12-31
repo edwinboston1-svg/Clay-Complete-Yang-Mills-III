@@ -1,0 +1,14 @@
+the set 1214em: the root build of 2026-12-16 09:03:23 at HEAD f1b597c904 plus the modules and their root lines
+CB_RC=0
+37060:✔ [10690/10691] Built Aperanton (44s)
+37061:Build completed successfully (10691 jobs).
+error lines in the build: 0
+root 1396, BrydgesKennedyForestFormulaAndSmallFieldCluster4D: 35701:✔ [9920/10691] Built Aperanton.BrydgesKennedyForestFormulaAndSmallFieldCluster4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1397, TruncatedClusterPatchExponentiationAndUMSTDischarge4D: 36969:✔ [10102/10691] Built Aperanton.TruncatedClusterPatchExponentiationAndUMSTDischarge4D (29s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1398, EvenOddLogCoshJensenAndTwoLoopCumulantBound4D: 36866:✔ [9998/10691] Built Aperanton.EvenOddLogCoshJensenAndTwoLoopCumulantBound4D (29s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

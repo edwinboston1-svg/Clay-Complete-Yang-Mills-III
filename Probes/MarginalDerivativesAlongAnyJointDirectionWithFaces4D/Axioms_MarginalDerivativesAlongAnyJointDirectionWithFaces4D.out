@@ -1,0 +1,13 @@
+'Aperanton.MarginalDerivativesAlongAnyJointDirectionWithFaces4D.dir_force_mean_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalDerivativesAlongAnyJointDirectionWithFaces4D.boxMarginal_first_variation_along_joint_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalDerivativesAlongAnyJointDirectionWithFaces4D.hasDerivAt_jointDerivative_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalDerivativesAlongAnyJointDirectionWithFaces4D.jointDerivative_mean_response_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,8 @@
+import Aperanton.ExponentialDecayOfTheSignedWilsonRatioByWeightedRowsOnTheFreeSU2Links4D
+
+#print axioms Aperanton.TiltFifth.tiltKR_fifth
+#print axioms Aperanton.WilsonWeightedRow.weighted_free_row
+#print axioms Aperanton.WilsonWeightedRow.su2_window_1905
+#print axioms Aperanton.WilsonInverseStep.dyadic_weighted_window
+#print axioms Aperanton.WilsonInverseStep.all_side_ratio_weighted
+#print axioms Aperanton.WilsonInverseStep.no_hot_weighted

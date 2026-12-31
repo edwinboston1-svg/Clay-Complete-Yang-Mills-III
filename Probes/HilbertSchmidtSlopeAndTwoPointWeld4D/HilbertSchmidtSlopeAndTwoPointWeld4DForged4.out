@@ -1,0 +1,27 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HilbertSchmidtSlopeAndTwoPointWeld4D/HilbertSchmidtSlopeAndTwoPointWeld4DForged4.lean:31:72: error: Application type mismatch: The argument
+  hcov
+has type
+  ∀ (k : ℕ) [inst : NeZero (2 ^ k * M)] [inst_1 : NeZero (2 * (2 ^ k * M))] (β : ℝ),
+    lastColdOf G L₀ (2 ^ k * (2 * M)) ≤ β →
+      swapDefect4D G L₀.carrier.wilsonPlaq β (2 ^ k * (2 * M)) ≤ 1 / 75 →
+        ∃ b c,
+          b + 2 + c = 2 ^ k * M ∧
+            pairE G L₀.carrier.rep β' (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) layerSlab (fun x => 1) (2 * b) (2 * c) -
+                meanE G L₀.carrier.rep β' (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) layerSlab (fun x => 1)
+                    (1 + 1 + 2 * b + 2 * c) ^
+                  2 ≤
+              37 / 8 * (β * C β * (↑k + 1) / ↑(2 ^ k * M)) ^ 2
+but is expected to have type
+  ∀ (k : ℕ) [inst : NeZero (2 ^ k * M)] [inst_1 : NeZero (2 * (2 ^ k * M))] (β : ℝ),
+    lastColdOf G L₀ (2 ^ k * (2 * M)) ≤ β →
+      swapDefect4D G L₀.carrier.wilsonPlaq β (2 ^ k * (2 * M)) ≤ 1 / 75 →
+        ∃ b c,
+          b + 2 + c = 2 ^ k * M ∧
+            pairE G L₀.carrier.rep β (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) layerSlab (fun x => 1) (2 * b) (2 * c) -
+                meanE G L₀.carrier.rep β (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) layerSlab (fun x => 1)
+                    (1 + 1 + 2 * b + 2 * c) ^
+                  2 ≤
+              37 / 8 * (β * C β * (↑k + 1) / ↑(2 ^ k * M)) ^ 2
+in the application
+  unboundedCold_of_layer_reflected_covariance G L₀ hM hC_cont hC_nonneg hcov
+LEAN_RC=1

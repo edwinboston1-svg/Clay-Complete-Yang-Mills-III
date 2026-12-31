@@ -1,0 +1,11 @@
+import Aperanton.TheConstantCoefficientOfAllSpatialFacesAndTheRemainingHeavyWilsonSquare4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.SpatialReserve.vacuum_le_slice
+#print axioms Aperanton.WilsonHaarContraction4D.SpatialReserve.normalized_cap
+#print axioms Aperanton.WilsonHaarContraction4D.SpatialReserve.at_least_164
+#print axioms Aperanton.WilsonHaarContraction4D.SpatialReserve.all_columns
+#print axioms Aperanton.WilsonHaarContraction4D.SpatialReserve.both_orders
+#print axioms Aperanton.WilsonHaarContraction4D.SpatialReserve.bounded
+#print axioms Aperanton.WilsonHaarContraction4D.SpatialReserve.near_contact
+#print axioms Aperanton.WilsonHaarContraction4D.SpatialReserve.tail_ledger
+#print axioms Aperanton.WilsonHaarContraction4D.SpatialReserve.endpoint_of_inner

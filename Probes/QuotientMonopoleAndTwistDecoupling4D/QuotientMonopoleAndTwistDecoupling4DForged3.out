@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientMonopoleAndTwistDecoupling4D/QuotientMonopoleAndTwistDecoupling4DForged3.lean:32:42: error: Application type mismatch: The argument
+  hw_bad
+has type
+  ∀ (p : P), ∑ z, w p z = 2
+but is expected to have type
+  ∀ (p : P), ∑ z, w p z = 1
+in the application
+  telescopic_prod_sum_mismatch_le w hw_nn hw_bad
+LEAN_RC=1

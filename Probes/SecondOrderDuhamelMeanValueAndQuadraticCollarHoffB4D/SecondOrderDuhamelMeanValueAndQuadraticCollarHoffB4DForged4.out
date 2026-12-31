@@ -1,0 +1,24 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D/SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4DForged4.lean:110:58: error: Application type mismatch: The argument
+  hext_mgf
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      max R₀ 1 < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R).indicator fun W ↦
+                Real.exp ((su2FaithfulCarrierRSGT.c_R * C_mgf)⁻¹ * (C_lin / 2) * Φ_ext m R W)) ≤
+            M_ext
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      max R₀ 1 < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R).indicator fun W ↦
+                Real.exp ((su2FaithfulCarrierRSGT.c_R * C_mgf)⁻¹ * C_lin * Φ_ext m R W)) ≤
+            M_ext
+in the application
+  hoffB_hlfFree_of_combFixed_coldWallTower_and_signedDuhamel su2FaithfulCarrierRSGT R₀ hℓ hC_mgf hC_lin hM_ext hδ₀
+    huv_pos huv_le1 hK_top hβ_top Φ_ext hΦ_ext_meas hΦ_ext_bdd hsigned_gf hext_mgf
+LEAN_RC=1

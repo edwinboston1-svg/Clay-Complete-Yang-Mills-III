@@ -1,0 +1,16 @@
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4DProbe3.fixedSide_cold_of_coarseSymanzikKPMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4DProbe3.not_klineCoarseSymanzikKPMatchHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4DProbe3.ofSimpleLieGroup_not_klineCoarseSymanzikKPMatchHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4DProbe3.sun_not_klineCoarseSymanzikKPMatchHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4DProbe3.su2_coarseSymanzikKPMatch_gives_anything' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

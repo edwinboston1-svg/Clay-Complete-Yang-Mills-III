@@ -1,0 +1,8 @@
+PairedSweepsAndTheTotalVariationOfTheSignedWilsonSeamSeries4D. start 2026-12-26 20:07:18 49e24f692b.
+CB_RC=0 (lake build Aperanton.PairedSweepsAndTheTotalVariationOfTheSignedWilsonSeamSeries4D)
+✔ [10290/10290] Built Aperanton.PairedSweepsAndTheTotalVariationOfTheSignedWilsonSeamSeries4D (27s)
+Build completed successfully (10290 jobs).
+2868 imports through this entry. Checked in the joint root file based on a365ed4cf1 with the paired seam series. LEAN_RC=0. Import prefix SHA256 e51c99cb370f8cf963c4d79a77da10cd0dbc775d576051485cc295b9d8f954f8
+Axiom probe LEAN_RC=0. 13 answers. 13 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the factor two on the sum of all absolute hits is raised to three.
+SHA256 825e9bb938b32fe9198c9279d9ae82e0598210af889cf771dccf992b1ba7d9a0

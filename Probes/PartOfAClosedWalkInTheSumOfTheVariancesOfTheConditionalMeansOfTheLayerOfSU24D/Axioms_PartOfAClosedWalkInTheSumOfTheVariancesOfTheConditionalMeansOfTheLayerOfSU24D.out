@@ -1,0 +1,45 @@
+'Aperanton.ChoiceWithASectorOfRankOne4D.exists_coef_of_rank_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.wcov_const_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.wcov_self_le_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.condList_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.sum_ft_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.exists_coef_ft_of_sector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.sum_fibre_wcov_condList_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.mem_filter_toList_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.prod_eq_pow_length_of_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.suppOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.suppList_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.nodup_suppOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.mem_suppOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.restCoef_le_cf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.sum_fibre_restCoef_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.walkChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.walkChoice_val_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.walkChoice_val_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.mem_suppOf_walkChoice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.prod_cutCoef_walkChoice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChoiceWithASectorOfRankOne4D.walk_part_of_variances_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

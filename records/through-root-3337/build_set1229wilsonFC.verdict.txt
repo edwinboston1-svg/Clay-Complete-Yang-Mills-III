@@ -1,0 +1,16 @@
+Roots 3220 through 3221 on 0dde71c60f3106e7b82eb28a6d5c443c0c11b502. SeparatedPanel.double_bound and RefreshChoice.signed_minimum are unconditional.
+The residual upper bound, full H12/F12 endpoint and mass gap remain open.
+TARGETS_RC=0 (lake build on the two Wilson conditional-mean and conflict modules)
+Build completed successfully (10338 jobs).
+COMBINED_RC=0 for 3221 imports, byte matched to the registered file.
+AGGREGATE_RC=0 (lake build Aperanton)
+Build completed successfully (12534 jobs).
+PROBE_RC=0 on 56 named declarations. Only propext, Classical.choice and Quot.sound allowed. Closed arithmetic on the two-mean bill, factor ratio and remaining budget.
+CONTROL_RC=1 with eight type mismatches as expected. Rounded price, budget, sign, conditional and crossed charges, ordered ledger.
+447854eb71f8b676e6ca392043a7d129712d96fd28e83f28fc9b76cfcb7ce518 *Aperanton.lean
+5d09b18755c919bffe81d7a93646d886e0f052e6a4e577c191f86a1463ad1559 *Aperanton/TheDoubleConditionalMeanOnTheSeparatedSixStepWilsonRows4D.lean
+f8eaeb59d0fa8c91782092146d7c65e70b3d74a88ffc92b50b0e49ee2701c146 *Probes/TheDoubleConditionalMeanOnTheSeparatedSixStepWilsonRows4D/Axioms_TheDoubleConditionalMeanOnTheSeparatedSixStepWilsonRows4D.lean
+c3d4fc81034c10b33e16aa0cef6d06de99bba0bb8dc1afb0a0172e9b123e8eec *Probes/TheDoubleConditionalMeanOnTheSeparatedSixStepWilsonRows4D/Axioms_TheDoubleConditionalMeanOnTheSeparatedSixStepWilsonRows4D.out
+ff861632a79373fdf3d7fb8f5afcd833b6c1c095a4e59becd2c65379989a6c6c *Aperanton/TheMinimumOverCompatibleFreeLinksInTheOrderedWilsonSquare4D.lean
+691f4157314fd59efc9c8595847111fc138d936d1836e94daca363098ba44e7f *Probes/TheMinimumOverCompatibleFreeLinksInTheOrderedWilsonSquare4D/Axioms_TheMinimumOverCompatibleFreeLinksInTheOrderedWilsonSquare4D.lean
+9ffca91104dbeb24c9e8c918de6f31682d927270f3d9ba1fafb3c310f37d78bb *Probes/TheMinimumOverCompatibleFreeLinksInTheOrderedWilsonSquare4D/Axioms_TheMinimumOverCompatibleFreeLinksInTheOrderedWilsonSquare4D.out

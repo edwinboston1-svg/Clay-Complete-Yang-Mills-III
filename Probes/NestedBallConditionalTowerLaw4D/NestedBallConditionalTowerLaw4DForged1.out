@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NestedBallConditionalTowerLaw4D/NestedBallConditionalTowerLaw4DForged1.lean:35:48: error: Application type mismatch: The argument
+  hrR_bad
+has type
+  R ≤ r
+but is expected to have type
+  r ≤ R
+in the application
+  ballCondExpect_tower G hs β hrR_bad
+LEAN_RC=1

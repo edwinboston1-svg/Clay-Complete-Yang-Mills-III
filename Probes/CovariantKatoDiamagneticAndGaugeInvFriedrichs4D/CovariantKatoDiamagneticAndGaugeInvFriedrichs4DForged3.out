@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovariantKatoDiamagneticAndGaugeInvFriedrichs4D/CovariantKatoDiamagneticAndGaugeInvFriedrichs4DForged3.lean:45:25: error: Application type mismatch: The argument
+  hε_le
+has type
+  ε ≤ 1
+but is expected to have type
+  ε < 1
+in the application
+  @asymmetric_friedrichs_condExpSub_var_le (Fin 2) inferInstance inferInstance Bool inferInstance μ inferInstance
+    inferInstance W 1 2 hW A₁ A₂ ε hε0 hε_le
+LEAN_RC=1

@@ -1,0 +1,5 @@
+import Aperanton.ThePositiveLongitudinalBondsOfTheWindingWilsonRowsAndTheirCut4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindCut.flags
+#print axioms Aperanton.WilsonHaarContraction4D.WindCut.parallel
+#print axioms Aperanton.WilsonHaarContraction4D.WindCut.longitudinal
+#print axioms Aperanton.WilsonHaarContraction4D.WindCut.distance

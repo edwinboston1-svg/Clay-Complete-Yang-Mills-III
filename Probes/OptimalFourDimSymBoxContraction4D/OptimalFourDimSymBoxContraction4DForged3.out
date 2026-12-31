@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OptimalFourDimSymBoxContraction4D/OptimalFourDimSymBoxContraction4DForged3.lean:30:62: error: Application type mismatch: The argument
+  hcomp_bad
+has type
+  exactAxis0Defect G R β' (2 * N) (slice4 N) ≤ 5 / 2 * exactAxis0Defect G R β N (slice4 N)
+but is expected to have type
+  exactAxis0Defect G R β' (2 * N) (slice4 N) ≤ 200 / 81 * exactAxis0Defect G R β N (slice4 N)
+in the application
+  swapDefect4D_rung_of_defect_comparison_wide G R hβ hβ' N hA hcomp_bad
+LEAN_RC=1

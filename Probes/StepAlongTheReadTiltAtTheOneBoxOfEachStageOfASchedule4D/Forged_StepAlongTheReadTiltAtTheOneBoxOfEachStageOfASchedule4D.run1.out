@@ -1,0 +1,4 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StepAlongTheReadTiltAtTheOneBoxOfEachStageOfASchedule4D/Forged_StepAlongTheReadTiltAtTheOneBoxOfEachStageOfASchedule4D.lean:24:70: error(lean.unknownIdentifier): Unknown identifier `deepBar`
+
+Note: It is not possible to treat `deepBar` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+LEAN_RC=1

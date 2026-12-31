@@ -1,0 +1,4 @@
+'Aperanton.Probes.PositiveFormShift.k66a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.PositiveFormShift.k66b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.PositiveFormShift.k67' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GramSliceTraceDerivativeAndRayleighSlope4D/GramSliceTraceDerivativeAndRayleighSlope4DForged4.lean:47:2: error: Type mismatch
+  (swapDefect4D_rung_of_eventually_rayleigh_stretch SU3Group su3FundRep hβ₀ hβ hγ_dn hγ_up hS hstep N hA₀ hsub_ev).right
+has type
+  swapDefect4D SU3Group (charPlaq SU3Group su3FundRep) β₁ (32 * N) ≤ 1 / 80
+but is expected to have type
+  swapDefect4D SU3Group (charPlaq SU3Group su3FundRep) β₁ (2 * N) ≤ 1 / 80
+LEAN_RC=1

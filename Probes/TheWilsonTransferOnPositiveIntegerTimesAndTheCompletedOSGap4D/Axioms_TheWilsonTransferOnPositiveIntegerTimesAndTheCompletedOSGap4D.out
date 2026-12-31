@@ -1,0 +1,40 @@
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.decreasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.cluster_from_integers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.gap_from_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.survives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.physical_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.Matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.matched_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.integer_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.gap_of_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.survives_of_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.halfIndex' depends on axioms: [propext]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.short_period' depends on axioms: [propext]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.full_side' depends on axioms: [propext]
+'Aperanton.TheWilsonTransferOnPositiveIntegerTimesAndTheCompletedOSGap4D.two_loop_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,19 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D/Forged_FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.lean:42:2: error: Type mismatch
+  boxProbExpect_flatLayered_bounded_pickup_two_exteriors hlt hκ hℓ hlam N hAc hX hB₀c hB₁c hdiff hflat0 hflat1 hJ hG hGb
+has type
+  |(boxProbExpect (flatDim D (N + 1)) a b
+          (fun z => J (flatHead D (N + 1) z) + flatLayeredDensity D A (fun x => B₁) (N + 1) 0 z) fun z =>
+          G (flatHead D (N + 1) z)) -
+        boxProbExpect (flatDim D (N + 1)) a b
+          (fun z => J (flatHead D (N + 1) z) + flatLayeredDensity D A (fun x => B₀) (N + 1) 0 z) fun z =>
+          G (flatHead D (N + 1) z)| ≤
+    2 * BG * (Real.exp (2 * (chainSlopeConst κ ℓ lam N * (√↑(D (N + 1)) * (b - a)))) - 1)
+but is expected to have type
+  |(boxProbExpect (flatDim D (N + 1)) a b
+          (fun z => J (flatHead D (N + 1) z) + flatLayeredDensity D A (fun x => B₁) (N + 1) 0 z) fun z =>
+          G (flatHead D (N + 1) z)) -
+        boxProbExpect (flatDim D (N + 1)) a b
+          (fun z => J (flatHead D (N + 1) z) + flatLayeredDensity D A (fun x => B₀) (N + 1) 0 z) fun z =>
+          G (flatHead D (N + 1) z)| ≤
+    0
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CentredStapledReadingAtTheIdentityItsRowsAndTheFloorOfItsRung4D/Forged_CentredStapledReadingAtTheIdentityItsRowsAndTheFloorOfItsRung4D.lean:21:2: error: Type mismatch
+  sum_rowR_sq μ
+has type
+  ∑ b, ∑ ν, rowR μ b ν ^ 2 = 14208
+but is expected to have type
+  ∑ b, ∑ ν, rowR μ b ν ^ 2 = 14209
+LEAN_RC=1

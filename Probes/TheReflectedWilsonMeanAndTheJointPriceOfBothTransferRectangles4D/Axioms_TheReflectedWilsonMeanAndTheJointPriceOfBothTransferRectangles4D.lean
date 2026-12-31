@@ -1,0 +1,18 @@
+import Aperanton.TheReflectedWilsonMeanAndTheJointPriceOfBothTransferRectangles4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.coef
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.marked
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.marked_constant
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.raisedCoeff
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.marked_nonneg
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.face
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.insertFace
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.inserted_sum
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.crossing
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.traceWord
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.crossing_insert
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.crossing_moment
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.square_lower
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.isolated_floor
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.first_lower
+#print axioms Aperanton.WilsonHaarContraction4D.JointTransfer.denominator

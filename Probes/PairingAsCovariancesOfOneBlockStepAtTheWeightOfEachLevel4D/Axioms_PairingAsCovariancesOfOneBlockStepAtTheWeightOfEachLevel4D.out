@@ -1,0 +1,46 @@
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.levelMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.levelStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.levelMean_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.levelMean_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.levelMean_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.continuous_levelStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.towerBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.towerBlock_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.towerBlock_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.continuous_towerBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.levelMean_towerBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.density_mean_mul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.levelStep_mul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.levelCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D.ymExpect4D_mul_sub_eq_sum_levelCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

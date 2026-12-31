@@ -1,0 +1,19 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BadProbabilityOfTheSparseEventAtTheOriginForTheJointAnnulusMoment4D/Forged_BadProbabilityOfTheSparseEventAtTheOriginForTheJointAnnulusMoment4D.lean:39:2: error: Type mismatch
+  sparseGood_bad_probability F M₁ hε τ hτ
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (β : ℝ),
+      SparseWilsonCubeCorrelators4D.slope F * ↑m ≤ β →
+        ∀ (R : ℕ),
+          ymExpect4D G F.wilsonPlaq β (cube4 (twoLoopTorusSide M₁ (fun n => n) m))
+              ((sparseGood F ε τ M₁ m R)ᶜ.indicator fun x => 1) ≤
+            (2 * ↑M₁) ^ 4 * Real.exp (-(γ * ↑R))
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (β : ℝ),
+      SparseWilsonCubeCorrelators4D.slope F * ↑m ≤ β →
+        ∀ (R : ℕ),
+          ymExpect4D G F.wilsonPlaq β (cube4 (twoLoopTorusSide M₁ (fun n => n) m))
+              ((sparseGood F ε τ M₁ m R)ᶜ.indicator fun x => 1) ≤
+            ↑M₁ ^ 4 * Real.exp (-(γ * ↑R))
+LEAN_RC=1

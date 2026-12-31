@@ -1,0 +1,48 @@
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.sunClock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.sunShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.sun_clock_shift_commutator_and_discrete_stabilizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.sunCenterTwist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.sunQuotTwistEater4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.sun_all_center_twists_eaten_and_vortexFreeEnergy_sublinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.FluxTensor4D' does not depend on any axioms
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.thooftPfaffian' depends on axioms: [propext]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.thooftFracCharge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.route4MinimalFlux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.sun_fractional_instanton_sector_quantization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.u1WilsonPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.u1NegOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.matFrobNormSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.sunConstFrameRayleigh4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.u1_circle_twist_not_eaten_and_vortexFreeEnergy_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientGeneralTwistEaterAndFractionalSector4D.route4_suN_so3_u1_separation_and_rayleigh_ceiling_hygiene' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

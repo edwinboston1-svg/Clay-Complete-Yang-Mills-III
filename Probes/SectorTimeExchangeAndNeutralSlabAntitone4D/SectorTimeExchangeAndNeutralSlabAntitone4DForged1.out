@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SectorTimeExchangeAndNeutralSlabAntitone4D/SectorTimeExchangeAndNeutralSlabAntitone4DForged1.lean:38:2: error: Type mismatch
+  sector_exchange G R hβ L p r hp hr hpr Ms hτc hρ hη hmul ψ
+has type
+  sector G (charPlaq G R) β (cons4 Lp Ms) τ ψ * sector G (charPlaq G R) β (cons4 Lr Ms) τ ψ ≤
+    sector G (charPlaq G R) β (cons4 L Ms) τ ψ * sector G (charPlaq G R) β (cons4 Lpr Ms) τ ψ
+but is expected to have type
+  sector G (charPlaq G R) β (cons4 L Ms) τ ψ * sector G (charPlaq G R) β (cons4 Lpr Ms) τ ψ ≤
+    sector G (charPlaq G R) β (cons4 Lp Ms) τ ψ * sector G (charPlaq G R) β (cons4 Lr Ms) τ ψ
+LEAN_RC=1

@@ -1,0 +1,47 @@
+import Aperanton.MeanOverSeparatedRunsOfAWalkOfTheSliceIsAProductOfLevelsTimesAMember4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.RunsOfAWalk4D.Apart
+#print axioms Aperanton.RunsOfAWalk4D.Apart.symm
+#print axioms Aperanton.RunsOfAWalk4D.nearW
+#print axioms Aperanton.RunsOfAWalk4D.offW
+#print axioms Aperanton.RunsOfAWalk4D.spatW_eq_off_mul_near
+#print axioms Aperanton.RunsOfAWalk4D.nearW_pos
+#print axioms Aperanton.RunsOfAWalk4D.offW_pos
+#print axioms Aperanton.RunsOfAWalk4D.continuous_nearW
+#print axioms Aperanton.RunsOfAWalk4D.offW_update_of_mem
+#print axioms Aperanton.RunsOfAWalk4D.nearW_update_of_apart
+#print axioms Aperanton.RunsOfAWalk4D.listInt_mul_spatW
+#print axioms Aperanton.RunsOfAWalk4D.listInt_spatW_eq_near
+#print axioms Aperanton.RunsOfAWalk4D.condList_eq_near
+#print axioms Aperanton.RunsOfAWalk4D.condList_update_of_apart
+#print axioms Aperanton.RunsOfAWalk4D.nearRatio
+#print axioms Aperanton.RunsOfAWalk4D.nearRatio_pos
+#print axioms Aperanton.RunsOfAWalk4D.nearRatio_update_of_apart
+#print axioms Aperanton.RunsOfAWalk4D.listInt_spatW_eq_ratio
+#print axioms Aperanton.RunsOfAWalk4D.condList_append_of_apart
+#print axioms Aperanton.RunsOfAWalk4D.condList_congr_on
+#print axioms Aperanton.RunsOfAWalk4D.abs_condList_append_le
+#print axioms Aperanton.RunsOfAWalk4D.abs_condList_le_of_subset
+#print axioms Aperanton.RunsOfAWalk4D.MeanIsLevel
+#print axioms Aperanton.RunsOfAWalk4D.meanIsLevel_nil
+#print axioms Aperanton.RunsOfAWalk4D.MeanIsLevel.mono
+#print axioms Aperanton.RunsOfAWalk4D.MeanIsLevel.perm
+#print axioms Aperanton.RunsOfAWalk4D.MeanIsLevel.rev
+#print axioms Aperanton.RunsOfAWalk4D.MeanIsLevel.append
+#print axioms Aperanton.RunsOfAWalk4D.MeanIsLevel.abs_le
+#print axioms Aperanton.RunsOfAWalk4D.MeanIsLevel.abs_le_one
+#print axioms Aperanton.RunsOfAWalk4D.Run
+#print axioms Aperanton.RunsOfAWalk4D.runLinks
+#print axioms Aperanton.RunsOfAWalk4D.runSteps
+#print axioms Aperanton.RunsOfAWalk4D.Separate
+#print axioms Aperanton.RunsOfAWalk4D.mem_runLinks
+#print axioms Aperanton.RunsOfAWalk4D.mem_runSteps
+#print axioms Aperanton.RunsOfAWalk4D.meanIsLevel_runs
+#print axioms Aperanton.RunsOfAWalk4D.abs_condList_runs_le
+#print axioms Aperanton.RunsOfAWalk4D.chi_walkVal_append_comm
+#print axioms Aperanton.RunsOfAWalk4D.MeanIsLevel.abs_integral_le
+#print axioms Aperanton.RunsOfAWalk4D.MeanIsLevel.abs_cov_le
+#print axioms Aperanton.RunsOfAWalk4D.meanIsLevel_link
+#print axioms Aperanton.RunsOfAWalk4D.meanIsLevel_link_second

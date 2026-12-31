@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CombGaugeBandSlopeAndAsymmetricWindingUNB4D/CombGaugeBandSlopeAndAsymmetricWindingUNB4DForged2.lean:62:75: error: Application type mismatch: The argument
+  hψ_nonneg_forged
+has type
+  ∀ (n : ℕ), 0 ≤ ∑ k ∈ Finset.range n, 1 / ψ k
+but is expected to have type
+  Tendsto (fun n ↦ ∑ k ∈ Finset.range n, 1 / ψ k) atTop atTop
+in the application
+  unconditional_dobrushin_and_cutSeam_duhamel_band_unboundedCold (SUNGroup 3) su3IsCompactConnectedSimpleLieGroup hC_bdd
+    hψ_pos hψ_mono hψ_nonneg_forged
+LEAN_RC=1

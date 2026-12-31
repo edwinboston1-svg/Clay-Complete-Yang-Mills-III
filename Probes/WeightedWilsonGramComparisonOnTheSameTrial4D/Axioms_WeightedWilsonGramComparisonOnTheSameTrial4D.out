@@ -1,0 +1,35 @@
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.outer_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.vector_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.localized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.cut_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.cut_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.finite_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedWilsonGramComparisonOnTheSameTrial4D.deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

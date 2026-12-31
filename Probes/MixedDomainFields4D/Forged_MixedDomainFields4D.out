@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MixedDomainFields4D/Forged_MixedDomainFields4D.lean:39:45: error: Type mismatch
+  trivial
+has type
+  True
+but is expected to have type
+  minkowskiSq4 (x✝³ - x✝²) < 0
+LEAN_RC=1

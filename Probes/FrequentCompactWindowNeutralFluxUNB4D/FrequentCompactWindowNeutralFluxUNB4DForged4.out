@@ -1,0 +1,23 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FrequentCompactWindowNeutralFluxUNB4D/FrequentCompactWindowNeutralFluxUNB4DForged4.lean:42:78: error: Type mismatch
+  hsteps_bad B hB
+has type
+  ∃ J δ,
+    (∀ k ∈ J, 0 ≤ δ k) ∧
+      (∀ k ∈ J,
+          lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * 2) < B →
+            su2NeutralDefect (lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * 2) + δ k) (2 ^ k * 2) ≤
+                19 / 1500 ∧
+              su2FluxHalf (lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * 2) + δ k) (2 ^ k * 2) ≤
+                1 / 3000) ∧
+        Tendsto (fun n ↦ ∑ j ∈ range n, J.indicator δ j) atTop (𝓝 1)
+but is expected to have type
+  ∃ J δ,
+    (∀ k ∈ J, 0 ≤ δ k) ∧
+      (∀ k ∈ J,
+          lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * 2) < B →
+            su2NeutralDefect (lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * 2) + δ k) (2 ^ k * 2) ≤
+                19 / 1500 ∧
+              su2FluxHalf (lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * 2) + δ k) (2 ^ k * 2) ≤
+                1 / 3000) ∧
+        Tendsto (fun n ↦ ∑ j ∈ range n, J.indicator δ j) atTop atTop
+LEAN_RC=1

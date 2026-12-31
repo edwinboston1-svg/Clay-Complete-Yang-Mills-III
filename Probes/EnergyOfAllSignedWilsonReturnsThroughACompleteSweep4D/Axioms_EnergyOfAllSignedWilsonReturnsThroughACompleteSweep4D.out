@@ -1,0 +1,5 @@
+'Aperanton.WilsonReturnEnergy.once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonReturnEnergy.all_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonReturnEnergy.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonReturnEnergy.uniform_in_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

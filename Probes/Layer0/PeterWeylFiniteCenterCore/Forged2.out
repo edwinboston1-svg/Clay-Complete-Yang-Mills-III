@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/PeterWeylFiniteCenterCore/Forged2.lean:24:38: error: Application type mismatch: The argument
+  h0
+has type
+  0 ≤ (fun x ↦ 0) 1
+but is expected to have type
+  0 < 0
+in the application
+  probHaar_integral_pos_of_nonneg continuous_const (fun x ↦ le_rfl) h0
+LEAN_RC=1

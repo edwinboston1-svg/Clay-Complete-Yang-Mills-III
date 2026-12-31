@@ -1,0 +1,18 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NeutralColdFluxSeqHypAndSU2GroundedStatement4D/NeutralColdFluxSeqHypAndSU2GroundedStatement4DForged1.lean:43:75: error: Application type mismatch: The argument
+  h_bad
+has type
+  ∀ (B : ℝ),
+    ∃ β L_seq,
+      ∃ (hL_nz : ∀ (k : ℕ), NeZero (L_seq k)),
+        B ≤ β ∧
+          0 ≤ β ∧
+            (∀ (k : ℕ),
+                SectorCold (secH SU2Group su2FundRep β (L_seq k) su2SignTwists.τ)
+                  (secF SU2Group su2FundRep β (L_seq k) su2SignTwists.τ) 0 (1 / 160)) ∧
+              Tendsto (fun k ↦ fluxSum SU2Group (charPlaq SU2Group su2FundRep) β (boxHalf4D (L_seq k)) su2SignTwists.τ)
+                atTop atTop
+but is expected to have type
+  NeutralColdFluxSeqHyp SU2Group su2FundRep su2SignTwists
+in the application
+  unboundedCold_of_neutralColdFluxSeqHyp SU2Group su2FundRep su2SignTwists h_bad
+LEAN_RC=1

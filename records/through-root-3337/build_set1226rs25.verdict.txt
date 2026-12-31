@@ -1,0 +1,8 @@
+OneTimeWilsonContractionAndThePhysicalSizeOfColdBoxes4D. start 2026-12-26 01:26:44 at c1dcfd4a5c
+CB_RC=0 (lake build Aperanton.OneTimeWilsonContractionAndThePhysicalSizeOfColdBoxes4D)
+✔ [9202/9202] Built Aperanton.OneTimeWilsonContractionAndThePhysicalSizeOfColdBoxes4D (20s)
+Build completed successfully (9202 jobs).
+2715 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs25.out)
+Axiom probe LEAN_RC=0. 21 answers. 21 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs25.fg.lean.
+SHA256 f69281446e12db634a61f0b3bd64d267262da4ea1d85825a27476fdbe0037c1e

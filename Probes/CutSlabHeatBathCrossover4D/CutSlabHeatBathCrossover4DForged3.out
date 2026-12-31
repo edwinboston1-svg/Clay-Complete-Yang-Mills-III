@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CutSlabHeatBathCrossover4D/CutSlabHeatBathCrossover4DForged3.lean:42:6: error: Application type mismatch: The argument
+  hL_bad
+has type
+  4 ≤ L
+but is expected to have type
+  6 ≤ L
+in the application
+  @swapDefect4D_le_of_cutMidSlab_cov G inst1 inst2 inst3 inst4 inst5 inst6 inst7 inst8 L hL_bad
+LEAN_RC=1

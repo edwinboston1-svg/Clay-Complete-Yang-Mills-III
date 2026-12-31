@@ -1,0 +1,17 @@
+2026-12-28 05:48 EST. Manual Wilson recursion continuation. Shared leanslot rec973d-entry.
+Root base 165b00b848f1492d6639f3651017cbe2f3e46bc2, 3123 imports.
+CB_RC=0 (lake build Aperanton.FiniteSpeedOfReflectionsInThePeriodicWilsonShells4D Aperanton.DiffusionOfTheWilsonShellsAndThePhysicalJointCap4D Aperanton.TheJointCapForTheEvolutionOfAllRawWilsonChannels4D Aperanton.BothSignedWilsonHeadsAtEveryNoisyPrefixDuringShellResampling4D)
+✔ [10876/10879] Built Aperanton.FiniteSpeedOfReflectionsInThePeriodicWilsonShells4D (43s)
+✔ [10877/10879] Built Aperanton.DiffusionOfTheWilsonShellsAndThePhysicalJointCap4D (26s)
+✔ [10878/10879] Built Aperanton.BothSignedWilsonHeadsAtEveryNoisyPrefixDuringShellResampling4D (29s)
+✔ [10879/10879] Built Aperanton.TheJointCapForTheEvolutionOfAllRawWilsonChannels4D (30s)
+Build completed successfully (10879 jobs).
+Build errors 0. Warnings naming the four new modules 0. Older dependencies carry warnings.
+Joined.lean exact base imports followed by 4 new imports (3127 imports), LEAN_RC=0, no diagnostics.
+FiniteSpeedOfReflectionsInThePeriodicWilsonShells4D probe LEAN_RC=0, 37 questions and 37 named answers inside [propext, Classical.choice, Quot.sound].
+DiffusionOfTheWilsonShellsAndThePhysicalJointCap4D probe LEAN_RC=0, 15 questions and 15 named answers inside [propext, Classical.choice, Quot.sound].
+TheJointCapForTheEvolutionOfAllRawWilsonChannels4D probe LEAN_RC=0, 4 questions and 4 named answers inside [propext, Classical.choice, Quot.sound].
+BothSignedWilsonHeadsAtEveryNoisyPrefixDuringShellResampling4D probe LEAN_RC=0, 7 questions and 7 named answers inside [propext, Classical.choice, Quot.sound].
+Attempt 6 built the modules and checked their probes. The initial control file was discarded for an extra parser error on an unused open. Corrected controls in retry7.lean and the byte-identical Joined.lean in retry8.lean ran under the same hold.
+63 distinct answers matched the combined draft. Two forged statements failed as intended, LEAN_RC=1. Narrowing the cut from r+3 to r+1 and keeping time t instead of t+1 on the barrier failed separately.
+The estimates control the change of the actual joint integral and the stopped change of the two signed heads. The full initial joint integral and the predictable entropy bound remain open.

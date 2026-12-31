@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BlockStepDensityRatioAndCrudeConditionalWeight4D/BlockStepDensityRatioAndCrudeConditionalWeight4DProbe.lean:32:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Aperanton.BlockStepDensityRatioAndCrudeConditionalWeight4D.blockStepDensity_le_of_two_fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepDensityRatioAndCrudeConditionalWeight4D.stepSetCondExpect_indicator_le_of_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

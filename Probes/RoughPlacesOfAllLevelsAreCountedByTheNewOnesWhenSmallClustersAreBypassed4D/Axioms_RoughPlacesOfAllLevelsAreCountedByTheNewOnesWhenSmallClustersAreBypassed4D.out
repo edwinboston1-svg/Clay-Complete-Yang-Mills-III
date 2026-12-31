@@ -1,0 +1,102 @@
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder' does not depend on any axioms
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.up' does not depend on any axioms
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.two_pow_mul_dist_up_le' depends on axioms: [propext]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.dist_up_le_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.two_pow_lt_dist' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.CarriedOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.newTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.mem_newTrace_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.next_mem_newTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.card_newTrace_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.exists_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.Apart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.apartCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.card_le_apartCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.exists_apart_card_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.card_le_of_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.two_mul_card_le_of_old' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.two_mul_apartCount_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.apartCount_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.card_le_mul_apartCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.sum_le_of_halving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.sum_card_carried_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.Joined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.joined_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.mem_of_joined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.mem_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.exists_first_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.exists_company_of_mem_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.fresh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.mem_fresh_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.carriedOn_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.PlaceLadder.sum_card_marks_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.boxLadder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.sum_card_marks_box_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.pointLadder' depends on axioms: [propext]
+'Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D.marks_alone_are_not_counted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

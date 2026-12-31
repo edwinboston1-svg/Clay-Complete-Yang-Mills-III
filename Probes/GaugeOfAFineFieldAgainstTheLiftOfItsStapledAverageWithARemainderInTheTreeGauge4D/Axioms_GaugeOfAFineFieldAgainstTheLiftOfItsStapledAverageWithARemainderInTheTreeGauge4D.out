@@ -1,0 +1,16 @@
+'Aperanton.GaugeAgainstTheLiftOfTheStapledAverage4D.add_sq_le_par' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeAgainstTheLiftOfTheStapledAverage4D.blockCurlSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeAgainstTheLiftOfTheStapledAverage4D.blockCurlSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeAgainstTheLiftOfTheStapledAverage4D.blockCurlSq_eq_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeAgainstTheLiftOfTheStapledAverage4D.exists_gauge_against_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

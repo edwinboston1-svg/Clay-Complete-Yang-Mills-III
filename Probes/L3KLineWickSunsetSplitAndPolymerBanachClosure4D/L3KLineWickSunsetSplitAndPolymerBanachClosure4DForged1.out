@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/L3KLineWickSunsetSplitAndPolymerBanachClosure4D/L3KLineWickSunsetSplitAndPolymerBanachClosure4DForged1.lean:27:24: error: Application type mismatch: The argument
+  hε_bad
+has type
+  0 ≤ ε
+but is expected to have type
+  0 < ε
+in the application
+  l3_couplingFree_largeField_excision_beats_81_combinatorics_4D (Real.exp_pos 225) hε_bad
+LEAN_RC=1

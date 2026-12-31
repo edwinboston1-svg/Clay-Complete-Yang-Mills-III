@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVMultiscaleCollarAndSymanzikAF4D/UVMultiscaleCollarAndSymanzikAF4DForged1.lean:28:34: error: Application type mismatch: The argument
+  hlam_bad
+has type
+  2 * lam * ∑ j, quadFormMat Q⁻¹ (ℓ j) ≤ 1
+but is expected to have type
+  4 * lam * ∑ j, quadFormMat Q⁻¹ (ℓ j) ≤ 1
+in the application
+  gaussian_multidim_quadSum_centred_subexp_mgf_le Q hQ one_pos hcoerc ℓ hlam_nn hlam_bad
+LEAN_RC=1

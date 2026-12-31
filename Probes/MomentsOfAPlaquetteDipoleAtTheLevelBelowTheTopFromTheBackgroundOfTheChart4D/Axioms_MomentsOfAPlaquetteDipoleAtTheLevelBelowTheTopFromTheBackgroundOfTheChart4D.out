@@ -1,0 +1,7 @@
+'Aperanton.MomentsOfAPlaquetteDipoleAtTheLevelBelowTheTopFromTheBackgroundOfTheChart4D.const_div_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfAPlaquetteDipoleAtTheLevelBelowTheTopFromTheBackgroundOfTheChart4D.belowTop_regChart_plaqDipole_cosh_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

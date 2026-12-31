@@ -1,0 +1,8 @@
+root 1205, HessianOfTheIntegratedSliceAtEveryCoarseField4D: the root build of 2026-12-11 12:52:59 at HEAD 99b4f17e9d plus the module and its root line
+CB_RC=0
+37140:✔ [10496/10498] Built Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D (214s)
+37141:✔ [10497/10498] Built Aperanton (26s)
+37142:Build completed successfully (10498 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 28 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

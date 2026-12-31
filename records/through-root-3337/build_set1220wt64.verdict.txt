@@ -1,0 +1,8 @@
+the set 1220wt64: the root build of 2026-12-20 02:38:23 at HEAD c96951faab plus the module and its root line
+CB_RC=0
+37105:✔ [10936/10937] Built Aperanton (16s)
+37106:Build completed successfully (10937 jobs).
+error lines in the build: 0
+root 1644, ALinearDeficitBudgetForBothWilsonCollarRegimes4D: 37104:✔ [10935/10937] Built Aperanton.ALinearDeficitBudgetForBothWilsonCollarRegimes4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 2 questions, 2 answers, 2 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

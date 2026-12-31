@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged142.lean:21:2: error: Type mismatch
+  shift_step μ hφ hι' lam hQ hsym hpos hu hξ
+has type
+  form μ Q (fun x => u x * ∑ a, lam a * ∏ e, φf e (ι' a e) x) ξ ^ 2 ≤
+    (∑ a, lam a ^ 2) * form μ (fun x y => prodK φf x y * Q x y) u u * form μ Q ξ ξ
+but is expected to have type
+  form μ Q (fun x => u x * ∑ a, lam a * ∏ e, φf e (ι a e) x) ξ ^ 2 ≤
+    (∑ a, lam a ^ 2) * form μ (fun x y => prodK φf x y * Q x y) u u * form μ Q ξ ξ
+LEAN_RC=1

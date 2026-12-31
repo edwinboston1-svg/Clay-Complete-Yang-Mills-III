@@ -1,0 +1,7 @@
+CurvatureLimitFromThePolynomialWilsonTransferTraces4D. start 2026-12-26 04:00:50 at 9904a3e231
+CB_RC=0 (lake build Aperanton.CurvatureLimitFromThePolynomialWilsonTransferTraces4D)
+Build completed successfully (10396 jobs).
+2747 registered imports within combined check of 2747. LEAN_RC=0 (rootcheck.set1226rs43.out)
+Axiom probe LEAN_RC=0. 3 answers. 3 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs43.fg.lean in combined control file.
+SHA256 a4b60c1c311333109ea075310111535dd4d05b7d64538f564373f4fb627d48cd

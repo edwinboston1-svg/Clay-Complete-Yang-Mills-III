@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GradedDobrushinExitAndProfileStepUnboundedCold4D/GradedDobrushinExitAndProfileStepUnboundedCold4DForged5.lean:40:39: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (P : PatchLinkIdx r₀ → G), |Φ P| ≤ B + 1
+but is expected to have type
+  ∀ (P : PatchLinkIdx r₀ → G), |Φ P| ≤ B
+in the application
+  @dressedCutMid_heatBath_poincare_of_singleScale_gradedDobrushin G ?m.146 inst✝⁷ ?m.148 ?m.149 ?m.150 ?m.151 ?m.152
+    ?m.153 N ?m.155 r₀ hr₀ hN3 hrN L s hs b hb β c_rect B ρ γ₀ hB hρ0 hρ1 hγ₀_0 hγ₀_1 halpha Φ hΦ_cont hbad
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelGlaserBoostAndOPE4D/MultiChannelGlaserBoostAndOPE4DForged2.lean:70:16: error: Application type mismatch: The last
+  hw_norm
+argument has type
+  ∀ (α : FullChannelIdx4D), ‖w α‖ = 1
+but is expected to have type
+  ∀ (α : FullChannelIdx4D), star (w α) * ↑(θ_sign α) = w α
+in the application
+  @mcBoundaryDist_borchersPosDef S_mix θ_sign hmc hPerm hTimeRefl hReal w hw_norm hw_norm
+LEAN_RC=1

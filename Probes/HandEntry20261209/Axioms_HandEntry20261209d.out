@@ -1,0 +1,13 @@
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.condFluctExpect_toron_chartEvent_variance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.modeModulus_of_scalarModulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockKernel_stiffness_lower_of_scalarModulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.stapledChart_blockKernel_stiffness_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

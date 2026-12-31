@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.Rooted.site_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Rooted.gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Rooted.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

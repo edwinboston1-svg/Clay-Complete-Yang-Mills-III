@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulTwoLoopScheduleAndStaggeredSchur4D/FaithfulTwoLoopScheduleAndStaggeredSchur4DForged1.lean:18:2: error: Type mismatch
+  (spin4k_killingRatio_eq_two_mul_dirac_and_slope_half 2 le_rfl).right.left
+has type
+  killingCouplingRatio (spin4kDiracFaithfulCarrier 2 ⋯) (spin4kIsCompactConnectedSimpleLieGroup 2 ⋯) = 1 / 2
+but is expected to have type
+  killingCouplingRatio (spin4kDiracFaithfulCarrier 2 ⋯) (spin4kIsCompactConnectedSimpleLieGroup 2 ⋯) = 1
+LEAN_RC=1

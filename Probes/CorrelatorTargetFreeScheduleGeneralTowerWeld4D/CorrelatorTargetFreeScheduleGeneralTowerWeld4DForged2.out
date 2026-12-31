@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorTargetFreeScheduleGeneralTowerWeld4D/CorrelatorTargetFreeScheduleGeneralTowerWeld4DForged2.lean:345:71: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (k : ℕ), renorm.c_trace_sub k = 1
+but is expected to have type
+  ∀ (k : ℕ), renorm.c_trace_sub k = 0
+in the application
+  @clayCompleteCorrelator_of_freeSchedule_generalTower_and_ward_ope ?m.2363 G inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³
+    inst✝² inst✝¹ L d_F F_faith N_sub ?m.2374 a_sub ha_pos ha_zero hIR β_sub hβ_pos hβ_top Z_sub C₀ hC₀ S hlaws hconv_G
+    ho4 hreal C_OS q_OS hEuclid Δ hgap hSchw1_zero hUrs c_AF hc_AF hLat_af Λ_YM hΛ_pos mdl₂ hmdl₂_cont hmdl₂_eq hLat_af2
+    renorm hbad
+LEAN_RC=1

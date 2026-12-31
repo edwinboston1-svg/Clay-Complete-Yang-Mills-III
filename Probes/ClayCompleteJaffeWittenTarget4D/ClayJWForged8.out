@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged8.lean:9:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged8.lean:10:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged8.lean:17:2: error: Type mismatch
+  (deadPolyTower_refused_by_jw1 core [(0, 0, 1)] ⟨List.cons_ne_nil (0, 0, 1) [], ?m.132⟩).right
+has type
+  ¬∃ jw1, jw1.wightman_mixed 2 ![jw1.embedPoly [(0, 0, 1)], jw1.embedPoly [(0, 0, 1)]] = 0
+but is expected to have type
+  ∃ jw1, jw1.wightman_mixed 2 ![jw1.embedPoly [(0, 0, 1)], jw1.embedPoly [(0, 0, 1)]] = 0
+LEAN_RC=1

@@ -1,0 +1,21 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NestedBoxTowerAndOneStepVarianceContraction4D/Forged_NestedBoxTowerAndOneStepVarianceContraction4D.lean:39:2: error: Type mismatch
+  condMean_variance_contraction hlt hκ hℓ hA hC hE hu hν hsc hX hub
+has type
+  (boxProbExpect D' a b (fun y => C y + boxFreeEnergy D a b fun x => A y x + E₀ x) fun y =>
+        boxProbExpect D a b (fun x => A y x + E₀ x) u ^ 2) -
+      (boxProbExpect D' a b (fun y => C y + boxFreeEnergy D a b fun x => A y x + E₀ x) fun y =>
+          boxProbExpect D a b (fun x => A y x + E₀ x) u) ^
+        2 ≤
+    ℓ ^ 2 / (ℓ ^ 2 + κ ^ 2) *
+      ((boxProbExpect D a b (fun x => E₀ x + boxFreeEnergy D' a b fun y => C y + A y x) fun x => u x ^ 2) -
+        boxProbExpect D a b (fun x => E₀ x + boxFreeEnergy D' a b fun y => C y + A y x) u ^ 2)
+but is expected to have type
+  (boxProbExpect D' a b (fun y => C y + boxFreeEnergy D a b fun x => A y x + E₀ x) fun y =>
+        boxProbExpect D a b (fun x => A y x + E₀ x) u ^ 2) -
+      (boxProbExpect D' a b (fun y => C y + boxFreeEnergy D a b fun x => A y x + E₀ x) fun y =>
+          boxProbExpect D a b (fun x => A y x + E₀ x) u) ^
+        2 ≤
+    ℓ ^ 2 / (ℓ ^ 2 + 2 * κ ^ 2) *
+      ((boxProbExpect D a b (fun x => E₀ x + boxFreeEnergy D' a b fun y => C y + A y x) fun x => u x ^ 2) -
+        boxProbExpect D a b (fun x => E₀ x + boxFreeEnergy D' a b fun y => C y + A y x) u ^ 2)
+LEAN_RC=1

@@ -1,0 +1,12 @@
+import Aperanton.SymplecticHaarMoserStiffnessAndEvenOddWallOrder4D
+
+open MeasureTheory
+open Aperanton Aperanton.LatticeGaugeModel4D
+open Aperanton.SymplecticHaarMoserStiffnessAndEvenOddWallOrder4D
+
+#print axioms measurePreserving_rightShear_prod
+#print axioms measurePreserving_su2SymplecticMoserFlow4_and_gauge_equivariant
+#print axioms measurePreserving_gibbs_reparam_eq
+#print axioms moser_stiffness_identity_and_opt_eta_bound
+#print axioms su2_bch_dipole_moser_notch_eq_one_eighth
+#print axioms even_odd_wall_order_iff_and_wilson_plaq_discharge

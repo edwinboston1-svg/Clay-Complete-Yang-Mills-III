@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LayerSchurModulusAndExteriorFadingRate4D/Forged_LayerSchurModulusAndExteriorFadingRate4D.lean:24:2: error: Type mismatch
+  midConvexOn_boxFreeEnergy_of_layer hlt hκ hℓ hc hsc hmy hA
+has type
+  MidConvexOn D' a' b' (fun y => boxFreeEnergy D a b fun x => A y x + H₀ x) (m_y - ℓ ^ 2 / κ)
+but is expected to have type
+  MidConvexOn D' a' b' (fun y => boxFreeEnergy D a b fun x => A y x + H₀ x) m_y
+LEAN_RC=1

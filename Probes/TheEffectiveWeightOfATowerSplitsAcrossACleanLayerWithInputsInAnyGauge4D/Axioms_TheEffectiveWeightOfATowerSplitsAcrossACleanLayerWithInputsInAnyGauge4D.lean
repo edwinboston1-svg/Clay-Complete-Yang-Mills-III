@@ -1,0 +1,14 @@
+import Aperanton.TheEffectiveWeightOfATowerSplitsAcrossACleanLayerWithInputsInAnyGauge4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.EffectiveWeightOfATowerInAnyGauge4D.chain_of_short_steps
+#print axioms Aperanton.EffectiveWeightOfATowerInAnyGauge4D.Gives
+#print axioms Aperanton.EffectiveWeightOfATowerInAnyGauge4D.gives_cellLaw
+#print axioms Aperanton.EffectiveWeightOfATowerInAnyGauge4D.siteMean_affine
+#print axioms Aperanton.EffectiveWeightOfATowerInAnyGauge4D.abs_log_siteMean_sub_le
+#print axioms Aperanton.EffectiveWeightOfATowerInAnyGauge4D.effWeight_change_sites
+#print axioms Aperanton.EffectiveWeightOfATowerInAnyGauge4D.gain_congr_sites
+#print axioms Aperanton.EffectiveWeightOfATowerInAnyGauge4D.effWeight_step_sites
+#print axioms Aperanton.EffectiveWeightOfATowerInAnyGauge4D.Inputs
+#print axioms Aperanton.EffectiveWeightOfATowerInAnyGauge4D.effWeight_exchange_sites

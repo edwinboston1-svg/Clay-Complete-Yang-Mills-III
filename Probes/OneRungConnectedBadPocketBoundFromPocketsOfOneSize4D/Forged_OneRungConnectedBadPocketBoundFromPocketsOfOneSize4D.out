@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneRungConnectedBadPocketBoundFromPocketsOfOneSize4D/Forged_OneRungConnectedBadPocketBoundFromPocketsOfOneSize4D.lean:28:2: error: Type mismatch
+  exists_stepConnected_subset_card_eq hP hz
+has type
+  ∀ (k : ℕ), 1 ≤ k → k ≤ #P → ∃ P' ⊆ P, z ∈ P' ∧ IsStepConnected4D K P' ∧ #P' = k
+but is expected to have type
+  ∀ (k : ℕ), 1 ≤ k → ∃ P' ⊆ P, z ∈ P' ∧ IsStepConnected4D K P' ∧ #P' = k
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1220vpt: the root build of 2026-12-20 06:35:08 -05:00 at HEAD f91ce658b1 plus the module and its root line
+CB_RC=0
+✔ [10973/10974] Built Aperanton (16s)
+Build completed successfully (10974 jobs).
+error lines in the build: 0
+root 1681, VanishingPlaquetteThresholdOnTheFixedWilsonIntervals4D: ✔ [10204/10204] Built Aperanton.VanishingPlaquetteThresholdOnTheFixedWilsonIntervals4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 26 questions, 26 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

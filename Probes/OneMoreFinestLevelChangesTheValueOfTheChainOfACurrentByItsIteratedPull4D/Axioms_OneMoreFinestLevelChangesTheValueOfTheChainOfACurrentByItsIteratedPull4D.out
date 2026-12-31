@@ -1,0 +1,54 @@
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.linkPair_sub_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.eq_of_linkPair_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.isPull_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.PullNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.pullNorm_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.pullNorm_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.exists_pullNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.pullNorm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.exists_pullChain_of_pullNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.pullNorm_real_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.potChain_one_more_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.potChain_one_more_level_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.potChain_one_more_level_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.lowGeom_succ_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.potChain_value_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.potChain_more_levels_of_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.potChain_more_levels_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneMoreFinestLevelChangesTheValueOfTheChainOfACurrentByItsIteratedPull4D.isPotential_more_levels_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

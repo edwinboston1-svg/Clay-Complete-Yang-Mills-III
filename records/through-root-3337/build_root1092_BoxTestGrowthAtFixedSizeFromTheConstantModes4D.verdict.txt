@@ -1,0 +1,8 @@
+root 1092, BoxTestGrowthAtFixedSizeFromTheConstantModes4D: the root build of 2026-12-10 15:54:05 at HEAD f07c2d39a1 plus the module and its root line
+CB_RC=0
+37140:✔ [10383/10385] Built Aperanton.BoxTestGrowthAtFixedSizeFromTheConstantModes4D (18s)
+37141:✔ [10384/10385] Built Aperanton (18s)
+37142:Build completed successfully (10385 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 4 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

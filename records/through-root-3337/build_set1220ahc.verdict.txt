@@ -1,0 +1,8 @@
+the set 1220ahc: the root build of 2026-12-20 06:56:19 -05:00 at HEAD 9bcdaaa7d2 plus the module and its root line
+CB_RC=0
+✔ [10975/10976] Built Aperanton (18s)
+Build completed successfully (10976 jobs).
+error lines in the build: 0
+root 1683, AxialHaarCancellationInTheSignedWilsonComparison4D: ✔ [10228/10228] Built Aperanton.AxialHaarCancellationInTheSignedWilsonComparison4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

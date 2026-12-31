@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AnnulusMeanIncrementDecomposition4D/AnnulusMeanIncrementDecomposition4DForged2.lean:42:64: error: Application type mismatch: The argument
+  hcd_bad
+has type
+  ∀ i ∈ S, 0 ≤ ymExpect4D G s β N fun U ↦ c U * d i U
+but is expected to have type
+  ∀ i ∈ S, (ymExpect4D G s β N fun U ↦ c U * d i U) = 0
+in the application
+  ymExpect4D_sq_add_orthogonal_sum G hs β N w d S hd horth c hc hcd_bad
+LEAN_RC=1

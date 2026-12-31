@@ -1,0 +1,46 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GramSliceFactorizationAndDonskerVaradhanRayleigh4D/GramSliceFactorizationAndDonskerVaradhanRayleigh4DForged4.lean:57:88: error: Application type mismatch: The argument
+  hrates_exp
+has type
+  ∀ (k : ℕ) [inst : NeZero (2 ^ k * M)] [inst_1 : NeZero (2 * (2 ^ k * M))] (β : ℝ),
+    lastColdOf SU3Group su3IsCompactConnectedSimpleLieGroup (2 ^ k * (2 * M)) ≤ β →
+      swapDefect4D SU3Group su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * (2 * M)) ≤ 1 / 75 →
+        ∃ δ,
+          0 < δ ∧
+            ∀ᶠ (K : ℕ) in atTop,
+              ∀ b ∈ Icc β (β + δ),
+                ∃ γ_dn γ_up,
+                  0 ≤ γ_dn ∧
+                    0 ≤ γ_up ∧
+                      GramSummedFactoredRates SU3Group (slice4 (2 ^ k * M))
+                          su3IsCompactConnectedSimpleLieGroup.carrier.rep b K (2 ^ k * M) γ_dn γ_up ∧
+                        2 * γ_dn *
+                              polyAxis0Defect SU3Group su3IsCompactConnectedSimpleLieGroup.carrier.rep b K (2 ^ k * M)
+                                (slice4 (2 ^ k * M)) +
+                            γ_up *
+                              polyAxis0Defect SU3Group su3IsCompactConnectedSimpleLieGroup.carrier.rep b K
+                                (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) ≤
+                          C β * 2 ^ k
+but is expected to have type
+  ∀ (k : ℕ) [inst : NeZero (2 ^ k * M)] [inst_1 : NeZero (2 * (2 ^ k * M))] (β : ℝ),
+    lastColdOf SU3Group su3IsCompactConnectedSimpleLieGroup (2 ^ k * (2 * M)) ≤ β →
+      swapDefect4D SU3Group su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * (2 * M)) ≤ 1 / 75 →
+        ∃ δ,
+          0 < δ ∧
+            ∀ᶠ (K : ℕ) in atTop,
+              ∀ b ∈ Icc β (β + δ),
+                ∃ γ_dn γ_up,
+                  0 ≤ γ_dn ∧
+                    0 ≤ γ_up ∧
+                      GramSummedFactoredRates SU3Group (slice4 (2 ^ k * M))
+                          su3IsCompactConnectedSimpleLieGroup.carrier.rep b K (2 ^ k * M) γ_dn γ_up ∧
+                        2 * γ_dn *
+                              polyAxis0Defect SU3Group su3IsCompactConnectedSimpleLieGroup.carrier.rep b K (2 ^ k * M)
+                                (slice4 (2 ^ k * M)) +
+                            γ_up *
+                              polyAxis0Defect SU3Group su3IsCompactConnectedSimpleLieGroup.carrier.rep b K
+                                (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) ≤
+                          C β * (↑k + 1)
+in the application
+  unboundedCold_of_summed_factored_rayleigh_linear_slopes SU3Group su3IsCompactConnectedSimpleLieGroup hM hC_cont
+    hrates_exp
+LEAN_RC=1

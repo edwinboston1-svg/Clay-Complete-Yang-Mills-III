@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFourthPart4D/Forged_TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFourthPart4D.lean:31:2: error: Type mismatch
+  num_bound_var hκ0 hκ ha hb hab hv0 hv4 hvA hvN hvan
+has type
+  Tfun5 (3 / 5) κ a b v ≤ 2549 / 10000
+but is expected to have type
+  Tfun5 (3 / 5) κ a b v ≤ 637 / 2500
+LEAN_RC=1

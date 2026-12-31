@@ -1,0 +1,20 @@
+'Aperanton.PartOfAWalkInTheMean4D.wcov_self_le_mul_wint_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PartOfAWalkInTheMean4D.two_mul_pow_mul_one_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PartOfAWalkInTheMean4D.sum_idx_eq_sum_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PartOfAWalkInTheMean4D.sum_fibre_wcov_condList_le_wcov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PartOfAWalkInTheMean4D.choicePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PartOfAWalkInTheMean4D.sum_restCoef_wcov_eq_sum_choicePart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PartOfAWalkInTheMean4D.choicePart_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PartOfAWalkInTheMean4D.choicePart_of_walkJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PartOfAWalkInTheMean4D.choicePart_le_of_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PartOfAWalkInTheMean4D.choicePart_walkChoice_le_wcov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PartOfAWalkInTheMean4D.choicePart_walkChoice_le_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PartOfAWalkInTheMean4D.choicePart_walkChoice_le' depends on axioms: [propext, Classical.choice, Quot.sound]

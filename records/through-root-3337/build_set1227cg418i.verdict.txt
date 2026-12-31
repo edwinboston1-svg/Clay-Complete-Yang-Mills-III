@@ -1,0 +1,8 @@
+the set 1227cg418i: built with 5 other module(s) by one lake build of 2026-12-27, landed at HEAD 192f9c8a07 (build_cg418col_132419.out)
+CB_RC=0 (lake build of 6 targets)
+18202:✔ [10473/10476] Built Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D (23s)
+18213:Build completed successfully (10557 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim, on the built module: 9 OK rejected by a type mismatch in the joint negative controls, LEAN_RC=1
+a root file with the lines of all 6 built modules (2977 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.cg418col_132419.out); roots of HEAD left out because they have no compiled file here: 0
+TwoFreeWallMarginalsAcrossParallelWilsonColumns4D: probe LEAN_RC=0, 18 questions, 18 answers, 18 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

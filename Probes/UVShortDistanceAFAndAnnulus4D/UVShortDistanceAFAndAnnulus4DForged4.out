@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVShortDistanceAFAndAnnulus4D/UVShortDistanceAFAndAnnulus4DForged4.lean:66:44: error: Application type mismatch: The argument
+  hc_AF_bad
+has type
+  0 ≤ c_AF
+but is expected to have type
+  0 < c_AF
+in the application
+  @rescaled_hv_floor_of_offDiag_hLat_af G inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³ inst✝² inst✝¹ L ℓ_conf c_AF hℓ
+    hc_AF_bad
+LEAN_RC=1

@@ -1,0 +1,68 @@
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.lawCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.lawCov_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.lawCov_add_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.lawCov_sum_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.lawCov_sum_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.lawCov_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.lawCov_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.abs_le_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.prod_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.cornerOffset' does not depend on any axioms
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.cube_site' depends on axioms: [propext, Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.corner_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.cube_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.cornerFace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.cornerBil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.cornerBil_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.cornerPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.cornerBil_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.corr_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.far_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.near_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.bilPairCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.pairSum_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoCornerBilinearsAndTheLatticeProjection4D.bilinear_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

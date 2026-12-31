@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedShellSubGaussianAndHoffBMaster4D/CurvedShellSubGaussianAndHoffBMaster4DForged2.lean:26:38: error: Application type mismatch: The argument
+  hε_weak
+has type
+  ε_sf ≤ 1 / 2
+but is expected to have type
+  ε_sf ≤ 1 / 4
+in the application
+  allM0_curved_fibre_one_eighteenth_floor (fun x x_1 ↦ 0) (fun x x_1 ↦ 0) (fun x x_1 x_2 ↦ 0) (fun b x ↦ b)
+    (fun x x_1 ↦ 0) (fun x x_1 ↦ 0) (fun x ↦ 0) hε_weak
+LEAN_RC=1

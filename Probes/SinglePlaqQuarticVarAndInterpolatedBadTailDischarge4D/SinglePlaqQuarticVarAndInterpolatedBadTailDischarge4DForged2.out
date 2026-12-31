@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D/SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DForged2.lean:79:16: error: Application type mismatch: The argument
+  ht1
+has type
+  t ≤ 1
+but is expected to have type
+  t < 1
+in the application
+  (duhamelBridgePlaq_symm_ceiling_and_multiPlaq_evenBox (spin4kDiracFaithfulCarrier 2 le_rfl)
+            (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq
+              (spin4kIsCompactConnectedSimpleLieGroup 2 le_rfl).carrier)
+            (fun g v ↦ charPlaq_conj (Spin4kGroup 2) (spin4kIsCompactConnectedSimpleLieGroup 2 le_rfl).carrier.rep g v)
+            fun v ↦
+            charPlaq_inv (Spin4kGroup 2) (spin4kIsCompactConnectedSimpleLieGroup 2 le_rfl).carrier.rep
+              v).right.right.left
+    hβ₀ hβ₁ ht0 ht1
+LEAN_RC=1

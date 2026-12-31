@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedCollarAndLatticeAF4D/UVCurvedCollarAndLatticeAF4DForged1.lean:37:23: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  0 ≤ β
+but is expected to have type
+  1 ≤ β
+in the application
+  hbnd 0 0 hβ_bad
+LEAN_RC=1

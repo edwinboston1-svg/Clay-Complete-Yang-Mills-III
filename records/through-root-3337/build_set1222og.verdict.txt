@@ -1,0 +1,7 @@
+the set 1222og, entered on the fast path: the build of the module of 2026-12-25 16:31:59 at HEAD 84acfe68fa
+CB_RC=0 (lake build Aperanton.FirstBlockLevelMidpointClauseFromTheCollarAtAPairWithSmallSums4D)
+18196:✔ [10516/10516] Built Aperanton.FirstBlockLevelMidpointClauseFromTheCollarAtAPairWithSmallSums4D (27s)
+18197:Build completed successfully (10516 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2643 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222og.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of FirstBlockLevelMidpointClauseFromTheCollarAtAPairWithSmallSums4D were not run (the user's order of 2026-12-22)

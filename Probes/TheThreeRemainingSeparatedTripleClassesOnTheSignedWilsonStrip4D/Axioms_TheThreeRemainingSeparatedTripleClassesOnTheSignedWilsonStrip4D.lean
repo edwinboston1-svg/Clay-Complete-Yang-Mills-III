@@ -1,0 +1,14 @@
+import Aperanton.TheThreeRemainingSeparatedTripleClassesOnTheSignedWilsonStrip4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.sizes
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.ledger
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.scope
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.total_price
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.signed_remainder
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.endpoint_of_remaining
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.rest
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.compatible
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.balance_exact
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.whole_ledger
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.endpoint_of_short_and_heavy
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.endpoint_of_band

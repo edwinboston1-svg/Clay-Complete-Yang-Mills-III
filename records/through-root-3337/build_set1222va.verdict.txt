@@ -1,0 +1,7 @@
+the set 1222va: built with 2 other module(s) by one lake build on 2026-12-28, landed at HEAD 8c173c4aea (build_vf_1228_1600.out); the root file is not rebuilt
+CB_RC=0 (lake build Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D Aperanton.TheLogisticPartsOfTwoPairsAreSlowAtTheScaleOfEveryCoarseSite4D Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D)
+18196:✔ [10661/10666] Built Aperanton.TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D (27s)
+18199:Build completed successfully (10699 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the root file of HEAD with the lines of all 3 built module(s) (3201 import lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.vf_1228_1600.out); roots of HEAD left out because they have no compiled file here: 0: 
+TheFramesAndTheLinksOfABlockStepOverFourPairsPayTheFlatForm4D: probe LEAN_RC=0, 18 questions, 18 answers, 18 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

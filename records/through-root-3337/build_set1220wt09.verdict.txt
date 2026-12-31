@@ -1,0 +1,8 @@
+the set 1220wt09: the root build of 2026-12-20 00:50:46 at HEAD efcc13d406 plus the module and its root line
+CB_RC=0
+37105:✔ [10899/10900] Built Aperanton (23s)
+37106:Build completed successfully (10900 jobs).
+error lines in the build: 0
+root 1607, SpanningAnnulusEstimateFromFiniteRestrictedOrders4D: 37104:✔ [10898/10900] Built Aperanton.SpanningAnnulusEstimateFromFiniteRestrictedOrders4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

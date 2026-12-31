@@ -1,0 +1,81 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SmallFieldLaplaceCoulombAndIROctaveStability4D/SmallFieldLaplaceCoulombAndIROctaveStability4DForged5.lean:146:33: error: Application type mismatch: The argument
+  hstep_ir_bent
+has type
+  ∀ (q_uv : ℕ) {r : ℝ},
+    0 < r →
+      r ≤ movingOctaveRadiusCap ℓ_conf M₁ →
+        ∀ {δ : ℝ},
+          0 < δ →
+            4 * δ ≤ r →
+              ∀ᶠ (m : ℕ) in atTop,
+                movingOctaveSel ℓ_conf M₁ q_uv r ≤ m →
+                  ∀ (x : SpacetimeN 2),
+                    euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                      euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                        C_oct q_uv r m 0 x =
+                            siteCorr F_sc.wilsonPlaq
+                              (faithfulTwoLoopBetaSchedule F_sc β_cross δβ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                              (cube4 (fixedOctaveSide M₁ q_uv))
+                              (twoLoopSpacing ℓ_conf M₁ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                              (faithfulRescaledCubeField F_sc
+                                (canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁)
+                                  (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                (faithfulTwoLoopBetaSchedule F_sc β_cross δβ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                (cube4 (fixedOctaveSide M₁ q_uv)))
+                              2 x ∧
+                          C_oct q_uv r m (irOctaveSteps K (movingOctaveSel ℓ_conf M₁ q_uv r) q_uv m) x =
+                              iterCoarseSiteCorr SU2Group F_sc.wilsonPlaq (aSeq m)
+                                (faithfulTwoLoopBetaSchedule F_sc β_cross δβ m)
+                                (cube4 (uvCoarseSide M₁ K (movingOctaveSel ℓ_conf M₁ q_uv r) m))
+                                (m - movingOctaveSel ℓ_conf M₁ q_uv r) (twoLoopSpacing ℓ_conf M₁ m)
+                                (faithfulRescaledCubeField F_sc
+                                  (canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁) m)
+                                  (faithfulTwoLoopBetaSchedule F_sc β_cross δβ m)
+                                  (scaleBox4D (m - movingOctaveSel ℓ_conf M₁ q_uv r)
+                                    (cube4 (uvCoarseSide M₁ K (movingOctaveSel ℓ_conf M₁ q_uv r) m))))
+                                2 x ∧
+                            ∀ (k : ℕ),
+                              r ^ 8 * Real.log (1 / r) ^ 2 * |C_oct q_uv r m (k + 1) x - C_oct q_uv r m k x| ≤
+                                η_ir q_uv r
+but is expected to have type
+  ∀ (q_uv : ℕ) {r : ℝ},
+    0 < r →
+      r ≤ movingOctaveRadiusCap ℓ_conf M₁ →
+        ∀ {δ : ℝ},
+          0 < δ →
+            4 * δ ≤ r →
+              ∀ᶠ (m : ℕ) in atTop,
+                movingOctaveSel ℓ_conf M₁ q_uv r ≤ m →
+                  ∀ (x : SpacetimeN 2),
+                    euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                      euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                        C_oct q_uv r m 0 x =
+                            siteCorr F_sc.wilsonPlaq
+                              (faithfulTwoLoopBetaSchedule F_sc β_cross δβ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                              (cube4 (fixedOctaveSide M₁ q_uv))
+                              (twoLoopSpacing ℓ_conf M₁ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                              (faithfulRescaledCubeField F_sc
+                                (canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁)
+                                  (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                (faithfulTwoLoopBetaSchedule F_sc β_cross δβ (movingOctaveSel ℓ_conf M₁ q_uv r))
+                                (cube4 (fixedOctaveSide M₁ q_uv)))
+                              2 x ∧
+                          C_oct q_uv r m (irOctaveSteps K (movingOctaveSel ℓ_conf M₁ q_uv r) q_uv m) x =
+                              iterCoarseSiteCorr SU2Group F_sc.wilsonPlaq (aSeq m)
+                                (faithfulTwoLoopBetaSchedule F_sc β_cross δβ m)
+                                (cube4 (uvCoarseSide M₁ K (movingOctaveSel ℓ_conf M₁ q_uv r) m))
+                                (m - movingOctaveSel ℓ_conf M₁ q_uv r) (twoLoopSpacing ℓ_conf M₁ m)
+                                (faithfulRescaledCubeField F_sc
+                                  (canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁) m)
+                                  (faithfulTwoLoopBetaSchedule F_sc β_cross δβ m)
+                                  (scaleBox4D (m - movingOctaveSel ℓ_conf M₁ q_uv r)
+                                    (cube4 (uvCoarseSide M₁ K (movingOctaveSel ℓ_conf M₁ q_uv r) m))))
+                                2 x ∧
+                            ∀ (k : ℕ),
+                              r ^ 8 * Real.log (1 / r) ^ 2 * |C_oct q_uv r m (k + 1) x - C_oct q_uv r m k x| ≤
+                                η_ir q_uv r / γ_ir ^ k
+in the application
+  sflc_master_hLat_af_sc_and_hv_floor_weld su2IsCompactConnectedSimpleLieGroup F_sc su2IsCompactConnectedSimpleLieGroup
+    rfl hℓ hK_top aSeq hβc hB_nn hδ_lo hδ_abs M_lat hη_uv_nn hη_uv_zero hprop_uv hquartic_pinch C_oct hγ hη_ir_nn
+    hη_ir_zero hstep_ir_bent
+LEAN_RC=1

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReflectedMassMeasure4D/ReflectedMassMeasure4DForged1.lean:44:72: error: Application type mismatch: The argument
+  hcell_odd
+has type
+  ∀ (x : Site4D N) (U : Link4D N → G), φ (cellRefl0 x) U = -φ x (reflLinkConfig0 U)
+but is expected to have type
+  ∀ (x : Site4D N) (U : Link4D N → G), φ (cellRefl0 x) U = φ x (reflLinkConfig0 U)
+in the application
+  @ymExpect4D_reading_atoms G inst✝⁸ inst✝⁷ ?m.207 ?m.208 ?m.209 ?m.210 inst✝² ?m.212 N ?m.214 a φ s n hN0 hs hs_conj
+    hs_inv β ha hcont r hloc hcov hcell_odd
+LEAN_RC=1

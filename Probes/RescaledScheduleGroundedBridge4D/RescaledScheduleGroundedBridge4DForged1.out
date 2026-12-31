@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/w2_stepd_rescaled/RescaledScheduleGroundedBridge4DForged1.lean:34:19: error: Application type mismatch: The argument
+  hcold_forged
+has type
+  ∀ (m : ℕ), swapDefect4D G C.wilsonPlaq (β_lat m) (N₀ m) ≤ 1 / 10
+but is expected to have type
+  ∀ (m : ℕ), swapDefect4D G C.wilsonPlaq (β_lat m) (N₀ m) ≤ 1 / 80
+in the application
+  @rescaled_cube_meshContraction_of_cold G inst✝⁸ inst✝⁷ ?m.185 ?m.186 ?m.187 ?m.188 ?m.189 ?m.190 d C N_lat ?m.192
+    a_lat ha_pos ha_zero hIR β_lat hβ Z_lat k N₀ hN₀ hNlat hcold_forged
+LEAN_RC=1

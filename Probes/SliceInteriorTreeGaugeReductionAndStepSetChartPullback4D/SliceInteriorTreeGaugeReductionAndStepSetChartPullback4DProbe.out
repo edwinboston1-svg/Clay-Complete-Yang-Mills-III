@@ -1,0 +1,7 @@
+'Aperanton.SliceInteriorTreeGaugeReductionProbe.kat1_slice_reduction_const_collar_and_origin_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionProbe.kat2_su2_chart_split_and_zero_self_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

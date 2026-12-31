@@ -1,0 +1,45 @@
+import Aperanton.TotalOfLightAtSmallChargeAndItsCrossingNumber4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TotalOfLight4D.wave_add
+#print axioms Aperanton.TotalOfLight4D.wave_at_zero
+#print axioms Aperanton.TotalOfLight4D.wave_const
+#print axioms Aperanton.TotalOfLight4D.norm_wave
+#print axioms Aperanton.TotalOfLight4D.star_wave_mul
+#print axioms Aperanton.TotalOfLight4D.stepOf
+#print axioms Aperanton.TotalOfLight4D.stepOf_eq
+#print axioms Aperanton.TotalOfLight4D.side_ne_zero
+#print axioms Aperanton.TotalOfLight4D.exists_stepOf_ne
+#print axioms Aperanton.TotalOfLight4D.normSq_exp_sub_one
+#print axioms Aperanton.TotalOfLight4D.sum_stepOf
+#print axioms Aperanton.TotalOfLight4D.det_rooted_eq_prod
+#print axioms Aperanton.TotalOfLight4D.homeOf
+#print axioms Aperanton.TotalOfLight4D.crossedWalk
+#print axioms Aperanton.TotalOfLight4D.straightWalk
+#print axioms Aperanton.TotalOfLight4D.wave_of_home
+#print axioms Aperanton.TotalOfLight4D.wave_of_home_double
+#print axioms Aperanton.TotalOfLight4D.card_parity
+#print axioms Aperanton.TotalOfLight4D.card_sign
+#print axioms Aperanton.TotalOfLight4D.wavesFit
+#print axioms Aperanton.TotalOfLight4D.mem_wavesFit
+#print axioms Aperanton.TotalOfLight4D.zero_mem_wavesFit
+#print axioms Aperanton.TotalOfLight4D.erase_wavesFit
+#print axioms Aperanton.TotalOfLight4D.card_wavesFit
+#print axioms Aperanton.TotalOfLight4D.lightTotal
+#print axioms Aperanton.TotalOfLight4D.continuous_re_hol
+#print axioms Aperanton.TotalOfLight4D.continuous_lightWeight
+#print axioms Aperanton.TotalOfLight4D.lightTotal_pos
+#print axioms Aperanton.TotalOfLight4D.torusHom_curlMat
+#print axioms Aperanton.TotalOfLight4D.tendsto_lightTotal
+#print axioms Aperanton.TotalOfLight4D.lightRep
+#print axioms Aperanton.TotalOfLight4D.charPlaq_lightRep
+#print axioms Aperanton.TotalOfLight4D.tendsto_total_light
+#print axioms Aperanton.TotalOfLight4D.lightNumber
+#print axioms Aperanton.TotalOfLight4D.card_crossed
+#print axioms Aperanton.TotalOfLight4D.card_site
+#print axioms Aperanton.TotalOfLight4D.card_double
+#print axioms Aperanton.TotalOfLight4D.ratio_of_scaled
+#print axioms Aperanton.TotalOfLight4D.tendsto_crossingNumber_light
+#print axioms Aperanton.TotalOfLight4D.tendsto_lightNumber_sq
+#print axioms Aperanton.TotalOfLight4D.crossing_number_of_light_at_small_charge

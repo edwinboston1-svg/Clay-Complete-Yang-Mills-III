@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReverseMartingaleShellMGF4D/ReverseMartingaleShellMGF4DForged2.lean:24:2: error: Type mismatch
+  avg_exp_neg_le_exp_sq_half u
+has type
+  (Real.exp u + Real.exp (-u)) / 2 ≤ Real.exp (u ^ 2 / 2)
+but is expected to have type
+  (Real.exp u + Real.exp (-u)) / 2 ≤ Real.exp (u ^ 2 / 4)
+LEAN_RC=1

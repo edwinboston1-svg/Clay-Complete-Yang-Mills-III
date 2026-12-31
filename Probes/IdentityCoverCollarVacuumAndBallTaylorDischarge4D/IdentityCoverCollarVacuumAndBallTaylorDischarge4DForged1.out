@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverCollarVacuumAndBallTaylorDischarge4D/IdentityCoverCollarVacuumAndBallTaylorDischarge4DForged1.lean:37:2: error: Type mismatch
+  (ymExpect4D_annulusCondCentred_eq_zero_and_coldVacuum_eq_neg_collarDiff G hs β M R ψ hψ0).left
+has type
+  ymExpect4D G s β (cube4 M) (annulusCondCentred G s β M R ψ 0) = 0
+but is expected to have type
+  ymExpect4D G s β (cube4 M) (annulusCondCentred G s β M R ψ z) = 0
+LEAN_RC=1

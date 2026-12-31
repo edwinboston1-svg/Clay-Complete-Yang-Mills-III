@@ -1,0 +1,30 @@
+'Aperanton.WalshPyramidBumpWeightedMomentsAndDyadicFinishLineWeld4D.continuous_shiftConfig_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshPyramidBumpWeightedMomentsAndDyadicFinishLineWeld4D.shiftConfig_neg_shiftConfig_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshPyramidBumpWeightedMomentsAndDyadicFinishLineWeld4D.anySite_pyramid_bumpMoments_origin_annulusCondCentred_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshPyramidBumpWeightedMomentsAndDyadicFinishLineWeld4D.WalshPyramidBumpMomentsUVWindowHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshPyramidBumpWeightedMomentsAndDyadicFinishLineWeld4D.WalshPyramidBumpMomentsAlongReadSchedulesHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshPyramidBumpWeightedMomentsAndDyadicFinishLineWeld4D.uvWindow_mgf_and_compl_of_walshPyramidBumpMoments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshPyramidBumpWeightedMomentsAndDyadicFinishLineWeld4D.clayComplete4D_of_lastCold_twoLoopLaw_and_walshPyramidBumpMoments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshPyramidBumpWeightedMomentsAndDyadicFinishLineWeld4D.clayComplete4D_of_dyadicLadderEndpoints_anchor_and_walshPyramidBumpMoments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshPyramidBumpWeightedMomentsAndDyadicFinishLineWeld4D.clayComplete4D_of_dyadicLadderEndpoints_strictColdBox_and_walshPyramidBumpMoments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_su2_shift_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_alongSchedules_gives_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

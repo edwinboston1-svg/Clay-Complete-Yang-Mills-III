@@ -1,0 +1,26 @@
+'Aperanton.EndTheoremWithTheRowsOfTheTargetInSight4D.bodyAt' does not depend on any axioms
+'Aperanton.EndTheoremWithTheRowsOfTheTargetInSight4D.ReducedAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremWithTheRowsOfTheTargetInSight4D.reducedHyp_iff_exists_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremWithTheRowsOfTheTargetInSight4D.RowsOfTheTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremWithTheRowsOfTheTargetInSight4D.complete_with_rows_of_reducedAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremWithTheRowsOfTheTargetInSight4D.ReducedTowerBoundsOfTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremWithTheRowsOfTheTargetInSight4D.reducedTowerBoundsAtSchedule_of_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremWithTheRowsOfTheTargetInSight4D.complete_with_rows_on_one_torus_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremWithTheRowsOfTheTargetInSight4D.complete_with_rows_of_cold_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

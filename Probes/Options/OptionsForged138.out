@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged138.lean:18:47: error: Application type mismatch: The argument
+  R3
+has type
+  InterfaceIRung3 (swapDefect4D G C.wilsonPlaq) 1
+but is expected to have type
+  InterfaceIRung3 (swapDefect4D G C.wilsonPlaq) 0
+in the application
+  carrier_unboundedCold_of_rung3_from_zero G C R3
+LEAN_RC=1

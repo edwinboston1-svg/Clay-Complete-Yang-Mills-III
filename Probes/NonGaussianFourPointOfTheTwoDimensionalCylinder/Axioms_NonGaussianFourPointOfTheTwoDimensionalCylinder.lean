@@ -1,0 +1,7 @@
+import Aperanton.NonGaussianFourPointOfTheTwoDimensionalCylinder
+
+set_option autoImplicit false
+
+#print axioms Aperanton.NonGaussianFourPointOfTheTwoDimensionalCylinder.gaussian_connected_four_point_eq_zero
+#print axioms Aperanton.NonGaussianFourPointOfTheTwoDimensionalCylinder.cylinder_connected_four_point_neg
+#print axioms Aperanton.NonGaussianFourPointOfTheTwoDimensionalCylinder.gaussian_or_interacting

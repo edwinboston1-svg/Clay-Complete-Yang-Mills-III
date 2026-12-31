@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D/NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4DForged2.lean:34:80: error: Application type mismatch: The argument
+  hU_bad
+has type
+  ∀ (B : ℝ), ∃ β, B ≤ β ∧ ∃ N, 0 < N ∧ 1 / 80 ≤ swapDefect4D SU2Group su2GaugeCarrier.wilsonPlaq β N
+but is expected to have type
+  UnboundedCold (swapDefect4D SU2Group su2GaugeCarrier.wilsonPlaq)
+in the application
+  neutralColdFluxSeqHyp_of_unboundedCold SU2Group su2GaugeCarrier su2SignTwists hU_bad
+LEAN_RC=1

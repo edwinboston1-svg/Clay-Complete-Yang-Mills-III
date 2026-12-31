@@ -1,0 +1,118 @@
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.log_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.log_frameDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.stepPot_eq_neg_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.cellPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.cellPot_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.cellPot_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.ballPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.ballLower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.ballUpper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.cellDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.sets_eq_borel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.cellDensity_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.ballPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.ballPoint_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.ballPoint_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.ballPoint_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.lower_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.ballPoint_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.ballPot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.coordSlot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.coordEm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.coordEm_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.coordEm_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.scatter_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.scatter_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.scatter_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.scatter_off_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.scatter_off_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.stepCells_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.stepCells_own' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.ballBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.stepCells_ballPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.turnPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.sum_turnPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.slotsOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.sum_slotsOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.neg_log_expDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.cellPot_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEffectivePotentialOfATowerOfOneStepIsTheBlockPotentialInCoordinates4D.ballPot_eq_coordPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

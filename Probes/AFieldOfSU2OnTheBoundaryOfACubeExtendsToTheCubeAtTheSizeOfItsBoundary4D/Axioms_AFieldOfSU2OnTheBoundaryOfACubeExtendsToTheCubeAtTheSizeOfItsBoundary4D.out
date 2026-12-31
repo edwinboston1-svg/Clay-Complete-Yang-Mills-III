@@ -1,0 +1,224 @@
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.next' depends on axioms: [propext]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.up' depends on axioms: [propext]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.next_self' depends on axioms: [propext]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.next_ne' depends on axioms: [propext]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.next_comm' depends on axioms: [propext, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.up_self' depends on axioms: [propext]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.up_ne' depends on axioms: [propext]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.up_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.next_up_self' depends on axioms: [propext, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.next_up' depends on axioms: [propext, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.up_update' depends on axioms: [propext, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.update_next_self' depends on axioms: [propext, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.update_next' depends on axioms: [propext, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.UnitField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.defect_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.defect_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.defect_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.run_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.run_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_ladder_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.carried' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_carried' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.carried_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.carried_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.InFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.LinkIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.PlaqIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.OnWall' does not depend on any axioms
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.RimLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.RimPlaq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.InFace.next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.PlaqIn.swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.InFace.update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.inFace_erase_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.exists_comb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_sq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.abs_re_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.abs_imI_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.abs_imJ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.abs_imK_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_le_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.cay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.one_add_cay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.cay_cay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_cay_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.one_le_norm_one_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.one_add_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_cay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.cay_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.exists_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.gridPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_gridPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.le_norm_gridPoint_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.exists_missed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.Rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_up_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_update_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_sub_le_of_wall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.rim_dist_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.part' depends on axioms: [propext]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.abs_sub_le_of_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.exists_two_others' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.dist_next_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.exists_rim_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.ne_zero_of_norm_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_quot_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_run_gauge_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.carried_rim_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.exists_rim_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.curl_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.curl_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.curl_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.blend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.height_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_combo_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.curl_blend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.curl_blend_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.exists_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.cay_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_cay_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_cay_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_cay_rest_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_defect_add_curl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.PlaqIn.links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.RimPlaq.links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.defect_gauged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.exists_filling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.FillData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.norm_runs_sub_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FillingOfACubeByAFieldOfUnitQuaternions4D.exists_filling_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

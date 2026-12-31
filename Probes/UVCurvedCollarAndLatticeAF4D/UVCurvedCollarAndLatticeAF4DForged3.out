@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedCollarAndLatticeAF4D/UVCurvedCollarAndLatticeAF4DForged3.lean:43:19: error: Application type mismatch: The argument
+  hγ_bad
+has type
+  (Real.exp (γ * 1) - 1) * 1 ≤ 1
+but is expected to have type
+  (Real.exp (γ * 1) - 1) * 1 ≤ 1 / 2
+in the application
+  combes_thomas_schurCollarChan_quadForm_and_mgf_le (fun x x_1 ↦ 0) (fun x ↦ rfl) (fun x x_1 ↦ rfl) hd_tri Q hQ one_pos
+    zero_le_one hγ zero_le_one zero_le_one hcoerc hrg_II hrow_II hγ_bad
+LEAN_RC=1

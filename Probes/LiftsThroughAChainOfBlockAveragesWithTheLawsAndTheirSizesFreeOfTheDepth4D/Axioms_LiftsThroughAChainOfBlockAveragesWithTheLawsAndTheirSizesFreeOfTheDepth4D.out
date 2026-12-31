@@ -1,0 +1,204 @@
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.weightNear_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.wNormSq_sub_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.wNormSq_add_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.wNormSq_add_le_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.eq_corner_of_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.eq_stapAvg_of_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.closedNull_pullOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.closedNull_of_pullOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.sub_allOffsetsAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.sub_stapAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.abs_weight_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.abs_wPair_avg_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.wLongSq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.wNormSq_le_pullSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.null' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.pullSize_level_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.exists_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.wCurlSq_level_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.wPair_add_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.energy_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.energy_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.curlCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.curlCost_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.curl_le_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.pullOf_shiftField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.pullOf_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.shiftSeq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.curlPair_shift_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.shift_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.maxwellCur_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.nearWeights_distWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.prod_exp_half_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.endConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.endConst_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.avgSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.avgConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.avgSlope_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.avgConst_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.avgSlope_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.avgSlope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.gauged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.stepFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.stepFactor_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.prod_stepFactor_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.prod_stepFactor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.current_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.levels_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.close_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.energy_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.weighted_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.three_sizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.link_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.avgAmp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.avgRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.avgRate_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.avgRate_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.avgAmp_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.tailedLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.exists_linear_chain_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.exists_linear_avgChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.linkPair_add_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.pairing_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.AvgChain.pairing_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.exists_tailedLifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughAChainOfBlockAveragesWithTheLawsAndTheirSizesFreeOfTheDepth4D.exists_tailedLifts_mixLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

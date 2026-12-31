@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-13 06:11:29 at HEAD 5943d4bd5f plus the changes, 1277 root lines
+modules: TheOsterwalderSchraderDatumOfTheOutsideLimitIsNotTheVacuumAlone4D
+CB_RC=0
+36989:✔ [10569/10570] Built Aperanton (17s)
+36990:Build completed successfully (10570 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_TheOsterwalderSchraderDatumOfTheOutsideLimitIsNotTheVacuumAlone4D: LEAN_RC=0, 32 asked, 32 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

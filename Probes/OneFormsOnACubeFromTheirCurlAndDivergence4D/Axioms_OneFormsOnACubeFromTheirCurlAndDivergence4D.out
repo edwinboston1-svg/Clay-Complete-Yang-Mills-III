@@ -1,0 +1,140 @@
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.tgt_self' does not depend on any axioms
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.tgt_ne' does not depend on any axioms
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.tgt_val' does not depend on any axioms
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.tgt_comm' depends on axioms: [Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.back_tgt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.back_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_ahead_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_sq_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.Walled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.dive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.dif' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.slo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.steep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.steep_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.pull_tgt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_dive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.inner_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.cross_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.steep_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.fold_next' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.foldS_next' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.upper' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.foldS_upper' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.norm_pow_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_four_over_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sqrt_sum_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.col_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_col' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_norm_steps_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_sq_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.four_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sqrt_mul_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.turn_triple_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.steep_le_curl_dive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_sq_form_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_sq_le_sq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sqrt_sum_four_form_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.card_box_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.mean_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.norm_mean_sub_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.quads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.quads_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.duals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.duals_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.duals_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sum_sq_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.half' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.half_injective' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.half_tgt' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.quads_half_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.norm_mean_half_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.norm_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.norm_sub_le_quads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFormsOnACubeFromTheirCurlAndDivergence4D.sqrt_sum_four_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

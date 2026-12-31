@@ -1,0 +1,34 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MCTensorSO4DegenerateSystemControl4D/MCTensorSO4DegenerateSystemControl4DForged3.lean:56:42: error: Application type mismatch: The argument
+  hone
+has type
+  let W_sys := boundaryDistOfTubeMixed (mcSystemTubeKernel sys hTimeRefl) ⋯ ⋯;
+  let hpos_sys := ⋯;
+  let ch := mcGNSChannelState W_sys hpos_sys;
+  let Ω_f := mcGNSVacuum W_sys hpos_sys;
+  ∀ (w : DisplacedPlaqMonomial4D),
+    IsProperPlaqWord4D w →
+      ∃ R,
+        ∃ (_ : 0 < R),
+          ∃ f,
+            (∀ (v : Spacetime4), f v ≠ 0 → euclidNormSq4 v ≤ R ^ 2) ∧
+              ⟪Ω_f, (ch (embedPoly4D w)) f⟫_ℂ = 0 ∧ (ch (embedPoly4D w)) f ≠ 0
+but is expected to have type
+  ∀ (S_mix' : (n : ℕ) → (Fin n → FullChannelIdx4D) → ↥(OffDiagSchwartzSubmodule n) →ₗ[ℂ] ℂ)
+    (sys' : MCTensorSO4System S S_mix' θ_sign)
+    (hTimeRefl' :
+      ∀ (n : ℕ) (αs : Fin n → FullChannelIdx4D) (F_s : ↥(OffDiagSchwartzSubmodule n)),
+        (S_mix' n αs) (offDiagO4N n thetaMat4D F_s) = ↑(∏ i, θ_sign (αs i)) * (S_mix' n αs) F_s),
+    let W_sys := boundaryDistOfTubeMixed (mcSystemTubeKernel sys' hTimeRefl') ⋯ ⋯;
+    have hpos_sys := ⋯;
+    have ch := mcGNSChannelState W_sys hpos_sys;
+    have Ω_f := mcGNSVacuum W_sys hpos_sys;
+    ∀ (w : DisplacedPlaqMonomial4D),
+      IsProperPlaqWord4D w →
+        ∃ R,
+          ∃ (_ : 0 < R),
+            ∃ f,
+              (∀ (v : Spacetime4), f v ≠ 0 → euclidNormSq4 v ≤ R ^ 2) ∧
+                ⟪Ω_f, (ch (embedPoly4D w)) f⟫_ℂ = 0 ∧ (ch (embedPoly4D w)) f ≠ 0
+in the application
+  no_universal_poly_witness sys hTimeRefl hone
+LEAN_RC=1

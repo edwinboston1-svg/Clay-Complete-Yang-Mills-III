@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdClassHotWilsonGuard4D/Forged1.lean:19:51: error: Application type mismatch: The argument
+  hweak
+has type
+  ∀ T ∈ 𝒜, theoryDefect G T M ≤ 1
+but is expected to have type
+  ColdAt G 𝒜 ?m.70
+in the application
+  exists_threshold_wilsonTheory_notMem_of_coldAt L hweak
+LEAN_RC=1

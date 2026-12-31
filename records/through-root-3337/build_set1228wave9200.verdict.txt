@@ -1,0 +1,28 @@
+Set 1228wave9200. 2026-12-28T08:03:09-05:00, master 98a5c6798334d451516b791687cb4cdd9ef8bf23 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10715 jobs).
+LAKE_RC=0
+All 3140 imports together. LEAN_RC=0. Root base 98a5c6798334d451516b791687cb4cdd9ef8bf23.
+2883e0cf895a08bf0a8ace7eba416dd6154b2374004504d16a4390715339dfbe */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group540/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group540/joined.out
+0f0f506eec7dfcec51ccbfe8e3e318514f36c970aab86ffb9cbf2d3acf488eac */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group540/build.out
+Root 3140. TheTrueOscillationOfBothSignedElectricHeadsAtEveryWilsonWall4D
+The extreme values of each electric head occur simultaneously throughout its core. Two fillings keep all the pins. They retain the full difference of the signed insertion through unequal boundary actions. With schedule remainder eventually bounded above, even the fourth power of the layer weight times this difference diverges. This rules out a uniform payment by raw oscillation. The true observed energy may be smaller.
+✔ [10715/10715] Built Aperanton.TheTrueOscillationOfBothSignedElectricHeadsAtEveryWilsonWall4D (228s)
+Built import. 13 public names and 9 inputs, 22 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 7 unchanged statements accepted and 7 type mismatches, LEAN_RC=1. Rejected changes: alter the shifted parity, reverse the extremal orientation, halve the core difference, reverse the boundary subtraction, halve the range factor, reverse the weighted comparison, reverse the physical comparison.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/alt540/forged.lean:35:51: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/alt540/forged.lean:38:66: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/alt540/forged.lean:43:63: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/alt540/forged.lean:49:53: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/alt540/forged.lean:53:55: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/alt540/forged.lean:65:25: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/alt540/forged.lean:89:33: error: Type mismatch
+e2bbc7aed278b7131fd2aa2b9a68fd2e130b77f70c7f15caa12c21861629a09e *LEAN/aperanton/Aperanton/TheTrueOscillationOfBothSignedElectricHeadsAtEveryWilsonWall4D.lean
+e5a6827e2082c153c93a6c17fc085227fc63d77b77c1e06fd520d3ea27664947 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/alt540/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/alt540/good.out
+a25fd16f88cc91b63509148d5d1d1e5baaefbfc9892111c53bbdafd28bc284fc */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/alt540/forged.lean
+b79e60abec0c3b14c7d9cc0af61f9a325473da6d22ec1c321a0d8f864fbae251 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/alt540/forged.out
+7f0b03d2a57e52edc70f59e3a5a6bbfcd84cae9838b9f0c31a88cd15dd8dcb9a *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheTrueOscillationOfBothSignedElectricHeadsAtEveryWilsonWall4D.olean
+13cff911359e64eb3e654b7dd03ed3789ecbc7f259262f68987e006efc616f17 *LEAN/aperanton/Probes/TheTrueOscillationOfBothSignedElectricHeadsAtEveryWilsonWall4D/Axioms_TheTrueOscillationOfBothSignedElectricHeadsAtEveryWilsonWall4D.lean
+0cde84a172287bf82bd5cea583fc206dde9ab7a72a65b13932b01a43edaf4817 *LEAN/aperanton/Probes/TheTrueOscillationOfBothSignedElectricHeadsAtEveryWilsonWall4D/Axioms_TheTrueOscillationOfBothSignedElectricHeadsAtEveryWilsonWall4D.out

@@ -1,0 +1,35 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4D/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4DForged3.lean:50:2: error: Type mismatch
+  evenThinCollar_subBallistic_badTail_eventually_le_one su2FaithfulCarrierETCM hC_sh hδ hK_top hβ_top
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ) (hR : 1 ≤ R),
+      ↑R ≤ C_sh * δ_col / 4 * β_sc m →
+        ymExpect4D SU2Group su2FaithfulCarrierETCM.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+            ((⋂ j ∈ Finset.range (dyadicStepsTo R hR (twoLoopTorusSide M₁ K m / 8)),
+                    evenThinCollarGoodEvent4D su2FaithfulCarrierETCM δ_col (twoLoopTorusSide M₁ K m)
+                      (2 ^ j * R))ᶜ.indicator
+              fun U ↦
+              Real.exp
+                (C_sh⁻¹ * ↑R ^ 4 *
+                  |ballCondExpect SU2Group su2FaithfulCarrierETCM.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) R 0
+                        (plaqCubeCellField su2FaithfulCarrierETCM.wilsonPlaq 0) U -
+                      fieldMean su2FaithfulCarrierETCM.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                        (plaqCubeCellField su2FaithfulCarrierETCM.wilsonPlaq)|)) ≤
+          1
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ) (hR : 1 ≤ R),
+      0 ≤ ↑R →
+        ymExpect4D SU2Group su2FaithfulCarrierETCM.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+            ((⋂ j ∈ Finset.range (dyadicStepsTo R hR (twoLoopTorusSide M₁ K m / 8)),
+                    evenThinCollarGoodEvent4D su2FaithfulCarrierETCM δ_col (twoLoopTorusSide M₁ K m)
+                      (2 ^ j * R))ᶜ.indicator
+              fun U ↦
+              Real.exp
+                (C_sh⁻¹ * ↑R ^ 4 *
+                  |ballCondExpect SU2Group su2FaithfulCarrierETCM.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) R 0
+                        (plaqCubeCellField su2FaithfulCarrierETCM.wilsonPlaq 0) U -
+                      fieldMean su2FaithfulCarrierETCM.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                        (plaqCubeCellField su2FaithfulCarrierETCM.wilsonPlaq)|)) ≤
+          1
+LEAN_RC=1

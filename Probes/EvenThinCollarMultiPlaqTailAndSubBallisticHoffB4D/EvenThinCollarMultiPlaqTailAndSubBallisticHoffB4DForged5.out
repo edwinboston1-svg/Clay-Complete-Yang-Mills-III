@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4D/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4DForged5.lean:41:4: error: Application type mismatch: The argument
+  hK_bent
+has type
+  Tendsto K atTop (𝓝 3)
+but is expected to have type
+  Tendsto K atTop atTop
+in the application
+  @evenThinCollar_subBallistic_badTail_eventually_le_one SU2Group su2Subgroup.toGroup instTopologicalSpaceSubtype
+    (Subgroup.instIsTopologicalGroupSubtypeMem su2Subgroup) instCompactSpaceSU2Group instT2SpaceSubtype
+    instSecondCountableSU2Group instMeasurableSpaceSU2Group instBorelSpaceSU2Group 2 su2FaithfulCarrierETCM C_sh δ_col
+    hC_sh hδ M₁ inst✝ K hK_bent
+LEAN_RC=1

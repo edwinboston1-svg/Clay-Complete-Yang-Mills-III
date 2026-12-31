@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/L3KLineWickSunsetSplitAndPolymerBanachClosure4D/L3KLineWickSunsetSplitAndPolymerBanachClosure4DForged3.lean:22:50: error: Application type mismatch: The argument
+  rfl
+has type
+  0 = 0
+but is expected to have type
+  ∀ (a b c : Fin n), T a b c = T b a c
+in the application
+  gaussian_cubicSunset_1PR_1PI_exact_decomp_4D T rfl
+LEAN_RC=1

@@ -1,0 +1,20 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4D/FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4DProbe.lean:67:79: error: unsolved goals
+N : ℕ
+inst✝ : NeZero N
+h3 : Fintype.card { ab // ab.1 < ab.2 } = 3
+⊢ Fintype.card (ZMod (4 * N)) * Fintype.card (ZMod (4 * N)) * Fintype.card (ZMod (4 * N)) * 6 = N ^ 3 * 384
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4D/FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4DProbe.lean:69:67: warning: This simp argument is unused:
+  ZMod.card
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fintype.card_sum, Fintype.card_prod, Fintype.card_pi, Fintype.card_fin, h3, slice4,
+    Fin.prod_univ_three]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LEAN_RC=1

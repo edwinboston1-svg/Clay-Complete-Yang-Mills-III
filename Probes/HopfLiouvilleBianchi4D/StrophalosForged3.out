@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HopfLiouvilleBianchi4D/StrophalosForged3.lean:12:58: error: Application type mismatch: The argument
+  hr
+has type
+  1 < r
+but is expected to have type
+  2 < r
+in the application
+  ricci_be_antipode_sign_flip_and_peak_pos.right.right.left hr
+LEAN_RC=1

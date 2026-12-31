@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CentralCoverClusterAndBridgeDischarge4D/CentralCoverClusterAndBridgeDischarge4DForged4.lean:71:12: error: Application type mismatch: The argument
+  hψ_gauge
+has type
+  ∀ (α : FullChannelIdx4D) (m : ℕ) (z : Site4D (cube4 (twoLoopTorusSide M₁ K m))) (g₀ : G_sc)
+    (U : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → G_sc), ψ_sc α m z (gaugeTransform4D (fun x ↦ g₀) U) = ψ_sc α m z U
+but is expected to have type
+  ∀ (α : FullChannelIdx4D) (m : ℕ) (z : Site4D (cube4 (twoLoopTorusSide M₁ K m)))
+    (γ : Site4D (cube4 (twoLoopTorusSide M₁ K m)) → G_sc) (U : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → G_sc),
+    ψ_sc α m z (gaugeTransform4D γ U) = ψ_sc α m z U
+in the application
+  covPartnerField_laws F_sc hℓ M₁ K β_sc r_max_sc c_amp p_uv θ_sign hθ B_raw ψ_sc hψ_cont hψ_gauge
+LEAN_RC=1

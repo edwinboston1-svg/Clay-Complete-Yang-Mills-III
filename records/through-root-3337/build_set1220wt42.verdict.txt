@@ -1,0 +1,8 @@
+the set 1220wt42: the root build of 2026-12-20 02:28:38 at HEAD d08b291b39 plus the module and its root line
+CB_RC=0
+37105:✔ [10934/10935] Built Aperanton (17s)
+37106:Build completed successfully (10935 jobs).
+error lines in the build: 0
+root 1642, ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D: 37104:✔ [10933/10935] Built Aperanton.ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

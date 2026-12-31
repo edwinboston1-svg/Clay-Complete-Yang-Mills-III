@@ -1,0 +1,8 @@
+root 1190, SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D: the root build of 2026-12-11 06:56:05 at HEAD ec9cd29b7b plus the module and its root line
+CB_RC=0
+37140:✔ [10481/10483] Built Aperanton.SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D (33s)
+37141:✔ [10482/10483] Built Aperanton (25s)
+37142:Build completed successfully (10483 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 6 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

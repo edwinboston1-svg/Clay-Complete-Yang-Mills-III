@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdGainOneTargetWeakCoupling4D/ColdGainOneTargetWeakCoupling4DForged2.lean:22:44: error: Application type mismatch: The argument
+  herr
+has type
+  ∀ (b : ℝ), β₁ ≤ b → S.C_step * Real.exp (-S.κ * b) ≤ 3 / 1600
+but is expected to have type
+  ∀ (b' : ℝ), β₁ ≤ b' → ∃ b, b' + δ ≤ b ∧ S.bNext b = b'
+in the application
+  coldGain_of_singleStep13_of_onto S hβ₁ hδ herr
+LEAN_RC=1

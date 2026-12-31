@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RadialTwoPointAndStressWard4D/RadialTwoPointAndStressWard4DForged4.lean:45:46: error: Application type mismatch: The argument
+  hStrong_bad
+has type
+  ∀ (ψ : ↥(D_borchers jw1)) (ν : Fin 4),
+    Tendsto (fun R_idx ↦ (stressBorchersOp jw1 0 ν (canonicalSpatialCutoffSeq R_idx)) ψ) atTop (𝓝 0)
+but is expected to have type
+  ∀ (ψ : ↥(D_borchers jw1)) (ν : Fin 4),
+    Tendsto (fun R_idx ↦ (stressBorchersOp jw1 0 ν (canonicalSpatialCutoffSeq R_idx)) ψ) atTop
+      (𝓝 ((P_borchers jw1 ν) ψ))
+in the application
+  poincare_momentum_gen_of_strong_tendsto jw1 hStrong_bad
+LEAN_RC=1

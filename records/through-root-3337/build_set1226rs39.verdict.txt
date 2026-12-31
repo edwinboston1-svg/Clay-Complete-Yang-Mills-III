@@ -1,0 +1,8 @@
+TemporalEnergyMomentsOfTheWilsonTransferTrace4D. start 2026-12-26 03:43:15 at a80c38359b
+CB_RC=0 (lake build Aperanton.TemporalEnergyMomentsOfTheWilsonTransferTrace4D)
+✔ [9869/9869] Built Aperanton.TemporalEnergyMomentsOfTheWilsonTransferTrace4D (19s)
+Build completed successfully (9869 jobs).
+2742 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs39.out)
+Axiom probe LEAN_RC=0. 6 answers. 6 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs39.fg.lean.
+SHA256 b5d82826081dcd48c1e306440ee9234e34e9d50c80c6f61688f1d3bf63b1fa74

@@ -1,0 +1,87 @@
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.outer_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.width_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.len_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.flux_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.flux_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.div_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.cycle_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.product_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.second_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.reciprocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.smooth_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.change_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.fluxOver_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.invSq_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.inv_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.frame_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.local_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.tripleRow_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.crossRow_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.tripleLap_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.crossLap_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.tripleContact_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.crossContact_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.corner_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.bil_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.bil_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.all_word_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.all_pseudoscalar_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScaleOfThePairOfTwoWordsOnThePowerWindow4D.all_offdiag_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

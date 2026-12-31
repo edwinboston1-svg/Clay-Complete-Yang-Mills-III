@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConditionalVarianceShellDecomposition4D/ConditionalVarianceShellDecomposition4DForged1.lean:35:58: error: Application type mismatch: The argument
+  hcov_bad
+has type
+  ∀ (e : Link4D (cube4 M)), ballLinkPred M r' z e
+but is expected to have type
+  ∀ (e : Link4D (cube4 M)), ballLinkPred M r z e
+in the application
+  @ballCondExpect_eq_ymExpect4D_of_cover G ?m.33 inst✝⁷ ?m.35 ?m.36 ?m.37 ?m.38 ?m.39 ?m.40 s hs β M r ?m.43 z hcov_bad
+LEAN_RC=1

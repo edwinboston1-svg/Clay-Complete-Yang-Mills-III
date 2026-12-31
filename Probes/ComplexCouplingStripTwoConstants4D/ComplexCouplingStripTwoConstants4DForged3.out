@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ComplexCouplingStripTwoConstants4D/ComplexCouplingStripTwoConstants4DForged3.lean:41:60: error: Application type mismatch: The argument
+  hanchor_bad
+has type
+  swapDefect4D G C.wilsonPlaq β₀ L ≤ ε
+but is expected to have type
+  ∀ b ∈ Icc (β₀ - r) β₀, swapDefect4D G C.wilsonPlaq b L ≤ ε
+in the application
+  complexDefect_slitDisc_twoConstants C hβ₀r hr hrR hβ₁ L P hanchor_bad
+LEAN_RC=1

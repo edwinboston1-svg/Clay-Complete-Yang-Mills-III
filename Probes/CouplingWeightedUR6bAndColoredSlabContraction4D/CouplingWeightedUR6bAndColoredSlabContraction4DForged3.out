@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CouplingWeightedUR6bAndColoredSlabContraction4D/CouplingWeightedUR6bAndColoredSlabContraction4DForged3.lean:18:11: error: Application type mismatch: The argument
+  hw0_bad
+has type
+  0 ≤ ∑ i, w0 i
+but is expected to have type
+  ∑ i, w0 i = 1
+in the application
+  holley_stroock_poincare_fin hw0_nn hw0_bad
+LEAN_RC=1

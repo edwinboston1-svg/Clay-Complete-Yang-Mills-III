@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D/Forged_TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.lean:35:2: error: Type mismatch
+  class_var_le hu x
+has type
+  (∫ (k : SU2Group), Real.exp (x * tco u k) ∂μH) * ∫ (k : SU2Group), tco u k * tco u k * Real.exp (x * tco u k) ∂μH -
+      (∫ (k : SU2Group), tco u k * Real.exp (x * tco u k) ∂μH) ^ 2 ≤
+    4 / 3 * (∫ (k : SU2Group), Real.exp (x * tco u k) ∂μH) ^ 2
+but is expected to have type
+  (∫ (k : SU2Group), Real.exp (x * tco u k) ∂μH) * ∫ (k : SU2Group), tco u k * tco u k * Real.exp (x * tco u k) ∂μH -
+      (∫ (k : SU2Group), tco u k * Real.exp (x * tco u k) ∂μH) ^ 2 ≤
+    5 / 4 * (∫ (k : SU2Group), Real.exp (x * tco u k) ∂μH) ^ 2
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1220wt62: the root build of 2026-12-20 03:06:48 at HEAD 349b74b811 plus the module and its root line
+CB_RC=0
+37105:✔ [10948/10949] Built Aperanton (24s)
+37106:Build completed successfully (10949 jobs).
+error lines in the build: 0
+root 1656, TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D: 37104:✔ [10947/10949] Built Aperanton.TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

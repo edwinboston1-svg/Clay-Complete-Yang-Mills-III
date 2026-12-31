@@ -1,0 +1,97 @@
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.turnedField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.turnedFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.turnedField_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.turnedField_inv'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.turnedFrames_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.turnedFrames_inv'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.framedLink_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.axisHol_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.framedLine_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.shift_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.cell_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.cornerEnergy_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.leastCorner_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.siteEnergy_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.window_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.cannotSave_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.pt_pt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.coarseOf_pt_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.nearBlock_pt_pt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.hatMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.near_hat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.norm_sub_hatMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.cycle' does not depend on any axioms
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.sum_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.card_last_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.norm_hatMean_link_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.norm_units_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.passage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.exists_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.norm_frames_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.norm_fields_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.spread_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D.exists_common_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

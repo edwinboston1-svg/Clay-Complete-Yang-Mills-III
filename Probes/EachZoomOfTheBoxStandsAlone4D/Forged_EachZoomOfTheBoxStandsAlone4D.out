@@ -1,0 +1,7 @@
+Probes/EachZoomOfTheBoxStandsAlone4D/Forged_EachZoomOfTheBoxStandsAlone4D.lean:22:2: error: Type mismatch
+  cold_back_iff hs hs' h
+has type
+  Cold s ↔ LosesLessThanATenth s s'
+but is expected to have type
+  Cold s ↔ ∃ c, ∃ ℓ < 1 / 5, ∃ᶠ (N : ℕ) in atTop, swapDefect4D G s 1 (2 * N) ≤ c * swapDefect4D G s' 1 N + ℓ
+LEAN_RC=1

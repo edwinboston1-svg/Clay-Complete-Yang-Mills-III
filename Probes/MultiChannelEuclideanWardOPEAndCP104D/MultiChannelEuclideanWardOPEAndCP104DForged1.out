@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelEuclideanWardOPEAndCP104D/MultiChannelEuclideanWardOPEAndCP104DForged1.lean:32:64: error: Application type mismatch: The argument
+  hdim_bad
+has type
+  d_a + d_b ≤ d_O
+but is expected to have type
+  d_a + d_b < d_O
+in the application
+  wilsonOPE_const_refutes_highDim_powerLog_bound d_a d_b d_O p hdim_bad
+LEAN_RC=1

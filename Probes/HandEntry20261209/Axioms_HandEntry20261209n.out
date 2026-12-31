@@ -1,0 +1,25 @@
+'Aperanton.SwapDefectFromTheConditionedFibreAtTheReferenceField4D.zsite_stepStapledWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectFromTheConditionedFibreAtTheReferenceField4D.cond_stepStapledWeight_self_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectFromTheConditionedFibreAtTheReferenceField4D.oneLinkTerm_succ_eq_neg_sum_log_fibreMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectFromTheConditionedFibreAtTheReferenceField4D.kernelRatioMeanBound_of_covBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectFromTheConditionedFibreAtTheReferenceField4D.sum_log_one_add_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectFromTheConditionedFibreAtTheReferenceField4D.conditionedFibreDefect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectFromTheConditionedFibreAtTheReferenceField4D.abs_swapDefect4D_sub_conditionedFibreDefect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectFromTheConditionedFibreAtTheReferenceField4D.le_lastColdOf_of_conditionedFibreDefect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

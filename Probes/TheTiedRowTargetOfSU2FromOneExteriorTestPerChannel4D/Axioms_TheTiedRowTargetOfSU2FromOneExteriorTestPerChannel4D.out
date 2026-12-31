@@ -1,0 +1,18 @@
+'Aperanton.WilsonExteriorTower.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.largeAnnulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.large_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.large_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.exterior_to_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.OneExteriorTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.quarter_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.pay_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.annulus_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.tower_of_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.su2_tiedRows_of_one_exterior_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonExteriorTower.RemainingContacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.fixed_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonExteriorTower.su2_tiedRows_at_remaining_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

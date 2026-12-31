@@ -1,0 +1,92 @@
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.withCurvatureRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.polyBounded_withCurvatureRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.growthPackage_withCurvatureRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.latticeChannelObs4D_freeBase_withCurvatureRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.eqInd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.eqInd_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.eqInd_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.eqInd_mul_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.axisSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.tagThetaSign4D_curvQuad_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.kindPseudoW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.kindScalarW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.ricciContrW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.kindStressW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.kindPseudoW_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.kindScalarW_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.ricciContrW_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.kindStressW_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.abs_kindPseudoW_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.abs_kindScalarW_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.abs_ricciContrW_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.abs_kindStressW_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.fourKindZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.fourKindMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.fourKindGrowth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.fourKindZ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.one_le_fourKindGrowth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.zetaW_le_fourKindGrowth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.fourKindMix_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.abs_fourKindMix_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.fourKindRows_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.withFourKindRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.classLaws_withFourKindRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.tunedTower_withFourKindRows_classLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.twoLoopSpacing_eq_div_two_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.tendsto_pow_mul_twoLoopSpacing_of_le_level_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.twoLoopBetaSchedule_le_level_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithFourKindsOfCurvatureRows4D.tendsto_pow_mul_twoLoopSpacing_of_le_schedule_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

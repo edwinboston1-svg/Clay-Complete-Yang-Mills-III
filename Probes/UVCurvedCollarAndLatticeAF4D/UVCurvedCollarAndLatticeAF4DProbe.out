@@ -1,0 +1,13 @@
+'Aperanton.UVCurvedCollarAndLatticeAF4DProbe.k1_identity_block_schur_and_condExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCurvedCollarAndLatticeAF4DProbe.k2_second_gauss_moment_one_dim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCurvedCollarAndLatticeAF4DProbe.k3_su2_twoLoopTorusSide_plaqSet_largeField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCurvedCollarAndLatticeAF4DProbe.k4_foils_zero_collar_and_diag_divergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

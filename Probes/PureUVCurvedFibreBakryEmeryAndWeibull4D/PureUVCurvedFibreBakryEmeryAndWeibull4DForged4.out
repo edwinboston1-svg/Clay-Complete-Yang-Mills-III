@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PureUVCurvedFibreBakryEmeryAndWeibull4D/PureUVCurvedFibreBakryEmeryAndWeibull4DForged4.lean:23:41: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  β ≤ 204
+but is expected to have type
+  204 ≤ β
+in the application
+  pureUV_gd2_peierls_kpThreshold_204.right β hβ_bad
+LEAN_RC=1

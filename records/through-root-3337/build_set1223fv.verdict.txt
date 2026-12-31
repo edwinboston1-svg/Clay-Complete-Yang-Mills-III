@@ -1,0 +1,7 @@
+the set 1223fv: the build of the module of 2026-12-23 04:37:26 at HEAD a7262cd4e9, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.AreaLawWithALogarithmForACentreFluxFromOneColdBox4D)
+8914:✔ [9163/9163] Built Aperanton.AreaLawWithALogarithmForACentreFluxFromOneColdBox4D (27s)
+8915:Build completed successfully (9163 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2192 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1223fv.out)
+AreaLawWithALogarithmForACentreFluxFromOneColdBox4D: no probe and no forged claim were run.

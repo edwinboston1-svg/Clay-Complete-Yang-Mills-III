@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CubicColdBoxEquivalence4D/CubicColdBoxEquivalence4DForged1.lean:27:78: error: Application type mismatch: The argument
+  hbar_bad
+has type
+  swapDefect4D SU2Group (charPlaq SU2Group su2FundRep) β N ≤ 1
+but is expected to have type
+  swapDefect4D SU2Group (charPlaq SU2Group su2FundRep) β N ≤ 1 / 80
+in the application
+  cubicDefect_eight_mul_le_bar_of_swapDefect_le_bar SU2Group su2FundRep hβ hN hbar_bad
+LEAN_RC=1

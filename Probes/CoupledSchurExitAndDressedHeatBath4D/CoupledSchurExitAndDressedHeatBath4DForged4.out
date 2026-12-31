@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoupledSchurExitAndDressedHeatBath4D/CoupledSchurExitAndDressedHeatBath4DForged4.lean:21:2: error: Type mismatch
+  su3_trace_re_ge_neg_three_halves W
+has type
+  -3 / 2 ≤ (↑↑W).trace.re
+but is expected to have type
+  -1 ≤ (↑↑W).trace.re
+LEAN_RC=1

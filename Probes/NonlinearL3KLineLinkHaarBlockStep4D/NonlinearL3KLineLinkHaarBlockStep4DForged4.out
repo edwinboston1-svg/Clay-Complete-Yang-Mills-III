@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NonlinearL3KLineLinkHaarBlockStep4D/NonlinearL3KLineLinkHaarBlockStep4DForged4.lean:31:22: error: Application type mismatch: The argument
+  hNM_bad
+has type
+  ∀ (μ : Fin 4), N μ = 2 * M μ
+but is expected to have type
+  ∀ (μ : Fin 4), N μ = 3 * M μ
+in the application
+  @klineGlobal_markov_partition_and_coarseGaugeInv_linkHaar4D (SUNGroup 2) ?m.80 ?m.81 ?m.82 ?m.83 ?m.84 ?m.85 ?m.86
+    ?m.87 N M ?m.88 ?m.89 hNM_bad
+LEAN_RC=1

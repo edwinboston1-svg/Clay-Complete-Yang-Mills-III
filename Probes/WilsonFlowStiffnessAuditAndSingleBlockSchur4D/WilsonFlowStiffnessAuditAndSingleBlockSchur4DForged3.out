@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WilsonFlowStiffnessAuditAndSingleBlockSchur4D/WilsonFlowStiffnessAuditAndSingleBlockSchur4DForged3.lean:26:4: error: Application type mismatch: The argument
+  hτ_weak
+has type
+  0 ≤ τ
+but is expected to have type
+  0 < τ
+in the application
+  flow_minGradSq_decay_vs_criticalBasin_action_floor (linkHaar4D SU2Group (cube4 2)) hτ_weak
+LEAN_RC=1

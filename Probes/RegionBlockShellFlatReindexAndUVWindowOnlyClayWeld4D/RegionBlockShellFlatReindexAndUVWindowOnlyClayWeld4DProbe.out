@@ -1,0 +1,10 @@
+'Aperanton.RegionBlockShellFlatReindexProbe.kat1_concentric_shell_dim_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexProbe.kat2_iterated_trilinear_sixteen_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexProbe.kat3_zero_beta_uvWindow_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

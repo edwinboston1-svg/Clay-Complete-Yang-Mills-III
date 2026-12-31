@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GradedKoteckyPreissDobrushinAndScopedExit4D/GradedKoteckyPreissDobrushinAndScopedExit4DForged2.lean:13:35: error: Application type mismatch: The argument
+  hρ1_weak
+has type
+  ρ ≤ 1
+but is expected to have type
+  ρ < 1
+in the application
+  sum_succ_pow_mul_geom_le m K hρ0 hρ1_weak
+LEAN_RC=1

@@ -1,0 +1,61 @@
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.norm_quatLin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.chartLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.chartLin_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.norm_chartLin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.quatLin_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.frobNorm_chartE_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.norm_dev_chartE_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.abs_tied_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.two_mul_sq_chartLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.linkPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.norm_sq_linkPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.rowEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.rowEnergy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.sq_rowForm_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.sum_sq_rowForm_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.moveSum_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.second_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.abs_sub_squares_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.restNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelIsNearItsSumOfSquaresAtTheFieldsNearTheUnitField4D.smallNearUnit_sub_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

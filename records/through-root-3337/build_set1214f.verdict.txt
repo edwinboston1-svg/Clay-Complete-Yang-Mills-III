@@ -1,0 +1,11 @@
+the set 1214f: the root build of 2026-12-14 12:10:17 at HEAD cad8d916c8 plus the modules and their root lines
+CB_RC=0
+37033:✔ [10601/10602] Built Aperanton (24s)
+37034:Build completed successfully (10602 jobs).
+error lines in the build: 0
+root 1308, SmallFieldPolymerReblockAndFormBWeld4D: 36966:✔ [10133/10602] Built Aperanton.SmallFieldPolymerReblockAndFormBWeld4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1309, IteratedFineCubeScheduleAndColdBoxFloor4D: 36996:✔ [10143/10602] Built Aperanton.IteratedFineCubeScheduleAndColdBoxFloor4D (43s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

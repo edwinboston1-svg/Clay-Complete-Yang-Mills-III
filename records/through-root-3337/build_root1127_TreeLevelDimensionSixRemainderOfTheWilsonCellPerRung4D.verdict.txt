@@ -1,0 +1,8 @@
+root 1127, TreeLevelDimensionSixRemainderOfTheWilsonCellPerRung4D: the root build of 2026-12-10 18:43:41 at HEAD 65ebe2223e plus the module and its root line
+CB_RC=0
+37140:✔ [10418/10420] Built Aperanton.TreeLevelDimensionSixRemainderOfTheWilsonCellPerRung4D (21s)
+37141:✔ [10419/10420] Built Aperanton (19s)
+37142:Build completed successfully (10420 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 2 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

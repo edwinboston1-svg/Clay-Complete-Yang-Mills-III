@@ -97,6 +97,8 @@ set_option autoImplicit false
 
 namespace Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 open Filter Set Topology MeasureTheory Matrix Finset
 open scoped Matrix InnerProductSpace ComplexConjugate
 open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
@@ -221,7 +223,7 @@ private lemma icsm_continuous_annulusCollarDiff
     1. **Exact Off-Diagonal Stress Anisotropy Cancellation (`Z_2pp_off - Z_2pp_diag = 0`,
        `Z_trace_mix = 1`):**
        At every level `m : ℕ`, direction `ν : Fin 4`, site `x`, and configuration `U`,
-       `latRenormSymDivStress` equals `a_m⁻¹ * (a_m⁻¹ ^ 4) * latSymDivStress` plus
+       `latRenormSymDivStress` equals `a_m⁻¹ * (a_m⁻¹ ^ 4) * latSymDivStressCov` plus
        `(8 * a_m)⁻¹ * (twoLoopCubeField4D ... (x + e_ν) - twoLoopCubeField4D ... (x - e_ν))`
        with zero off-diagonal anisotropy remainder;
     2. **Exact Finite-Spacing Off-Diagonal Clover Equality (`ILWA1b` on `P_rl`):**
@@ -247,7 +249,7 @@ theorem canonicalTower_latRenormSymDivStress_isotropic_and_clover_offDiag_eq
       (U : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → G),
       latRenormSymDivStress L.carrier F_faith.rep (twoLoopTorusSide M₁ K) φ_0pp P_rl
           (a_lat m) m ν x U =
-        (a_lat m)⁻¹ * ((a_lat m)⁻¹ ^ 4) * latSymDivStress L.carrier.wilsonPlaq ν x U +
+        (a_lat m)⁻¹ * ((a_lat m)⁻¹ ^ 4) * latSymDivStressCov L.carrier.wilsonPlaq ν x U +
           (8 * a_lat m)⁻¹ *
             (φ_0pp m (x + Pi.single ν 1) U - φ_0pp m (x - Pi.single ν 1) U)) ∧
     (∀ (m r_ord r_sd r_chan : ℕ) (ν : Fin 4) (i₀ : Fin (r_ord + 2))
@@ -2348,7 +2350,7 @@ theorem icsm_su2_su3_so3_and_all20_master_checks
       (U : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → SUNGroup 2),
       latRenormSymDivStress L₂.carrier F₂.rep (twoLoopTorusSide M₁ K)
           (twoLoopCubeField4D L₂ ℓ_conf M₁ β_cross δβ K) P_rl₂ (a_lat m) m ν x U =
-        (a_lat m)⁻¹ * ((a_lat m)⁻¹ ^ 4) * latSymDivStress L₂.carrier.wilsonPlaq ν x U +
+        (a_lat m)⁻¹ * ((a_lat m)⁻¹ ^ 4) * latSymDivStressCov L₂.carrier.wilsonPlaq ν x U +
           (8 * a_lat m)⁻¹ *
             (twoLoopCubeField4D L₂ ℓ_conf M₁ β_cross δβ K m (x + Pi.single ν 1) U -
               twoLoopCubeField4D L₂ ℓ_conf M₁ β_cross δβ K m (x - Pi.single ν 1) U)) ∧
@@ -2356,7 +2358,7 @@ theorem icsm_su2_su3_so3_and_all20_master_checks
       (U : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → SU3Group),
       latRenormSymDivStress L₃_su.carrier F₃_su.rep (twoLoopTorusSide M₁ K)
           (twoLoopCubeField4D L₃_su ℓ_conf M₁ β_cross δβ K) P_rl₃ (a_lat m) m ν x U =
-        (a_lat m)⁻¹ * ((a_lat m)⁻¹ ^ 4) * latSymDivStress L₃_su.carrier.wilsonPlaq ν x U +
+        (a_lat m)⁻¹ * ((a_lat m)⁻¹ ^ 4) * latSymDivStressCov L₃_su.carrier.wilsonPlaq ν x U +
           (8 * a_lat m)⁻¹ *
             (twoLoopCubeField4D L₃_su ℓ_conf M₁ β_cross δβ K m (x + Pi.single ν 1) U -
               twoLoopCubeField4D L₃_su ℓ_conf M₁ β_cross δβ K m

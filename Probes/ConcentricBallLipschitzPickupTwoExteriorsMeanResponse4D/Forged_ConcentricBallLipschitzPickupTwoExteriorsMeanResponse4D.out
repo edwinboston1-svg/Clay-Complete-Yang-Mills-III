@@ -1,0 +1,29 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D/Forged_ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D.lean:104:2: error: Type mismatch
+  h hNf z₀ n W_bg_Λ W_out₁ W_out₀ V ha_pos ha_max hβ hrsf_pos hrplaq hralign hrm_le hr_cap hcollar_cap hplaq_col
+    halign_act hLG hG_c hG_lip
+has type
+  |(boxProbExpect (regBlockFibreDim L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1))) (-r_sf) r_sf
+          (regStapledChartNegLogDensity L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) (a_ker * β) β W_bg_Λ W_out₁ V)
+          fun x_Λ =>
+          G_in
+            (flatHead (annulusShellDim4D L hNf z₀ 0 (n + 1)) (n + 1) fun j =>
+              x_Λ ((annulusChartEquivFlatDim L hNf z₀ 0 (n + 1)).symm j))) -
+        boxProbExpect (regBlockFibreDim L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1))) (-r_sf) r_sf
+          (regStapledChartNegLogDensity L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) (a_ker * β) β W_bg_Λ W_out₀ V)
+          fun x_Λ =>
+          G_in
+            (flatHead (annulusShellDim4D L hNf z₀ 0 (n + 1)) (n + 1) fun j =>
+              x_Λ ((annulusChartEquivFlatDim L hNf z₀ 0 (n + 1)).symm j))| ≤
+    L_G *
+        chainSlopeConst (kappaStapledChart L a_ker β) (annulusCleanCrossConst L (a_ker * β) β)
+          ((72 * √↑L.repDim * β + 480 * √↑L.repDim * (a_ker * β)) * √↑(annulusShellDim4D L hNf z₀ 0 (n + 1) 0)) n /
+      kappaStapledChart L a_ker β
+but is expected to have type
+  |(boxProbExpect (regBlockFibreDim L hNf Λ_ann) (-r_sf) r_sf
+          (regStapledChartNegLogDensity L hNf Λ_ann (a_ker * β) β W_bg_Λ W_out₁ V) fun x_Λ =>
+          G_in (flatHead D (n + 1) fun j => x_Λ (e.symm j))) -
+        boxProbExpect (regBlockFibreDim L hNf Λ_ann) (-r_sf) r_sf
+          (regStapledChartNegLogDensity L hNf Λ_ann (a_ker * β) β W_bg_Λ W_out₀ V) fun x_Λ =>
+          G_in (flatHead D (n + 1) fun j => x_Λ (e.symm j))| ≤
+    0
+LEAN_RC=1

@@ -1,0 +1,46 @@
+import Aperanton.EachOddSideOfAClassHalvesItsSquaresAndTheThreeDoublingsOfASlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OddSidesOfAClass4D.trace_mul_mirror_eq_zero
+#print axioms Aperanton.OddSidesOfAClass4D.mirrorHalf
+#print axioms Aperanton.OddSidesOfAClass4D.mirrorHalf_transpose
+#print axioms Aperanton.OddSidesOfAClass4D.mirrorHalf_mul_self
+#print axioms Aperanton.OddSidesOfAClass4D.mirrorHalf_comm
+#print axioms Aperanton.OddSidesOfAClass4D.trace_mul_mirrorHalf
+#print axioms Aperanton.OddSidesOfAClass4D.trace_mul_self_le_sq
+#print axioms Aperanton.OddSidesOfAClass4D.trace_mul_self_le_mirrors
+#print axioms Aperanton.OddSidesOfAClass4D.oddWeight
+#print axioms Aperanton.OddSidesOfAClass4D.oddWeight_zero
+#print axioms Aperanton.OddSidesOfAClass4D.oddWeight_pos
+#print axioms Aperanton.OddSidesOfAClass4D.oddWeight_eq_pow
+#print axioms Aperanton.OddSidesOfAClass4D.sum_oddWeight_ch
+#print axioms Aperanton.OddSidesOfAClass4D.sum_oddWeight
+#print axioms Aperanton.OddSidesOfAClass4D.sum_oddWeight_sq
+#print axioms Aperanton.OddSidesOfAClass4D.sum_oddWeight_sq_le
+#print axioms Aperanton.OddSidesOfAClass4D.classForm
+#print axioms Aperanton.OddSidesOfAClass4D.sum_oddWeight_const
+#print axioms Aperanton.OddSidesOfAClass4D.classForm_nonneg
+#print axioms Aperanton.OddSidesOfAClass4D.classForm_smul
+#print axioms Aperanton.OddSidesOfAClass4D.classForm_mono
+#print axioms Aperanton.OddSidesOfAClass4D.signed_class
+#print axioms Aperanton.OddSidesOfAClass4D.sum_sq_le_classForm
+#print axioms Aperanton.OddSidesOfAClass4D.squares_of_classes
+#print axioms Aperanton.OddSidesOfAClass4D.Doubling
+#print axioms Aperanton.OddSidesOfAClass4D.num_step_mirrors
+#print axioms Aperanton.OddSidesOfAClass4D.start_mirrors
+#print axioms Aperanton.OddSidesOfAClass4D.last_mirrors
+#print axioms Aperanton.OddSidesOfAClass4D.last_mirrors_low
+#print axioms Aperanton.OddSidesOfAClass4D.wide_one
+#print axioms Aperanton.OddSidesOfAClass4D.wide_two
+#print axioms Aperanton.OddSidesOfAClass4D.wide_three
+#print axioms Aperanton.OddSidesOfAClass4D.low_one
+#print axioms Aperanton.OddSidesOfAClass4D.low_two
+#print axioms Aperanton.OddSidesOfAClass4D.low_three
+#print axioms Aperanton.OddSidesOfAClass4D.signed_near
+#print axioms Aperanton.OddSidesOfAClass4D.fourth_near
+#print axioms Aperanton.OddSidesOfAClass4D.top_of_doubled
+#print axioms Aperanton.OddSidesOfAClass4D.one_doubling
+#print axioms Aperanton.OddSidesOfAClass4D.first_slice
+#print axioms Aperanton.OddSidesOfAClass4D.three_doublings
+#print axioms Aperanton.OddSidesOfAClass4D.law_of_levels_mirrors

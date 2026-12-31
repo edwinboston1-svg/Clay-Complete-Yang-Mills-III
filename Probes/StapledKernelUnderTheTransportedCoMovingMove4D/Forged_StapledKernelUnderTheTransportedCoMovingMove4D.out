@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StapledKernelUnderTheTransportedCoMovingMove4D/Forged_StapledKernelUnderTheTransportedCoMovingMove4D.lean:23:2: error: Type mismatch
+  htrue
+has type
+  stapledPathHolonomy (transMove hNf σ₀ W U) ℓ η σ =
+    stapledPathHolonomy U ℓ η σ * (farLoop σ₀ U ℓ η σ * W ℓ * (farLoop σ₀ U ℓ η σ)⁻¹)
+but is expected to have type
+  stapledPathHolonomy (transMove hNf σ₀ W U) ℓ η σ = stapledPathHolonomy U ℓ η σ * W ℓ
+LEAN_RC=1

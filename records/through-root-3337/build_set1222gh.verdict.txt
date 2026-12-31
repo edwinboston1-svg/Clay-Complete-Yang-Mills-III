@@ -1,0 +1,7 @@
+the set 1222gh: the build of the module of 2026-12-22 23:23:59 at HEAD 50b0e338e9, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.SpinOfALinkOfSU2SummedOverTheSetsOfLinksByTheBondsThroughTheLink4D)
+18175:✔ [10234/10234] Built Aperanton.SpinOfALinkOfSU2SummedOverTheSetsOfLinksByTheBondsThroughTheLink4D (28s)
+18176:Build completed successfully (10234 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2131 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222gh.out)
+SpinOfALinkOfSU2SummedOverTheSetsOfLinksByTheBondsThroughTheLink4D: no probe and no forged claim were run.

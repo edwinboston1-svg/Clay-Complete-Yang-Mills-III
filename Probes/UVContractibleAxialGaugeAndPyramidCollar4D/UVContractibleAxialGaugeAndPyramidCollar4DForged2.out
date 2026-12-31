@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVContractibleAxialGaugeAndPyramidCollar4D/UVContractibleAxialGaugeAndPyramidCollar4DForged2.lean:50:28: error: Application type mismatch: The argument
+  hC_bad
+has type
+  0 ≤ C_pyr
+but is expected to have type
+  0 < C_pyr
+in the application
+  hf hC_bad
+LEAN_RC=1

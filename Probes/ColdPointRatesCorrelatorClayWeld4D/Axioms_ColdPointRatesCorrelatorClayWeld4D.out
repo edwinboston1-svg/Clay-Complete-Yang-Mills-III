@@ -1,0 +1,4 @@
+'Aperanton.ColdPointRatesCorrelatorClayWeld4D.clayCompleteCorrelator_of_coldPointRates_farGeometry_twoLoop_and_primitive_or_spectral_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

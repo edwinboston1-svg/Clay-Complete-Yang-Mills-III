@@ -1,0 +1,8 @@
+SignedSpectralTailsOfTheWilsonRowVariation4D. start 2026-12-26 05:46:24 at 88160990fa
+CB_RC=0 (lake build Aperanton.SignedSpectralTailsOfTheWilsonRowVariation4D)
+✔ [10570/10570] Built Aperanton.SignedSpectralTailsOfTheWilsonRowVariation4D (33s)
+Build completed successfully (10570 jobs).
+2765 registered imports within combined check of 2765. LEAN_RC=0 (rootcheck.set1226rs53.out)
+Axiom probe LEAN_RC=0. 16 answers. 16 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs53.fg.lean in combined control file.
+SHA256 f901bb454420a07d3964dcbe176e5d1e597434ba5d88c05075b1200e63085b1a

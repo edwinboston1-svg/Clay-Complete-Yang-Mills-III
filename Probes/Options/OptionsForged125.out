@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged125.lean:17:57: error: Application type mismatch: The argument
+  hD
+has type
+  FluxLight h q₁ η
+but is expected to have type
+  FluxLight h q₀ η
+in the application
+  fullCold_of_sectorCold_of_fluxLight hf hfh hH hF hη hB hD
+LEAN_RC=1

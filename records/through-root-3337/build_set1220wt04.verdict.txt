@@ -1,0 +1,8 @@
+the set 1220wt04: the root build of 2026-12-20 00:28:03 at HEAD b007a7dc4f plus the module and its root line
+CB_RC=0
+37105:✔ [10893/10894] Built Aperanton (22s)
+37106:Build completed successfully (10894 jobs).
+error lines in the build: 0
+root 1601, DyadicMomentsToExponentialTailsAndIntegrals4D: 37104:✔ [10892/10894] Built Aperanton.DyadicMomentsToExponentialTailsAndIntegrals4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

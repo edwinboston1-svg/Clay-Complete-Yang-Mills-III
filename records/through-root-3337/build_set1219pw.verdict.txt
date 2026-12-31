@@ -1,0 +1,11 @@
+the set 1219pw: the root build of 2026-12-19 22:04:59 at HEAD 7de167192e plus the modules and their root lines
+CB_RC=0
+37106:✔ [10854/10855] Built Aperanton (16s)
+37107:Build completed successfully (10855 jobs).
+error lines in the build: 0
+root 1561, InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D: 37072:✔ [10340/10855] Built Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 86 questions, 86 answers, 86 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1562, FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D: 37073:✔ [10404/10855] Built Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D (16s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

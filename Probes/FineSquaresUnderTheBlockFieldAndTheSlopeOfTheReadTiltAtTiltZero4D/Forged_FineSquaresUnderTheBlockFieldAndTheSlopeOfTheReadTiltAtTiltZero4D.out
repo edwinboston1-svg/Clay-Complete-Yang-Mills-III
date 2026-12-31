@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4D/Forged_FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4D.lean:24:2: error: Type mismatch
+  readShift_zero G hs b β N
+has type
+  readShift G s b β N 0 = -(b * defectSlope s b N)
+but is expected to have type
+  readShift G s b β N 0 = b * defectSlope s b N
+LEAN_RC=1

@@ -1,0 +1,101 @@
+Set 1229fourc1b15042. 2026-12-29T08:34:46-05:00. Root 3247. TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D
+Base at build 17cbee0e8fc540b84d30e9bfc3810c43d0d53c9d. Base at joined check 17cbee0e8fc540b84d30e9bfc3810c43d0d53c9d.
+Registry base 17cbee0e8fc540b84d30e9bfc3810c43d0d53c9d.
+FIFO leanslot codex-four-c1b15042-work1. Acquired 2026-12-29T08:23:18-05:00. LEAN_NUM_THREADS=1.
+Inputs 3241 at 59cef422a298ef9e942e1b64473b71aba8e15c25 and 3243 at 8d426223412b8159f61aa2fd91af6982df598458.
+SHA256 relative to LEAN/aperanton
+90b93f1c48c4610eb0c5c700675038797e1df6e584f669acea512c548cc6f811 *Aperanton/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.lean
+a450579b4b6f977c687b6186e7663829dcff39ac80dd0ba002dc29186846c5f5 *.lake/build/lib/lean/Aperanton/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.olean
+267583b78769b0b7c12aeb9557c78e2b03436667eb4654e87dbd56b3f49a3d44 *Aperanton/TheCovariancePreservedAcrossAllFiveSignedWilsonWalls4D.lean
+b9a67bc8987904234adae2cada0b4336d3dc6b634fb0e1cb2190d21f63a54ec4 *.lake/build/lib/lean/Aperanton/TheCovariancePreservedAcrossAllFiveSignedWilsonWalls4D.olean
+29eb9470b2d91cc25f11d90bec67943ee6a20c0c35aa5c2635b65e84b68733e2 *Aperanton/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.lean
+351a71b5425d1c22d37ed2ac0f2c2f06f749838e3f6fcfb2cc61ba7eb1424b9e *.lake/build/lib/lean/Aperanton/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.olean
+0c10ee432886906ebad4faf938bfd660e88f25504eb5c37073923aa748ba1d30 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/build.out
+f1f7a7fc425b6c1ede31d04a9260718d7bbd205cba66c33f67dfa45786cb0d9c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/source
+2f41d98b1b5d71d400917e1c582057d76fffe926e8f3c1a0caecc93f2833ccc0 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/parents
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/fix3.out
+Isolated source fix3. LEAN_RC=0. Target CB_RC=0.
+✔ [10733/10733] Built Aperanton.TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D (34s)
+Build completed successfully (10733 jobs).
+LAKE_RC=0
+All 3247 imports together. LEAN_RC=0.
+6eabe2b54480b6ea5eb943f20d5f9ce84f87447fe9519e6cd1ff128ebb62ac09 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/base.lean
+46d0aab271f058a2d41d532066670e9e4dd0d70f9737a060b5513d9532b223b0 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/joined.out
+23 theorems, 13 definitions and 64 inherited names. All 100 axiom replies limited to propext, Classical.choice, Quot.sound or none. LEAN_RC=0.
+Check corrections before final runs. Qualify WilsonFourShell4D.Fits in the test, probe WilsonAngularCurrentsAtOnePinnedTrial4D.source and .amplitude, and prefix unused proof binders in signature tests. No change to the built module.
+Seven source applications. Four single-head sign choices, simultaneous exponential weight across disjoint intervals, pinned mixed source at the selected origin, positive denominators before and after fastening both clocks. LEAN_RC=0.
+Exact replay inputs and altered source controls in STDLIB/build/aperanton/four_1229_c1b15042. The expected failed applications are not registry imports.
+23 original application signatures accepted by standalone lake env lean with reducible transparency. LEAN_RC=0. Changed signatures refused with type mismatch on the corresponding line. LEAN_RC=1.
+1. projection_step    a ≤ r * b   =>   b ≤ r * a
+2. project_chain    Fits d e l   =>   Fits e d l
+3. project_chain    ≤ survival β t Y u T l *   =>   ≤ survival β t Y u T l ^ 2 *
+4. loss_budget    6 * Real.log   =>   3 * Real.log
+5. early_energy    t ∉ persistent   =>   t ∈ persistent
+6. weighted_four    Weighted β Y u T d J R q F C   =>   Weighted β Y u T d J R q F (C / 2)
+7. clean_four    shiftOn u Y Z A   =>   shiftOn u Z Y A
+8. clean_four    (i + 1) * D   =>   (i + 2) * D
+9. join_fifth    ∫ t in (0:ℝ)..a,   =>   ∫ t in (0:ℝ)..1,
+10. signed_walls    joined x R (i * D)   =>   joined x R ((i + 1) * D)
+11. signed_walls    4 * R < torusInfDist   =>   3 * R < torusInfDist
+12. physical_four    db m ≤ A   =>   A ≤ db m
+13. physical_four    source β R c b σ x   =>   source β R c b b x
+14. physical_four    mixed β Y (u j) (v j)   =>   mixed β Y (v j) (u j)
+15. physical_four    (4 * R / 5) (v j)   =>   (3 * R / 5) (v j)
+16. physical_four    nearPair (x j) R D i   =>   nearPair (x j) R D (i+1)
+17. physical_four    start β ^ 2   =>   start β ^ 3
+18. restrict_outstanding    4 * D + J   =>   4 * D + J + 1
+19. physical_residual    53899 / 2500   =>   53896 / 2500
+20. physical_residual    R / 32 - 4 * D   =>   R / 32 - 3 * D
+21. physical_residual    (b j) (σ j)   =>   (σ j) (σ j)
+22. physical_residual    (Z j) (u j) (rim   =>   (Z j) (v j) (rim
+23. physical_residual    5/2 * ε * n   =>   3/2 * ε * n
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:45:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:53:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:61:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:69:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:76:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:86:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:102:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:118:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:126:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:145:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:164:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:204:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:244:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:284:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:324:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:364:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:404:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:413:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:449:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:485:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:521:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:557:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean:593:20: error: Type mismatch
+Five unfolding checks with explicit printing and reducible final application. Originals accepted. LEAN_RC=0.
+Reject unfastened torus denominator, v for u in the held denominator, zero for t in the mixed redraw, early cutoff on pass index 3, persistent set charged twice. LEAN_RC=1.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/changedLaw.lean:56:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/changedLaw.lean:74:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/changedLaw.lean:92:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/changedLaw.lean:108:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/changedLaw.lean:123:17: error: Type mismatch
+1fda79b5dfd90cb01022661a0b69912f407a6cec40d861d7f61c10d1e4e9b269 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/good.out
+0d812ad4b1bf90bbd22248437a41a21b40c48cfa852d159e9fc7115e956b216c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.lean
+33c29cab05adec725111729eaa431fbf63baf989d993d0108ff51b6b4fa8f23c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/forged.out
+ec99ed42575e313248121ed4a7e8fc56438f654b026c2e4a9aacc31361f0c20b */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/correctLaw.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/correctLaw.out
+039362f465ef7e58bf7dfe67400b87daca390615af1f40e0cc86012497396666 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/changedLaw.lean
+c8a20cc289c455c18f0c3121b01e96ce89e5f697aaeb808c4f7c5f1e4bd6147f */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/changedLaw.out
+f1f2c01ac90718f85b041e7db993b0e61d2ab32c307b4a0e054893ae20f3c95e */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/specialization.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/specialization.out
+0a88515bad9ee3449ae1dc89af687736b895277b96f332b4e1393cba77d58a9b */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/probe.lean
+f6089911e4ef77fe8a4f7b19d4dd464ad8ab0e2433f30778498fa143dd1a4c82 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/four_1229_c1b15042/probe.out
+Weighted controls all four passes with any measurable nonnegative weight w admitting a family at each tilt with R^5 w times its retained product at most one.
+physical_four uses pointwise witnesses. physical_residual uses the witnesses of physical_currents at the actual cutoff. No identification of two existential pairs.
+Finite cutoff-uniform weighted and restricted estimates only. No unweighted control on persistent times, terminal price bound, counterexample on a bounded schedule or continuum gap.
+0a88515bad9ee3449ae1dc89af687736b895277b96f332b4e1393cba77d58a9b *LEAN/aperanton/Probes/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D/Axioms_TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.lean
+f6089911e4ef77fe8a4f7b19d4dd464ad8ab0e2433f30778498fa143dd1a4c82 *LEAN/aperanton/Probes/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D/Axioms_TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.out
+f1f2c01ac90718f85b041e7db993b0e61d2ab32c307b4a0e054893ae20f3c95e *LEAN/aperanton/Probes/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D/Specialization_TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c *LEAN/aperanton/Probes/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D/Specialization_TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.out

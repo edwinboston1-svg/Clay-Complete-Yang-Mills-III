@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientMonopoleAndTwistDecoupling4D/QuotientMonopoleAndTwistDecoupling4DForged4.lean:40:10: error: Application type mismatch: The argument
+  hp_bad
+has type
+  ∀ (m : ℕ), ∑ f, p m f = 0
+but is expected to have type
+  ∀ (m : ℕ), ∑ f, p m f = 1
+in the application
+  @boundary_twist_convex_decoupling_and_cov_collapse ι iFin f₀ N_lat a_lat hIR Δ hΔ p mF mH hp_nn hp_bad
+LEAN_RC=1

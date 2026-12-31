@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GradedKoteckyPreissDobrushinAndScopedExit4D/GradedKoteckyPreissDobrushinAndScopedExit4DForged1.lean:39:36: error: Application type mismatch: The argument
+  halpha_weak
+has type
+  gradedKPDobrushinAlpha 3 β c_rect A ρ ≤ 2 - γ₀
+but is expected to have type
+  gradedKPDobrushinAlpha (↑3) β c_rect A ρ ≤ 1 - γ₀
+in the application
+  gradedKP_dressedCutMid_heatBath_poincare_unconditional hN3 hrN L
+    (FaithfulGaugeCarrier.continuous_wilsonPlaq (sunFaithfulGaugeCarrier 3 (Nat.le_succ 2)))
+    (fun g ↦ abs_charPlaq_le_dim (SUNGroup 3) (sunFaithfulGaugeCarrier 3 (Nat.le_succ 2)).rep g) β c_rect hA hρ0 hρ1
+    hγ₀_0 hγ₀_1 halpha_weak
+LEAN_RC=1

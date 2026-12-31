@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HubbardStratonovichQuadShellMGF4D/HubbardStratonovichQuadShellMGF4DForged3.lean:29:33: error: Application type mismatch: The argument
+  ha_bad
+has type
+  a ≤ 0
+but is expected to have type
+  0 ≤ a
+in the application
+  hubbard_stratonovich_exp_sq_eq ha_bad
+LEAN_RC=1

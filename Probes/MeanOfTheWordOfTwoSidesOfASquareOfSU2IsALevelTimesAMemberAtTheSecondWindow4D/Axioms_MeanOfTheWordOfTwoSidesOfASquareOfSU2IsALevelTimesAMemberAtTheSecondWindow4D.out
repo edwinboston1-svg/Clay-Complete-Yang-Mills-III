@@ -1,0 +1,10 @@
+'Aperanton.LevelOfTwoSidesOfASquare4D.mul_abs_pair_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfTwoSidesOfASquare4D.two_sides_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfTwoSidesOfASquare4D.pairing_core_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfTwoSidesOfASquare4D.su2_two_links_pairing_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelOfTwoSidesOfASquare4D.su2_two_links_mean_eq_level_mul_member' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

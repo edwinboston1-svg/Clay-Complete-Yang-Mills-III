@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdSublevelSuperExpSlopeAndFeynmanHellmann4D/ColdSublevelSuperExpSlopeAndFeynmanHellmann4DForged3.lean:29:2: error: Type mismatch
+  sum_mul_log_inv_le_shannon Finset.univ x hx_nn hS_pos
+has type
+  ∑ i, x i * Real.log (1 / x i) ≤ (∑ i, x i) * Real.log (↑Finset.univ.card / ∑ i, x i)
+but is expected to have type
+  ∑ i, x i * Real.log (1 / x i) ≤ (∑ i, x i) * Real.log (1 / ∑ i, x i)
+LEAN_RC=1

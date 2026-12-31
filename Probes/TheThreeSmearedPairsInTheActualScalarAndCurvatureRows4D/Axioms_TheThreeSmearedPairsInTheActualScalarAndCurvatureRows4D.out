@@ -1,0 +1,24 @@
+'Aperanton.TheThreeSmearedPairsInTheActualScalarAndCurvatureRows4D.reflected_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSmearedPairsInTheActualScalarAndCurvatureRows4D.measured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSmearedPairsInTheActualScalarAndCurvatureRows4D.measured_smear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSmearedPairsInTheActualScalarAndCurvatureRows4D.direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSmearedPairsInTheActualScalarAndCurvatureRows4D.centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSmearedPairsInTheActualScalarAndCurvatureRows4D.center_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSmearedPairsInTheActualScalarAndCurvatureRows4D.read_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSmearedPairsInTheActualScalarAndCurvatureRows4D.measured_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

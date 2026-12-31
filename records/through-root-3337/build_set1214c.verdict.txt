@@ -1,0 +1,55 @@
+the set 1214c: the root build of 2026-12-14 02:56:32 at HEAD d28a2e0b23 plus the modules and their root lines
+CB_RC=0
+37031:Build completed successfully (10598 jobs).
+error lines in the build: 0
+root 1289, KeptWireFatBlockRGKernel4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 12 questions, 12 answers, 12 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1290, MultiscaleWeylMidpointAndStressWardNoetherBridge4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1291, BoostTRDVZeroInteriorEntropyAndSchur4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1292, MetricLipschitzDobrushinAndS3Meridian4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 12 questions, 12 answers, 12 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1293, KantorovichDobrushinAndS3Hessian4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1294, UVBrillingerCumulantAndGoodEventAF4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1295, SquareRootPlaquetteCurvatureAndTask6Fix4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1296, PeriodicWalshTwistAndSUNFrustratedBarrier4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1297, StapledPolymerTwoLoopTrajectoryAndTransfer4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1298, CentrelessFluxVoidAndE8Group4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1299, Su2HeatBathTuran: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 21 questions, 21 answers, 21 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1300, AdaptiveResolventAndFrobeniusSphereDominance4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1301, MultiChannelTensorSO4Dim6Suppression4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1302, PerfectDecimationBesselConcavityAndBCStarNematic4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1303, ColdStepContractReading4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1304, MCLU4aAndUrsellBridge: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1305, FluxSurfaceGasStarTableAndColdWindowStatement4D: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 14 questions, 14 answers, 14 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

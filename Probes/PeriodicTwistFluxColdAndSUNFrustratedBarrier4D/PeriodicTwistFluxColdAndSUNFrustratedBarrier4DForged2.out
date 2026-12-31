@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PeriodicTwistFluxColdAndSUNFrustratedBarrier4D/PeriodicTwistFluxColdAndSUNFrustratedBarrier4DForged2.lean:31:51: error: Application type mismatch: The argument
+  hB
+has type
+  SectorCold (secH SU2Group su2FundRep β L su2Twist) (secF SU2Group su2FundRep β L su2Twist) 0 (1 / 159)
+but is expected to have type
+  SectorCold (secH SU2Group su2FundRep β L su2Twist) (secF SU2Group su2FundRep β L su2Twist) 0 (1 / 160)
+in the application
+  su2_cold80_of_neutralCold160_and_fluxSum325 hβ L hB
+LEAN_RC=1

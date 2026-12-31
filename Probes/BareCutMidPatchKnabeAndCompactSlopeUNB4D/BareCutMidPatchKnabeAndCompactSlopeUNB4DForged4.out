@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BareCutMidPatchKnabeAndCompactSlopeUNB4D/BareCutMidPatchKnabeAndCompactSlopeUNB4DForged4.lean:66:29: error: Application type mismatch: The argument
+  hf_triv_gi
+has type
+  ∀ (U : Link4D N → SU2Group), f (gaugeTransform4D (fun x ↦ 1) U) = f U
+but is expected to have type
+  IsGaugeInvariantObs f
+in the application
+  knabe_gaugeInv_bareCutMidSlab_poincare_thirtySix_div_m (Nat.le_add_left 2 35) hmN
+    (continuous_charPlaq SU2Group su2FundRep) (charPlaq_conj SU2Group su2FundRep)
+    (fun g ↦ abs_charPlaq_le_dim SU2Group su2FundRep g) β τ u hpatch_gi hΓ_ge hf hf_triv_gi
+LEAN_RC=1

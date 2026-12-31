@@ -1,0 +1,51 @@
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.test_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.test_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.test_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.test_domination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.onCut' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.test_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.cut_outside' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.cut_distance' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.test_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.test_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.projected_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.projected_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.angularMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.angular_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.conditional_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D.uniform_conditional_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

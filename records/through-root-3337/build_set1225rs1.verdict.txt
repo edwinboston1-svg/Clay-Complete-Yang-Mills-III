@@ -1,0 +1,8 @@
+TheUnnormalizedWilsonSeamAfterRadialCancellationOnEveryPlane4D. start 2026-12-25 20:09:43 at 10b87ef253
+CB_RC=0 (lake build Aperanton.TheUnnormalizedWilsonSeamAfterRadialCancellationOnEveryPlane4D)
+✔ [10514/10514] Built Aperanton.TheUnnormalizedWilsonSeamAfterRadialCancellationOnEveryPlane4D (212s)
+Build completed successfully (10514 jobs).
+2673 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs1.out)
+Axiom probe LEAN_RC=0. 22 answers. 21 within [propext, Classical.choice, Quot.sound], 1 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs1.fg.lean.
+SHA256 9c7f607bdd2690acad4d47eedaf311d6e3ee046b9d0ce79d4fe05b76a8276474

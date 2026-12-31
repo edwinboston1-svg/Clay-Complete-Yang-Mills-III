@@ -1,0 +1,31 @@
+/-
+Copyright (c) 2026 Edwin Boston. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Edwin Boston
+-/
+import Aperanton.All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D
+
+set_option autoImplicit false
+
+namespace Aperanton.All20SubtractedTowerWeibullProbe
+
+open Filter Set Topology MeasureTheory
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
+open Aperanton.LatticeGaugeModel4D Aperanton.Peristrophe
+open Aperanton.CompactSimpleGaugeData4D Aperanton.SimpleLieMatrixReduction4D
+open Aperanton.TwoLoopRescaledSchedule4D
+open Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D
+open Aperanton.All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D
+
+#check @faithfulCarrier_shifted_plaqDeficit_mgf_and_moments_evenBox
+#check @all20_faithfulCarrier_subtractedPlaqCombo_subWeibull_mgf_evenBox
+#check @all20_faithfulCarrier_dual_and_stress_moment_dichotomy_evenBox
+#check @one_add_log_div_antitone_on_Ici_one
+#check @abs_connSiteCumulant4_le_four_fourth_moment
+#check @schedule_quintic_invSpacing_ceiling_of_condPlanarSquare
+#check @dyadicLastColdSchedule_quintic_bound_and_meanSubtractedTower_laws
+#check @zero_beta_pseudoscalar_disjoint_twoPoint_eq_zero
+#check @zero_beta_pseudoscalar_reflPair_eventually_zero
+
+
+end Aperanton.All20SubtractedTowerWeibullProbe

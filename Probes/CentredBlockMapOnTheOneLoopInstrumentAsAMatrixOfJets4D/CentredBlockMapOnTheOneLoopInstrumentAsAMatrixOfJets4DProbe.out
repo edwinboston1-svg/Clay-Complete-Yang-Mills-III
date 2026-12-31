@@ -1,0 +1,6 @@
+'Aperanton.CentredBlockMapOnTheInstrumentProbe.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredBlockMapOnTheInstrumentProbe.ka2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredBlockMapOnTheInstrumentProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredBlockMapOnTheInstrumentProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredBlockMapOnTheInstrumentProbe.ka5' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

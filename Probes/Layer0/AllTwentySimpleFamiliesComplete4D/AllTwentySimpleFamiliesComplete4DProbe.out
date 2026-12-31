@@ -1,0 +1,22 @@
+'Aperanton.Probes.Layer0.AllTwentySimpleFamiliesComplete4D.k1_card20_and_simplyConnected_concrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.AllTwentySimpleFamiliesComplete4D.k2_quotient_not_simplyConnected_and_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.AllTwentySimpleFamiliesComplete4D.k3_psu3_simplyConnected_cover_and_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.AllTwentySimpleFamiliesComplete4D.k4_arbitrary_simple_faithful_and_univCover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.AllTwentySimpleFamiliesComplete4D.k5_every_compactSimpleGaugeFamily_realized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.AllTwentySimpleFamiliesComplete4D.k6_all20_ymExpect4D_gauge_inv_and_pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.AllTwentySimpleFamiliesComplete4D.k7_so2_and_su2Prod_exclusions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

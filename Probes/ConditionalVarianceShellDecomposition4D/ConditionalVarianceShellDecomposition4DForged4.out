@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConditionalVarianceShellDecomposition4D/ConditionalVarianceShellDecomposition4DForged4.lean:41:70: error: Application type mismatch: The argument
+  hR_bad
+has type
+  0 ≤ R
+but is expected to have type
+  1 ≤ R
+in the application
+  @ymExpect4D_sq_annulusCondCentred_eq_weighted_shells G ?m.270 inst✝⁷ ?m.272 ?m.273 ?m.274 ?m.275 ?m.276 ?m.277 s hs β
+    ?m.279 R ?m.280 hR_bad
+LEAN_RC=1

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubExpMGFFourLayerMasterWeld4D/SubExpMGFFourLayerMasterWeld4DForged6.lean:133:13: error: Application type mismatch: The argument
+  hψ_bdd_bad
+has type
+  ∀ (α : FullChannelIdx4D) (U : Link4D (cube4 (twoLoopTorusSide M₁ K 0)) → G_sc), |ψ_sc α 0 0 U| ≤ B_raw α 0
+but is expected to have type
+  ∀ (α : FullChannelIdx4D) (m : ℕ) (U : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → G_sc), |ψ_sc α m 0 U| ≤ B_raw α m
+in the application
+  mcJointWeibull_shell_and_e0prime_of_annulus_mgf F_sc hℓ hγ_lf hM_mgf hr_uv K hK_top β_sc r_max hr_zero L_weib p_uv
+    c_amp c_weib B_raw hc_weib hB_nn hB_sub ψ_sc hψ_cont hψ_shift hψ_bdd_bad
+LEAN_RC=1

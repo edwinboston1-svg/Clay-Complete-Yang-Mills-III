@@ -1,0 +1,82 @@
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.recover_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.iterate_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.centered_iterates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.energy_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.all_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.matrixElement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.all_times_of_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.VacuumEstimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.finite_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.physical_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.all_times_of_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.uniform_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.at_stopped_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.log_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.exact_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.every_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.window_every_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.every_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.wide_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.independent_pair_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.seed_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.periodic_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.every_smaller_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.every_dyadic_ancestor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.crossing_before_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTimesForTheCenteredWilsonTransferAtOneColdBox4D.side_two_of_winding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

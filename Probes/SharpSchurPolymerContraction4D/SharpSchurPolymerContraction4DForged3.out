@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SharpSchurPolymerContraction4D/SharpSchurPolymerContraction4DForged3.lean:37:2: error: Type mismatch
+  (sharpNonTree_reblock_banach_half_contract (boxFull4D_double_eq L_c) K_old).right.left
+has type
+  polymerBanachNorm (sharpNonTreeCTRate aBlockUV / 2) (torusSpan4D (boxFull4D L_c))
+      (reblockPolymerActivity ⋯ sharpReblockPatchRadius K_old) ≤
+    1 / 2 * polymerBanachNorm (sharpNonTreeCTRate aBlockUV / 2) (torusSpan4D (boxFull4D (2 * L_c))) K_old
+but is expected to have type
+  polymerBanachNorm (sharpNonTreeCTRate aBlockUV / 2) (torusSpan4D (boxFull4D L_c))
+      (reblockPolymerActivity ⋯ sharpReblockPatchRadius K_old) ≤
+    1 / 4 * polymerBanachNorm (sharpNonTreeCTRate aBlockUV / 2) (torusSpan4D (boxFull4D (2 * L_c))) K_old
+LEAN_RC=1

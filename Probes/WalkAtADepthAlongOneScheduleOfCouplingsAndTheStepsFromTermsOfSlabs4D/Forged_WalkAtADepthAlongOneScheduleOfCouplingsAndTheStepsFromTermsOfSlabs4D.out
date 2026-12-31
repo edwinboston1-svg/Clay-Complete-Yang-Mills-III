@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D/Forged_WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D.lean:35:58: error: Application type mismatch: The argument
+  hb
+has type
+  ∀ (k : ℕ), b k ≤ b (k + 1)
+but is expected to have type
+  ∀ (B : ℝ), ∃ k, B ≤ b k
+in the application
+  unboundedCold_of_two_deep_step_along_schedule C J b hM₀ hb
+LEAN_RC=1

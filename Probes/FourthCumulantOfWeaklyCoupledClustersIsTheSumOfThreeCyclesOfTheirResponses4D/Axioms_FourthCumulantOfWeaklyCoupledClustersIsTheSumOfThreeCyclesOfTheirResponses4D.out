@@ -1,0 +1,220 @@
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairFst' depends on axioms: [propext]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairSnd' depends on axioms: [propext]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairFst_ne_pairSnd' depends on axioms: [propext]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairEnds' depends on axioms: [propext]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairLeg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.legNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.legIdx' depends on axioms: [propext]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairEnds_le_one' depends on axioms: [propext]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_pairEnds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairLeg_of_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairLeg_of_no_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.prod_pairLeg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairForm_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairForm_zero_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairForm_zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.coupling_pairLeg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.modelVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.modelWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.modelLeg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.signDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_modelWeight_seen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_modelWeight_unseen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_model_seen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.signDiff_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.signDiff_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.signDiff_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.Response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.Response.word_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.Response.word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.Response.abs_mean_sub_response_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.integral_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.word_eq_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.Response.unseen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_prod_mul_coupling_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.ends_of_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.prod_words_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.orderTerm_eq_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.curSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.curSum_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.curSum_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.curSum_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.curSum_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.signDiff_curSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.fourSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.fourSum_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.fourSum_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.fourSum_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairCycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.clusterSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.clusterSum_seen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.clusterSum_unseen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.fourEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_fin_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_model_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.clusterSum_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.clusterSum_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairSum_vec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairEntry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.coupling_eq_pairSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_model_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_model_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_model_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.pairNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.currentNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.clusterSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_clusterSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.nearFun_of_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.clusterLaw_of_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.orderTerm_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.orderTerm_four_sub_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.sum_cycles_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.ClusterLaw.abs_cov_sub_response_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfWeaklyCoupledClustersIsTheSumOfThreeCyclesOfTheirResponses4D.ClusterLaw.abs_cumFour_sub_cycles_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RegionalFourPointInnerSideStep4D/Forged_RegionalFourPointInnerSideStep4D.lean:39:2: error: Type mismatch
+  regTreeGaugeIntegral_fourPoint_innerSide G hNf Λ_m Λ_i hdisj hs a β hF hχ hF0 hF_loc Vc C hmix W_o W_o'
+has type
+  regTreeGaugeIntegral G hNf (Λ_m ∪ Λ_i) s a β (fun U => F U * χ U) Vc W_o *
+      regTreeGaugeIntegral G hNf (Λ_m ∪ Λ_i) s a β χ Vc W_o' ≤
+    C *
+      (regTreeGaugeIntegral G hNf (Λ_m ∪ Λ_i) s a β (fun U => F U * χ U) Vc W_o' *
+        regTreeGaugeIntegral G hNf (Λ_m ∪ Λ_i) s a β χ Vc W_o)
+but is expected to have type
+  regTreeGaugeIntegral G hNf (Λ_m ∪ Λ_i) s a β (fun U => F U * χ U) Vc W_o *
+      regTreeGaugeIntegral G hNf (Λ_m ∪ Λ_i) s a β χ Vc W_o' ≤
+    C / 2 *
+      (regTreeGaugeIntegral G hNf (Λ_m ∪ Λ_i) s a β (fun U => F U * χ U) Vc W_o' *
+        regTreeGaugeIntegral G hNf (Λ_m ∪ Λ_i) s a β χ Vc W_o)
+LEAN_RC=1

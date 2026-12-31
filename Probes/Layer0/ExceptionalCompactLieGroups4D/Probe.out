@@ -1,0 +1,22 @@
+'Aperanton.Probes.Layer0.ExceptionalCompactLieGroups4D.k1_lie_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.ExceptionalCompactLieGroups4D.k2_carrier_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.ExceptionalCompactLieGroups4D.k3_centre_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.ExceptionalCompactLieGroups4D.k4_kernel_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.ExceptionalCompactLieGroups4D.k5_haar_pushforwards' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.ExceptionalCompactLieGroups4D.k6_plaquette_bound_for_every_exceptional_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Probes.Layer0.ExceptionalCompactLieGroups4D.k7_exclusions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

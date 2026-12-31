@@ -1,0 +1,7 @@
+the set 1224rw: the build of the module of 2026-12-27 04:39:50 at HEAD 74c0544d94; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D)
+18189:✔ [10371/10371] Built Aperanton.RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D (50s)
+18190:Build completed successfully (10371 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2915 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224rw.out)
+RepairsAtIsolatedPlacesLeaveARegionCleanOrUntouched4D: probe LEAN_RC=0, 43 questions, 43 answers, 43 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

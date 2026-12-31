@@ -1,0 +1,7 @@
+'Aperanton.WilsonEnergy.totalDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEnergy.temporalEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEnergy.totalDegree_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEnergy.sum_stepMat_inl_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEnergy.trace_joint_factorial_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEnergy.trace_temporalEnergy_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BallInteriorGaugeAndAnisotropicCubeSubGamma4D/BallInteriorGaugeAndAnisotropicCubeSubGamma4DForged2.lean:36:70: error: Application type mismatch: The last
+  hr_pos
+argument has type
+  0 < r_sf
+but is expected to have type
+  √↑(lieDimSubgroup H hClosed) * r_sf < haarChartRadius H hClosed
+in the application
+  probHaar_leftMul_expCube_eq_cubeIterIntegral H hClosed g₀ hf hr_pos hr_pos
+LEAN_RC=1

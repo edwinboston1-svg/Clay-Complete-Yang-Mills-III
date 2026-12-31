@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WeitzenbockLatticeGreenTent4D/WeitzenbockLatticeGreenTent4DForged1.lean:34:30: error: Application type mismatch: The argument
+  μ
+has type
+  Fin 4
+of sort `Type` but is expected to have type
+  ∀ (a b : Fin 4) (y : SiteZ4), F b a y = -F a b y
+of sort `Prop` in the application
+  weitzenbock_skewTwoFormZ4 F μ
+LEAN_RC=1

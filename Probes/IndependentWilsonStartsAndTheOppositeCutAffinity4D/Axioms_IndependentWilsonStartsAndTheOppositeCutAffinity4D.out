@@ -1,0 +1,76 @@
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.rowMass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.continuous_rowMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.transition_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.start_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.short_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.starts_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.continuous_affinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.affinity_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.affinity_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.density_times_affinity_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.integral_affinity_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.full_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.wilsonStarts_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.wilsonAffinity_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.wilsonAffinity_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.wilson_integral_affinity_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.wilsonAffinity_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.full_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.rowMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.transition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.starts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.affinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.wilsonStarts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IndependentWilsonStartsAndTheOppositeCutAffinity4D.wilsonAffinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

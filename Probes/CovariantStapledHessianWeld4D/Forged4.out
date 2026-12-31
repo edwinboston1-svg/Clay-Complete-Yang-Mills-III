@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovariantStapledHessianWeld4D/Forged4.lean:40:2: error: Type mismatch
+  (stapledBlockKer_hessian_walsh_coercive su2IsCompactConnectedSimpleLieGroup (fun x ↦ rfl) hβ ha U_bg hX hfiber hY hF
+          hA hM₀ hA_le1 hM₀_le hF_bdd hA_bdd hX_bdd hY_bdd).right.right.left
+has type
+  β * totalLieWalshNormSq su2IsCompactConnectedSimpleLieGroup X -
+      720 * β * (F_bg + A_bg + M₀) * ∑ e, frobNorm (X e) ^ 2 ≤
+    wilsonAction4D (matrixPlaq su2IsCompactConnectedSimpleLieGroup) β U_bg -
+        wilsonAction4D (matrixPlaq su2IsCompactConnectedSimpleLieGroup) β
+          (bgMulExpCarrierRange su2IsCompactConnectedSimpleLieGroup U_bg X hX) -
+      β * wilsonBgLinearDrift su2IsCompactConnectedSimpleLieGroup U_bg X
+but is expected to have type
+  let L := su2IsCompactConnectedSimpleLieGroup;
+  let U := bgMulExpCarrierRange L U_bg X hX;
+  β * totalLieWalshNormSq L X ≤
+    wilsonAction4D (matrixPlaq L) β U_bg - wilsonAction4D (matrixPlaq L) β U - β * wilsonBgLinearDrift L U_bg X
+LEAN_RC=1

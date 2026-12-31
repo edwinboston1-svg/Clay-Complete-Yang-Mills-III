@@ -1,0 +1,7 @@
+the set 1224ve: the build of the module of 2026-12-25 04:44:03 at HEAD a2d656b279, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.CarriesOfTheThreeTowerPairsOfSU2FromStepsAtInfinitelyManyLevels4D)
+18175:✔ [10444/10444] Built Aperanton.CarriesOfTheThreeTowerPairsOfSU2FromStepsAtInfinitelyManyLevels4D (21s)
+18176:Build completed successfully (10444 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2574 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224ve.out)
+CarriesOfTheThreeTowerPairsOfSU2FromStepsAtInfinitelyManyLevels4D: no probe and no forged claim were run.

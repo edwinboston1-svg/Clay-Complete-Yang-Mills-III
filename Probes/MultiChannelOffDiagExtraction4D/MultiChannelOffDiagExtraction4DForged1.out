@@ -1,0 +1,20 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelOffDiagExtraction4D/MultiChannelOffDiagExtraction4DForged1.lean:44:29: error: Application type mismatch: The argument
+  hM_bad
+has type
+  ∀ (n : ℕ) (αs : Fin n → ι) {δ : ℝ},
+    0 < δ →
+      ∀ᶠ (m : ℕ) in atTop,
+        ∀ y ∈ offDiagShell4D n δ,
+          y ∈ ballN n (↑(N_lat m) * a_lat m / 4) →
+            |latticeMixedSiteCorr s (β_lat m + 1) (cube4 (N_lat m)) (a_lat m) n (fun i ↦ φ_m (αs i) m) y| ≤
+              M_shell n αs δ
+but is expected to have type
+  ∀ (n : ℕ) (αs : Fin n → ι) {δ : ℝ},
+    0 < δ →
+      ∀ᶠ (m : ℕ) in atTop,
+        ∀ y ∈ offDiagShell4D n δ,
+          y ∈ ballN n (↑(N_lat m) * a_lat m / 4) →
+            |latticeMixedSiteCorr s (β_lat m) (cube4 (N_lat m)) (a_lat m) n (fun i ↦ φ_m (αs i) m) y| ≤ M_shell n αs δ
+in the application
+  exists_subseq_mixed_offDiag_limit N_lat a_lat β_lat ha_pos ha_zero hIR hs φ_m hcont hcov M_shell hM_bad
+LEAN_RC=1

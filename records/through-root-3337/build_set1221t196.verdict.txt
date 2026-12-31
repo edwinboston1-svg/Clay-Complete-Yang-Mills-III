@@ -1,0 +1,8 @@
+the set 1221t196: the root build of 2026-12-21 01:16:41 at HEAD ba5f0c8162 plus the module and its root line
+CB_RC=0
+37105:✔ [11231/11232] Built Aperanton (20s)
+37106:Build completed successfully (11232 jobs).
+error lines in the build: 0
+root 1939, AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D: 37104:✔ [11230/11232] Built Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 14 questions, 14 answers, 14 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

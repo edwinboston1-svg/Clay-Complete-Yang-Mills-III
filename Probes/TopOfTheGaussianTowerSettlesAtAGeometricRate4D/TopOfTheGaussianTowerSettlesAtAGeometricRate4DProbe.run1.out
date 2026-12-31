@@ -1,0 +1,19 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TopOfTheGaussianTowerSettlesAtAGeometricRate4D/TopOfTheGaussianTowerSettlesAtAGeometricRate4DProbe.lean:48:13: warning: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_smul, Matrix.one_mul, Matrix.mul_one, smul_smul, ← add_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TopOfTheGaussianTowerSettlesAtAGeometricRate4D/TopOfTheGaussianTowerSettlesAtAGeometricRate4DProbe.lean:48:47: warning: This simp argument is unused:
+  Matrix.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.smul_mul, Matrix.mul_smul, Matrix.mul_one, smul_smul, ← add_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Aperanton.TopSettlesProbe.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TopSettlesProbe.ka2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TopSettlesProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TopSettlesProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

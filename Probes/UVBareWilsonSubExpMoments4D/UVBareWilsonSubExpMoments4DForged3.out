@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVBareWilsonSubExpMoments4D/UVBareWilsonSubExpMoments4DForged3.lean:37:12: error: Application type mismatch: The argument
+  hRM_bad
+has type
+  R + 1 ≤ 2 * m_half
+but is expected to have type
+  R + 1 < 2 * m_half
+in the application
+  hf1 hRM_bad
+LEAN_RC=1

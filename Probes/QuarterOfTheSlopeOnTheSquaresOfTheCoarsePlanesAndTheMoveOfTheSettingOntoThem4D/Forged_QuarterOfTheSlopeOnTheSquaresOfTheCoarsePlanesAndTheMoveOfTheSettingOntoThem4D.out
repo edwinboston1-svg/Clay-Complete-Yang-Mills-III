@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D/Forged_QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.lean:29:55: error: Application type mismatch: The argument
+  hw
+has type
+  ∀ t ∈ Set.Ioo 0 1, moveCurv G s β N t ≤ w
+but is expected to have type
+  ∀ t ∈ Set.Ioo 0 1, -w ≤ moveCurv G s β N t
+in the application
+  swapDefect4D_le_convLog_of_le_moveCurv G hs hsc hβ N hw
+LEAN_RC=1

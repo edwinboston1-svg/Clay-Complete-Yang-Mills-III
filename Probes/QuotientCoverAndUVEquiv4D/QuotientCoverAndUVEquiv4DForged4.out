@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientCoverAndUVEquiv4D/QuotientCoverAndUVEquiv4DForged4.lean:35:22: error: Application type mismatch: The argument
+  hker_bad
+has type
+  (↑π.ker).Countable
+but is expected to have type
+  (↑π.ker).Finite
+in the application
+  lieTangent_finrank_eq_of_finite_ker_surjective H₁ hClosed₁ H₂ hClosed₂ π hπ_cont hπ_surj hker_bad
+LEAN_RC=1

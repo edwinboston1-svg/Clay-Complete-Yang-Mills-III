@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HelfferSjostrandZeroVarianceBEL4D/HelfferSjostrandZeroVarianceBEL4DForged2.lean:33:31: error: Application type mismatch: The argument
+  hc_S_bad
+has type
+  0 ≤ c_S
+but is expected to have type
+  0 < c_S
+in the application
+  helfferSjostrand_oneLoop_score_contraction idR idR zR zR hC hD hCD idR hLinv idR hQ hc_S_bad
+LEAN_RC=1

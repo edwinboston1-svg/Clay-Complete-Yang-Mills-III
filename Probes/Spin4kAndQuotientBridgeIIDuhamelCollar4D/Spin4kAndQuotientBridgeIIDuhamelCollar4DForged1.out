@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Spin4kAndQuotientBridgeIIDuhamelCollar4D/Spin4kAndQuotientBridgeIIDuhamelCollar4DForged1.lean:78:88: error: Application type mismatch: The argument
+  hsurj
+has type
+  Function.Surjective ⇑π_G
+but is expected to have type
+  ∀ (z : ↥π_G.ker), z = 1
+in the application
+  trivialKer_bridgeI_monopole_coset_vanish_and_pureRepDiff F_sc L π_G hπG_cont hπG_haar hsurj
+LEAN_RC=1

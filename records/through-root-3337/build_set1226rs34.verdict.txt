@@ -1,0 +1,8 @@
+ClusteringOfTheActionVarianceOnTheWilsonHalfBox4D. start 2026-12-26 03:07:05 at c49c89427f
+CB_RC=0 (lake build Aperanton.ClusteringOfTheActionVarianceOnTheWilsonHalfBox4D)
+✔ [10517/10517] Built Aperanton.ClusteringOfTheActionVarianceOnTheWilsonHalfBox4D (20s)
+Build completed successfully (10517 jobs).
+2736 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs34.out)
+Axiom probe LEAN_RC=0. 5 answers. 5 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs34.fg.lean.
+SHA256 6c5222d2d66e6848b4bbb37a12c50325c661ed4828d8fe9c29c05c69a9796a4a

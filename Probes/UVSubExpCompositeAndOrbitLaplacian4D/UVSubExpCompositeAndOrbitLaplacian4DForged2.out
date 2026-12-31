@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSubExpCompositeAndOrbitLaplacian4D/UVSubExpCompositeAndOrbitLaplacian4DForged2.lean:27:12: error: Application type mismatch: The argument
+  hskew_bad
+has type
+  (ξ 0)ᴴ = -ξ 0
+but is expected to have type
+  (ξ 0).trace = 0
+in the application
+  hf1 hskew_bad
+LEAN_RC=1

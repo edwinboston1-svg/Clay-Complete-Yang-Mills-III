@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientSheetInvariantAndCurvedBridge4D/QuotientSheetInvariantAndCurvedBridge4DForged4.lean:42:12: error: Application type mismatch: The argument
+  hdisj_bad
+has type
+  ∀ (j : Fin 2), j = j
+but is expected to have type
+  ∀ (i₁ i₂ : Fin 2),
+    i₁ ≠ i₂ → ∀ (p : Plaquette4D (cube4 8)), relBoxPlaqPred 8 2 (z_out i₁) p → ¬relBoxPlaqPred 8 2 (z_out i₂) p
+in the application
+  hfn hdisj_bad
+LEAN_RC=1

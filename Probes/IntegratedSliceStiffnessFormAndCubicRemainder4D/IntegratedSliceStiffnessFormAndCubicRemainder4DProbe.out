@@ -1,0 +1,10 @@
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainderProbe.probe_smoothMode_schur_vs_maxwell_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainderProbe.probe_twoDim_gaussianBed_zero_anharmonicCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainderProbe.probe_su2_twoRung_contactStiffness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

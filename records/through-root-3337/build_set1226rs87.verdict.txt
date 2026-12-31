@@ -1,0 +1,8 @@
+HaarVarianceOfTheFirstOffPlaneHitAtEveryBlockedWilsonLevel4D. start 2026-12-26 19:44:22 d185fce394.
+CB_RC=0 (lake build Aperanton.HaarVarianceOfTheFirstOffPlaneHitAtEveryBlockedWilsonLevel4D)
+✔ [10332/10333] Built Aperanton.HaarVarianceOfTheFirstOffPlaneHitAtEveryBlockedWilsonLevel4D (36s)
+Build completed successfully (10333 jobs).
+2863 imports through this entry. Checked in one joint file based on 3385500d70 with roots through the repeated moment result. LEAN_RC=0. Import prefix SHA256 f5a11917d2ee71c3f3d8cf2793e8da6ad8643e44565adad0be97215a06c82902
+Axiom probe LEAN_RC=0. 2 answers. 2 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the six diagonal Haar variances are replaced by three.
+SHA256 0c0290ae451e7816dd8dd731b66a100a8c307ac9e99beecddf7740c2f8dfb0fe

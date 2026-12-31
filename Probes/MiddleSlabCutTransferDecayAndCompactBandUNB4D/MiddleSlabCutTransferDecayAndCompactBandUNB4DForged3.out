@@ -1,0 +1,65 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MiddleSlabCutTransferDecayAndCompactBandUNB4D/MiddleSlabCutTransferDecayAndCompactBandUNB4DForged3.lean:69:58: error: Type mismatch
+  hgap_bad hB
+has type
+  ∃ J_B γ_B C_sw,
+    J_B.Infinite ∧
+      0 < γ_B ∧
+        0 < C_sw ∧
+          ∀ k ∈ J_B,
+            ∀ (m : ℕ) (hm : 0 < m) [inst : NeZero (m + 1)],
+              m + 1 = 2 ^ k * M →
+                ∀ (β : ℝ),
+                  lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * M) ≤ β →
+                    β ≤ B →
+                      swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤
+                          1 / 90 →
+                        (∀ r < m / 4 - 1,
+                            ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                (cons4 (m + 1) (spaceSides m))
+                                (condExpCollarDepth SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                  (spaceSides m) m r
+                                  (middleHalfSlabAvgPlaq SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+                                    m hm)) ≤
+                              Real.exp (-2 * γ_B) *
+                                ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                  (cons4 (m + 1) (spaceSides m))
+                                  (condExpCollarDepth SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                    (spaceSides m) m (r + 1)
+                                    (middleHalfSlabAvgPlaq SU2Group
+                                      su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq m hm))) ∧
+                          ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                              (cons4 (m + 1) (spaceSides m))
+                              (swapInner su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (spaceSides m) m) ≤
+                            C_sw * ↑(2 ^ k * M) ^ 8
+but is expected to have type
+  ∃ J_B γ_B C_sw,
+    J_B.Infinite ∧
+      0 < γ_B ∧
+        0 < C_sw ∧
+          ∀ k ∈ J_B,
+            ∀ (m : ℕ) (hm : 0 < m) [inst : NeZero (m + 1)],
+              m + 1 = 2 ^ k * M →
+                ∀ (β : ℝ),
+                  lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * M) ≤ β →
+                    β ≤ B →
+                      swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤
+                          1 / 75 →
+                        (∀ r < m / 4 - 1,
+                            ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                (cons4 (m + 1) (spaceSides m))
+                                (condExpCollarDepth SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                  (spaceSides m) m r
+                                  (middleHalfSlabAvgPlaq SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+                                    m hm)) ≤
+                              Real.exp (-2 * γ_B) *
+                                ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                  (cons4 (m + 1) (spaceSides m))
+                                  (condExpCollarDepth SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                                    (spaceSides m) m (r + 1)
+                                    (middleHalfSlabAvgPlaq SU2Group
+                                      su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq m hm))) ∧
+                          ymVar4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                              (cons4 (m + 1) (spaceSides m))
+                              (swapInner su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (spaceSides m) m) ≤
+                            C_sw * ↑(2 ^ k * M) ^ 8
+LEAN_RC=1

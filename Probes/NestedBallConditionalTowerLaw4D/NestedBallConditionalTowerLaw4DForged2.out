@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NestedBallConditionalTowerLaw4D/NestedBallConditionalTowerLaw4DForged2.lean:33:56: error: Application type mismatch: The argument
+  h0_bad
+has type
+  (ymExpect4D G s β N fun U ↦ D U) = 0
+but is expected to have type
+  (ymExpect4D G s β N fun U ↦ D U * D U) = 0
+in the application
+  eq_zero_of_ymExpect4D_sq_eq_zero G hs β N hD h0_bad
+LEAN_RC=1

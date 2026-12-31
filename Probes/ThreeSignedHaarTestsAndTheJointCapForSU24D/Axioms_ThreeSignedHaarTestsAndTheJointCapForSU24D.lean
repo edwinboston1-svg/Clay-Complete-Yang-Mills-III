@@ -1,0 +1,5 @@
+import Aperanton.ThreeSignedHaarTestsAndTheJointCapForSU24D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ThreeSignedHaarTestsAndTheJointCapForSU24D.su2_from_windows_and_three_smearings

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HubbardStratonovichQuadShellMGF4D/HubbardStratonovichQuadShellMGF4DForged1.lean:36:77: error: Application type mismatch: The argument
+  hpole_bad
+has type
+  4 * a * 1 ^ 2 ≤ 2
+but is expected to have type
+  4 * a * 1 ^ 2 < 1
+in the application
+  indicator_subgaussian_sq_mgf_le (Measure.dirac 0) MeasurableSet.univ measurable_const
+    (fun x x_1 ↦ le_trans (le_of_eq abs_zero) zero_le_one) hsubg ha hpole_bad
+LEAN_RC=1

@@ -1,0 +1,8 @@
+root 1133, PositivityOfTheSectorMatrixFromTheGramRelationAndTheTranspose4D: the root build of 2026-12-10 19:09:46 at HEAD 1cdf85cfab plus the module and its root line
+CB_RC=0
+37140:✔ [10424/10426] Built Aperanton.PositivityOfTheSectorMatrixFromTheGramRelationAndTheTranspose4D (17s)
+37141:✔ [10425/10426] Built Aperanton (16s)
+37142:Build completed successfully (10426 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 6 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

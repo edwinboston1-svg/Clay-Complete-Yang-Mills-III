@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulTwoLoopScheduleAndStaggeredSchur4D/FaithfulTwoLoopScheduleAndStaggeredSchur4DForged3.lean:16:2: error: Type mismatch
+  (staggeredTransverseMode_schur_lt_plaq_and_rect_zero L_c).right.right.right.right.right.left
+has type
+  treeSchurQuadForm aBlockUV (staggeredTransverseMode L_c) ≤ 256 * ↑L_c ^ 4
+but is expected to have type
+  treeSchurQuadForm aBlockUV (staggeredTransverseMode L_c) ≤ 128 * ↑L_c ^ 4
+LEAN_RC=1

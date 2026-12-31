@@ -1,0 +1,8 @@
+TheSignedWilsonActionIncrementThroughFourArcsAndTheirPinnedCovariance4D. start 2026-12-26 07:49:32 at 31da9b0326
+CB_RC=0 (lake build Aperanton.TheSignedWilsonActionIncrementThroughFourArcsAndTheirPinnedCovariance4D)
+✔ [10650/10650] Built Aperanton.TheSignedWilsonActionIncrementThroughFourArcsAndTheirPinnedCovariance4D (32s)
+Build completed successfully (10650 jobs).
+2781 registered imports within combined check of 2781. LEAN_RC=0 (rootcheck.set1226rs58.out)
+Axiom probe LEAN_RC=0. 34 answers. 34 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs58.fg.lean in combined control file.
+SHA256 830fde85a76be206347ecd750d32d4682403688ac2e26faa16dfbdb2f42f309c

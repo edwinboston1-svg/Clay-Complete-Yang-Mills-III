@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-13 23:03:34 at HEAD 3e09ebe1a5 plus the changes, 1283 root lines
+modules: OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D
+CB_RC=0
+36989:✔ [10575/10576] Built Aperanton (25s)
+36990:Build completed successfully (10576 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D: LEAN_RC=0, 10 asked, 10 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

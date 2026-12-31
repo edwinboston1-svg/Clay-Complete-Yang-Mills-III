@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SmoothConvexFibreExtensionAndPureUVCollar4D/SmoothConvexFibreExtensionAndPureUVCollar4DForged4.lean:56:49: error: Application type mismatch: The argument
+  hμ_one_sided
+has type
+  μ_true - μ_ext ≤ δ_μ
+but is expected to have type
+  |μ_true - μ_ext| ≤ δ_μ
+in the application
+  smallField_indicator_mgf_of_extended_subgaussian (linkHaar4D SU2Group (cube4 2)) w_true w_ext X G_sf hG hZt_pos
+    hZe_pos hZt_eq hZe_eq hw_true_nn hw_ext_nn hint_t hint_e hint_mgf_e hint_mgf_t hagree hlf_ext hη_half hμ_one_sided
+LEAN_RC=1

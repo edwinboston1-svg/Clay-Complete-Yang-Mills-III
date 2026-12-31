@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D/IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4DForged1.lean:361:15: error: Type mismatch
+  hp_em_bent
+has type
+  ∀ (j k l : Fin 4),
+    j ≠ 0 →
+      k ≠ 0 →
+        l ≠ 0 →
+          p_uv (embedLoopPoly4D (emCovDerivHead j k l)) = p_uv (embedTag4D (CurvatureChannelTag4D.curvQuad 0 1 2 3))
+but is expected to have type
+  ∀ (j k l : Fin 4),
+    j ≠ 0 →
+      k ≠ 0 →
+        l ≠ 0 →
+          p_uv (embedLoopPoly4D (emCovDerivHead j k l)) = p_uv (embedTag4D (CurvatureChannelTag4D.curvQuad 0 1 2 3)) + 1
+LEAN_RC=1

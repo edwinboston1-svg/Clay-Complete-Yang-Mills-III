@@ -1,0 +1,14 @@
+import Aperanton.LevelOfTheSpinOneHalfOfSU2IsAtMostHalfTheTiltAndTheWalksThroughFreeLinks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LevelAtMostHalfTheTilt4D.ballot_le_succ
+#print axioms Aperanton.LevelAtMostHalfTheTilt4D.ballot_add_two_le
+#print axioms Aperanton.LevelAtMostHalfTheTilt4D.ballot_succ_succ_le
+#print axioms Aperanton.LevelAtMostHalfTheTilt4D.tiltPoly_succ_one_le
+#print axioms Aperanton.LevelAtMostHalfTheTilt4D.tiltB_one_le_mul
+#print axioms Aperanton.LevelAtMostHalfTheTilt4D.spinLevel_one_le_half_mul
+#print axioms Aperanton.LevelAtMostHalfTheTilt4D.level_one_four_second_le
+#print axioms Aperanton.LevelAtMostHalfTheTilt4D.level_line_second
+#print axioms Aperanton.LevelAtMostHalfTheTilt4D.integral_square_le_second
+#print axioms Aperanton.LevelAtMostHalfTheTilt4D.choicePart_walkChoice_le_of_free

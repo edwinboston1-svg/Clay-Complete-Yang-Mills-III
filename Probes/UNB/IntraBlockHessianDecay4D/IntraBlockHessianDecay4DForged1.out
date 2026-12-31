@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/IntraBlockHessianDecay4D/IntraBlockHessianDecay4DForged1.lean:67:72: error: Application type mismatch: The argument
+  hZ_h_bad
+has type
+  Real.log
+      (∫ (V : Link4D (boxHalf4D L_c) → G),
+        coarseBoltzmannSmallField G L.carrier.wilsonPlaq L.repDim δ (a * β) β V ∂linkHaar4D G (boxHalf4D L_c)) =
+    -↑(lieDimOf G L) * (1 / 3) * Real.log (β • nonTreeHessMat (boxHalf4D L_c) a + m • 1).det + short_h + long_h
+but is expected to have type
+  Real.log
+      (∫ (V : Link4D (boxHalf4D L_c) → G),
+        coarseBoltzmannSmallField G L.carrier.wilsonPlaq L.repDim δ (a * β) β V ∂linkHaar4D G (boxHalf4D L_c)) =
+    -↑(lieDimOf G L) * (1 / 2) * Real.log (β • nonTreeHessMat (boxHalf4D L_c) a + m • 1).det + short_h + long_h
+in the application
+  hb hLc ha hβ hm hhalf hlift hlong_h hlong_f hZ_h_bad
+LEAN_RC=1

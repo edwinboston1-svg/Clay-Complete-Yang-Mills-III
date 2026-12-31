@@ -1,0 +1,59 @@
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.close_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.nearLinks_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.nearSquares_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.movedSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.mem_movedSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.movedSet_sdiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.onSet_movedSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.sum_movedSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.sum_plaqGap_movedBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.partsData_movedBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.ExchangesParts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.shell_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.smallFour_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.rowMass_level_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.firstRest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.secondRest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.fourthNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.wallNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.smallFour_of_levelAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelFallsWhenTwoFieldsExchangeTheirPartsAnywhereOnTheTorus4D.exchangesParts_of_levelAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D/IdentityCoverLatticeWardAnomalyAndShortDistDischarge4DForged2.lean:48:49: error: Application type mismatch: The argument
+  hz_nn
+has type
+  0 ≤ euclidNorm4 z
+but is expected to have type
+  euclidNorm4 z ≤ movingOctaveRadiusCap ℓ_conf M₁
+in the application
+  movingOctave_powerLog_scaling_and_beta_poly_bound F_sc hℓ hM₁ q_uv hβc B_δ hδ_lo hδ_abs hz_pos hz_nn
+LEAN_RC=1

@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D/Forged_CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.lean:28:42: error(lean.unknownIdentifier): Unknown identifier `pathBlockConf`
+
+Note: It is not possible to treat `pathBlockConf` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D/Forged_CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.lean:31:59: error: Application type mismatch: The argument
+  hpq
+has type
+  p = q
+but is expected to have type
+  ?m.125 ≠ ?m.126
+in the application
+  integral_hol_mul_hol_mul_comp_pathBlockConf hNf hf hg hF hpq
+LEAN_RC=1

@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CompleteTheoryFromTheSparseGridMinimum4D/Forged_CompleteTheoryFromTheSparseGridMinimum4D.lean:38:62: error: Type mismatch
+  trivial
+has type
+  True
+but is expected to have type
+  FourScalarBounds L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ℓ_conf x✝⁴ (fun m => m)
+      (faithfulTwoLoopBetaSchedule (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) x✝² x✝¹) ∧
+    MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.FreeBaseTowerClassLayer3BAtScheduleLimitHyp L
+      (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ℓ_conf x✝⁴ x✝²
+      x✝¹ fun m => m
+LEAN_RC=1

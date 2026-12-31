@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MandatoryCoverTwoPointAndPyramidTransfer4D/MandatoryCoverTwoPointAndPyramidTransfer4DForged4.lean:47:22: error: Application type mismatch: The argument
+  hgood_one_sided
+has type
+  ∀ (i : Fin 2), ∀ p ∈ G_good, g i p - ψ i p ≤ ε_good
+but is expected to have type
+  ∀ (i : Fin 2), ∀ p ∈ G_good, |g i p - ψ i p| ≤ ε_good
+in the application
+  jointTrajExpect_pair_L4_goodEvent_le SU2Group
+    (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su2IsCompactConnectedSimpleLieGroup.carrier) aSeq β₀ (cube4 2)
+    0 hg_cont hψ_cont G_good hG_meas hM4 hε hp hg4 hψ4 hgood_one_sided
+LEAN_RC=1

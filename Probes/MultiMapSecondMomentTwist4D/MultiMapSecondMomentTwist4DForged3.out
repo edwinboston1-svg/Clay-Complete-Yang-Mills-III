@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiMapSecondMomentTwist4D/MultiMapSecondMomentTwist4DForged3.lean:21:54: error: Application type mismatch: The argument
+  hε
+has type
+  0 ≤ ε
+but is expected to have type
+  0 < ε
+in the application
+  (su2_4d_disjointStack_twistRatio_quadratic β).right 2 2 hε
+LEAN_RC=1

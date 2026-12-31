@@ -1,0 +1,43 @@
+Set 1229flow9200. 2026-12-29T02:28:47-05:00, master 152d4126244806f0cfc221d469e6222eed24ebaa at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10716 jobs).
+LAKE_RC=0
+All 3202 imports together. LEAN_RC=0. Root base 152d4126244806f0cfc221d469e6222eed24ebaa.
+511b149a1678d735fde32b57d0497f4a660c28d10a7d822740747b7e6f067d24 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group650/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group650/joined.out
+bc932c9ea2e3501d1e299169ced67e45c41b39db25b3e0cde25c8001257b4606 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group650/build.out
+Root 3202. TheTwoSignsOfTheWilsonPredictionTransportedAcrossAnOrdinaryRing4D
+Under one fixed starting assignment both orders use the same normalized Wilson tilt. Testing both directions and subtracting the common flow leaves the exact nonnegative weight |x-y|/2 + max(0,-xy). The separately normalized ordinary rows give the integral of the squared difference over a weighted sum. At budget w the full five passes cost at most (3w + epsilon/4)n + 3B, with B the integrated charge above the pair threshold. Uniform control of B is open.
+✔ [10716/10716] Built Aperanton.TheTwoSignsOfTheWilsonPredictionTransportedAcrossAnOrdinaryRing4D (22s)
+Built import. 43 public names and 14 inputs, 57 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 10 unchanged statements accepted and 10 type mismatches, LEAN_RC=1. Rejected changes include use the opposite amplitude in the first denominator, reverse the loss, exclude the threshold equality, reverse the opposite-sign charge, discard the unmatched flow, retain a spurious unit at constant signal, reverse the transport estimate, assert equality at the inner wall, change the tilt path, replace the initial assignment in the five passes.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.lean:31:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.lean:35:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.lean:40:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.lean:44:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.lean:50:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.lean:55:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.lean:65:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.lean:71:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.lean:79:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.lean:108:2: error: Type mismatch
+Unfolding the two definitions gave two matched pin identities by reducible definitional equality, checked with Eq.refl. Replacing the inner pin or the mass pin by the second assignment failed this check.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow650/otherEq.lean:37:2: error: pin expression changed
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow650/otherEq.lean:50:2: error: pin expression changed
+The normalized triangular discrimination identity and zero-signal excess specialization passed, LEAN_RC=0.
+6d29ce758da40a1df0b373a0378e0593d6870e1d8abc0641357ee3e135ba1ff9 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/trial611.lean
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/trial611.out
+8aabf75497a31b7fde6593e37c6442a71a3cbcc32c133edb7d81c2a22dd77a1a */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow650/sameEq.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow650/sameEq.out
+604d7400369bdc7d28ac958351d751cdf8719616175c60d04ce0bb52fe8620b6 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow650/otherEq.lean
+eaef5dffa1aab418c56931c2c7d3925a05ab343e5bf6d81ab066d000435d87cf */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow650/otherEq.out
+d74ca7bf033b89342f1ff1ffefd679f431fc171787d3cb7ce0e2df93d74ec9a5 *LEAN/aperanton/Aperanton/TheSignedWallEnergyLostAcrossAnOrdinaryWilsonRing4D.lean
+32a40732259705ca4b2530c28bca8729ddc5d06cfbc89720ec00fcb2a713bc28 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheSignedWallEnergyLostAcrossAnOrdinaryWilsonRing4D.olean
+1e1591aa5a52ba7996243c8930fefc329af0eb1ac8455ff67a5c9f939499808e *LEAN/aperanton/Aperanton/TheTwoSignsOfTheWilsonPredictionTransportedAcrossAnOrdinaryRing4D.lean
+9170c243d1daf3f5c6a5460377b4654d28c515ec8987a80fe31edf34d818339a */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/good.out
+51600922fb6d3ecdf77c559ec6a87e69158c6685189e0015ccccecdccd92841c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.lean
+fbbe5254a0e04c87cce179c8f496d6404c64d0573526f4bc4f4530f858092fb5 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/flow660/forged.out
+f9f92d7d45d809c799d5efdf957b58918fbb9ec30bc1cd40db0da4d7f4770b80 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheTwoSignsOfTheWilsonPredictionTransportedAcrossAnOrdinaryRing4D.olean
+2aad0d83d933e08a06a9da6caf0cafc85bcd778556cbbfea208e9dccd569aa96 *LEAN/aperanton/Probes/TheTwoSignsOfTheWilsonPredictionTransportedAcrossAnOrdinaryRing4D/Axioms_TheTwoSignsOfTheWilsonPredictionTransportedAcrossAnOrdinaryRing4D.lean
+3ea5f744ba3d4e0cd223ef8d4329a9ae4265b685d054e6383786247c3c944951 *LEAN/aperanton/Probes/TheTwoSignsOfTheWilsonPredictionTransportedAcrossAnOrdinaryRing4D/Axioms_TheTwoSignsOfTheWilsonPredictionTransportedAcrossAnOrdinaryRing4D.out

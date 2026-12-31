@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PocketMeanLeastGluingCostFromPerLinkMeanDistance4D/Forged_PocketMeanLeastGluingCostFromPerLinkMeanDistance4D.lean:29:2: error: Type mismatch
+  termDistance_nonneg R hNf ha hβ Λ S U W y
+has type
+  0 ≤ termDistance R hNf a β Λ S U W y
+but is expected to have type
+  1 ≤ termDistance R hNf a β Λ S U W y
+LEAN_RC=1

@@ -1,0 +1,49 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D/IdentityCoverVarianceFloorsAndContinuumSO4Discharge4DForged2.lean:125:57: error: Application type mismatch: The argument
+  hmom_bent
+has type
+  ∀ (α : FullChannelIdx4D) {δ : ℝ},
+    0 < δ →
+      δ ≤ r_UV →
+        ∀ᶠ (m : ℕ) in atTop,
+          (∀ (n : ℕ) (W : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → SU3Group),
+              ballCondExpect SU3Group (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                  (2 * uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m) + 1) 0
+                  ((G_loc α m (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))).indicator fun U ↦
+                    |annulusCondCentred SU3Group (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq (β_sc m)
+                          (twoLoopTorusSide M₁ K m) (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))
+                          (idcRawField su3IsCompactConnectedSimpleLieGroup (sunFaithfulGaugeCarrier 3 ⋯) ℓ_conf M₁
+                            β_cross δβ K base p_uv α m)
+                          0 U| ^
+                      n)
+                  W ≤
+                M_mom * (c_mom α * (↑(uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m)))⁻¹ ^ p_uv α) ^ n *
+                  ↑n.factorial ^ (L_weib α + 1)) ∧
+            ymExpect4D SU3Group (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                ((G_loc α m (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m)))ᶜ.indicator fun x ↦ 1) ≤
+              C_lf_1 α * Real.exp (-(γ_lf * ↑(uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))))
+but is expected to have type
+  ∀ (α : FullChannelIdx4D) {δ : ℝ},
+    0 < δ →
+      δ ≤ r_UV →
+        ∀ᶠ (m : ℕ) in atTop,
+          (∀ (n : ℕ) (W : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → SUNGroup 3),
+              ballCondExpect (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                  (2 * uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m) + 1) 0
+                  ((G_loc α m (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))).indicator fun U ↦
+                    |annulusCondCentred (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq (β_sc m)
+                          (twoLoopTorusSide M₁ K m) (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))
+                          (idcRawField su3IsCompactConnectedSimpleLieGroup (sunFaithfulGaugeCarrier 3 ⋯) ℓ_conf M₁
+                            β_cross δβ K base p_uv α m)
+                          0 U| ^
+                      n)
+                  W ≤
+                M_mom * (c_mom α * (↑(uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m)))⁻¹ ^ p_uv α) ^ n *
+                  ↑n.factorial ^ L_weib α) ∧
+            ymExpect4D (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                ((G_loc α m (uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m)))ᶜ.indicator fun x ↦ 1) ≤
+              C_lf_1 α * Real.exp (-(γ_lf * ↑(uvAnnulusRadius δ (twoLoopSpacing ℓ_conf M₁ m))))
+in the application
+  hintr_mgf_of_collar_subWeibull_integer_moments (sunFaithfulGaugeCarrier 3 (Nat.le_succ 2))
+    su3IsCompactConnectedSimpleLieGroup (sunFaithfulGaugeCarrier 3 (Nat.le_succ 2)) hℓ hM_nn M₁ β_cross δβ β_sc K base
+    L_weib p_uv hL_pos c_mom C_lf_1 hc_pos G_loc hG_meas hmom_bent
+LEAN_RC=1

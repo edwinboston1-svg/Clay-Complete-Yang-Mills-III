@@ -1,0 +1,4 @@
+'Aperanton.WilsonHaarContraction4D.KernelChordPrice.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.KernelChordPrice.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.KernelChordPrice.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.KernelChordPrice.savings' depends on axioms: [propext, Classical.choice, Quot.sound]

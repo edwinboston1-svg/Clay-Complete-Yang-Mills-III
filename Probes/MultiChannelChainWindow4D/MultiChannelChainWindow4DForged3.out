@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelChainWindow4D/MultiChannelChainWindow4DForged3.lean:66:58: error: Application type mismatch: The argument
+  hcell
+has type
+  ∀ (α : ι) (σ : Site4D N) (U : Link4D N → G), φ α (cellRefl0 σ) U = θ α₀ * φ α σ (reflLinkConfig0 U)
+but is expected to have type
+  ∀ (α : ι) (σ : Site4D N) (U : Link4D N → G), φ α (cellRefl0 σ) U = θ α * φ α σ (reflLinkConfig0 U)
+in the application
+  mc_rung R hβ hN₀ hcold k M hM hN ha φ hcont hgauge θ hθ hcell
+LEAN_RC=1

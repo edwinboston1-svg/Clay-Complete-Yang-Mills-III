@@ -1,0 +1,48 @@
+'Aperanton.SignedMoveUnderTheMirrors4D.sub_weightedMove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.level_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.level_dies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.level_dies_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.signedMove_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.level_cold_iff_one_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.signedMove_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.level_cold_of_signedMoves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.levelLoses_of_signedMoves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.integral_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.signedMove_ge_of_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.level_cold_of_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.chainMove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.chainMove_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.fall_le_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.signedMove_ge_of_returns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.level_cold_of_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.wilson_level_tends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.wilson_reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.tendsto_two_pow_mul' depends on axioms: [propext, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.wilson_cold_iff_chainMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.wilson_chainMove_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.wilson_cold_levels_of_signedMoves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.unboundedCold_of_signedMoves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.wilson_cold_of_returns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.one_signedMove_stays_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMoveUnderTheMirrors4D.returns_stay_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

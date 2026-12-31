@@ -1,0 +1,42 @@
+import Aperanton.PairsOfSquaresOfTwoPlanesWithACommonLinkOnTheSliceOfSideFourAndTheirPartOfTheMeans4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PairsOfTwoPlanes4D.condLink_char
+#print axioms Aperanton.PairsOfTwoPlanes4D.norm_condLink_le_of_char
+#print axioms Aperanton.PairsOfTwoPlanes4D.tupOf_update_link
+#print axioms Aperanton.PairsOfTwoPlanes4D.mean_of_three_sides_at_a_free_side
+#print axioms Aperanton.PairsOfTwoPlanes4D.abs_integral_six_le
+#print axioms Aperanton.PairsOfTwoPlanes4D.integral_condList_sq_le
+#print axioms Aperanton.PairsOfTwoPlanes4D.integral_linkLev_sq_le
+#print axioms Aperanton.PairsOfTwoPlanes4D.mem_sideOrder
+#print axioms Aperanton.PairsOfTwoPlanes4D.choicePart_sixWalk_le_of_one_far
+#print axioms Aperanton.PairsOfTwoPlanes4D.dirOne
+#print axioms Aperanton.PairsOfTwoPlanes4D.dirTwo
+#print axioms Aperanton.PairsOfTwoPlanes4D.placeAt
+#print axioms Aperanton.PairsOfTwoPlanes4D.across
+#print axioms Aperanton.PairsOfTwoPlanes4D.across_ne
+#print axioms Aperanton.PairsOfTwoPlanes4D.Corner
+#print axioms Aperanton.PairsOfTwoPlanes4D.cornerP
+#print axioms Aperanton.PairsOfTwoPlanes4D.cornerS
+#print axioms Aperanton.PairsOfTwoPlanes4D.cornerI
+#print axioms Aperanton.PairsOfTwoPlanes4D.cornerI'
+#print axioms Aperanton.PairsOfTwoPlanes4D.cornerAt
+#print axioms Aperanton.PairsOfTwoPlanes4D.common_base
+#print axioms Aperanton.PairsOfTwoPlanes4D.link_base
+#print axioms Aperanton.PairsOfTwoPlanes4D.disjoint_base
+#print axioms Aperanton.PairsOfTwoPlanes4D.far_base
+#print axioms Aperanton.PairsOfTwoPlanes4D.sites_base
+#print axioms Aperanton.PairsOfTwoPlanes4D.trL_origin
+#print axioms Aperanton.PairsOfTwoPlanes4D.cornerP_eq
+#print axioms Aperanton.PairsOfTwoPlanes4D.cornerS_eq
+#print axioms Aperanton.PairsOfTwoPlanes4D.corner_common
+#print axioms Aperanton.PairsOfTwoPlanes4D.corner_link
+#print axioms Aperanton.PairsOfTwoPlanes4D.corner_disjoint
+#print axioms Aperanton.PairsOfTwoPlanes4D.corner_far
+#print axioms Aperanton.PairsOfTwoPlanes4D.corner_sites
+#print axioms Aperanton.PairsOfTwoPlanes4D.cornerChoice
+#print axioms Aperanton.PairsOfTwoPlanes4D.cornerChoice_le
+#print axioms Aperanton.PairsOfTwoPlanes4D.card_corners
+#print axioms Aperanton.PairsOfTwoPlanes4D.sum_choicePart_corner_le
+#print axioms Aperanton.PairsOfTwoPlanes4D.sum_means_le_rect_add_corner_add_rest

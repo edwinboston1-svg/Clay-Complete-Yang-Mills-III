@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverClusterDischarge4D/IdentityCoverClusterDischarge4DForged2.lean:103:21: error: Application type mismatch: The argument
+  hKm
+has type
+  Tendsto K atTop atTop
+but is expected to have type
+  ∀ (m : ℕ), m ≤ K m
+in the application
+  reduced_of_clusterFree L F_sc hcR hℓ F_faith β_cross δβ β_sc K ν₀ hC₀ S hlaws ho4 hreal hβc hδ_lo hK_top hKm
+LEAN_RC=1

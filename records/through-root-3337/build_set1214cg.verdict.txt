@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-15 10:51:46 at HEAD a91c487fcd plus the changes, 1337 root lines
+modules: ZerosAtTheFirstCouplingWithNoColdBoxAndTheLastColdCouplingsOfTheLadder4D
+CB_RC=0
+37037:✔ [10629/10630] Built Aperanton (20s)
+37038:Build completed successfully (10630 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_ZerosAtTheFirstCouplingWithNoColdBoxAndTheLastColdCouplingsOfTheLadder4D: LEAN_RC=0, 112 asked, 112 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

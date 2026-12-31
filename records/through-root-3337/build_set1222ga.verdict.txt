@@ -1,0 +1,7 @@
+the set 1222ga: the build of the module of 2026-12-22 14:48:13 at HEAD e29a7590f9; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.LayerWithTheSpinOneAtOneLinkSummedOverTheSetsOfTheOtherLinks4D)
+18175:✔ [10222/10222] Built Aperanton.LayerWithTheSpinOneAtOneLinkSummedOverTheSetsOfTheOtherLinks4D (24s)
+18176:Build completed successfully (10222 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2079 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222ga.out)
+LayerWithTheSpinOneAtOneLinkSummedOverTheSetsOfTheOtherLinks4D: probe LEAN_RC=0, 20 questions, 20 answers, 20 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

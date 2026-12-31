@@ -1,0 +1,8 @@
+root 1112, FluxUnderTheDefectFromTwoSectorFactsForAnyTwistGroup4D: the root build of 2026-12-10 17:48:28 at HEAD 61450f78c0 plus the module and its root line
+CB_RC=0
+37140:✔ [10403/10405] Built Aperanton.FluxUnderTheDefectFromTwoSectorFactsForAnyTwistGroup4D (21s)
+37141:✔ [10404/10405] Built Aperanton (20s)
+37142:Build completed successfully (10405 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 3 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

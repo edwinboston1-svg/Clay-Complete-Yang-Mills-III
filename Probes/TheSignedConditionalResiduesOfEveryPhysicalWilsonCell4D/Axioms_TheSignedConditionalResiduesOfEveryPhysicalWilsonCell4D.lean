@@ -1,0 +1,4 @@
+import Aperanton.TheSignedConditionalResiduesOfEveryPhysicalWilsonCell4D
+#print axioms Aperanton.WilsonHaarContraction4D.JointScreen.crossed
+#print axioms Aperanton.WilsonHaarContraction4D.JointScreen.shared
+#print axioms Aperanton.WilsonHaarContraction4D.JointScreen.unpaid_grouped

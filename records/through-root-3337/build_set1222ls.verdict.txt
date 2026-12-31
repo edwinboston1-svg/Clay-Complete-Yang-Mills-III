@@ -1,0 +1,7 @@
+the set 1222ls: the build of the module of 2026-12-22 04:54:09 at HEAD 6544be8d02; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.MeanOfTheCharacterOfASquareOfSU2OnTheSliceGivenTheLinksOffIt4D)
+15192:✔ [9482/9482] Built Aperanton.MeanOfTheCharacterOfASquareOfSU2OnTheSliceGivenTheLinksOffIt4D (28s)
+15193:Build completed successfully (9482 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2005 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222ls.out)
+MeanOfTheCharacterOfASquareOfSU2OnTheSliceGivenTheLinksOffIt4D: probe LEAN_RC=0, 20 questions, 20 answers, 19 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

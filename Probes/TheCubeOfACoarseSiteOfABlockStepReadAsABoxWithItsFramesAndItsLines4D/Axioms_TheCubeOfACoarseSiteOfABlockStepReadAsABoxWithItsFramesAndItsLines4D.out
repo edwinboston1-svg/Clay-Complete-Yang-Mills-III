@@ -1,0 +1,113 @@
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.before' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.cubeBase' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.cubeBox' does not depend on any axioms
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.midBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.mem_midBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.card_midBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.pt_before' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.place_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.place_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.coarse_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.near_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.exists_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.mem_cubeLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.sum_cubeLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.sum_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.quat_inv_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.boxField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.boxFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.unitLinks_boxField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.unitFrame_boxFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.shift_place' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.cell_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.framed_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.ahead' does not depend on any axioms
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.boxLine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.line_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.boxWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.boxMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.framedLine_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.cornerEnergy_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.blockPlaq_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.stepMean_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.nearSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.card_nearSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.sum_box_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.energy_box_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.exists_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.boxSum_congr_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.leastCorner_le_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D.exists_least_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

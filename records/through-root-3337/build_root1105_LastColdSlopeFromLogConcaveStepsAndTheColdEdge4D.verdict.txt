@@ -1,0 +1,8 @@
+root 1105, LastColdSlopeFromLogConcaveStepsAndTheColdEdge4D: the root build of 2026-12-10 17:07:55 at HEAD 9c9c95a62a plus the module and its root line
+CB_RC=0
+37140:✔ [10396/10398] Built Aperanton.LastColdSlopeFromLogConcaveStepsAndTheColdEdge4D (25s)
+37141:✔ [10397/10398] Built Aperanton (19s)
+37142:Build completed successfully (10398 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 7 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

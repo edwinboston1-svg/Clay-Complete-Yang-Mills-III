@@ -1,0 +1,23 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NestedBallMartingaleMGFAndShellVariance4D/NestedBallMartingaleMGFAndShellVariance4DForged4.lean:51:11: error: Application type mismatch: The argument
+  hshell_bad
+has type
+  ∀ (r : ℕ),
+    R ≤ r →
+      r < M →
+        ∀ {t : ℝ},
+          |t| * C_sh ≤ ↑r ^ 4 →
+            ∀ W ∈ E_sh r,
+              ballCondExpect G s β M (2 * r) z (fun V ↦ Real.exp (t * ballIncrement G s β M r (2 * r) z Φ V)) W ≤
+                Real.exp (1 / 2 * (C_sh / ↑r ^ 3) ^ 2 * t ^ 2)
+but is expected to have type
+  ∀ (r : ℕ),
+    R ≤ r →
+      r < M →
+        ∀ {t : ℝ},
+          |t| * C_sh ≤ ↑r ^ 4 →
+            ∀ W ∈ E_sh r,
+              ballCondExpect G s β M (2 * r) z (fun V ↦ Real.exp (t * ballIncrement G s β M r (2 * r) z Φ V)) W ≤
+                Real.exp (1 / 2 * (C_sh / ↑r ^ 4) ^ 2 * t ^ 2)
+in the application
+  ymExpect4D_exp_abs_of_dyadic_shell_events G hs β hR z hΦ hC_sh ha haC E_sh hE_meas hE_ext hshell_bad
+LEAN_RC=1

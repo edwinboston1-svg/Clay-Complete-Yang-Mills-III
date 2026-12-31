@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SecondOrderCoefficientAtTheTopOfTheGaussianTowerConverges4D/Forged_SecondOrderCoefficientAtTheTopOfTheGaussianTowerConverges4D.lean:21:2: error: Type mismatch
+  logDetJet2_inv M h
+has type
+  logDetJet2 M⁻¹ = -logDetJet2 M
+but is expected to have type
+  logDetJet2 M⁻¹ = logDetJet2 M
+LEAN_RC=1

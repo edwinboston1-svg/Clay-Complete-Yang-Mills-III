@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CompactTorusU1DefectAndExitTubeScopedWeld4D/CompactTorusU1DefectAndExitTubeScopedWeld4DForged4.lean:116:53: error: Application type mismatch: The argument
+  hγ₀_bad
+has type
+  0 ≤ γ₀
+but is expected to have type
+  0 < γ₀
+in the application
+  exitTube_scoped_unboundedCold_of_firstCrossing (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ?m.11576) 2 le_rfl InCorridor
+    hBΦ hC_rect hfloor_nn hc_lo hcle hwin hγ₀_bad
+LEAN_RC=1

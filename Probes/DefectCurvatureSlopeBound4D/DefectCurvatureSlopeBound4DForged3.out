@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DefectCurvatureSlopeBound4D/DefectCurvatureSlopeBound4DForged3.lean:27:50: error: Application type mismatch: The argument
+  hcurv
+has type
+  ∀ b ∈ Icc (β - 2 / K) β, defectCurvature L.carrier.wilsonPlaq b N ≤ K ^ 2 * swapDefect4D G L.carrier.wilsonPlaq β N
+but is expected to have type
+  ∀ b ∈ Icc (β - 2 / K) β,
+    defectCurvature L.carrier.wilsonPlaq b N ≤ K ^ 2 / 2 * swapDefect4D G L.carrier.wilsonPlaq β N
+in the application
+  defectSlope_le_ratio_of_curvature G L hN hK hKβ hcurv
+LEAN_RC=1

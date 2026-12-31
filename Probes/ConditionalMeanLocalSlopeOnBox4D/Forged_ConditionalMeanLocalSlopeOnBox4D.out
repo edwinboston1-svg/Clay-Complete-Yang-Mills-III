@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConditionalMeanLocalSlopeOnBox4D/Forged_ConditionalMeanLocalSlopeOnBox4D.lean:19:2: error: Type mismatch
+  boxProbExpect_mean_response_sq_le_variance hlt hκ' hLb hW hW' hg hW'_sc hb_lip
+has type
+  (boxProbExpect D a b W' g - boxProbExpect D a b W g) ^ 2 ≤
+    ((boxProbExpect D a b W fun x => g x ^ 2) - boxProbExpect D a b W g ^ 2) * (Real.exp (L_b ^ 2 / κ') - 1)
+but is expected to have type
+  (boxProbExpect D a b W' g - boxProbExpect D a b W g) ^ 2 ≤
+    ((boxProbExpect D a b W fun x => g x ^ 2) - boxProbExpect D a b W g ^ 2) * ((Real.exp (L_b ^ 2 / κ') - 1) / 2)
+LEAN_RC=1

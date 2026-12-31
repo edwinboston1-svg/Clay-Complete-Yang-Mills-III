@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxCramerRaoWithMeanCurvature4D/Forged_BoxCramerRaoWithMeanCurvature4D.lean:31:2: error: Type mismatch
+  htrue
+has type
+  (∀ (xs : Fin D → ℝ), (∀ (i : Fin D), xs i ∈ Icc a b) → 0 ≤ du (Fin.cons b xs)) →
+    (∀ (xs : Fin D → ℝ), (∀ (i : Fin D), xs i ∈ Icc a b) → du (Fin.cons a xs) ≤ 0) →
+      (boxProbExpect (D + 1) a b u fun x => du x ^ 2) ≤ boxProbExpect (D + 1) a b u d2u
+but is expected to have type
+  (boxProbExpect (D + 1) a b u fun x => du x ^ 2) ≤ boxProbExpect (D + 1) a b u d2u
+LEAN_RC=1

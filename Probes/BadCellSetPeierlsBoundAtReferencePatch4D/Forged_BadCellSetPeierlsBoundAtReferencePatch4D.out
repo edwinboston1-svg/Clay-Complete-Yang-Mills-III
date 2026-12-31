@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BadCellSetPeierlsBoundAtReferencePatch4D/Forged_BadCellSetPeierlsBoundAtReferencePatch4D.lean:35:2: error: Type mismatch
+  regional_badCellSet_stepSetCondExpect_le G R hd hNf ha hβ Λ B hB hδf hgap hM hMε hθ hθτ hA Vc U hAbad c
+has type
+  stepSetCondExpect G (charPlaq G R) a β (regNonTreeLinkSet hNf Λ) (A.indicator fun x => 1) Vc U ≤
+    (Real.exp 1 * (4 * ↑d ^ 3 * (1 + a)) ^ (d * (d * 2))) ^ (regActiveCoarseLinks Nc Λ).card *
+        Real.exp
+          ((1 + θ) * regionalCost R hNf a β Λ Vc (patchLinks (regNonTreeLinkSet hNf Λ) c U) +
+              (1 + τ) *
+                ((16 * β * ↑(regCollarPlaquettes hNf Λ).card + 112 * a * ↑(regActiveCoarseLinks Nc Λ).card) * ε) -
+            ↑B.card * min (β * δ_f) (a * (δ_w / 2 - 128 * δ_f))) *
+      (↑M ^ (d * (d * 2))) ^ Fintype.card (Subtype (regNonTreeLinkSet hNf Λ))
+but is expected to have type
+  stepSetCondExpect G (charPlaq G R) a β (regNonTreeLinkSet hNf Λ) (A.indicator fun x => 1) Vc U ≤ 0
+LEAN_RC=1

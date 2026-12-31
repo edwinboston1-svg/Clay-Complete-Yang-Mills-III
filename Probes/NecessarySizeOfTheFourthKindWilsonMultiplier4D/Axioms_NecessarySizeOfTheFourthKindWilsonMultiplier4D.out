@@ -1,0 +1,30 @@
+'Aperanton.NecessarySizeOfTheFourthKindWilsonMultiplier4D.localCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NecessarySizeOfTheFourthKindWilsonMultiplier4D.cost_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NecessarySizeOfTheFourthKindWilsonMultiplier4D.local_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NecessarySizeOfTheFourthKindWilsonMultiplier4D.uniform_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NecessarySizeOfTheFourthKindWilsonMultiplier4D.strength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NecessarySizeOfTheFourthKindWilsonMultiplier4D.uniform_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NecessarySizeOfTheFourthKindWilsonMultiplier4D.mean_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NecessarySizeOfTheFourthKindWilsonMultiplier4D.necessary_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NecessarySizeOfTheFourthKindWilsonMultiplier4D.carry_requires_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NecessarySizeOfTheFourthKindWilsonMultiplier4D.fourth_power_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

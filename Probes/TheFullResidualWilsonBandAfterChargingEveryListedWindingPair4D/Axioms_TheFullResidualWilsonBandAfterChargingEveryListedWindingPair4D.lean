@@ -1,0 +1,5 @@
+import Aperanton.TheFullResidualWilsonBandAfterChargingEveryListedWindingPair4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindStratum.degree_six
+#print axioms Aperanton.WilsonHaarContraction4D.WindStratum.physical_strip
+#print axioms Aperanton.WilsonHaarContraction4D.WindStratum.exact_balance
+#print axioms Aperanton.WilsonHaarContraction4D.WindStratum.signed_image

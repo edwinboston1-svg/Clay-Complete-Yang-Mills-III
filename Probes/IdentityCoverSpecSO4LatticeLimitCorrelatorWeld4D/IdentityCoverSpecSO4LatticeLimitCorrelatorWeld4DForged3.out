@@ -1,0 +1,20 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D/IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4DForged3.lean:377:13: error: Application type mismatch: The argument
+  hbad
+has type
+  LatticeTwoPointMatch L (fun k ↦ twoLoopTorusSide M₀ K (ν k)) ⋯ (fun k ↦ twoLoopSpacing ℓ_conf M₀ (ν k))
+    (fun k ↦ twoLoopBetaSchedule G L β_cross δβ (ν k))
+    (fun k ↦
+      rescaledCubeField L.carrier (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀) (ν k))
+        (twoLoopBetaSchedule G L β_cross δβ (ν k)) (cube4 (twoLoopTorusSide M₀ K (ν k))))
+    (fun r ↦ r ^ 8 * Real.log (1 / r) ^ 2) mdl₂
+but is expected to have type
+  LatticeTwoPointMatch L (fun k ↦ twoLoopTorusSide M₀ K (ν k)) ⋯ (fun k ↦ twoLoopSpacing ℓ_conf M₀ (ν k))
+    (fun k ↦ twoLoopBetaSchedule G L β_cross δβ (ν k))
+    (fun k ↦
+      rescaledCubeField L.carrier (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀) (ν k))
+        (twoLoopBetaSchedule G L β_cross δβ (ν k)) (cube4 (twoLoopTorusSide M₀ K (ν k))))
+    (twoLoopMatchWeight (twoLoopRatio4D G L) Λ_YM) mdl₂
+in the application
+  clayCompleteCorrelator_of_rescaledLoop_tensor_system_and_ward_ope L F_faith hℓ hβ_pos₀ hβ_top₀ K hK_top hν hC₀ S hlaws
+    hconv_G ho4 hEuclid hgap hUrs hc_AF hLat_af hΛ_pos mdl₂ hmdl₂_cont hmdl₂_eq hbad
+LEAN_RC=1

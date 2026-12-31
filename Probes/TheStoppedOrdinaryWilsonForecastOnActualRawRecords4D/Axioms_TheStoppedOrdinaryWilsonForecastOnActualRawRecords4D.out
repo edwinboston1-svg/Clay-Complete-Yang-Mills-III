@@ -1,0 +1,40 @@
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.splice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.splice_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.pinned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.forecast_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.divisor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.cylinder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.first_passage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.all_trials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.square_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.all_grams' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheStoppedOrdinaryWilsonForecastOnActualRawRecords4D.list_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

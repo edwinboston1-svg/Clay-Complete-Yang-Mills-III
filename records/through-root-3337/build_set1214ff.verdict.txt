@@ -1,0 +1,8 @@
+the set 1214ff: the root build of 2026-12-17 00:09:52 at HEAD 172bea6c1d plus the modules and their root lines
+CB_RC=0
+37105:✔ [10735/10736] Built Aperanton (26s)
+37106:Build completed successfully (10736 jobs).
+error lines in the build: 0
+root 1443, BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D: 37104:✔ [10734/10736] Built Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 12 questions, 12 answers, 12 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

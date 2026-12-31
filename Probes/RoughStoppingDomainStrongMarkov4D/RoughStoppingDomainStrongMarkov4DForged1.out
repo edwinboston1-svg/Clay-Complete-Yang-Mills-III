@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RoughStoppingDomainStrongMarkov4D/RoughStoppingDomainStrongMarkov4DForged1.lean:37:63: error: Application type mismatch: The argument
+  hg_int
+has type
+  ∀ (U₁ U₂ : Link4D (cube4 M) → G), (∀ (e : Link4D (cube4 M)), domIntLinkPred M D e → U₁ e = U₂ e) → g U₁ = g U₂
+but is expected to have type
+  ∀ (U₁ U₂ : Link4D (cube4 M) → G), (∀ (e : Link4D (cube4 M)), ¬domIntLinkPred M D e → U₁ e = U₂ e) → g U₁ = g U₂
+in the application
+  ymExpect4D_domCondExpect_tower hs β D hg_meas hg_bdd hf_cont hg_int
+LEAN_RC=1

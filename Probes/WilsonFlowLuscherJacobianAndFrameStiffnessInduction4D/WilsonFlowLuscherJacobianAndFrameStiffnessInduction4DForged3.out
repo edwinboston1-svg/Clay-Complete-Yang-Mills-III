@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WilsonFlowLuscherJacobianAndFrameStiffnessInduction4D/WilsonFlowLuscherJacobianAndFrameStiffnessInduction4DForged3.lean:34:48: error: Application type mismatch: The argument
+  hg_bad
+has type
+  ∀ σ ∈ Set.Icc 0 1, -1 ≤ g σ
+but is expected to have type
+  ∀ σ ∈ Set.Icc 0 1, 0 ≤ g σ
+in the application
+  pinnedLuscherJacobian_cancel_and_flowMonotone E_int hCF hτ S g zf hS hg_int hg_bad
+LEAN_RC=1

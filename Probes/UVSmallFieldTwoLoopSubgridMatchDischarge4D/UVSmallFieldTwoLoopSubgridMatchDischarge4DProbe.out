@@ -1,0 +1,19 @@
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.coarsePairTwoLoopEffLog_sub_twoLoopLog_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.coarsePairTwoLoopModel_weighted_diff_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.unalignedCoarseRounding_singleLogDepth_pos_floor_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.spanningCutSetLogSubgridTwoLoopCoarse_of_smallFieldSubgridRG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.hmatch_twoLoopSchedule_of_smallFieldSubgridRG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldTwoLoopSubgridMatchDischarge4D.uvWindow_and_J0_twoLoopSchedule_of_wave2_smallField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

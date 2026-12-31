@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-15 17:18:50 at HEAD 0af70fa75f plus the changes, 1363 root lines
+modules: SignedWindow
+CB_RC=0
+37044:✔ [10655/10656] Built Aperanton (20s)
+37045:Build completed successfully (10656 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_SignedWindow: LEAN_RC=0, 5 asked, 5 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

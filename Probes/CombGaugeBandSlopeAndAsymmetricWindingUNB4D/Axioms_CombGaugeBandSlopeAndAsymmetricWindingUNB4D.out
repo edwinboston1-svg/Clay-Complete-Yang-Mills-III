@@ -1,0 +1,37 @@
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.cutSeamAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.swapDefect4D_feynmanHellmann_mvt_and_bulkCancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.midPatchEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.cutOpened_midPatch_and_combNonTree_expect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.localShift_and_defectSlope_eq_midSite_cutSeam_duhamel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.defectSlope_le_inv_beta_of_wrapShift_and_cutSeam_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.exponential_lastColdOf_growth_of_inv_beta_band_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.unboundedCold_of_weakCoupling_band_wrapShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.unconditional_dobrushin_and_cutSeam_duhamel_band_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.groundedYangMills4D_of_weakCoupling_band_wrapShift_and_layer2A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.splitConfig_double_plaqSum_and_asymmetric_polyakov_winding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombGaugeBandSlopeAndAsymmetricWindingUNB4D.su2_su3_band_wrapSlope_and_asymmetric_winding_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

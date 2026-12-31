@@ -1,0 +1,7 @@
+the set 1222lv: the build of the module of 2026-12-22 01:51:57 at HEAD 91388f3881; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.MeanOfATiltedLinkInEveryIrreducibleRepresentation4D)
+2880:✔ [9061/9061] Built Aperanton.MeanOfATiltedLinkInEveryIrreducibleRepresentation4D (20s)
+2881:Build completed successfully (9061 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 1974 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222lv.out)
+MeanOfATiltedLinkInEveryIrreducibleRepresentation4D: probe LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

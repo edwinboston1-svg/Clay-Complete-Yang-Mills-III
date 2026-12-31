@@ -1,0 +1,6 @@
+import Aperanton.SignedSecondContactAndTheWilsonCovarianceAtAllCutoffs4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonHessian.second_trace
+#print axioms Aperanton.WilsonHessian.polynomial

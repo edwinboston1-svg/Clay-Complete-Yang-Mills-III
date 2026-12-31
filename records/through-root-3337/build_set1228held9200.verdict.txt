@@ -1,0 +1,24 @@
+Set 1228held9200. 2026-12-28T03:41:53-05:00, master 2d8149eecedcb3a24f573fd3bc50220de625919b at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10707 jobs).
+LAKE_RC=0
+All 3097 imports together. LEAN_RC=0. Root base 2d8149eecedcb3a24f573fd3bc50220de625919b.
+e93868989fbb61fc7e498d6219b7602cb01bed6cd762838f6c6cc2aca79f62b3 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group340/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group340/joined.out
+539189378f0bc8d0fb73a498169770abae557b609bc9651fada2e566798ef670 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group340/build.out
+Root 3097. TheSignedWilsonWallAtEachHeldOriginOfASeparatedTuple4D
+For each held origin all other separated insertions cancel from both normalized predictions and from all program costs. The terminal charge is epsilon per held origin. The five singleton integrals remain.
+✔ [10707/10707] Built Aperanton.TheSignedWilsonWallAtEachHeldOriginOfASeparatedTuple4D (31s)
+Built import. 16 public names and 8 inputs, 24 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 5 type mismatches, LEAN_RC=1. Deleting the partition shift, changing the mean, changing the normalized mass and negating the wall or starting variance all refused.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ho/forged.lean:12:93: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ho/forged.lean:13:51: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ho/forged.lean:14:65: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ho/forged.lean:15:58: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ho/forged.lean:16:52: error: Type mismatch
+7be9283cac7673390efbcc57b76b14bb61dfb9fffee90e8fb7ba75b123ecd192 *LEAN/aperanton/Aperanton/TheSignedWilsonWallAtEachHeldOriginOfASeparatedTuple4D.lean
+9fd6c8daaac11c53b403f93c5dcbac759c9431e3aeaf2c6d46687026eb029c4f */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ho/forged.lean
+9b390336594efd328ffb941171ae40670d5eb6905a9f712ce911dfab99bdad87 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/ho/forged.out
+be09c3de3a3f120587287dc83773909eea9f64d7b1407bec2e6d1bf8472b836e *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheSignedWilsonWallAtEachHeldOriginOfASeparatedTuple4D.olean
+93febcf6e0e7d502910782e4321473ce6dfcfdee8019df35064dd07e27a08e4c *LEAN/aperanton/Probes/TheSignedWilsonWallAtEachHeldOriginOfASeparatedTuple4D/Axioms_TheSignedWilsonWallAtEachHeldOriginOfASeparatedTuple4D.lean
+51006cde89433a61e7e882a7dec87482cdc0bbcce9a9ceaffd06f015324f0a0c *LEAN/aperanton/Probes/TheSignedWilsonWallAtEachHeldOriginOfASeparatedTuple4D/Axioms_TheSignedWilsonWallAtEachHeldOriginOfASeparatedTuple4D.out

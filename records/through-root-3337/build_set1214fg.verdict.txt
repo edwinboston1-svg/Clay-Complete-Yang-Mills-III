@@ -1,0 +1,8 @@
+the set 1214fg: the root build of 2026-12-17 00:24:30 at HEAD 6315293a75 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10736/10737] Built Aperanton (17s)
+37106:Build completed successfully (10737 jobs).
+error lines in the build: 0
+root 1444, BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D: 3294:✔ [9144/10737] Built Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D (12s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 50 questions, 50 answers, 50 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

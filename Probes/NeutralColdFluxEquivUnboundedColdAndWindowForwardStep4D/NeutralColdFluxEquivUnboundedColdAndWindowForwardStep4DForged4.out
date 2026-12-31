@@ -1,0 +1,20 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D/NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4DForged4.lean:35:64: error: Application type mismatch: The argument
+  hstep_bad
+has type
+  ∀ (B : ℝ),
+    ∃ δ,
+      0 < δ ∧
+        ∀ (β : ℝ),
+          B ≤ β →
+            (∃ N, 0 < N ∧ swapDefect4D SU2Group su2GaugeCarrier.wilsonPlaq β N ≤ 1 / 80) →
+              ∃ N', 0 < N' ∧ swapDefect4D SU2Group su2GaugeCarrier.wilsonPlaq (β + δ) N' ≤ 1 / 80
+but is expected to have type
+  ∀ (B : ℝ),
+    ∃ δ,
+      0 < δ ∧
+        ∀ β ≤ B,
+          (∃ N, 0 < N ∧ swapDefect4D SU2Group su2GaugeCarrier.wilsonPlaq β N ≤ 1 / 80) →
+            ∃ N', 0 < N' ∧ swapDefect4D SU2Group su2GaugeCarrier.wilsonPlaq (β + δ) N' ≤ 1 / 80
+in the application
+  unboundedCold_of_window_forward_step SU2Group su2GaugeCarrier hstep_bad
+LEAN_RC=1

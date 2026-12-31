@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PlaquetteSetJointLargeFieldBound4D/Forged_PlaquetteSetJointLargeFieldBound4D.lean:25:2: error: Type mismatch
+  orbit_plaquetteSet_largeField_of_floor n hN h2 h3 hs hs_conj hs_inv hmax hW h1W hm hβ S
+has type
+  wilsonProb4D G s β N {U | ∀ i ∈ S, δ ≤ s 1 - orbitPlaqVal s n U i.1 i.2.1 i.2.2.1 i.2.2.2} ≤
+    (((probHaar G) W).toReal⁻¹ ^ 16 * Real.exp (-(β * δ / 4))) ^ S.card
+but is expected to have type
+  wilsonProb4D G s β N {U | ∀ i ∈ S, δ ≤ s 1 - orbitPlaqVal s n U i.1 i.2.1 i.2.2.1 i.2.2.2} ≤
+    (((probHaar G) W).toReal⁻¹ ^ 16 * Real.exp (-(β * δ / 4))) ^ S.card ^ 2
+LEAN_RC=1

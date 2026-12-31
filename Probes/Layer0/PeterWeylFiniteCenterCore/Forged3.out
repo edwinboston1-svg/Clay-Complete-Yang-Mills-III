@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/PeterWeylFiniteCenterCore/Forged3.lean:24:50: error: Application type mismatch: The argument
+  rfl
+has type
+  1 = 1
+but is expected to have type
+  1 ≠ 1
+in the application
+  exists_contUnitaryRep_separating_central (Subgroup.one_mem (Subgroup.center SU2Group)) rfl
+LEAN_RC=1

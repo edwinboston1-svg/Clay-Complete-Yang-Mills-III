@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneRungMarkovStepAndKernelRatioContraction4D/Forged_OneRungMarkovStepAndKernelRatioContraction4D.lean:56:2: error: Type mismatch
+  htrue
+has type
+  levelBlock s aSeq β Nc (r + 1) 0 φ V ω = levelBlock s aSeq β Nc (r + 1) 0 φ V ω'
+but is expected to have type
+  levelBlock s aSeq β Nc (r + 1) (r + 1) φ V ω = levelBlock s aSeq β Nc (r + 1) (r + 1) φ V ω'
+LEAN_RC=1

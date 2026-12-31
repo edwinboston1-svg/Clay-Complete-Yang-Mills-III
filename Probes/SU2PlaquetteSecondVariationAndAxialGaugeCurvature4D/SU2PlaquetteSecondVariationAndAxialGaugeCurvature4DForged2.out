@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D/SU2PlaquetteSecondVariationAndAxialGaugeCurvature4DForged2.lean:32:58: error: Application type mismatch: The argument
+  hplaq_bad
+has type
+  ε_sf ≤ 1 - (plaqBaseHolonomy U).a0
+but is expected to have type
+  1 - (plaqBaseHolonomy U).a0 ≤ ε_sf
+in the application
+  onePlaq_axialTree_secondDeriv_lower U hU ξ ε_sf hε0 hε1 hplaq_bad
+LEAN_RC=1

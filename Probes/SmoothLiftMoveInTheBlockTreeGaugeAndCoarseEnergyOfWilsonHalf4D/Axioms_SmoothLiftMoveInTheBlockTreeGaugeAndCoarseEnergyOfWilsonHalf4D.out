@@ -1,0 +1,33 @@
+'Aperanton.SmoothLiftMoveInTheBlockTreeGaugeAndCoarseEnergyOfWilsonHalf4D.frobNorm_rho_plaquette_inv_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothLiftMoveInTheBlockTreeGaugeAndCoarseEnergyOfWilsonHalf4D.half_sq_curls_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothLiftMoveInTheBlockTreeGaugeAndCoarseEnergyOfWilsonHalf4D.sum_half_sq_curl_smoothField_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothLiftMoveInTheBlockTreeGaugeAndCoarseEnergyOfWilsonHalf4D.mixedTraceSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothLiftMoveInTheBlockTreeGaugeAndCoarseEnergyOfWilsonHalf4D.continuous_plaqMixedMatrix_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothLiftMoveInTheBlockTreeGaugeAndCoarseEnergyOfWilsonHalf4D.continuous_mixedTraceSum_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothLiftMoveInTheBlockTreeGaugeAndCoarseEnergyOfWilsonHalf4D.abs_mixedTraceSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothLiftMoveInTheBlockTreeGaugeAndCoarseEnergyOfWilsonHalf4D.rightMoveKernelTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothLiftMoveInTheBlockTreeGaugeAndCoarseEnergyOfWilsonHalf4D.stapled_integratedSlice_secondDifference_le_of_treeRightMove_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothLiftMoveInTheBlockTreeGaugeAndCoarseEnergyOfWilsonHalf4D.stapled_integratedSlice_secondDifference_le_of_smoothLift_coarseEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_mixedTraceSum_unit_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_rightMoveKernelTerm_zero_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

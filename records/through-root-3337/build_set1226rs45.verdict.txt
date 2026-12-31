@@ -1,0 +1,8 @@
+TheSignedWilsonCurvatureFromTheTwoTransferEnergies4D. start 2026-12-26 04:08:22 at b83e1244f1
+CB_RC=0 (lake build Aperanton.TheSignedWilsonCurvatureFromTheTwoTransferEnergies4D)
+✔ [10562/10562] Built Aperanton.TheSignedWilsonCurvatureFromTheTwoTransferEnergies4D (27s)
+Build completed successfully (10562 jobs).
+2749 registered imports within combined check of 2749. LEAN_RC=0 (rootcheck.set1226rs45.out)
+Axiom probe LEAN_RC=0. 5 answers. 5 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs45.fg.lean in combined control file.
+SHA256 d87f81dc42fe5dce773a70815e2feb40c6e144e9b21a19c620cb8931954da969

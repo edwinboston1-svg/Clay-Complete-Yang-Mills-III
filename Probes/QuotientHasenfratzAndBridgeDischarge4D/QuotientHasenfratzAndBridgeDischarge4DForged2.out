@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientHasenfratzAndBridgeDischarge4D/QuotientHasenfratzAndBridgeDischarge4DForged2.lean:68:32: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  0 ≤ β
+but is expected to have type
+  0 < β
+in the application
+  hbound hL hM z₀ hβ_bad
+LEAN_RC=1

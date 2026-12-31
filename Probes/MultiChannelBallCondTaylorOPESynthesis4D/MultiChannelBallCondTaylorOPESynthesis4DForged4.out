@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelBallCondTaylorOPESynthesis4D/MultiChannelBallCondTaylorOPESynthesis4DForged4.lean:60:50: error: Application type mismatch: The argument
+  hz_spec
+has type
+  euclidNorm4 z ≤ δ_spec
+but is expected to have type
+  euclidNorm4 z ≤ δ_spec / 2
+in the application
+  mcbo_pairBall_torus_separation ha hδ_pos hz_pos hz_spec
+LEAN_RC=1

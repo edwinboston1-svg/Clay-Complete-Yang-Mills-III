@@ -1,0 +1,76 @@
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.momentLe_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.momentLe_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.momentLe_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.momentLe_of_nearTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.momentLe_current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.linearMotion_resize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.lawInvariant_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.PointMotion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.linearMotion_of_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.QuadAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.restValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.nearQuad_of_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.abs_stepCov_sub_squares_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.abs_stepCumFour_sub_cycles_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.exists_sharp_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.sharpRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.sharpError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.sharp_changes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.backConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.backConst_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.errors_le_backConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.SharpPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.SharpQuad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.sharp_linearMotion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFunctionsAtANearlyCriticalPointOfTheirPotential4D.exists_sharpness_pair_and_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

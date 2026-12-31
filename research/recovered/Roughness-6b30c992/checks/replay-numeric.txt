@@ -1,0 +1,6 @@
+Axis, midpoint, suffix identity, skew and conditional exchange errors [2.21558350e-15 1.06099296e-15 3.28487743e-15 4.44089210e-16
+ 7.61130559e-16]
+Mask rows and recurrence, max error 3.7773603689394974e-15
+Angular separator bound, monotonicity and moment checks passed
+Angular variation bound 37.63075879237188
+Scale arithmetic passed

@@ -1,0 +1,8 @@
+the set 1224rr: built with 6 other module(s) by one lake build of 2026-12-27, landed at HEAD db17fcb87b (build_1227b.out)
+CB_RC=0 (lake build of 7 targets)
+18198:✔ [10558/10564] Built Aperanton.RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D (31s)
+18203:Build completed successfully (10568 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (joined run): s21a OK errors=1 type mismatches=1 in the forged theorem=true warnings=0 notes=0, LEAN_RC=1
+a root file with the lines of all 7 built modules (2925 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.1227b.out); roots of HEAD left out because they have no compiled file here: 0 
+RoughPlacesOfAllLevelsAreCountedByTheNewOnesWhenSmallClustersAreBypassed4D: probe LEAN_RC=0, 37 questions, 37 answers, 35 with every axiom inside [propext, Classical.choice, Quot.sound], 2 with no axiom

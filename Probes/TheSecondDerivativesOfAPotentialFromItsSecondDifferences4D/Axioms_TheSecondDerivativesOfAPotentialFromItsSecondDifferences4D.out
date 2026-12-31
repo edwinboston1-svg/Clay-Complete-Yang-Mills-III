@@ -1,0 +1,49 @@
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.eventually_second_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.tendsto_mixed_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.tendsto_second_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.le_second_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.second_derivative_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.second_derivative_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.second_derivative_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.second_eq_sum_hess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.gap_of_second_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.sum_sq_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.sum_sq_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.abs_hess_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.hess_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.hess_eq_zero_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.hess_eq_zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDerivativesOfAPotentialFromItsSecondDifferences4D.rows_of_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

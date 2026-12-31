@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RoughStoppingDomainStrongMarkov4D/RoughStoppingDomainStrongMarkov4DForged3.lean:53:36: error: Application type mismatch: The argument
+  hmgf_half
+has type
+  ymExpect4D G s β (cube4 M)
+      ((roughSpanGoodEvent s δ₀ M 0 R).indicator fun U ↦ Real.exp (θ / 2 * |stopCondCentred G s β δ₀ M 0 R ψ U|)) ≤
+    M_mgf
+but is expected to have type
+  ymExpect4D G s β (cube4 M)
+      ((roughSpanGoodEvent s δ₀ M 0 R).indicator fun U ↦ Real.exp (θ * |stopCondCentred G s β δ₀ M 0 R ψ U|)) ≤
+    M_mgf
+in the application
+  ymExpect4D_kPoint_stoppingDom_le_of_shell_subexp_mgf hs β δ₀ hR hM hk x hsep ψ hψ_cont hψ_shift hψ_loc hB_nn hψ_bdd hθ
+    hmgf_half
+LEAN_RC=1

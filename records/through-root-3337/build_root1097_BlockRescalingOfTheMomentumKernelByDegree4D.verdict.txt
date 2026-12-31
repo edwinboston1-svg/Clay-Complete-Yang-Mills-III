@@ -1,0 +1,8 @@
+root 1097, BlockRescalingOfTheMomentumKernelByDegree4D: the root build of 2026-12-10 16:21:54 at HEAD 0c3e5a6d0f plus the module and its root line
+CB_RC=0
+37140:✔ [10388/10390] Built Aperanton.BlockRescalingOfTheMomentumKernelByDegree4D (19s)
+37141:✔ [10389/10390] Built Aperanton (20s)
+37142:Build completed successfully (10390 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 7 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

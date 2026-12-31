@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D/Forged_KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.lean:24:2: error: Type mismatch
+  lbW_ge
+has type
+  ∀ (s : Fin 16) (l : Fin 4), coverDir s ≠ l → frozenW s l = false → 46 ≤ lbW s l
+but is expected to have type
+  ∀ (s : Fin 16) (l : Fin 4), coverDir s ≠ l → frozenW s l = false → 47 ≤ lbW s l
+LEAN_RC=1

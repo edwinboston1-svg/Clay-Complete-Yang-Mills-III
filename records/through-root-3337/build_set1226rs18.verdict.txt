@@ -1,0 +1,8 @@
+UniformCubicQuarticAndGreenVariationInTheSignedWilsonHeatResponse4D. start 2026-12-26 00:20:22 at 761e99dad8
+CB_RC=0 (lake build Aperanton.UniformCubicQuarticAndGreenVariationInTheSignedWilsonHeatResponse4D)
+✔ [10533/10533] Built Aperanton.UniformCubicQuarticAndGreenVariationInTheSignedWilsonHeatResponse4D (20s)
+Build completed successfully (10533 jobs).
+2706 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs18.out)
+Axiom probe LEAN_RC=0. 8 answers. 8 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs18.fg.lean.
+SHA256 3beba38b893394c2c5a9622b866de543a693bbe34eaf769af424f19e773bb058

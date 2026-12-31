@@ -1,0 +1,8 @@
+root 1266, PlaquetteEnergySumsClusterInTheVarianceFormOnEveryLargeTorus4D: the root build of 2026-12-13 02:35:32 at HEAD 523d11aea9 plus the module and its root line
+CB_RC=0
+36988:✔ [10557/10559] Built Aperanton.PlaquetteEnergySumsClusterInTheVarianceFormOnEveryLargeTorus4D (17s)
+36989:✔ [10558/10559] Built Aperanton (16s)
+36990:Build completed successfully (10559 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 11 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelEuclideanWardOPEAndCP104D/MultiChannelEuclideanWardOPEAndCP104DForged3.lean:28:33: error: Application type mismatch: The argument
+  hN_bad
+has type
+  2 ≤ N
+but is expected to have type
+  3 ≤ N
+in the application
+  sun_haar_char_re_im_orthog hN_bad
+LEAN_RC=1

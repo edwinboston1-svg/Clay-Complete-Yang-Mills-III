@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ZeroPotentialBernsteinPoincareAndColdTop4D/ZeroPotentialBernsteinPoincareAndColdTop4DForged1.lean:49:22: error: Application type mismatch: The argument
+  ht_bent
+has type
+  |t| * 1 ≤ 10 * ↑1 ^ 4
+but is expected to have type
+  |t| * 1 ≤ ↑1 ^ 4
+in the application
+  ymExpect4D_exp_terminal_ballIncrement_le_two_of_bernstein SU2Group hs β le_rfl h2_le 0 hΦ zero_le_one hΦ_bdd one_pos
+    hhalf_nn hhalf_nn hhalf_le hhalf_le ht_bent
+LEAN_RC=1

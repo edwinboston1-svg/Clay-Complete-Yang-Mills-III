@@ -1,0 +1,24 @@
+import Aperanton.ATowerOfMatrixFieldsInExponentialChartsRoundReferenceValues4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TowerInExponentialCharts4D.CellCoord
+#print axioms Aperanton.TowerInExponentialCharts4D.fintypeCellCoord
+#print axioms Aperanton.TowerInExponentialCharts4D.decEqCellCoord
+#print axioms Aperanton.TowerInExponentialCharts4D.cellBox
+#print axioms Aperanton.TowerInExponentialCharts4D.turnDensity
+#print axioms Aperanton.TowerInExponentialCharts4D.cellChart
+#print axioms Aperanton.TowerInExponentialCharts4D.cellChart_side
+#print axioms Aperanton.TowerInExponentialCharts4D.continuousOn_cellChart_v
+#print axioms Aperanton.TowerInExponentialCharts4D.turnLog
+#print axioms Aperanton.TowerInExponentialCharts4D.turnLog_weight
+#print axioms Aperanton.TowerInExponentialCharts4D.Reference
+#print axioms Aperanton.TowerInExponentialCharts4D.cleanCells
+#print axioms Aperanton.TowerInExponentialCharts4D.measurableSet_cleanCells
+#print axioms Aperanton.TowerInExponentialCharts4D.readOff_cleanCells
+#print axioms Aperanton.TowerInExponentialCharts4D.cleanAt_cleanCells
+#print axioms Aperanton.TowerInExponentialCharts4D.cleanChart
+#print axioms Aperanton.TowerInExponentialCharts4D.ballCharts
+#print axioms Aperanton.TowerInExponentialCharts4D.LawInBalls
+#print axioms Aperanton.TowerInExponentialCharts4D.bowls_of_laws
+#print axioms Aperanton.TowerInExponentialCharts4D.effWeight_exchange_in_charts

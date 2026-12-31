@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/PathHomotopyUniversalCover4D/Forged3.lean:39:4: error: Application type mismatch: The argument
+  su2IsCompactConnectedSimpleLieGroup
+has type
+  IsCompactConnectedSimpleLieGroup LatticeGaugeModel4D.SU2Group
+but is expected to have type
+  IsCompactConnectedSimpleLieGroup (SONGroup 2)
+in the application
+  exists_simplyConnected_universalCover_onto_group (SONGroup 2) su2IsCompactConnectedSimpleLieGroup
+LEAN_RC=1

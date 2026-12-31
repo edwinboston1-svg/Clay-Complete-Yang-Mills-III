@@ -1,0 +1,129 @@
+Set 1229bandfloorc1b15042. 2026-12-29T16:27:25-05:00. Root 3267. TheFailureProbabilityOfAReplacementWilsonWall4D
+Base at build a93dd757038b97680b853f91e0b128468cb0e1b7. Base at joined check a93dd757038b97680b853f91e0b128468cb0e1b7.
+Registry base a93dd757038b97680b853f91e0b128468cb0e1b7.
+FIFO leanslot codex-bandfloor-c1b15042-work1. Acquired 2026-12-29T16:20:17-05:00. LEAN_NUM_THREADS=1.
+Inputs 3241 at 59cef422a298ef9e942e1b64473b71aba8e15c25 and 3243 at 8d426223412b8159f61aa2fd91af6982df598458.
+Imports 3247 at 6fea7c22328cd22919107f2fc775511d35e046d6 and 3248 at f8bd97780125cda70900a44fae823969df945453.
+Upstream 3250 at 7d1ed30f647d0cdce6df74ca9b1d4d8adcfed06d.
+Upstream 3251 at a6d070da12856b71cf86fd4fc86cd36c4b64a28a.
+Upstream 3259 at 1d2118f50ad0a76d01e82866334f99bb55c775af.
+Direct import 3262 at 8500dd370549f6eee400111b03b2bb2cc83f1427.
+SHA256 relative to LEAN/aperanton
+90b93f1c48c4610eb0c5c700675038797e1df6e584f669acea512c548cc6f811 *Aperanton/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.lean
+a450579b4b6f977c687b6186e7663829dcff39ac80dd0ba002dc29186846c5f5 *.lake/build/lib/lean/Aperanton/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.olean
+267583b78769b0b7c12aeb9557c78e2b03436667eb4654e87dbd56b3f49a3d44 *Aperanton/TheCovariancePreservedAcrossAllFiveSignedWilsonWalls4D.lean
+b9a67bc8987904234adae2cada0b4336d3dc6b634fb0e1cb2190d21f63a54ec4 *.lake/build/lib/lean/Aperanton/TheCovariancePreservedAcrossAllFiveSignedWilsonWalls4D.olean
+29eb9470b2d91cc25f11d90bec67943ee6a20c0c35aa5c2635b65e84b68733e2 *Aperanton/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.lean
+351a71b5425d1c22d37ed2ac0f2c2f06f749838e3f6fcfb2cc61ba7eb1424b9e *.lake/build/lib/lean/Aperanton/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.olean
+1b9a13a1fb79d78e9edf08ddf6b4a9538a76e6f78266c1a0c9b4afebbae5d5c8 *Aperanton/TheSignedTimeDifferencesOnTheInitialFifthWilsonWall4D.lean
+9f066161c1b67e6e08bd955261571c12dd068f32ea62c3c40a7d388843f59068 *.lake/build/lib/lean/Aperanton/TheSignedTimeDifferencesOnTheInitialFifthWilsonWall4D.olean
+107e133fbba40dbcbb605536ead0df28caaea2ab25c98bfff76a1eea318dd55d *Aperanton/SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D.lean
+c87312ef2b67342373baf859b60511e26143587342750dd7829fa8dadee56af1 *.lake/build/lib/lean/Aperanton/SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D.olean
+bcca4a6a52d9d0a84c6ffc9cccaaeaea608337eb8b46e6305d8df8223a78dee8 *Aperanton/AnAbsoluteBudgetForWilsonExcursionsOnOneCommonFifthPassBlock4D.lean
+6f0ce9ff454d5591ccf3e085bdd0b4fc650479775fd8756530ef25b3ac5bea17 *.lake/build/lib/lean/Aperanton/AnAbsoluteBudgetForWilsonExcursionsOnOneCommonFifthPassBlock4D.olean
+85ec03dd7753f0671b09672408e45d534dda6142932fc86e2f499835d9fa50da *Aperanton/TheCommonWilsonPredictionsAcrossChangesOfTheNormalizedTilt4D.lean
+ff6c0d86ce4f0ed97afbf52d1758da8c334a5446dc3d90e72fb96ccc9f771694 *.lake/build/lib/lean/Aperanton/TheCommonWilsonPredictionsAcrossChangesOfTheNormalizedTilt4D.olean
+9c9ca7d56d899a7469ae404d4249440e37b4ac7cb743fc43b2f46615354c17ca *Aperanton/TheConditionalCostOfReversalsInTheWilsonBand4D.lean
+0cac40cd56c2e18ebc65e9eb567639ad06d13c153f06fcad588f458ca4ab6eac *.lake/build/lib/lean/Aperanton/TheConditionalCostOfReversalsInTheWilsonBand4D.olean
+076d1716eb9a8673e58a49bb2400bd133d591b3804f8375d05ec1b0183a86416 *Aperanton/TheFailureProbabilityOfAReplacementWilsonWall4D.lean
+f3abe2c4b0ed41e46574ab10fa765ed51c9ab603a776ac214e994afa6ed3bf13 *.lake/build/lib/lean/Aperanton/TheFailureProbabilityOfAReplacementWilsonWall4D.olean
+e8cf58a34ab4750cc244430b9d57f7e2d357308d6e435bf51556a478b8ebc326 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/build.out
+3389a2f4628e60988fb1731c0730fbb9b8d1a943007b31efbd5c8858a62560aa */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/source
+2fca835681e423c7ca9ce743af58837083907f7596938498c54ecc48988c08c9 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/parents
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/fix3.out
+Isolated source fix3. LEAN_RC=0. Target CB_RC=0.
+✔ [10739/10739] Built Aperanton.TheFailureProbabilityOfAReplacementWilsonWall4D (17s)
+Build completed successfully (10739 jobs).
+LAKE_RC=0
+All 3267 imports together. LEAN_RC=0.
+6d27693a229680c1262d5a3af1106aa53777585b0560d7405ba1eb7fd663696c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/base.lean
+3cccc9b9e98da3fc6ec212e188685622a8d9beb1dd6891a04b498adebb6f1020 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/joined.out
+15 theorems, 2 definitions and 208 inherited names. All 225 replies limited to propext, Classical.choice, Quot.sound or none. LEAN_RC=0.
+Source tests. Joint and full mixed initial fifth, terminal boundary, centered two-point constant test and positive small credits.
+The constant-three test is scalar. No Wilson realizability claimed.
+Reran specialization after correcting a cast spacing warning.
+All four examples checked in specialization. LEAN_RC=0.
+Exact inputs and altered controls in STDLIB/build/aperanton/bandfloor_1229_c1b15042.
+24 matching declarations accepted at reducible transparency. LEAN_RC=0. Altered declarations rejected with one type mismatch per predicted application. LEAN_RC=1.
+Each unmodified statement must elaborate. Each altered counterpart must give exactly one type mismatch at the expected application.
+1. centered_failure change x^2 < 2*x* to x^2 < 3*x*
+2. centered_failure change 4 * wallEnergy to 3 * wallEnergy
+3. centered_failure change average β t Y u to average β 0 Y u
+4. shell_transfer change FreeShell Y v B to FreeShell Y u B
+5. shell_transfer change Reads B g to Reads Finset.univ g
+6. shell_transfer change ratio β B)^2 to ratio β B)^1
+7. trial_floor change a+(i+1) < e to a+(i+1) ≤ e
+8. trial_floor change ∀ r ≤ a+i to ∀ r < a+i
+9. trial_floor change w ≤ 1 to w ≤ 2
+10. both_trials change 4 * R < to 3 * R <
+11. both_trials change (l*n) Y blank to l Y blank
+12. both_trials change mixed β Y u v to mixed β Y v u
+13. both_trials change 4 * R / 5 to 3 * R / 5
+14. ratio_large change 53899 / 2500 to 53896 / 2500
+15. ratio_large change 1 ≤ P * R to 0 ≤ P * R
+16. ratio_large change (WilsonReturnBand4D.ratio β B)^2 to (WilsonReturnBand4D.ratio β B)^1
+17. sum_ceiling change k ≤ R to k ≤ 2 * R
+18. sum_ceiling change i V) ≤ 1 ∧ to i V) ≤ 1/2 ∧
+19. strict_credit change i < k to i ≤ k
+20. strict_credit change a + (i + 1) < e to a + (i + 1) ≤ e
+21. both_sums change bandLoss β t w p z to bandLoss β t w p l
+22. both_sums change u (rim (x j) R) l to v (rim (x j) R) l
+23. physical_ceiling change 2 * slopeC ≤ b₀ to slopeC ≤ b₀
+24. physical_ceiling change k ≤ R to k ≤ R^2
+Unfolding controls
+parent β (w V j) (PinnedHeadTest4D.tilt Y t) => parent β blank (PinnedHeadTest4D.tilt Y t)
+parent β u (PinnedHeadTest4D.tilt Y t) => parent β v (PinnedHeadTest4D.tilt Y t)
+parent β (w V j) (PinnedHeadTest4D.tilt Y t) => parent β (w V j) (PinnedHeadTest4D.tilt Y 0)
+parent β v (fun X ↦ W X * f X) / parent β v W))) := by => parent β v (fun X ↦ W X * f X) / parent β u W))) := by
+let D := Real.exp (4 * |β| * (WilsonReturnBand4D.touches B).card) => let D := Real.exp (2 * |β| * (WilsonReturnBand4D.touches B).card)
+seen T e j = (Finset.univ \ (Finset.Ioo j e).biUnion T) ∪ => seen T e j = (Finset.univ \ (Finset.Ioc j e).biUnion T) ∪
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:59:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:67:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:75:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:81:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:87:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:93:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:101:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:109:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:117:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:130:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:143:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:156:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:169:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:176:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:183:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:190:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:197:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:204:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:212:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:220:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:234:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:248:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:262:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean:276:20: error: Type mismatch
+Six explicit unfolding controls accepted. LEAN_RC=0. Six mismatches refused at the applications. LEAN_RC=1.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/changedLaw.lean:72:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/changedLaw.lean:91:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/changedLaw.lean:110:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/changedLaw.lean:127:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/changedLaw.lean:142:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/changedLaw.lean:150:17: error: Type mismatch
+5fb40d23c108511847bde76b58624f4cdc53869fca85b690d2b169cc6604dfd6 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/controls.plan
+31cf35f7373c624cc6e1022ca60cfe72ec1544524a81c2c7945f1a8188bc2ecf */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/good.out
+181aaa353b83c5c9b0421518b4efd6ae9fe32a15c0fe56ed637ccee03b968883 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.lean
+b1c4a6da2843ceef2eda8240da068dd279d0bde28c53fd445e5b501c685c8d46 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/forged.out
+68e12ea52c9bbd3c53d6670eb8d0e2187f132f6f7bda370520504b0b8978ae14 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/correctLaw.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/correctLaw.out
+5213d2698be7a1332e81f6f84dffd2d02f666b10e17616e612c9d8159fe28f51 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/changedLaw.lean
+56931e45d019f1a5053b1c0c532f44fda5fbb1425901c1aba9851ffef79dd627 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/changedLaw.out
+b07a45dcdf0883df35a4bcde61d4b2f1944b62f2fc4c495fd13ac06830de9470 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/specialization.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/specialization.out
+0bc36c36fbdb0d12926de78de52633edcfa597ab51085e02886325921441d769 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/probe.lean
+868adf708f9b63139c5d67c75ce096df07082974df0a159931368438ffa51694 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/bandfloor_1229_c1b15042/probe.out
+The squared-ratio credits sum to at most one. The true accumulated loss has no corresponding upper bound here. The signed physical O(n) goal and mass gap are open.
+0bc36c36fbdb0d12926de78de52633edcfa597ab51085e02886325921441d769 *LEAN/aperanton/Probes/TheFailureProbabilityOfAReplacementWilsonWall4D/Axioms_TheFailureProbabilityOfAReplacementWilsonWall4D.lean
+868adf708f9b63139c5d67c75ce096df07082974df0a159931368438ffa51694 *LEAN/aperanton/Probes/TheFailureProbabilityOfAReplacementWilsonWall4D/Axioms_TheFailureProbabilityOfAReplacementWilsonWall4D.out
+b07a45dcdf0883df35a4bcde61d4b2f1944b62f2fc4c495fd13ac06830de9470 *LEAN/aperanton/Probes/TheFailureProbabilityOfAReplacementWilsonWall4D/Specialization_TheFailureProbabilityOfAReplacementWilsonWall4D.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c *LEAN/aperanton/Probes/TheFailureProbabilityOfAReplacementWilsonWall4D/Specialization_TheFailureProbabilityOfAReplacementWilsonWall4D.out

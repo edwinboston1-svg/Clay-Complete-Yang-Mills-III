@@ -1,0 +1,63 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ZeroPotentialBernsteinPoincareAndColdTop4D/ZeroPotentialBernsteinPoincareAndColdTop4DForged6.lean:101:75: error: Application type mismatch: The argument
+  hbern_bent
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ) (hR1 : 1 ≤ R),
+      F.c_R * C_ann₀ * ↑su2IsCompactConnectedSimpleLieGroup.repDim * β_sc m <
+          4 * A_G * (1 + Real.log (β_sc m)) * ↑R ^ 4 →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          (∀ (r : ℕ),
+              R ≤ r →
+                r < torusSixteenthCutoff M₁ K m →
+                  ∀ W ∈ evenCollarBandGoodEvent4D F δ_band (twoLoopTorusSide M₁ K m) r,
+                    ∀ (k : ℕ),
+                      2 ≤ k →
+                        ballCondExpect SU2Group F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) (2 * r) 0
+                            (fun V ↦
+                              |ballIncrement SU2Group F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) r (2 * r) 0
+                                    (plaqCubeCellField F.wilsonPlaq 0) V| ^
+                                k)
+                            W ≤
+                          ↑k.factorial / 2 * (1 / 2 * (F.c_R * C_ann₀) / ↑r ^ 4) ^ 2 *
+                            (1 / 2 * (F.c_R * C_ann₀) / ↑r ^ 4) ^ (k - 2)) ∧
+            ∀ (k : ℕ),
+              3 ≤ k →
+                (ymExpect4D SU2Group F.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m)) fun V ↦
+                    |ballIncrement SU2Group F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                          (dyadicTopSixteenth (twoLoopTorusSide M₁ K m) R hR1) (twoLoopTorusSide M₁ K m / 2) 0
+                          (plaqCubeCellField F.wilsonPlaq 0) V| ^
+                      k) ≤
+                  ↑k.factorial / 2 * (C_macro / ↑(dyadicTopSixteenth (twoLoopTorusSide M₁ K m) R hR1) ^ 4) ^ 2 *
+                    (C_macro / ↑(dyadicTopSixteenth (twoLoopTorusSide M₁ K m) R hR1) ^ 4) ^ (k - 2)
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ) (hR1 : 1 ≤ R),
+      F.c_R * C_ann₀ * ↑su2IsCompactConnectedSimpleLieGroup.repDim * β_sc m <
+          4 * A_G * (1 + Real.log (β_sc m)) * ↑R ^ 4 →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          (∀ (r : ℕ),
+              R ≤ r →
+                r < torusSixteenthCutoff M₁ K m →
+                  ∀ W ∈ evenCollarBandGoodEvent4D F δ_band (twoLoopTorusSide M₁ K m) r,
+                    ∀ (k : ℕ),
+                      2 ≤ k →
+                        ballCondExpect SU2Group F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) (2 * r) 0
+                            (fun V ↦
+                              |ballIncrement SU2Group F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) r (2 * r) 0
+                                    (plaqCubeCellField F.wilsonPlaq 0) V| ^
+                                k)
+                            W ≤
+                          ↑k.factorial / 2 * (1 / 2 * (F.c_R * C_ann₀) / ↑r ^ 4) ^ 2 *
+                            (1 / 2 * (F.c_R * C_ann₀) / ↑r ^ 4) ^ (k - 2)) ∧
+            ∀ (k : ℕ),
+              2 ≤ k →
+                (ymExpect4D SU2Group F.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m)) fun V ↦
+                    |ballIncrement SU2Group F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                          (dyadicTopSixteenth (twoLoopTorusSide M₁ K m) R hR1) (twoLoopTorusSide M₁ K m / 2) 0
+                          (plaqCubeCellField F.wilsonPlaq 0) V| ^
+                      k) ≤
+                  ↑k.factorial / 2 * (C_macro / ↑(dyadicTopSixteenth (twoLoopTorusSide M₁ K m) R hR1) ^ 4) ^ 2 *
+                    (C_macro / ↑(dyadicTopSixteenth (twoLoopTorusSide M₁ K m) R hR1) ^ 4) ^ (k - 2)
+in the application
+  h F hplaq hℓ hC₀ hM12 huv_pos huv_le1 hε₀ hδ_band hCm_nn hK_top hβ_top hbern_bent
+LEAN_RC=1

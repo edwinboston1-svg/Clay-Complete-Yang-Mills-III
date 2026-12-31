@@ -1,0 +1,28 @@
+dddda8d65a 2026-12-27T07:41:06-05:00 Aperanton. The six staple radius and the signed Wilson score across buffered layers
+7d50903b7b 2026-12-27T07:34:24-05:00 Wilson period pair on the second interval, a relative estimate before any spin cutoff
+519f92f6c3 2026-12-27T06:39:45-05:00 Aperanton. The exact saturated F123 cost and a two-term law for both normalized Wilson sources
+f3037eba33 2026-12-27T05:49:36-05:00 Wilson signed response on the full periodic interval from one endpoint comparison
+8144bf2cba 2026-12-27T04:27:20-05:00 Wilson slice on the second interval, one prefix with common raised cutoffs
+facdf2d5f8 2026-12-27T04:12:53-05:00 Aperanton. Bulk entropy of the growing F112 and F123 sources at fixed contact and on the whole ball
+b5e59ea47f 2026-12-27T04:07:39-05:00 Aperanton. Second Haar integration for F112 and F123 on the ordinary periodic Wilson law
+2c1824f3e6 2026-12-27T04:04:46-05:00 Aperanton. Which rough contact rows can be removed and which Wilson derivatives a projected test must vary
+e35c614934 2026-12-27T03:54:48-05:00 Wilson second rung: pay the mirror premise from prefixes through eight and the 1.46 raise
+84e48a5013 2026-12-27T03:52:22-05:00 Wilson redraws without a cap tail and the score hidden at every contact
+3daee02aaf 2026-12-27T03:48:38-05:00 Wilson slice: bound the ordered second-rung residual through all degrees on the finite low and raised inputs
+34af929792 2026-12-27T03:45:10-05:00 Wilson contact marginals and signed electric-magnetic sites at positive coupling
+aa954afc99 2026-12-27T03:37:35-05:00 the cold box at the second rung, second evaluation: all spin assignments of degree twelve and more at most .0542 (.06874 before), the sum of hoth of root 2851 at most .03593 q^4 (allowed .042025), the box at most .10925 (bar .155); and hoth on the levels that the kernel holds, .03624 q^4
+7015b28d74 2026-12-27T03:09:08-05:00 the cold box at the second rung: WHAT IS ON PAPER IS ONE PREMISE, hoth OF su2_second_rung_of_other_choices_mirrors (ROOT 2851)
+8e1c814bd0 2026-12-27T02:56:42-05:00 paper proof with programs: ALL SPIN ASSIGNMENTS OF TOTAL DEGREE TWELVE AND MORE OF THE TIME STEP OF SU(2), EVERY SPIN AND EVERY SUPPORT, HAVE A CENTRED HILBERT-SCHMIDT NORM OF AT MOST .06874 ON THE SLICE OF SIDE FOUR AT EVERY COUPLING 0 <= beta <= .48892, AND THE BOX AT THE SECOND POINT OF THE TWO-LOOP ORBIT OF 1/10 IS COLD: A(beta,2) <= .12108 < 31/200 FOR beta IN [.48890,.48892]
+099c651d2c 2026-12-26T23:29:32-05:00 unify: charge every simple cycle of the original layer by the stars of one class of sites, place the odd windings in the three tests, and check the page on the windings
+4347c43039 2026-12-26T23:14:58-05:00 unify: extend the degree-ten test to one half and separate the winding obstruction from the relative transfer cutoff
+c2ca0f73cb 2026-12-26T23:05:59-05:00 unify: contract all Wilson networks through degree ten and reduce the original overlap costs on paper
+8bc3679a02 2026-12-26T22:47:36-05:00 unify: pay for all ordered Wilson overlaps through total degree eight by conditioning both slots on paper
+8a69ebe33d 2026-12-26T22:39:34-05:00 unify: bound the original Wilson spin tails and separated cycles at the second rung on paper
+afa0bdfbd3 2026-12-26T22:25:31-05:00 unify: bound the first blocked Wilson defect below 0.126 at the second rung by summing every spin on paper
+d062ff4182 2026-12-26T22:00:44-05:00 unify: bound two Wilson sides by 0.4769 and pay the near pairs of six and eight links on both second-rung slices
+60432445ca 2026-12-26T21:34:49-05:00 unify: compare the signed band with the actual blocked SU(2) transfer on paper
+4892d5454d 2026-12-26T21:23:24-05:00 unify: prove boundary leakage for both Wilson seam inputs and extend the signed window on paper
+4e6e4a6283 2026-12-26T21:02:17-05:00 unify: derive the ordered local equation for the signed Wilson returns on paper
+f7d3e54c68 2026-12-26T20:50:38-05:00 unify: bound the ordered Wilson returns on paper and isolate their late time cost
+fc9bd14326 2026-12-26T20:28:59-05:00 unify: give the exact Wilson return norms, spatial obstruction and finite-box tests
+0ac4b4e44f 2026-12-26T11:45:55-05:00 unify: root 2797: bound the positive Wilson slab test from below by four-cut measurements

@@ -1,0 +1,8 @@
+the set 1215flu: the root build of 2026-12-15 19:06:36 at HEAD 4cd63f3311 plus the modules and their root lines
+CB_RC=0
+37044:✔ [10661/10662] Built Aperanton (25s)
+37045:Build completed successfully (10662 jobs).
+error lines in the build: 0
+root 1369, FinishLineUnificationAndReduction4D: 8801:✔ [9192/10662] Built Aperanton.FinishLineUnificationAndReduction4D (33s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 17 questions, 17 answers, 17 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

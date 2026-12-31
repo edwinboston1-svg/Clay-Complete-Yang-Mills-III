@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged128.lean:16:51: error: Application type mismatch: The argument
+  himp
+has type
+  ∀ (q : ι), q ≠ q₁ → secPurity h f q ≤ pbar
+but is expected to have type
+  ∀ (q : ι), q ≠ q₀ → secPurity h f q ≤ pbar
+in the application
+  sum_weight_erase_le_of_weightedCold hh hfh hW hp himp
+LEAN_RC=1

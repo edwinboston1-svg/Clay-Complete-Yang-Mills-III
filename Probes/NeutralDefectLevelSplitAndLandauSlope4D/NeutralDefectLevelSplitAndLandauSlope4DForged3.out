@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NeutralDefectLevelSplitAndLandauSlope4D/NeutralDefectLevelSplitAndLandauSlope4DForged3.lean:40:49: error: Application type mismatch: The argument
+  hh_bad
+has type
+  h < 0
+but is expected to have type
+  0 < h
+in the application
+  neutralSlope_le_of_curvature_window SU2Group R hh_bad
+LEAN_RC=1

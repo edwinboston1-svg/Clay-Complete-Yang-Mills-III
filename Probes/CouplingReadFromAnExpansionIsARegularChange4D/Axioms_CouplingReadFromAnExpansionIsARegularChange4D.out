@@ -1,0 +1,19 @@
+'Aperanton.CouplingReadFromAnExpansionIsARegularChange4D.obs_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingReadFromAnExpansionIsARegularChange4D.num_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingReadFromAnExpansionIsARegularChange4D.key_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingReadFromAnExpansionIsARegularChange4D.regular_change_of_inverse_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingReadFromAnExpansionIsARegularChange4D.exists_unique_lambda_and_hasymp_of_inverse_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingReadFromAnExpansionIsARegularChange4D.boxTest_tendsto_of_no_constant_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

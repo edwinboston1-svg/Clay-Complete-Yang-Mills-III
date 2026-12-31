@@ -1,0 +1,8 @@
+InteriorEstimateForTheSignedWilsonCovariance4D. start 2026-12-26 03:25:13 at b2e865e0b6
+CB_RC=0 (lake build Aperanton.InteriorEstimateForTheSignedWilsonCovariance4D)
+✔ [10553/10553] Built Aperanton.InteriorEstimateForTheSignedWilsonCovariance4D (24s)
+Build completed successfully (10553 jobs).
+2739 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs36.out)
+Axiom probe LEAN_RC=0. 4 answers. 4 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs36.fg.lean.
+SHA256 08f269a7ec989985a87bdd0200b4846dcd50623c9884ebcee0ff3d304f7b2886

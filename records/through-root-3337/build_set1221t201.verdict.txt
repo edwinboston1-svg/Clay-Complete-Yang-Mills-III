@@ -1,0 +1,8 @@
+the set 1221t201: the root build of 2026-12-21 01:46:08 at HEAD f60920bb57 plus the module and its root line
+CB_RC=0
+37105:✔ [11237/11238] Built Aperanton (24s)
+37106:Build completed successfully (11238 jobs).
+error lines in the build: 0
+root 1945, AdjointHeatDecayWithEveryExteriorWeightOnTheWilsonTorus4D: 37104:✔ [11236/11238] Built Aperanton.AdjointHeatDecayWithEveryExteriorWeightOnTheWilsonTorus4D (28s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 20 questions, 20 answers, 20 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

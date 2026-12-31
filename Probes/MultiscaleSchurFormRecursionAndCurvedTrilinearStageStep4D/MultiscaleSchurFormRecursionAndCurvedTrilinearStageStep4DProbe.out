@@ -1,0 +1,10 @@
+'Aperanton.MultiscaleSchurFormRecursionProbe.kat1_iterBlockSchurForm4D_three_levels_zero_on_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleSchurFormRecursionProbe.kat2_two_sided_curl_and_zero_loss_additive_bed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleSchurFormRecursionProbe.kat3_su2_trilinear_chart_lift_squareMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClassTowerCentredReductionAndRoughGroupRules4D/Forged_ClassTowerCentredReductionAndRoughGroupRules4D.lean:17:2: error: Type mismatch
+  (cleanGroup_centered_reduction_on_class T hΦa hχa hΦ hc hχ hclean).right.right
+has type
+  1 ≤ ?m.108 →
+    ∀ (ω₀ : Ω),
+      |T.E ?m.108 Φ ω₀ - T.globalE Φ -
+            (T.E ?m.108 (fun ω => (Φ ω - c) * (1 - χ₁ ω)) ω₀ - T.globalE fun ω => (Φ ω - c) * (1 - χ₁ ω))| ≤
+        2 * ε₁
+but is expected to have type
+  1 ≤ M✝ →
+    ∀ (ω₀ : Ω),
+      |T.E M✝ Φ ω₀ - T.globalE Φ -
+            (T.E M✝ (fun ω => (Φ ω - c) * (1 - χ₁ ω)) ω₀ - T.globalE fun ω => (Φ ω - c) * (1 - χ₁ ω))| ≤
+        ε₁
+LEAN_RC=1

@@ -1,0 +1,10 @@
+import Aperanton.TheSignedWilsonRatioFromTwoDisjointStarsInEachColourOfTheUnitCube4D
+
+#print axioms Aperanton.WilsonInverseStep.unit_defect_four
+#print axioms Aperanton.WilsonInverseStep.star_remainder
+#print axioms Aperanton.WilsonInverseStep.spin_fourth
+#print axioms Aperanton.WilsonInverseStep.star_first_unit
+#print axioms Aperanton.WilsonInverseStep.star_first_side_64
+#print axioms Aperanton.WilsonInverseStep.star_first_range
+#print axioms Aperanton.WilsonInverseStep.signed_window_stars
+#print axioms Aperanton.WilsonInverseStep.no_hot_level_stars

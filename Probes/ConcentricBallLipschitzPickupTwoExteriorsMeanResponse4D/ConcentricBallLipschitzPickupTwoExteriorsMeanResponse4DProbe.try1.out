@@ -1,0 +1,391 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D/ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4DProbe.lean:98:16: error: don't know how to synthesize implicit argument `L_G`
+  @h Nc Nf inst✝¹ inst✝ hNf z₀ n a_ker β r_sf r_plaq r_align W_bg_Λ W_out₁ W_out₀ V ha_pos ha_max hβ hrsf_pos hrplaq
+    hralign hrm_le hr_cap hcollar_cap hplaq_col halign_act ?m.922 ?m.923
+context:
+G : Type u_1
+inst✝⁹ : Group G
+inst✝⁸ : TopologicalSpace G
+inst✝⁷ : IsTopologicalGroup G
+inst✝⁶ : CompactSpace G
+inst✝⁵ : T2Space G
+inst✝⁴ : SecondCountableTopology G
+inst✝³ : MeasurableSpace G
+inst✝² : BorelSpace G
+L : IsCompactConnectedSimpleLieGroup G
+r_0 : ℝ
+h0 : 0 < r_0
+h1 : r_0 < haarChartRadius (carrierRange L) ⋯
+h2 : r_0 ≤ 1 / 100
+h :
+  ∀ {Nc Nf : Fin 4 → ℕ} [inst : ∀ (μ : Fin 4), NeZero (Nc μ)] [inst_1 : ∀ (μ : Fin 4), NeZero (Nf μ)]
+    (hNf : ∀ (μ : Fin 4), Nf μ = 2 * Nc μ) (z₀ : Site4D Nc) (n : ℕ) {a_ker β r_sf r_plaq r_align : ℝ}
+    (W_bg_Λ : NonTreeIn4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G)
+    (W_out₁ W_out₀ : NonTreeOut4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G) (V : Link4D Nc → G),
+    0 < a_ker →
+      a_ker ≤ 1 / (10 ^ 17 * ↑L.repDim ^ 2) →
+        0 ≤ β →
+          0 < r_sf →
+            0 ≤ r_plaq →
+              0 ≤ r_align →
+                √↑(blockFibreLieDim L) * r_sf ≤ r_0 →
+                  2 * √↑(blockFibreLieDim L) * r_sf + r_plaq + r_align ≤
+                      sharpNonTreeCoercivityConst a_ker / (10 ^ 12 * ↑L.repDim) →
+                    2 * r_align + 15 * √↑(blockFibreLieDim L) * r_sf ≤ cleanCollarPathRadius L →
+                      (∀ W_out ∈ {W_out₁, W_out₀},
+                          ∀ (p : Plaquette4D Nf),
+                            fineBlock4D hNf p.1 ∈ regCollarBlocks Nc 1 (concentricBlockAnnulus4D z₀ 0 (n + 1)) →
+                              frobNorm
+                                  (↑↑(plaquetteHolonomy4D
+                                          (nonTreeBgToGroupField L
+                                            (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ W_out))
+                                          p) -
+                                    1) ≤
+                                2 * r_plaq) →
+                        (∀ W_out ∈ {W_out₁, W_out₀},
+                            ∀ ℓ ∈ regActiveCoarseLinks Nc (concentricBlockAnnulus4D z₀ 0 (n + 1)),
+                              ∀ η ∈ faceOffsets4D ℓ.2,
+                                ∀ (σ : Equiv.Perm (Fin 4)),
+                                  frobNorm
+                                      (↑↑((stapledPathHolonomy
+                                                  (nonTreeBgToGroupField L
+                                                    (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ
+                                                      W_out))
+                                                  ℓ η σ)⁻¹ *
+                                              (carrierOnto L) (V ℓ)) -
+                                        1) ≤
+                                    2 * r_align) →
+                          let Λ_ann := concentricBlockAnnulus4D z₀ 0 (n + 1);
+                          let D := annulusShellDim4D L hNf z₀ 0 (n + 1);
+                          have e := annulusChartEquivFlatDim L hNf z₀ 0 (n + 1);
+                          have κ := kappaStapledChart L a_ker β;
+                          have ℓ_c := annulusCleanCrossConst L (a_ker * β) β;
+                          have lam := (72 * √↑L.repDim * β + 480 * √↑L.repDim * (a_ker * β)) * √↑(D 0);
+                          ∀ {G_in : (Fin (D (n + 1)) → ℝ) → ℝ} {L_G : ℝ},
+                            0 ≤ L_G →
+                              Continuous G_in →
+                                (∀ (y y' : Fin (D (n + 1)) → ℝ),
+                                    (∀ (j : Fin (D (n + 1))), y j ∈ Set.Icc (-r_sf) r_sf) →
+                                      (∀ (j : Fin (D (n + 1))), y' j ∈ Set.Icc (-r_sf) r_sf) →
+                                        |G_in y - G_in y'| ≤ L_G * √(∑ j, (y j - y' j) ^ 2)) →
+                                  |(boxProbExpect (regBlockFibreDim L hNf Λ_ann) (-r_sf) r_sf
+                                          (regStapledChartNegLogDensity L hNf Λ_ann (a_ker * β) β W_bg_Λ W_out₁ V)
+                                          fun x_Λ => G_in (flatHead D (n + 1) fun j => x_Λ (e.symm j))) -
+                                        boxProbExpect (regBlockFibreDim L hNf Λ_ann) (-r_sf) r_sf
+                                          (regStapledChartNegLogDensity L hNf Λ_ann (a_ker * β) β W_bg_Λ W_out₀ V)
+                                          fun x_Λ => G_in (flatHead D (n + 1) fun j => x_Λ (e.symm j))| ≤
+                                    L_G * chainSlopeConst κ ℓ_c lam n / κ
+Nc Nf : Fin 4 → ℕ
+inst✝¹ : ∀ (μ : Fin 4), NeZero (Nc μ)
+inst✝ : ∀ (μ : Fin 4), NeZero (Nf μ)
+hNf : ∀ (μ : Fin 4), Nf μ = 2 * Nc μ
+z₀ : Site4D Nc
+n : ℕ
+a_ker β r_sf r_plaq r_align : ℝ
+W_bg_Λ : NonTreeIn4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G
+W_out₁ W_out₀ : NonTreeOut4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G
+V : Link4D Nc → G
+ha_pos : 0 < a_ker
+ha_max : a_ker ≤ 1 / (10 ^ 17 * ↑L.repDim ^ 2)
+hβ : 0 ≤ β
+hrsf_pos : 0 < r_sf
+hrplaq : 0 ≤ r_plaq
+hralign : 0 ≤ r_align
+hrm_le : √↑(blockFibreLieDim L) * r_sf ≤ r_0
+hr_cap :
+  2 * √↑(blockFibreLieDim L) * r_sf + r_plaq + r_align ≤ sharpNonTreeCoercivityConst a_ker / (10 ^ 12 * ↑L.repDim)
+hcollar_cap : 2 * r_align + 15 * √↑(blockFibreLieDim L) * r_sf ≤ cleanCollarPathRadius L
+hplaq_col :
+  ∀ W_out ∈ {W_out₁, W_out₀},
+    ∀ (p : Plaquette4D Nf),
+      fineBlock4D hNf p.1 ∈ regCollarBlocks Nc 1 (concentricBlockAnnulus4D z₀ 0 (n + 1)) →
+        frobNorm
+            (↑↑(plaquetteHolonomy4D
+                    (nonTreeBgToGroupField L (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ W_out))
+                    p) -
+              1) ≤
+          2 * r_plaq
+halign_act :
+  ∀ W_out ∈ {W_out₁, W_out₀},
+    ∀ ℓ ∈ regActiveCoarseLinks Nc (concentricBlockAnnulus4D z₀ 0 (n + 1)),
+      ∀ η ∈ faceOffsets4D ℓ.2,
+        ∀ (σ : Equiv.Perm (Fin 4)),
+          frobNorm
+              (↑↑((stapledPathHolonomy
+                          (nonTreeBgToGroupField L
+                            (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ W_out))
+                          ℓ η σ)⁻¹ *
+                      (carrierOnto L) (V ℓ)) -
+                1) ≤
+            2 * r_align
+Λ_ann : Finset (Site4D Nc) := ⋯
+D : ℕ → ℕ := ⋯
+e : Fin (regBlockFibreDim L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1))) ≃
+  Fin (flatDim (annulusShellDim4D L hNf z₀ 0 (n + 1)) (n + 1)) := ⋯
+κ : ℝ := ⋯
+ℓ_c : ℝ := ⋯
+lam : ℝ := ⋯
+c : ℝ
+⊢ ℝ
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D/ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4DProbe.lean:98:16: error: don't know how to synthesize implicit argument `G_in`
+  @h Nc Nf inst✝¹ inst✝ hNf z₀ n a_ker β r_sf r_plaq r_align W_bg_Λ W_out₁ W_out₀ V ha_pos ha_max hβ hrsf_pos hrplaq
+    hralign hrm_le hr_cap hcollar_cap hplaq_col halign_act ?m.922 ?m.923
+context:
+G : Type u_1
+inst✝⁹ : Group G
+inst✝⁸ : TopologicalSpace G
+inst✝⁷ : IsTopologicalGroup G
+inst✝⁶ : CompactSpace G
+inst✝⁵ : T2Space G
+inst✝⁴ : SecondCountableTopology G
+inst✝³ : MeasurableSpace G
+inst✝² : BorelSpace G
+L : IsCompactConnectedSimpleLieGroup G
+r_0 : ℝ
+h0 : 0 < r_0
+h1 : r_0 < haarChartRadius (carrierRange L) ⋯
+h2 : r_0 ≤ 1 / 100
+h :
+  ∀ {Nc Nf : Fin 4 → ℕ} [inst : ∀ (μ : Fin 4), NeZero (Nc μ)] [inst_1 : ∀ (μ : Fin 4), NeZero (Nf μ)]
+    (hNf : ∀ (μ : Fin 4), Nf μ = 2 * Nc μ) (z₀ : Site4D Nc) (n : ℕ) {a_ker β r_sf r_plaq r_align : ℝ}
+    (W_bg_Λ : NonTreeIn4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G)
+    (W_out₁ W_out₀ : NonTreeOut4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G) (V : Link4D Nc → G),
+    0 < a_ker →
+      a_ker ≤ 1 / (10 ^ 17 * ↑L.repDim ^ 2) →
+        0 ≤ β →
+          0 < r_sf →
+            0 ≤ r_plaq →
+              0 ≤ r_align →
+                √↑(blockFibreLieDim L) * r_sf ≤ r_0 →
+                  2 * √↑(blockFibreLieDim L) * r_sf + r_plaq + r_align ≤
+                      sharpNonTreeCoercivityConst a_ker / (10 ^ 12 * ↑L.repDim) →
+                    2 * r_align + 15 * √↑(blockFibreLieDim L) * r_sf ≤ cleanCollarPathRadius L →
+                      (∀ W_out ∈ {W_out₁, W_out₀},
+                          ∀ (p : Plaquette4D Nf),
+                            fineBlock4D hNf p.1 ∈ regCollarBlocks Nc 1 (concentricBlockAnnulus4D z₀ 0 (n + 1)) →
+                              frobNorm
+                                  (↑↑(plaquetteHolonomy4D
+                                          (nonTreeBgToGroupField L
+                                            (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ W_out))
+                                          p) -
+                                    1) ≤
+                                2 * r_plaq) →
+                        (∀ W_out ∈ {W_out₁, W_out₀},
+                            ∀ ℓ ∈ regActiveCoarseLinks Nc (concentricBlockAnnulus4D z₀ 0 (n + 1)),
+                              ∀ η ∈ faceOffsets4D ℓ.2,
+                                ∀ (σ : Equiv.Perm (Fin 4)),
+                                  frobNorm
+                                      (↑↑((stapledPathHolonomy
+                                                  (nonTreeBgToGroupField L
+                                                    (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ
+                                                      W_out))
+                                                  ℓ η σ)⁻¹ *
+                                              (carrierOnto L) (V ℓ)) -
+                                        1) ≤
+                                    2 * r_align) →
+                          let Λ_ann := concentricBlockAnnulus4D z₀ 0 (n + 1);
+                          let D := annulusShellDim4D L hNf z₀ 0 (n + 1);
+                          have e := annulusChartEquivFlatDim L hNf z₀ 0 (n + 1);
+                          have κ := kappaStapledChart L a_ker β;
+                          have ℓ_c := annulusCleanCrossConst L (a_ker * β) β;
+                          have lam := (72 * √↑L.repDim * β + 480 * √↑L.repDim * (a_ker * β)) * √↑(D 0);
+                          ∀ {G_in : (Fin (D (n + 1)) → ℝ) → ℝ} {L_G : ℝ},
+                            0 ≤ L_G →
+                              Continuous G_in →
+                                (∀ (y y' : Fin (D (n + 1)) → ℝ),
+                                    (∀ (j : Fin (D (n + 1))), y j ∈ Set.Icc (-r_sf) r_sf) →
+                                      (∀ (j : Fin (D (n + 1))), y' j ∈ Set.Icc (-r_sf) r_sf) →
+                                        |G_in y - G_in y'| ≤ L_G * √(∑ j, (y j - y' j) ^ 2)) →
+                                  |(boxProbExpect (regBlockFibreDim L hNf Λ_ann) (-r_sf) r_sf
+                                          (regStapledChartNegLogDensity L hNf Λ_ann (a_ker * β) β W_bg_Λ W_out₁ V)
+                                          fun x_Λ => G_in (flatHead D (n + 1) fun j => x_Λ (e.symm j))) -
+                                        boxProbExpect (regBlockFibreDim L hNf Λ_ann) (-r_sf) r_sf
+                                          (regStapledChartNegLogDensity L hNf Λ_ann (a_ker * β) β W_bg_Λ W_out₀ V)
+                                          fun x_Λ => G_in (flatHead D (n + 1) fun j => x_Λ (e.symm j))| ≤
+                                    L_G * chainSlopeConst κ ℓ_c lam n / κ
+Nc Nf : Fin 4 → ℕ
+inst✝¹ : ∀ (μ : Fin 4), NeZero (Nc μ)
+inst✝ : ∀ (μ : Fin 4), NeZero (Nf μ)
+hNf : ∀ (μ : Fin 4), Nf μ = 2 * Nc μ
+z₀ : Site4D Nc
+n : ℕ
+a_ker β r_sf r_plaq r_align : ℝ
+W_bg_Λ : NonTreeIn4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G
+W_out₁ W_out₀ : NonTreeOut4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G
+V : Link4D Nc → G
+ha_pos : 0 < a_ker
+ha_max : a_ker ≤ 1 / (10 ^ 17 * ↑L.repDim ^ 2)
+hβ : 0 ≤ β
+hrsf_pos : 0 < r_sf
+hrplaq : 0 ≤ r_plaq
+hralign : 0 ≤ r_align
+hrm_le : √↑(blockFibreLieDim L) * r_sf ≤ r_0
+hr_cap :
+  2 * √↑(blockFibreLieDim L) * r_sf + r_plaq + r_align ≤ sharpNonTreeCoercivityConst a_ker / (10 ^ 12 * ↑L.repDim)
+hcollar_cap : 2 * r_align + 15 * √↑(blockFibreLieDim L) * r_sf ≤ cleanCollarPathRadius L
+hplaq_col :
+  ∀ W_out ∈ {W_out₁, W_out₀},
+    ∀ (p : Plaquette4D Nf),
+      fineBlock4D hNf p.1 ∈ regCollarBlocks Nc 1 (concentricBlockAnnulus4D z₀ 0 (n + 1)) →
+        frobNorm
+            (↑↑(plaquetteHolonomy4D
+                    (nonTreeBgToGroupField L (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ W_out))
+                    p) -
+              1) ≤
+          2 * r_plaq
+halign_act :
+  ∀ W_out ∈ {W_out₁, W_out₀},
+    ∀ ℓ ∈ regActiveCoarseLinks Nc (concentricBlockAnnulus4D z₀ 0 (n + 1)),
+      ∀ η ∈ faceOffsets4D ℓ.2,
+        ∀ (σ : Equiv.Perm (Fin 4)),
+          frobNorm
+              (↑↑((stapledPathHolonomy
+                          (nonTreeBgToGroupField L
+                            (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ W_out))
+                          ℓ η σ)⁻¹ *
+                      (carrierOnto L) (V ℓ)) -
+                1) ≤
+            2 * r_align
+Λ_ann : Finset (Site4D Nc) := ⋯
+D : ℕ → ℕ := ⋯
+e : Fin (regBlockFibreDim L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1))) ≃
+  Fin (flatDim (annulusShellDim4D L hNf z₀ 0 (n + 1)) (n + 1)) := ⋯
+κ : ℝ := ⋯
+ℓ_c : ℝ := ⋯
+lam : ℝ := ⋯
+c : ℝ
+⊢ (Fin (annulusShellDim4D L hNf z₀ 0 (n + 1) (n + 1)) → ℝ) → ℝ
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D/ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4DProbe.lean:98:7: error: failed to infer `have` declaration type
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D/ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4DProbe.lean:91:17: error: unsolved goals
+G : Type u_1
+inst✝⁹ : Group G
+inst✝⁸ : TopologicalSpace G
+inst✝⁷ : IsTopologicalGroup G
+inst✝⁶ : CompactSpace G
+inst✝⁵ : T2Space G
+inst✝⁴ : SecondCountableTopology G
+inst✝³ : MeasurableSpace G
+inst✝² : BorelSpace G
+L : IsCompactConnectedSimpleLieGroup G
+r_0 : ℝ
+h0 : 0 < r_0
+h1 : r_0 < haarChartRadius (carrierRange L) ⋯
+h2 : r_0 ≤ 1 / 100
+h :
+  ∀ {Nc Nf : Fin 4 → ℕ} [inst : ∀ (μ : Fin 4), NeZero (Nc μ)] [inst_1 : ∀ (μ : Fin 4), NeZero (Nf μ)]
+    (hNf : ∀ (μ : Fin 4), Nf μ = 2 * Nc μ) (z₀ : Site4D Nc) (n : ℕ) {a_ker β r_sf r_plaq r_align : ℝ}
+    (W_bg_Λ : NonTreeIn4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G)
+    (W_out₁ W_out₀ : NonTreeOut4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G) (V : Link4D Nc → G),
+    0 < a_ker →
+      a_ker ≤ 1 / (10 ^ 17 * ↑L.repDim ^ 2) →
+        0 ≤ β →
+          0 < r_sf →
+            0 ≤ r_plaq →
+              0 ≤ r_align →
+                √↑(blockFibreLieDim L) * r_sf ≤ r_0 →
+                  2 * √↑(blockFibreLieDim L) * r_sf + r_plaq + r_align ≤
+                      sharpNonTreeCoercivityConst a_ker / (10 ^ 12 * ↑L.repDim) →
+                    2 * r_align + 15 * √↑(blockFibreLieDim L) * r_sf ≤ cleanCollarPathRadius L →
+                      (∀ W_out ∈ {W_out₁, W_out₀},
+                          ∀ (p : Plaquette4D Nf),
+                            fineBlock4D hNf p.1 ∈ regCollarBlocks Nc 1 (concentricBlockAnnulus4D z₀ 0 (n + 1)) →
+                              frobNorm
+                                  (↑↑(plaquetteHolonomy4D
+                                          (nonTreeBgToGroupField L
+                                            (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ W_out))
+                                          p) -
+                                    1) ≤
+                                2 * r_plaq) →
+                        (∀ W_out ∈ {W_out₁, W_out₀},
+                            ∀ ℓ ∈ regActiveCoarseLinks Nc (concentricBlockAnnulus4D z₀ 0 (n + 1)),
+                              ∀ η ∈ faceOffsets4D ℓ.2,
+                                ∀ (σ : Equiv.Perm (Fin 4)),
+                                  frobNorm
+                                      (↑↑((stapledPathHolonomy
+                                                  (nonTreeBgToGroupField L
+                                                    (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ
+                                                      W_out))
+                                                  ℓ η σ)⁻¹ *
+                                              (carrierOnto L) (V ℓ)) -
+                                        1) ≤
+                                    2 * r_align) →
+                          let Λ_ann := concentricBlockAnnulus4D z₀ 0 (n + 1);
+                          let D := annulusShellDim4D L hNf z₀ 0 (n + 1);
+                          have e := annulusChartEquivFlatDim L hNf z₀ 0 (n + 1);
+                          have κ := kappaStapledChart L a_ker β;
+                          have ℓ_c := annulusCleanCrossConst L (a_ker * β) β;
+                          have lam := (72 * √↑L.repDim * β + 480 * √↑L.repDim * (a_ker * β)) * √↑(D 0);
+                          ∀ {G_in : (Fin (D (n + 1)) → ℝ) → ℝ} {L_G : ℝ},
+                            0 ≤ L_G →
+                              Continuous G_in →
+                                (∀ (y y' : Fin (D (n + 1)) → ℝ),
+                                    (∀ (j : Fin (D (n + 1))), y j ∈ Set.Icc (-r_sf) r_sf) →
+                                      (∀ (j : Fin (D (n + 1))), y' j ∈ Set.Icc (-r_sf) r_sf) →
+                                        |G_in y - G_in y'| ≤ L_G * √(∑ j, (y j - y' j) ^ 2)) →
+                                  |(boxProbExpect (regBlockFibreDim L hNf Λ_ann) (-r_sf) r_sf
+                                          (regStapledChartNegLogDensity L hNf Λ_ann (a_ker * β) β W_bg_Λ W_out₁ V)
+                                          fun x_Λ => G_in (flatHead D (n + 1) fun j => x_Λ (e.symm j))) -
+                                        boxProbExpect (regBlockFibreDim L hNf Λ_ann) (-r_sf) r_sf
+                                          (regStapledChartNegLogDensity L hNf Λ_ann (a_ker * β) β W_bg_Λ W_out₀ V)
+                                          fun x_Λ => G_in (flatHead D (n + 1) fun j => x_Λ (e.symm j))| ≤
+                                    L_G * chainSlopeConst κ ℓ_c lam n / κ
+Nc Nf : Fin 4 → ℕ
+inst✝¹ : ∀ (μ : Fin 4), NeZero (Nc μ)
+inst✝ : ∀ (μ : Fin 4), NeZero (Nf μ)
+hNf : ∀ (μ : Fin 4), Nf μ = 2 * Nc μ
+z₀ : Site4D Nc
+n : ℕ
+a_ker β r_sf r_plaq r_align : ℝ
+W_bg_Λ : NonTreeIn4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G
+W_out₁ W_out₀ : NonTreeOut4D Nc Nf hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) → G
+V : Link4D Nc → G
+ha_pos : 0 < a_ker
+ha_max : a_ker ≤ 1 / (10 ^ 17 * ↑L.repDim ^ 2)
+hβ : 0 ≤ β
+hrsf_pos : 0 < r_sf
+hrplaq : 0 ≤ r_plaq
+hralign : 0 ≤ r_align
+hrm_le : √↑(blockFibreLieDim L) * r_sf ≤ r_0
+hr_cap :
+  2 * √↑(blockFibreLieDim L) * r_sf + r_plaq + r_align ≤ sharpNonTreeCoercivityConst a_ker / (10 ^ 12 * ↑L.repDim)
+hcollar_cap : 2 * r_align + 15 * √↑(blockFibreLieDim L) * r_sf ≤ cleanCollarPathRadius L
+hplaq_col :
+  ∀ W_out ∈ {W_out₁, W_out₀},
+    ∀ (p : Plaquette4D Nf),
+      fineBlock4D hNf p.1 ∈ regCollarBlocks Nc 1 (concentricBlockAnnulus4D z₀ 0 (n + 1)) →
+        frobNorm
+            (↑↑(plaquetteHolonomy4D
+                    (nonTreeBgToGroupField L (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ W_out))
+                    p) -
+              1) ≤
+          2 * r_plaq
+halign_act :
+  ∀ W_out ∈ {W_out₁, W_out₀},
+    ∀ ℓ ∈ regActiveCoarseLinks Nc (concentricBlockAnnulus4D z₀ 0 (n + 1)),
+      ∀ η ∈ faceOffsets4D ℓ.2,
+        ∀ (σ : Equiv.Perm (Fin 4)),
+          frobNorm
+              (↑↑((stapledPathHolonomy
+                          (nonTreeBgToGroupField L
+                            (patchNonTree hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ W_out))
+                          ℓ η σ)⁻¹ *
+                      (carrierOnto L) (V ℓ)) -
+                1) ≤
+            2 * r_align
+Λ_ann : Finset (Site4D Nc) := concentricBlockAnnulus4D z₀ 0 (n + 1)
+D : ℕ → ℕ := annulusShellDim4D L hNf z₀ 0 (n + 1)
+e : Fin (regBlockFibreDim L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1))) ≃
+  Fin (flatDim (annulusShellDim4D L hNf z₀ 0 (n + 1)) (n + 1)) :=
+  annulusChartEquivFlatDim L hNf z₀ 0 (n + 1)
+κ : ℝ := kappaStapledChart L a_ker β
+ℓ_c : ℝ := annulusCleanCrossConst L (a_ker * β) β
+lam : ℝ := (72 * √↑L.repDim * β + 480 * √↑L.repDim * (a_ker * β)) * √↑(D 0)
+c : ℝ
+⊢ |(boxProbExpect (regBlockFibreDim L hNf Λ_ann) (-r_sf) r_sf
+          (regStapledChartNegLogDensity L hNf Λ_ann (a_ker * β) β W_bg_Λ W_out₁ V) fun x => c) -
+        boxProbExpect (regBlockFibreDim L hNf Λ_ann) (-r_sf) r_sf
+          (regStapledChartNegLogDensity L hNf Λ_ann (a_ker * β) β W_bg_Λ W_out₀ V) fun x => c| ≤
+    0
+'Aperanton.ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D.concentricBlockBall_boxProbExpect_lipschitzPickup_twoExteriors_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=1

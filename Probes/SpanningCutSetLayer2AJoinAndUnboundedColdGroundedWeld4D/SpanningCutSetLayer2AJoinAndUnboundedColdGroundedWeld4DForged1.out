@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D/SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4DForged1.lean:35:52: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  Tendsto β_sc atTop (𝓝 1)
+but is expected to have type
+  Tendsto β_sc atTop atTop
+in the application
+  coverSubExpMGFLayer2AHyp_of_spanningCutSet (sunIsCompactConnectedSimpleLieGroup N hN) F_sc hβ_bad
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SmoothConvexFibreExtensionAndPureUVCollar4D/SmoothConvexFibreExtensionAndPureUVCollar4DForged2.lean:31:65: error: Application type mismatch: The argument
+  ht_one_sided
+has type
+  t ≤ r₀
+but is expected to have type
+  |t| ≤ r₀
+in the application
+  convexCosExt_eq_one_sub_cos_of_abs_le hr₀ ht_one_sided
+LEAN_RC=1

@@ -1,0 +1,25 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelContinuumDischarges4D/MultiChannelContinuumDischarges4DForged3.lean:81:2: error: Type mismatch
+  (pseudoscalar_stress_curvQuad_lorentz_of_wick_so4 tubeFn_mixed hHolo hPoly hPseudo_so4 hStress_so4
+          hCurv_so4).right.left
+    0 Fin.elim0 (fun i => Fin.elim0 i) 0 1 Λ F₁
+has type
+  (boundaryDistOfTubeMixed tubeFn_mixed hHolo hPoly (0 + 1)
+        (Fin.cons (embedTag4D (CurvatureChannelTag4D.stress2pp 0 1)) Fin.elim0))
+      ((schwartzLorentzN (0 + 1) Λ) F₁) =
+    ∑ α,
+      ∑ β,
+        ↑(Λ.mat α 0) * ↑(Λ.mat β 1) *
+          (boundaryDistOfTubeMixed tubeFn_mixed hHolo hPoly (0 + 1)
+              (Fin.cons (embedTag4D (CurvatureChannelTag4D.stress2pp α β)) Fin.elim0))
+            F₁
+but is expected to have type
+  (boundaryDistOfTubeMixed tubeFn_mixed hHolo hPoly (0 + 1)
+        (Fin.cons (embedTag4D (CurvatureChannelTag4D.stress2pp 0 1)) Fin.elim0))
+      ((schwartzLorentzN (0 + 1) Λ) F₁) =
+    ∑ α,
+      ∑ β,
+        ↑(Λ⁻¹.mat α 0) * ↑(Λ⁻¹.mat β 1) *
+          (boundaryDistOfTubeMixed tubeFn_mixed hHolo hPoly (0 + 1)
+              (Fin.cons (embedTag4D (CurvatureChannelTag4D.stress2pp α β)) Fin.elim0))
+            F₁
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1220wt36: the root build of 2026-12-20 02:17:55 at HEAD 2e9dd8b9e7 plus the module and its root line
+CB_RC=0
+37105:✔ [10930/10931] Built Aperanton (18s)
+37106:Build completed successfully (10931 jobs).
+error lines in the build: 0
+root 1638, ResponseOfTheFiniteWilsonLawAgainstAnIntegrableDualTest4D: 37104:✔ [10929/10931] Built Aperanton.ResponseOfTheFiniteWilsonLawAgainstAnIntegrableDualTest4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,35 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedDuhamelCollarAndContinuumAF4D/UVCurvedDuhamelCollarAndContinuumAF4DForged1.lean:51:12: error: Application type mismatch: The argument
+  hcov_bad
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    let M_m := twoLoopTorusSide 1 id m;
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * twoLoopSpacing 1 1 m ≤ 1 / 16 →
+          ∀ (W₀ W₁ : Link4D (cube4 M_m) → SU2Group),
+            W₀ ∈ G_good m R →
+              W₁ ∈ G_good m R →
+                ∀ (j : Fin R),
+                  ∀ p ∈ collarBoundaryPlaqs M_m (R + ↑j) 0,
+                    ∀ t ∈ Icc 0 1,
+                      |duhamelSinglePlaqCollarCov SU2Group F_sc.wilsonPlaq 1 M_m (R + ↑j) 0
+                            (plaqCubeCellField F_sc.wilsonPlaq 0) W₀ W₁ p t| ≤
+                        1 * F_sc.c_R / (↑(R + ↑j) + 2) ^ 6
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    let M_m := twoLoopTorusSide 1 id m;
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * twoLoopSpacing 1 1 m ≤ 1 / 16 →
+          ∀ (W₀ W₁ : Link4D (cube4 M_m) → SU2Group),
+            W₀ ∈ G_good m R →
+              W₁ ∈ G_good m R →
+                ∀ (j : Fin R),
+                  ∀ p ∈ collarBoundaryPlaqs M_m (R + ↑j) 0,
+                    ∀ t ∈ Icc 0 1,
+                      |duhamelSinglePlaqCollarCov SU2Group F_sc.wilsonPlaq 1 M_m (R + ↑j) 0
+                            (plaqCubeCellField F_sc.wilsonPlaq 0) W₀ W₁ p t| ≤
+                        1 * F_sc.c_R / (↑(R + ↑j) + 2) ^ 7
+in the application
+  hf1 hcov_bad
+LEAN_RC=1

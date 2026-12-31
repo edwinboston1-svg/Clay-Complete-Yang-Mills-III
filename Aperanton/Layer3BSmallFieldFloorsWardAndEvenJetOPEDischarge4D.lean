@@ -93,6 +93,8 @@ set_option autoImplicit false
 
 namespace Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 open Filter Set Topology MeasureTheory Matrix Finset
 open scoped BigOperators
 open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
@@ -757,6 +759,7 @@ theorem tunedTower_pseudoscalar_and_betaSq_stress_floors_on_ymExpect4D
       rw [hp1]
       simp only [latticeChannelObs4D, embedTag4D, Function.Embedding.inl_apply,
         h01, ↓reduceIte, add_zero]
+      rw [plaqStressTensorFieldCov_of_ne L.carrier.wilsonPlaq h01]
       change a_m ^ 4 *
           ((z_off m * β_G m * a_m⁻¹ ^ 4) *
             plaqStressTensorField L.carrier.wilsonPlaq 0 1 y W) = _
@@ -856,7 +859,7 @@ theorem tunedTower_isotropic_latRenormSymDivStress_decomp
       latRenormSymDivStress L.carrier F_faith.rep (twoLoopTorusSide M₁ K) φ_0pp P_rl
           (a_lat m) m ν x U =
         (a_lat m)⁻¹ * (z_iso m * β_G m * (a_lat m)⁻¹ ^ 4) *
-            latSymDivStress L.carrier.wilsonPlaq ν x U +
+            latSymDivStressCov L.carrier.wilsonPlaq ν x U +
           z_tr m * ((8 * a_lat m)⁻¹ *
             (φ_0pp m (x + Pi.single ν 1) U - φ_0pp m (x - Pi.single ν 1) U)) := by
   intro a_lat β_G b_iso P_rl φ_0pp m ν x U

@@ -1,0 +1,8 @@
+SameSideWilsonCurvature4D. start 2026-12-26 02:39:57 at 73aa517390
+CB_RC=0 (lake build Aperanton.SameSideWilsonCurvature4D)
+✔ [10507/10507] Built Aperanton.SameSideWilsonCurvature4D (23s)
+Build completed successfully (10507 jobs).
+2730 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs31.out)
+Axiom probe LEAN_RC=0. 3 answers. 3 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs31.fg.lean.
+SHA256 44ade258b2504944a01d61d48f5a083cfe420c2c3ef2ef0dafdf461f2ecd258b

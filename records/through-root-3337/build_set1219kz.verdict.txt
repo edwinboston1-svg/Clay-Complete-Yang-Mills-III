@@ -1,0 +1,26 @@
+the set 1219kz: the root build of 2026-12-19 22:37:33 at HEAD a79cf1edf8 plus the modules and their root lines
+CB_RC=0
+37111:✔ [10875/10876] Built Aperanton (23s)
+37112:Build completed successfully (10876 jobs).
+error lines in the build: 0
+root 1577, GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates: 35656:✔ [9955/10876] Built Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1578, GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage: 35983:✔ [9969/10876] Built Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1579, CovarianceDecayOfTheDecimatedWeightOfSU2InAFixedGaugeOfTheKeptLinks4D: 37074:✔ [10768/10876] Built Aperanton.CovarianceDecayOfTheDecimatedWeightOfSU2InAFixedGaugeOfTheKeptLinks4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1580, ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D: 37075:✔ [10773/10876] Built Aperanton.ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1581, KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D: 37076:✔ [10776/10876] Built Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 18 questions, 18 answers, 18 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1582, ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D: 37109:✔ [10829/10876] Built Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1583, ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D: 37110:✔ [10874/10876] Built Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D (28s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 19 questions, 19 answers, 19 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

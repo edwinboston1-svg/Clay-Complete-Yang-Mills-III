@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpacetimeBulkUnwrappingAndCutCovCompactUNB4D/SpacetimeBulkUnwrappingAndCutCovCompactUNB4DForged1.lean:55:55: error: Application type mismatch: The argument
+  hsub_bad
+has type
+  swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (m + 1) ≤ 1
+but is expected to have type
+  swapDefect4D SU2Group (charPlaq SU2Group su2FundRep) β (m + 1) ≤ 1 / 75
+in the application
+  (defectSlope_le_of_middleHalfSlab_var_and_cutProj_var (continuous_charPlaq SU2Group su2FundRep) hm).right hβ hsub_bad
+LEAN_RC=1

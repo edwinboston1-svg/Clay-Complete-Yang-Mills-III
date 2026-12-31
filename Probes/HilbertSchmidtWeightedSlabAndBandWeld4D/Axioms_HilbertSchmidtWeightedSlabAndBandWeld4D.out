@@ -1,0 +1,33 @@
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.wslope_sq_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.replicate_zero_append' does not depend on any axioms
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.padL' depends on axioms: [propext]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.padR' depends on axioms: [propext]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.slabWord_padL' depends on axioms: [propext]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.slabWord_snoc' depends on axioms: [propext]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.slabWord_padR' depends on axioms: [propext]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.slabWord_padL_iterate' depends on axioms: [propext, Quot.sound]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.slabWord_padR_iterate' depends on axioms: [propext]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.padL_iterate_length' depends on axioms: [propext, Quot.sound]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.padR_iterate_length' depends on axioms: [propext, Quot.sound]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.shiftSlab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.shiftSlab_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.meanWord_shiftSlab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.meanE_shiftSlab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.sq_sum_mul_defectSlope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.sq_card_mul_defectSlope_le_slab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtWeightedSlabAndBandWeld4D.unboundedCold_of_weighted_pile_covariance_on_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

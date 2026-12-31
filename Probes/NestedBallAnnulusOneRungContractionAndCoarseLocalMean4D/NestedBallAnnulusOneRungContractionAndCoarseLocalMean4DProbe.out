@@ -1,0 +1,7 @@
+'Aperanton.NestedBallAnnulusOneRungContractionProbe.kat1_cubeShiftSite_blockSite4D_corners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionProbe.kat2_su2_plaqCubeCellCarrier_bound_and_roughProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

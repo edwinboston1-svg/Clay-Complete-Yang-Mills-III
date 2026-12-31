@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFirstPart4D/Forged_TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFirstPart4D.lean:22:2: error: Type mismatch
+  strip_0 hκ1 hκ2 ha0 ha1 h
+has type
+  Tfun5 (3 / 5) κ a b v ≤ 2549 / 10000
+but is expected to have type
+  Tfun5 (3 / 5) κ a b v ≤ 637 / 2500
+LEAN_RC=1

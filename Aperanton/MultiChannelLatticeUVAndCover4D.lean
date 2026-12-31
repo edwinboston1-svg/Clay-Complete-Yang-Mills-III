@@ -38,7 +38,7 @@ Section 12 (`MCLU1`–`MCLU5`):
      `twoBridge_multichannel_quotient_shell_and_schwinger_transfer` (`MCLU2b-2`), and
      `mixed_cellRefl0_schwinger_and_os_gap_transfer` (`MCLU2c`).
 
-3. **Section 3 (`MCLU3`, Exact Smeared Discrete Integration by Parts for `latSymDivStress`,
+3. **Section 3 (`MCLU3`, Exact Smeared Discrete Integration by Parts for `latSymDivStressCov`,
    Continuum `hEuclid_div` Equivalence, and Cover-to-Quotient `SO(4, ℝ)` Tensor Restoration):**
    - `slotDirDerivOffDiag`, `symDiffSchwartz`, `symDiffSchwartz_apply`, and
      `latRenormSymDivStress`.
@@ -81,6 +81,8 @@ discharges here are proved constructively from Mathlib foundations alone.
 set_option autoImplicit false
 
 namespace Aperanton.MultiChannelLatticeUVAndCover4D
+
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
 
 open Filter Set Topology MeasureTheory Matrix Finset
 open scoped InnerProductSpace ComplexConjugate
@@ -221,12 +223,12 @@ private lemma pullback_plaqDualPseudoscalarField
   unfold plaqDualPseudoscalarField cornerDualDensity curvBilinear
   simp only [Function.comp_apply, map_one, map_orientedCornerPlaq, map_mul, map_inv]
 
-private lemma pullback_plaqStressTensorField
+private lemma pullback_plaqStressTensorFieldCov
     {G_sc G : Type*} [Group G_sc] [Group G] {N : Fin 4 → ℕ}
     (π_G : G_sc →* G) (s : G → ℝ) (μ ν : Fin 4) (x : Site4D N) (U : Link4D N → G_sc) :
-    plaqStressTensorField (s ∘ π_G) μ ν x U =
-      plaqStressTensorField s μ ν x (fun e ↦ π_G (U e)) := by
-  unfold plaqStressTensorField cubePlanePlaqAvg curvBilinear
+    plaqStressTensorFieldCov (s ∘ π_G) μ ν x U =
+      plaqStressTensorFieldCov s μ ν x (fun e ↦ π_G (U e)) := by
+  unfold plaqStressTensorFieldCov plaqStressTensorField cubePlanePlaqAvg curvBilinear
   by_cases h : μ = ν <;>
     simp [h, Function.comp_apply, map_one, map_orientedCornerPlaq, map_mul, map_inv]
 
@@ -374,7 +376,7 @@ private lemma continuous_latticeChannelObs4D_site
         exact continuous_const.mul (continuous_plaqDualPseudoscalarField C.continuous_wilsonPlaq x)
     | stress2pp μ ν =>
         refine (continuous_const.mul
-          (continuous_plaqStressTensorField C.continuous_wilsonPlaq μ ν x)).add ?_
+          (continuous_plaqStressTensorFieldCov C.continuous_wilsonPlaq μ ν x)).add ?_
         split_ifs
         · exact continuous_const.mul ((continuous_const.mul (hφ_cont m x)).sub continuous_const)
         · exact continuous_const
@@ -494,7 +496,7 @@ theorem cover_pullback_latticeChannelObs4D_and_schwinger_eq
       | pseudoscalar0mp =>
           simp only [latticeChannelObs4D, hs_eq, pullback_plaqDualPseudoscalarField]
       | stress2pp μ ν =>
-          simp only [latticeChannelObs4D, hs_eq, pullback_plaqStressTensorField, φ_0pp_sc]
+          simp only [latticeChannelObs4D, hs_eq, pullback_plaqStressTensorFieldCov, φ_0pp_sc]
       | curvQuad i j k l =>
           have hrep : C_sc.rep = pullbackContUnitaryRep π_G hπ_cont C.rep := rfl
           simp only [latticeChannelObs4D, hrep, pullback_latticeCurvQuadRaw, φ_0pp_sc]
@@ -1385,7 +1387,7 @@ theorem cover_pullback_latticeChannelObs4D_gauge_inv
           simp only [latticeChannelObs4D, hgt_fun, plaqDualPseudoscalarField_gauge_inv C x g_G U_G]
       | stress2pp μ ν =>
           simp only [latticeChannelObs4D, hφ_gauge m x g_G U_G]
-          rw [hgt_fun, plaqStressTensorField_gauge_inv C μ ν x g_G U_G]
+          rw [hgt_fun, plaqStressTensorFieldCov_gauge_inv C μ ν x g_G U_G]
       | curvQuad i j k l =>
           simp only [latticeChannelObs4D, hφ_gauge m x g_G U_G,
             (latticeCurvQuadRaw_gauge_inv_and_symm C.rep _ _ _ _ x g_G U_G).1]
@@ -1401,7 +1403,7 @@ theorem cover_pullback_latticeChannelObs4D_gauge_inv
     rw [hgt, hG_inv]
   exact ⟨(hpull α m x (gaugeTransform4D g_sc U_sc)).trans (h2.trans (hpull α m x U_sc).symm), h2⟩
 
-/-! ## Section 3 (`MCLU3`): Exact Smeared Discrete Integration by Parts for `latSymDivStress`,
+/-! ## Section 3 (`MCLU3`): Exact Smeared Discrete Integration by Parts for `latSymDivStressCov`,
 Continuum `hEuclid_div` Equivalence, and Cover-to-Quotient `SO(4, ℝ)` Tensor Restoration -/
 
 private lemma continuous_euclidNormSq4_mclu : Continuous euclidNormSq4 := by
@@ -1506,7 +1508,7 @@ private lemma continuous_latRenormSymDivStress
       Continuous (latticeChannelObs4D C R_aux N_lat φ_0pp P (embedTag4D (.stress2pp μ ν)) k y) := by
     intro μ y
     refine (continuous_const.mul
-      (continuous_plaqStressTensorField C.continuous_wilsonPlaq μ ν y)).add ?_
+      (continuous_plaqStressTensorFieldCov C.continuous_wilsonPlaq μ ν y)).add ?_
     split_ifs
     · exact continuous_const.mul ((continuous_const.mul (hφ_cont k y)).sub continuous_const)
     · exact continuous_const
@@ -1571,7 +1573,7 @@ private lemma integrable_schwartz_mul_mixedSiteCorr
     For every positive lattice spacing `0 < a`:
     1. Shifting slot `i₀` by `± a • basisVec4 μ` shifts `cellIdx a n x i₀` by `± Pi.single μ 1`;
     2. Under isotropic renormalization (`Z_2pp_diag = Z_2pp_off` and `Z_trace_mix = 0`),
-       `latRenormSymDivStress` reduces identically to `a⁻¹ * Z_2pp_diag * latSymDivStress`;
+       `latRenormSymDivStress` reduces identically to `a⁻¹ * Z_2pp_diag * latSymDivStressCov`;
     3. At `m = 0` (1-point expectation), `ymExpect4D` of `latRenormSymDivStress` vanishes
        identically across all `(k, β)` whenever `φ_0pp k` is translation-covariant;
     4. On `SpacetimeN (m + 1)`, pairing `symDiffSchwartz a (m + 1) i₀ (basisVec4 μ) G_fn` against
@@ -1597,7 +1599,7 @@ theorem integral_symDiffSchwartz_stress_eq_neg_latRenormSymDivStress
       (U : Link4D (cube4 (N_lat k)) → G),
       P.Z_2pp_diag k = P.Z_2pp_off k → P.Z_trace_mix k = 0 →
       latRenormSymDivStress C R_aux N_lat φ_0pp P a k ν x U =
-        a⁻¹ * P.Z_2pp_diag k * latSymDivStress C.wilsonPlaq ν x U) ∧
+        a⁻¹ * P.Z_2pp_diag k * latSymDivStressCov C.wilsonPlaq ν x U) ∧
     (∀ (k : ℕ) (β : ℝ) (ν : Fin 4) (x : Site4D (cube4 (N_lat k))),
       (∀ (y v : Site4D (cube4 (N_lat k))) (U : Link4D (cube4 (N_lat k)) → G),
         φ_0pp k (y + v) (shiftConfig v U) = φ_0pp k y U) →
@@ -1623,22 +1625,22 @@ theorem integral_symDiffSchwartz_stress_eq_neg_latRenormSymDivStress
       (U : Link4D (cube4 (N_lat k)) → G),
       P.Z_2pp_diag k = P.Z_2pp_off k → P.Z_trace_mix k = 0 →
       latRenormSymDivStress C R_aux N_lat φ_0pp P a k ν x U =
-        a⁻¹ * P.Z_2pp_diag k * latSymDivStress C.wilsonPlaq ν x U := by
+        a⁻¹ * P.Z_2pp_diag k * latSymDivStressCov C.wilsonPlaq ν x U := by
     intro k ν x U hZ htr
-    unfold latRenormSymDivStress latSymDivStress latSymDiffStress shiftSite4DBack
+    unfold latRenormSymDivStress latSymDivStressCov latSymDiffStressCov shiftSite4DBack
     have hterm : ∀ μ : Fin 4,
         latticeChannelObs4D C R_aux N_lat φ_0pp P (embedTag4D (.stress2pp μ ν)) k
             (x + Pi.single μ 1) U -
           latticeChannelObs4D C R_aux N_lat φ_0pp P (embedTag4D (.stress2pp μ ν)) k
             (x - Pi.single μ 1) U =
         P.Z_2pp_diag k *
-          (plaqStressTensorField C.wilsonPlaq ν μ (shiftSite4D x μ) U -
-            plaqStressTensorField C.wilsonPlaq ν μ (x - Pi.single μ 1) U) := by
+          (plaqStressTensorFieldCov C.wilsonPlaq ν μ (shiftSite4D x μ) U -
+            plaqStressTensorFieldCov C.wilsonPlaq ν μ (x - Pi.single μ 1) U) := by
       intro μ
       simp only [latticeChannelObs4D, embedTag4D, Function.Embedding.inl_apply,
         ← hZ, ite_self, htr, zero_mul, zero_sub, shiftSite4D_eq_add_single]
-      rw [plaqStressTensorField_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv μ ν,
-        plaqStressTensorField_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv μ ν]
+      rw [plaqStressTensorFieldCov_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv μ ν,
+        plaqStressTensorFieldCov_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv μ ν]
       by_cases hμν : μ = ν <;> simp [hμν] <;> ring
     simp_rw [hterm, ← Finset.mul_sum]
     ring
@@ -1660,7 +1662,7 @@ theorem integral_symDiffSchwartz_stress_eq_neg_latRenormSymDivStress
         latticeChannelObs4D C R_aux N_lat φ_0pp P (embedTag4D (.stress2pp μ ν)) k y U := by
       intro μ y v U
       simp only [latticeChannelObs4D, embedTag4D, Function.Embedding.inl_apply,
-        plaqStressTensorField_shift, hφ_sh y v U]
+        plaqStressTensorFieldCov_shift, hφ_sh y v U]
     unfold latRenormSymDivStress
     have hc_mul := Aperanton.WilsonTimeSymmetries4D.ymExpect4D_const_mul G C.wilsonPlaq β
       (cube4 (N_lat k)) (2 * a)⁻¹

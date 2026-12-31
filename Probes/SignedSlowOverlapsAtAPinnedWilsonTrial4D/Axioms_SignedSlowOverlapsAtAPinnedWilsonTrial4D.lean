@@ -1,0 +1,28 @@
+import Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D
+/-! Axiom check for the signed slow overlaps. -/
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.keep
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.signed
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.preserve
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.direction
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.direction_norm
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.direction_pair
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.direction_fast
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.lines
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.lines_signed
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.lines_pair
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.projected_norm
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.lines_split
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.row
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.aligned
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.step
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.step_loss
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.traverse
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.product_loss
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.endpoint
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.signed_return
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.missing_mass
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.register
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.shell_failure
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.redraw_cost
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.uniform_deficit
+#print axioms Aperanton.SignedSlowOverlapsAtAPinnedWilsonTrial4D.localized

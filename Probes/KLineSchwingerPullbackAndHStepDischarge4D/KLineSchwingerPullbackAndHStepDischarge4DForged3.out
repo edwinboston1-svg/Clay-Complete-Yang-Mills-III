@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KLineSchwingerPullbackAndHStepDischarge4D/KLineSchwingerPullbackAndHStepDischarge4DForged3.lean:33:19: error: Application type mismatch: The argument
+  hη_bad
+has type
+  η ≤ 1
+but is expected to have type
+  η ≤ 1 / 4
+in the application
+  khsw_exp_two_eta_sub_one_and_tail_domination_symanzik q ha_pos hη_nn hη_bad
+LEAN_RC=1

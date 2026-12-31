@@ -1,0 +1,8 @@
+SignedConditionalTraceDerivativesOfTheSU2WilsonMove4D. start 2026-12-26 19:04:40 5394b1430b.
+CB_RC=0 (lake build Aperanton.SignedConditionalTraceDerivativesOfTheSU2WilsonMove4D)
+✔ [10256/10256] Built Aperanton.SignedConditionalTraceDerivativesOfTheSU2WilsonMove4D (18s)
+Build completed successfully (10256 jobs).
+2847 registered imports checked together at 5394b1430b plus the new module. LEAN_RC=0. Import list SHA256 83f51f15bb2c4ab578ba18a42116765ef2cb61571462177f8642e9c4218348ca
+Axiom probe LEAN_RC=0. 11 answers. 11 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the charged product base 7/20 is replaced by 7/21.
+SHA256 dc4556cacd7fb2bef28bef75cd19ccd6e28ac292d2efa0153a5ab3177f7eedda

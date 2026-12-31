@@ -1,0 +1,8 @@
+SignedPropagationOfTheWilsonMoveThroughTheTiltAndTwoSeparatedSeams4D. start 2026-12-26 19:11:33 f7be297e75.
+CB_RC=0 (lake build Aperanton.SignedPropagationOfTheWilsonMoveThroughTheTiltAndTwoSeparatedSeams4D)
+✔ [10289/10289] Built Aperanton.SignedPropagationOfTheWilsonMoveThroughTheTiltAndTwoSeparatedSeams4D (23s)
+Build completed successfully (10289 jobs).
+2848 registered imports checked together at f7be297e75 plus the new module. LEAN_RC=0. Import list SHA256 9ea13be6aedd35f551a009e25630cf0040d5eca55c8082ffee6fba6c118bc8d1
+Axiom probe LEAN_RC=0. 15 answers. 15 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the fine seam response is added instead of subtracted.
+SHA256 9d2a18ba4b869c12f2a0ed560170f42be9f222203ae57e4a1eb763f8dce780b0

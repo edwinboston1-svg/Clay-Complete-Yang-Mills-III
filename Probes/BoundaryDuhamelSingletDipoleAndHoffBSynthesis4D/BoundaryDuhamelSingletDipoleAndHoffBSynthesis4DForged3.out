@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D/BoundaryDuhamelSingletDipoleAndHoffBSynthesis4DForged3.lean:30:43: error: Application type mismatch: The argument
+  hr_weak
+has type
+  r ≤ M
+but is expected to have type
+  2 * r + 1 ≤ M
+in the application
+  centeredCubeSites_card hr_weak
+LEAN_RC=1

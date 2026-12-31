@@ -1,0 +1,44 @@
+import Aperanton.RaisedTemporalDegreesAndBothOrdersOfTheWilsonCovariancesOnTheSecondRung4D
+
+/-! Axioms used by the Wilson covariance and two-period bounds. -/
+
+#print axioms Aperanton.RaisedWilsonPairs4D.faceTwelve
+#print axioms Aperanton.RaisedWilsonPairs4D.taylorTotal
+#print axioms Aperanton.RaisedWilsonPairs4D.taylorTotal_error
+#print axioms Aperanton.RaisedWilsonPairs4D.original_two_periods_error
+#print axioms Aperanton.RaisedWilsonPairs4D.prefix_single_cut
+#print axioms Aperanton.RaisedWilsonPairs4D.rest_cut_mono
+#print axioms Aperanton.RaisedWilsonPairs4D.su2_second_rung_single_cut_and_cofinal_raw
+#print axioms Aperanton.RaisedWilsonPairs4D.fullRaise
+#print axioms Aperanton.RaisedWilsonPairs4D.raisedLayer
+#print axioms Aperanton.RaisedWilsonPairs4D.raised_credit
+#print axioms Aperanton.RaisedWilsonPairs4D.four_or_constant
+#print axioms Aperanton.RaisedWilsonPairs4D.all_rest_one_prefix
+#print axioms Aperanton.RaisedWilsonPairs4D.all_rest_from_raw
+#print axioms Aperanton.RaisedWilsonPairs4D.su2_second_rung_of_one_prefix_and_raw
+#print axioms Aperanton.RaisedWilsonPairs4D.Choice
+#print axioms Aperanton.RaisedWilsonPairs4D.degree
+#print axioms Aperanton.RaisedWilsonPairs4D.density
+#print axioms Aperanton.RaisedWilsonPairs4D.mass
+#print axioms Aperanton.RaisedWilsonPairs4D.pairs
+#print axioms Aperanton.RaisedWilsonPairs4D.low
+#print axioms Aperanton.RaisedWilsonPairs4D.raised
+#print axioms Aperanton.RaisedWilsonPairs4D.pairs_nonneg
+#print axioms Aperanton.RaisedWilsonPairs4D.pairs_mono
+#print axioms Aperanton.RaisedWilsonPairs4D.sum_bound
+#print axioms Aperanton.RaisedWilsonPairs4D.all_rest_bound
+#print axioms Aperanton.RaisedWilsonPairs4D.su2_second_rung_of_low_and_raised
+#print axioms Aperanton.RaisedWilsonPairs4D.above
+#print axioms Aperanton.RaisedWilsonPairs4D.ordered
+#print axioms Aperanton.RaisedWilsonPairs4D.ordered_with_credit
+#print axioms Aperanton.RaisedWilsonPairs4D.both_orders_twelve_fourteen
+#print axioms Aperanton.RaisedWilsonPairs4D.prefixBelow
+#print axioms Aperanton.RaisedWilsonPairs4D.ordered_twelve_of_two_prefixes
+#print axioms Aperanton.RaisedWilsonPairs4D.remaining_budget_of_two_prefixes
+#print axioms Aperanton.RaisedWilsonPairs4D.isolated_square_charge
+#print axioms Aperanton.RaisedWilsonPairs4D.ordered_twelve_with_norm
+#print axioms Aperanton.RaisedWilsonPairs4D.budget_of_single_tail
+#print axioms Aperanton.RaisedWilsonPairs4D.secondRaise
+#print axioms Aperanton.RaisedWilsonPairs4D.all_rest_through_eight
+#print axioms Aperanton.RaisedWilsonPairs4D.su2_second_rung_of_prefixes_through_eight
+#print axioms Aperanton.RaisedWilsonPairs4D.ordered_twelve_second_raise

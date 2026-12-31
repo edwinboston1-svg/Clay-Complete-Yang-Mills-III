@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/w2_stepd_rescaled/RescaledScheduleGroundedBridge4DForged4.lean:18:43: error: Application type mismatch: The argument
+  hβ_forged
+has type
+  ∀ (m : ℕ), 0 < β_lat m
+but is expected to have type
+  Tendsto β_lat atTop atTop
+in the application
+  (canonicalCubeScale_pos_and_scaling_algebra one_pos ha_pos).right.right one_pos hβ_forged
+LEAN_RC=1

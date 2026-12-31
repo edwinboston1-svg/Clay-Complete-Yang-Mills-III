@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D/Forged_FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D.lean:28:22: error: Application type mismatch: The last
+  hs
+argument has type
+  Continuous s
+but is expected to have type
+  ∫ (g : G), s g ∂probHaar G = 0
+in the application
+  conv4_affine hs hss hs
+LEAN_RC=1

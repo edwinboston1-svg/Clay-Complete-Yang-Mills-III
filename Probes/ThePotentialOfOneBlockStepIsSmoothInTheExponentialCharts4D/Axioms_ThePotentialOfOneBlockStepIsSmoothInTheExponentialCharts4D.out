@@ -1,0 +1,82 @@
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.smooth_exp_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.quatLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.quat_eq_quatLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.starLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.finite_quaternion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiff_quat_chartE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiffAt_negLogJac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.SmoothIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.smoothIn_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.smoothIn_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiff_star_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.smoothIn_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiff_sq_dev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.smoothIn_framedLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.smoothIn_axisHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.smoothIn_framedLine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.smoothIn_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiff_integral_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiff_log_siteNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiff_log_linkLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.smoothIn_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiff_plaqTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiff_siteTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiff_linkTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiff_ownTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiff_stepPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D.contDiffAt_chartPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

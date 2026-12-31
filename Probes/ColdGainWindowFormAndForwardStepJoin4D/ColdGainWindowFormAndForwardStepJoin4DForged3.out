@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdGainWindowFormAndForwardStepJoin4D/ColdGainWindowFormAndForwardStepJoin4DForged3.lean:19:44: error: Application type mismatch: The argument
+  he
+has type
+  ∀ (b : ℝ), β₁ ≤ b → e b ≤ 1 / 80
+but is expected to have type
+  ∀ (b : ℝ), β₁ ≤ b → e b ≤ 1 / 80 - W9Walk.aW k
+in the application
+  coldGain_of_additive_loss_at_depth IC k e he
+LEAN_RC=1

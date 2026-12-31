@@ -1,0 +1,28 @@
+'Aperanton.AtEveryOutsideTheFieldOfABlockStepIsOneFieldUpToATurnExceptWithASmallChance4D.siteEnergy_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfABlockStepIsOneFieldUpToATurnExceptWithASmallChance4D.cannotSave_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfABlockStepIsOneFieldUpToATurnExceptWithASmallChance4D.OneUpToATurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfABlockStepIsOneFieldUpToATurnExceptWithASmallChance4D.bound_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfABlockStepIsOneFieldUpToATurnExceptWithASmallChance4D.two_pairs_one_of_plaquettes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfABlockStepIsOneFieldUpToATurnExceptWithASmallChance4D.canSave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfABlockStepIsOneFieldUpToATurnExceptWithASmallChance4D.isOpen_canSave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfABlockStepIsOneFieldUpToATurnExceptWithASmallChance4D.chance_of_canSave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfABlockStepIsOneFieldUpToATurnExceptWithASmallChance4D.one_field_at_every_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

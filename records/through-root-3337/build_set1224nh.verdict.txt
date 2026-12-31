@@ -1,0 +1,8 @@
+the set 1224nh: built with 8 other module(s) by one lake build of 2026-12-28, landed at HEAD 50931cde05 (build_b21c.out)
+CB_RC=0 (lake build of 9 targets)
+1:✔ [2787/2789] Built Aperanton.CleanBallInChartsAndTheSecondInputOfTheExchangeFromFourValues4D (13s)
+18205:Build completed successfully (10607 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (proofplan_1219/ro/mg/bc.fg.lean): LEAN_RC=1, one error, a type mismatch, no warning
+HEAD's root file with the lines of all 9 built modules (3093 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.b21c.out)
+CleanBallInChartsAndTheSecondInputOfTheExchangeFromFourValues4D: probe LEAN_RC=0, 29 questions, 29 answers, 28 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

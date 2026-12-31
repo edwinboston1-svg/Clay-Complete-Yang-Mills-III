@@ -1,0 +1,22 @@
+import Aperanton.TheListedSixAndEightWalksInTheJointWilsonSquare4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.readWalk
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.walk_degree
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.walk_weight
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.walk_projected
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.walk_cell
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.secondPrice
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.walk_variance
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.price
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.single
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.keys
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.listedCycles
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.diagonal_bound
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.listed_band
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.restPairs
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.restPrice
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.split_square
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.joint_after_diagonal
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.endpoint_with_credits
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.endpoint_of_remainder
+#print axioms Aperanton.WilsonHaarContraction4D.JointDiagonal.duplicate_witness

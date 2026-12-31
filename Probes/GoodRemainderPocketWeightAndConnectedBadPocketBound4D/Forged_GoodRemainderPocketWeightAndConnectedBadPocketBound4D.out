@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GoodRemainderPocketWeightAndConnectedBadPocketBound4D/Forged_GoodRemainderPocketWeightAndConnectedBadPocketBound4D.lean:21:2: error: Type mismatch
+  card_regActiveCoarseLinks_le Nc Λ
+has type
+  #(regActiveCoarseLinks Nc Λ) ≤ 8 * #Λ
+but is expected to have type
+  #(regActiveCoarseLinks Nc Λ) ≤ 0 * #Λ
+LEAN_RC=1

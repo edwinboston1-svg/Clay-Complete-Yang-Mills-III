@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CubicColdBoxCriterion4D/CubicColdBoxCriterion4DForged2.lean:13:23: error: Application type mismatch: The argument
+  hpos_bad
+has type
+  ∀ (i : Fin 4) (s : Box 4), -1 ≤ boxDefect g i s
+but is expected to have type
+  ∀ (i : Fin 4) (s : Box 4), 0 ≤ boxDefect g i s
+in the application
+  boxDefect_le_cubic g hpos_bad
+LEAN_RC=1

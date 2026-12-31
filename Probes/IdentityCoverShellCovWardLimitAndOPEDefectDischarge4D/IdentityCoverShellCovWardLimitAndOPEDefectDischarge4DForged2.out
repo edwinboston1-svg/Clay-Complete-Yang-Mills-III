@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D/IdentityCoverShellCovWardLimitAndOPEDefectDischarge4DForged2.lean:30:83: error: Application type mismatch: The argument
+  hm_nn
+has type
+  0 ≤ m_CT
+but is expected to have type
+  0 < m_CT
+in the application
+  exp_neg_mul_le_combesThomasToPolyConst_div_pow p_uv C_CT hm_nn
+LEAN_RC=1

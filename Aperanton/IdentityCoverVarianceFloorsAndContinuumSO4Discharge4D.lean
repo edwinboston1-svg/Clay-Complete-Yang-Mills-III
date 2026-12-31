@@ -83,6 +83,8 @@ set_option autoImplicit false
 
 namespace Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 open Filter Set Topology MeasureTheory Matrix Finset
 open scoped InnerProductSpace ComplexConjugate
 open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
@@ -553,7 +555,8 @@ theorem canonicalReflWired_threeFloor_obs_and_zero_mean
         have h01 : (0 : Fin 4) ≠ 1 := fun c ↦ by cases c
         have h10 : (1 : Fin 4) ≠ 0 := fun c ↦ by cases c
         simp only [latticeChannelObs4D, embedTag4D, Function.Embedding.inl_apply,
-          h01, h10, ↓reduceIte, add_zero] at h
+          h01, h10, ↓reduceIte, add_zero,
+          plaqStressTensorFieldCov_of_ne L.carrier.wilsonPlaq h01] at h
         change (1 : ℝ)⁻¹ ^ 4 *
             plaqStressTensorField L.carrier.wilsonPlaq 0 1 (cellRefl0 x) U =
           (-1 : ℝ) * (1 : ℝ) *
@@ -655,7 +658,7 @@ theorem canonicalReflWired_threeFloor_obs_and_zero_mean
     rw [ite_eq_left_iff.mpr fun h ↦ absurd hsw1 h, hrl.1, hp1]
     have h01 : (0 : Fin 4) ≠ 1 := fun c ↦ by cases c
     simp only [latticeChannelObs4D, embedTag4D, Function.Embedding.inl_apply,
-      h01, ↓reduceIte, add_zero]
+      h01, ↓reduceIte, add_zero, plaqStressTensorFieldCov_of_ne L.carrier.wilsonPlaq h01]
     change a_lat m ^ 4 *
         ((a_lat m)⁻¹ ^ 4 * plaqStressTensorField L.carrier.wilsonPlaq 0 1 y W) =
       plaqStressTensorField L.carrier.wilsonPlaq 0 1 y W

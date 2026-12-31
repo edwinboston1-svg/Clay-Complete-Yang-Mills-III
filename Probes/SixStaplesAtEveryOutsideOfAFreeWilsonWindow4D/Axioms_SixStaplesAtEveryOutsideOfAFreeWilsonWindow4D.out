@@ -1,0 +1,15 @@
+'Aperanton.SixStaplesAtEveryOutsideOfAFreeWilsonWindow4D.price_of_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixStaplesAtEveryOutsideOfAFreeWilsonWindow4D.save_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixStaplesAtEveryOutsideOfAFreeWilsonWindow4D.mass_le_lifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixStaplesAtEveryOutsideOfAFreeWilsonWindow4D.six_at_every_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixStaplesAtEveryOutsideOfAFreeWilsonWindow4D.tenth_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

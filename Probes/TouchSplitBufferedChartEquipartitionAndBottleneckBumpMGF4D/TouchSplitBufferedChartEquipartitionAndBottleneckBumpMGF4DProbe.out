@@ -1,0 +1,10 @@
+'Aperanton.TouchSplitBufferedChartEquipartitionProbe.su2_bottleneckSpanBump4D_one_on_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionProbe.su2_smallRadius_annulusCondCentred_exp_le_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionProbe.singleton_maximal_badPocket_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

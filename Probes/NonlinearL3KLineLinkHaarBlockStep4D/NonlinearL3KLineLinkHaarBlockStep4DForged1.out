@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NonlinearL3KLineLinkHaarBlockStep4D/NonlinearL3KLineLinkHaarBlockStep4DForged1.lean:32:55: error: Application type mismatch: The argument
+  hmom_bad
+has type
+  ∀ (p : Plaquette4D N),
+    (ymExpect4D (SUNGroup 3) (charPlaq (SUNGroup 3) (sunFundRep 3)) β N fun U' ↦
+        Real.exp (θ * (↑3 - charPlaq (SUNGroup 3) (sunFundRep 3) (plaquetteHolonomy4D U' p)))) ≤
+      K_lf + 1
+but is expected to have type
+  ∀ (p : Plaquette4D N),
+    (ymExpect4D (SUNGroup 3) (charPlaq (SUNGroup 3) (sunFundRep 3)) β N fun U ↦
+        Real.exp (θ * (↑3 - charPlaq (SUNGroup 3) (sunFundRep 3) (plaquetteHolonomy4D U p)))) ≤
+      K_lf
+in the application
+  klineSmallLargeSplit_and_couplingFree_tailBound_linkHaar4D (SUNGroup 3) (sunFundRep 3) β a ε hθ hmom_bad
+LEAN_RC=1

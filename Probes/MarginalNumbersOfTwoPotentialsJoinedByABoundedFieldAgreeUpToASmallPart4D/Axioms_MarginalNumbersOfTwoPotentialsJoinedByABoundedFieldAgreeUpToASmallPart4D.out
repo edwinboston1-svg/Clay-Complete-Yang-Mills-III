@@ -1,0 +1,542 @@
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.kerCur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.kerForm_eq_sum_kerCur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.linkNormSq_eq_sum_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_sum_mul_le_norms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_curlPair_le_current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rowCurl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.step_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_sum_sdiff_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.l2_sdiff_rowCurl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_anisoPair_le_current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.curConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.irrConst_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.curConst_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sqrt_linkNormSq_kerCur_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sum_abs_le_sqrt_card_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.bend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.add_unitSite_same' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.add_unitSite_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sub_unitSite_same' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sub_unitSite_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.linOrientedCurl_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rowCurl_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.anisoPair_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.coarseCurlForm_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.maxwellCur_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.linkNormSq_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.linkNormSq_maxwellCur_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sum_site_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sum_site_bend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sum_site_mul_bend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.tri' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.tri_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.tri_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.val_add_natCast_mod' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rise_tri' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rise_tri_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_rise_tri' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.bend_tri_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_tri_add_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_tri_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_one_sub_rise_tri_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.triWave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.triGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.triGauge_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.triGauge_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_triWave_sub_grad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_triWave_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sum_site_rise_triWave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sum_site_bend_triWave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axisField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axisExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axisSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.GroupAxis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.tgt_sub_src_axisSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axisField_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axisField_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rightDer_axisField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.brk_axisField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.atLink_mul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.one_mul_exp_axisField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axisExp_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axis_commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.src_mul_axisExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.exp_smul_mul_exp_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axisExp_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.exp_neg_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.exp_mul_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axisExp_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.brk_axisSite_atLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rightDers_link_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rightDers_link_axis_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axisConj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.leftDer_axisExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_leftDer_ray_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.exists_rightDer_axisExp_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_ray_sub_half_kerForm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.AxisClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.AxisNumbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.third_triWave_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_rightDer_triWave_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_triWave_sub_half_kerForm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.card_link_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sum_sq_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sqrt_current_triWave_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sqrt_curl_triWave_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sqrt_norm_triWave_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.side_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sum_abs_kerCur_triWave_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_irrKer_triWave_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.polPlus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.polMinus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.polPlus_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.polMinus_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_kerForm_waves_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rightDer_dirAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_fieldDiv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.JoinedPotentials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_change_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_change_unit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_change_triWave_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.joinError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_le_of_wave_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_marginal_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_margAniso_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.exists_joinError_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.linkMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.linkMove_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.linkMove_atLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.contDiff_linkMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.hasFDerivAt_linkMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rightDer_comp_linkMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rightDers_comp_linkMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rightDers_link_axisField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.unitKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.brk_atLink_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.unitKer_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rightDers_moved_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sum_unitKer_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rightDers_brk_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.AxisFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.atLink_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.atLink_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rest_of_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rightDers_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.site_congr' does not depend on any axioms
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.permSite' depends on axioms: [Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.permLink' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.shiftLink' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.centredCoord_permSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.permLink_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.permLink_apply' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.CubeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.symNullKernel_unitKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sum_distPow_mul_dist_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axisClass_of_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.smul_su2Dir_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Dir_mem_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.smul_su2Axis_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Coord_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Coord_su2Axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Tangent_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.smul_mem_su2Tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Hom_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Tangent_le_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2_axisFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2_exp_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Hom_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Hom_turn_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2_exp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2_groupAxis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.norm_entry_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_su2Coord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.norm_su2Dir_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.norm_su2Axis_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.norm_exp_axis_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2_axisNumbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.axisExp_eq_su2Hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.rightDer_grad_eq_zero_of_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.abs_le_of_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.JoinClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Turn_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2Hom_turn_mul_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2_gauge_axisExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.JoinClass.turn_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.sum_link_distPow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.triWave_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.JoinClass.abs_triWave_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.JoinClass.abs_div_triWave_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.LevelClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.reflLinkPerm0_three' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.refl_axisExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.refl_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.triWave_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.joinedPotentials_of_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D.su2_marginals_of_joined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

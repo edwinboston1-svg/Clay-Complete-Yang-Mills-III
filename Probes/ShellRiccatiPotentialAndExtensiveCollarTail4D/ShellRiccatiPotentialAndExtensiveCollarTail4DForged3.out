@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ShellRiccatiPotentialAndExtensiveCollarTail4D/ShellRiccatiPotentialAndExtensiveCollarTail4DForged3.lean:54:10: error: Application type mismatch: The argument
+  hδ_bad
+has type
+  0 ≤ δ_band
+but is expected to have type
+  0 < δ_band
+in the application
+  @h hδ_bad
+LEAN_RC=1

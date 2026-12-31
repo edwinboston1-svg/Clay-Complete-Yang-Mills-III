@@ -1,0 +1,48 @@
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.phase_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.phase_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.phaseHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.phaseHom_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.norm_phaseHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.twoSided_phaseHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.sin_eq_mul_sinc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.sq_offOne_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.sq_offOne_phase_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.exists_sum_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.toAdd_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.exists_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.comb_one_field' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.sum_sq_pairs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.toAdd_axisHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D.sum_sq_lines_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

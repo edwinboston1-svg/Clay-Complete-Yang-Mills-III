@@ -1,0 +1,54 @@
+### A sufficient retained-curvature condition at the genuine first step
+
+Here is a positive counterpart to (19). Use the same $a/\beta\in[1/2,2]$ and Wilson input. For $0<\delta\le1$ put $L=\lceil C_0(1+\log(1/\delta))\rceil$, measured in coarse units. Suppose the resampling set includes every positive fine link based in blocks of sup radius $L$ about the block of a tested face, and this neighbourhood plus a fixed margin embeds in the torus. Suppose throughout the neighbourhood plus that margin
+$$
+             |1-V_P|\le c_0\delta/(1+L)^2                    \tag{20}
+$$
+on retained plaquettes. For absolute constants $C_0$ sufficiently large and $c_0$ sufficiently small, the conditional probability in (18) that the tested fine face has $|1-U_p|\ge\delta$ obeys
+$$
+ \Pr(\text{failure}\mid V,\text{fine exterior})
+ \le \exp[-\beta\delta^2/2+C(1+L)^4\log(2+\beta)].             \tag{21}
+$$
+This uses chordal thresholds. Held links outside the patch can be arbitrary. The constants in this paragraph are independent of $M,\beta,\delta$. Additional exterior-only observations cancel. There is no assumption that link variables of the retained configuration are individually close to 1.
+
+**Local comparison.** Let $b=a/\beta$ and define $h_\ell=2b(|A_\ell|-\langle V_\ell,A_\ell\rangle)$. Then
+$$
+ k_\ell=e^{-\beta h_\ell}/z(a|A_\ell|),\qquad
+ 0\le-\log z(a|A_\ell|)\le C\log(2+\beta).
+$$
+The identity follows by aligning the Haar integral with $A_\ell$ and is true also at zero. The bound follows by integrating a cap of radius $(1+a)^{-1/2}$. Charge $D_p$ to the coarse block of its base and $h_\ell$ to the base of $\ell$. Denote the resulting nonnegative sum on a set of blocks by $\mathcal E$. Each block has bounded total charge. All terms have bounded range.
+
+Choose a fixed rooted coordinate tree inside each $2^4$ block and gauge its links to 1 with the rotation at the doubled corner equal to 1. This leaves all coarse paths and the fine plaquette charges unchanged. Write $U^0$ for the exact crossing lift of $V$ above. In this gauge each fine link $e$ based in a block $x$ satisfies
+$$
+           |U_e-U_e^0|^2\le C\mathcal E(B_c(x))               \tag{22}
+$$
+for an absolute block radius $c$. For an internal edge the two increasing paths to its endpoint differ by a bounded number of adjacent exchanges. Each costs one plaquette distance. For a crossing edge compare the two increasing paths from its block corner to the endpoint in the next block. One uses the tree then the edge. The other uses the straight doubled wire then the next tree. The same exchanges bound its difference from $T_\ell$. Every staple differs from $T_\ell$ by at most a sum of six face distances, so $|A_\ell-T_\ell|^2\le C\mathcal E(B_c(x))$. Finally
+$$
+ |V_\ell-A_\ell|^2=(1-|A_\ell|)^2+h_\ell/b
+               \le |T_\ell-A_\ell|^2+h_\ell/b .
+$$
+This proves (22) even for $A_\ell=0$. Each estimate uses a fixed finite set of displacements. Summing over blocks of a band costs only a constant times the energy in its $c$-enlargement.
+
+At the lift $h_\ell=0$. Every fine face at the lift is 1 except for simultaneous odd crossings in both face directions, where its product is $V_P$. This follows by multiplying its four factors. Moreover
+$$
+ h_\ell\le 2b(1-\langle V_\ell,A_\ell\rangle)
+      =b\,192^{-1}\sum_\gamma|V_\ell-U_\gamma|^2.
+$$
+Telescoping and Cauchy–Schwarz bound each affected term after a change by a constant times its lift charge plus the squared deviations of its finitely many incident links from the lift. This includes the nonlinear path average and works for mixed terms at a replacement boundary.
+
+**Finding the replacement.** Take nested block balls about the tested face separated by a fixed width $w$ greater than four times all the ranges just used, including $c$. Start at a fixed radius containing the test and its links. On failure their energies $E_j$ start at least at $\delta^2$ and stay below $C(1+L)^4$. For any fixed small $\eta>0$ some consecutive pair has $E_{j+1}-E_j\le\eta E_j$. Otherwise the lower bound grows by $1+\eta$ at each of order $L/w$ steps, contradicting the upper bound for $C_0$ sufficiently large. Explicitly, with $x=1+\log(1/\delta)$, choose $C_0$ so that $(C_0 x/w-O(1))\log(1+\eta)>2(x-1)+\log C+4\log(2+C_0 x)$ for $x\ge1$. Such a choice follows from $\log x\le x$ and the sublinear growth of $\log C_0$.
+
+Cut midway between these two radii. In the original coordinates preserve the old vertex rotations and replace all links based inside the cut by the inverse-gauged lift. This is a competitor, with no change of integration variables chosen from the original field. All factors anchored in the inner ball are counted among terms depending on the resampled variables, adding constants if needed. Every unchanged input to an affected term lies in a band whose enlargement in (22) stays inside the shell. Therefore the affected energy of the competitor, in the frame just constructed, is bounded by
+$$
+          C(E_{j+1}-E_j)+C(1+L)^4\max_P|1-V_P|^2 .
+$$
+For any values in per-link caps of radius $(1+\beta)^{-1/2}$ about that competitor the same bound, with larger absolute constants, has just the additional term $C(1+L)^4/(1+\beta)$. The number of incidences per translated term or link is bounded absolutely. Choose $\eta$ then $c_0$ so that the first two terms sum to at most $E_j/2$. The constants controlling the band depend only on the fixed ranges, not on $C_0$.
+
+**Probability comparison.** At a specified cut condition on its outside. Let $I$ be the infimum of the affected energy among failing configurations satisfying that cut's shell test. If none exist the probability is zero. Otherwise choose a sequence approaching $I$. Each has old affected energy at least $E_j\ge\delta^2$ and supplies the cap comparison just proved. Thus the denominator is at least
+$$
+ \exp[-\beta(I-\delta^2/2)-C(1+L)^4\log(2+\beta)]
+$$
+by the Haar cap lower bound on each of $O((1+L)^4)$ links and $1/z\ge1$, passing to the infimum. The numerator is at most $\exp[-\beta I+C(1+L)^4\log(2+\beta)]$. This uses the full input-dependent normalizer in both bounds. Sum over the $O(1+L)$ possible cuts and average over the rest of the designated free set to obtain (21). No measurable selection of competitors is required. If extra evidence has bounded local log oscillation it costs that oscillation in the comparison. For zeros or exact pins use (6) or a separate constrained replacement.
+
+For fixed $\delta$, (21) gives the small local $q$ required for the specified fine rough place on the retained fields satisfying (20), eventually with $q\le e^{-\beta\delta^2/4}$. It allows shrinking $\delta$ when $\beta\delta^2$ dominates $(1+\log(1/\delta))^4\log(2+\beta)$. This is one physical step. At a later reverse step the input is the integrated fine weight. Replacing its log ratio by the same bare Wilson energy comparison would be unjustified. The dependence on the retained threshold also has to be iterated or replaced before taking physical depth.
+

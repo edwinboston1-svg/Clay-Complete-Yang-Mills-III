@@ -1,0 +1,8 @@
+CancellationOfTheFourArcSquareAgainstThePinnedWilsonContact4D. start 2026-12-26 08:03:37 at 8a6ab8126c
+CB_RC=0 (lake build Aperanton.CancellationOfTheFourArcSquareAgainstThePinnedWilsonContact4D)
+✔ [10651/10651] Built Aperanton.CancellationOfTheFourArcSquareAgainstThePinnedWilsonContact4D (22s)
+Build completed successfully (10651 jobs).
+2783 registered imports within combined check of 2783. LEAN_RC=0 (rootcheck.set1226rs59.out)
+Axiom probe LEAN_RC=0. 21 answers. 21 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs59.fg.lean in combined control file.
+SHA256 8f8f7a911d17c08ab34b6d2fc07a474c5a83c65529581394bf188f27a619cb22

@@ -1,0 +1,11 @@
+the set 1214fi: the root build of 2026-12-17 01:16:44 at HEAD 5e272804dc plus the modules and their root lines
+CB_RC=0
+37106:✔ [10739/10740] Built Aperanton (22s)
+37107:Build completed successfully (10740 jobs).
+error lines in the build: 0
+root 1446, ComparisonStepWithCutOffsOfTheCoarseConfigurations4D: 37105:✔ [10738/10740] Built Aperanton.ComparisonStepWithCutOffsOfTheCoarseConfigurations4D (195s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1447, BlockAverageOfALatticeOperatorOnPlaneWaves4D: 7157:✔ [9171/10740] Built Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D (81s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 27 questions, 27 answers, 27 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

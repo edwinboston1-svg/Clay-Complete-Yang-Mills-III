@@ -1,0 +1,100 @@
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.critical_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.spanTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.reserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.start_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.start_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.start_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.reserve_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.field_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.energy_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.flux_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.area_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.surplus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.account' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.drop_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.drop_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.cost_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.short_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.account_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.clock_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.actualCharge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.actual_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.angularTotal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.signed_angular_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D.angular_sum_of_area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

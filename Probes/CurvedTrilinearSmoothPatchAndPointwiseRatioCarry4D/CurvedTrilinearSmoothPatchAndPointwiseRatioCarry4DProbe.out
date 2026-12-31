@@ -1,0 +1,22 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D/CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4DProbe.lean:81:43: warning: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D/CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4DProbe.lean:82:18: warning: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Aperanton.CurvedTrilinearSmoothPatchProbe.su2_curvedTrilinearSmoothField4D_zero_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchProbe.unit_pointwiseCarry_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchProbe.su2_iterTrajExpect_exp_telescope_zero_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,80 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedPyramidAndBoxCumulant4D/UVCurvedPyramidAndBoxCumulant4DForged4.lean:108:4: error: Application type mismatch: The argument
+  hdesc_bad
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    have this := ⋯;
+    let M_c := uvCoarseSide M₁ K s₁ m;
+    let Nc := cube4 M_c;
+    let r := m - s₁;
+    let β_m := faithfulTwoLoopBetaSchedule F_sc β_sc₁ δβ_sc₁ m;
+    let Z_m := canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁) m;
+    let ζ := ∏ j ∈ Finset.range r, (1 + ε_jac m j);
+    let r₀ := uvOctaveScale ℓ_conf s₀ / 20;
+    let ε_tot := (ε_good m ^ 4 + 16 * M_8 m ^ 4 * √(p_bad m)) ^ (1 / 4);
+    0 ≤ M_8 m ∧
+      0 ≤ ε_good m ∧
+        0 ≤ p_bad m ∧
+          g_floor ≤ |g_eff m| ∧
+            16 * M_8 m ^ 3 * ε_tot ≤ 1 / 16 * (ymFreeUrsell4 (simpleLieDim L_sc) (squareConfig4D r₀) * g_eff m ^ 4) ∧
+              ∀ (x : SpacetimeN 4),
+                (∀ (i : Fin 4), ((uvPlanarSquareQuadruple4D ℓ_conf hℓ s₀).f i) (x i) ≠ 0) →
+                  let σ_x := fun i ↦ idxSite (scaleBox4D r Nc) (cellIdx (twoLoopSpacing ℓ_conf M₁ m) 4 x i);
+                  let g_pyr := fun i p ↦
+                    pyrCondExpect G_sc F_sc.wilsonPlaq (aSeq m) β_m M_c r R (coarseProjSite r (σ_x i))
+                      (fun U ↦
+                        Z_m *
+                          centred F_sc.wilsonPlaq β_m (scaleBox4D r Nc) (plaqCubeCellField F_sc.wilsonPlaq) (σ_x i) U)
+                      p.1 p.2;
+                  MeasurableSet (G_good m x) ∧
+                    jointTrajExpect G_sc F_sc.wilsonPlaq (aSeq m) β_m Nc r ((G_good m x)ᶜ.indicator fun x ↦ 1) ≤
+                        p_bad m ∧
+                      (∀ (i : Fin 4),
+                          (jointTrajExpect G_sc F_sc.wilsonPlaq (aSeq m) β_m Nc r fun p ↦ g_pyr i p ^ 8) ≤ M_8 m ^ 8) ∧
+                        (∀ (i : Fin 4),
+                            (jointTrajExpect G_sc F_sc.wilsonPlaq (aSeq m) β_m Nc r fun p ↦ (ζ * Φ m x i p.1) ^ 8) ≤
+                              M_8 m ^ 8) ∧
+                          (∀ (i : Fin 4), ∀ p ∈ G_good m x, |g_pyr i p - ζ * Φ m x i p.1| ≤ ε_good m) ∧
+                            |iterCoarseCumulant4 G_sc F_sc.wilsonPlaq (aSeq m) β_m Nc r (Φ m x) -
+                                  ymFreeUrsell4 (simpleLieDim L_sc) x * g_eff m ^ 4| ≤
+                              1 / 4 * (ymFreeUrsell4 (simpleLieDim L_sc) (squareConfig4D r₀) * g_eff m ^ 4)
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    have this := ⋯;
+    let M_c := uvCoarseSide M₁ K s₁ m;
+    let Nc := cube4 M_c;
+    let r := m - s₁;
+    have β_m := faithfulTwoLoopBetaSchedule F_sc β_sc₁ δβ_sc₁ m;
+    have Z_m := canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁) m;
+    have ζ := ∏ j ∈ Finset.range r, (1 + ε_jac m j);
+    have r₀ := uvOctaveScale ℓ_conf s₀ / 20;
+    have ε_tot := (ε_good m ^ 4 + 16 * M_8 m ^ 4 * √(p_bad m)) ^ (1 / 4);
+    0 ≤ M_8 m ∧
+      0 ≤ ε_good m ∧
+        0 ≤ p_bad m ∧
+          g_floor ≤ |g_eff m| ∧
+            16 * M_8 m ^ 3 * ε_tot ≤ 1 / 16 * (ymFreeUrsell4 (simpleLieDim L_sc) (squareConfig4D r₀) * g_eff m ^ 4) ∧
+              ∀ (x : SpacetimeN 4),
+                (∀ (i : Fin 4), ((uvPlanarSquareQuadruple4D ℓ_conf hℓ s₀).f i) (x i) ≠ 0) →
+                  have σ_x := fun i ↦ idxSite (scaleBox4D r Nc) (cellIdx (twoLoopSpacing ℓ_conf M₁ m) 4 x i);
+                  have g_pyr := fun i p ↦
+                    pyrCondExpect G_sc F_sc.wilsonPlaq (aSeq m) β_m M_c r R (coarseProjSite r (σ_x i))
+                      (fun U ↦
+                        Z_m *
+                          centred F_sc.wilsonPlaq β_m (scaleBox4D r Nc) (plaqCubeCellField F_sc.wilsonPlaq) (σ_x i) U)
+                      p.1 p.2;
+                  MeasurableSet (G_good m x) ∧
+                    jointTrajExpect G_sc F_sc.wilsonPlaq (aSeq m) β_m Nc r ((G_good m x)ᶜ.indicator fun x ↦ 1) ≤
+                        p_bad m ∧
+                      (∀ (i : Fin 4),
+                          (jointTrajExpect G_sc F_sc.wilsonPlaq (aSeq m) β_m Nc r fun p ↦ g_pyr i p ^ 8) ≤ M_8 m ^ 8) ∧
+                        (∀ (i : Fin 4),
+                            (jointTrajExpect G_sc F_sc.wilsonPlaq (aSeq m) β_m Nc r fun p ↦ (ζ * Φ m x i p.1) ^ 8) ≤
+                              M_8 m ^ 8) ∧
+                          (∀ (i : Fin 4), ∀ p ∈ G_good m x, |g_pyr i p - ζ * Φ m x i p.1| ≤ ε_good m) ∧
+                            |iterCoarseCumulant4 G_sc F_sc.wilsonPlaq (aSeq m) β_m Nc r (Φ m x) -
+                                  ymFreeUrsell4 (simpleLieDim L_sc) x * g_eff m ^ 4| ≤
+                              1 / 16 * (ymFreeUrsell4 (simpleLieDim L_sc) (squareConfig4D r₀) * g_eff m ^ 4)
+in the application
+  faithful_hUrsell4_lb_of_L8_goodEvent_and_coarse_box L_sc F_sc hℓ hβ_sc₁ hδ_sc₁_lo K s₀ hs₁_pos hR hscale hC_Z
+    hs₁_large ε_jac aSeq hε_jac hg_floor g_eff Φ hΦ_cont M_8 ε_good p_bad G_good hdesc_bad
+LEAN_RC=1

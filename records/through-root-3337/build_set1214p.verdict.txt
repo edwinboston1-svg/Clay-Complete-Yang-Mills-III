@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-14 17:52:26 at HEAD a7d596275b plus the changes, 1320 root lines
+modules: CurvedStapledKernelNormalizationAndGaussianSaddle4D
+CB_RC=0
+37032:✔ [10612/10613] Built Aperanton (17s)
+37033:Build completed successfully (10613 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_CurvedStapledKernelNormalizationAndGaussianSaddle4D: LEAN_RC=0, 13 asked, 13 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,34 @@
+'Aperanton.CovarianceOfALevelOfTwoWeightedSumsInSecondMomentsOfLocalFunctions4D.levelNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelOfTwoWeightedSumsInSecondMomentsOfLocalFunctions4D.exceptNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelOfTwoWeightedSumsInSecondMomentsOfLocalFunctions4D.levelNorm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelOfTwoWeightedSumsInSecondMomentsOfLocalFunctions4D.exceptNorm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelOfTwoWeightedSumsInSecondMomentsOfLocalFunctions4D.abs_levelMean_mul_le_levelNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelOfTwoWeightedSumsInSecondMomentsOfLocalFunctions4D.levelMean_sq_towerBlock_le_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelOfTwoWeightedSumsInSecondMomentsOfLocalFunctions4D.levelNorm_towerBlock_le_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelOfTwoWeightedSumsInSecondMomentsOfLocalFunctions4D.exceptNorm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelOfTwoWeightedSumsInSecondMomentsOfLocalFunctions4D.abs_levelCov_le_levelNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelOfTwoWeightedSumsInSecondMomentsOfLocalFunctions4D.sum_mul_lin_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelOfTwoWeightedSumsInSecondMomentsOfLocalFunctions4D.abs_levelCov_weighted_sums_le_levelNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

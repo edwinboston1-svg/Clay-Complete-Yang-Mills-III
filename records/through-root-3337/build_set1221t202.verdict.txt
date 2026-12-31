@@ -1,0 +1,8 @@
+the set 1221t202: the root build of 2026-12-21 01:51:23 at HEAD ad4838a3c8 plus the module and its root line
+CB_RC=0
+37105:✔ [11238/11239] Built Aperanton (26s)
+37106:Build completed successfully (11239 jobs).
+error lines in the build: 0
+root 1946, PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D: 37104:✔ [11237/11239] Built Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D (30s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 14 questions, 14 answers, 14 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

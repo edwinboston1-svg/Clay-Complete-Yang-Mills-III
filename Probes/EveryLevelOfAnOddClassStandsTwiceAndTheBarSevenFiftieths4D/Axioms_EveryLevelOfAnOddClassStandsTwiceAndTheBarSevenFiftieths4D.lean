@@ -1,0 +1,39 @@
+import Aperanton.EveryLevelOfAnOddClassStandsTwiceAndTheBarSevenFiftieths4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.BarSevenFiftieths4D.frame_of_hermitian
+#print axioms Aperanton.BarSevenFiftieths4D.two_mul_level_le_sum
+#print axioms Aperanton.BarSevenFiftieths4D.trace_mul_self_le_half_sq
+#print axioms Aperanton.BarSevenFiftieths4D.part_transpose
+#print axioms Aperanton.BarSevenFiftieths4D.part_comm
+#print axioms Aperanton.BarSevenFiftieths4D.mul_part
+#print axioms Aperanton.BarSevenFiftieths4D.part_mul_self
+#print axioms Aperanton.BarSevenFiftieths4D.trace_mul_part
+#print axioms Aperanton.BarSevenFiftieths4D.trace_sq_part_le
+#print axioms Aperanton.BarSevenFiftieths4D.add_eq_zero_iff_same
+#print axioms Aperanton.BarSevenFiftieths4D.sum_sq_signed
+#print axioms Aperanton.BarSevenFiftieths4D.sum_signed
+#print axioms Aperanton.BarSevenFiftieths4D.sum_class
+#print axioms Aperanton.BarSevenFiftieths4D.pairs_of_classes
+#print axioms Aperanton.BarSevenFiftieths4D.halves_pairs
+#print axioms Aperanton.BarSevenFiftieths4D.linear_parts
+#print axioms Aperanton.BarSevenFiftieths4D.first_bound
+#print axioms Aperanton.BarSevenFiftieths4D.second_bound
+#print axioms Aperanton.BarSevenFiftieths4D.num_step_pairs
+#print axioms Aperanton.BarSevenFiftieths4D.start_pairs
+#print axioms Aperanton.BarSevenFiftieths4D.last_numbers
+#print axioms Aperanton.BarSevenFiftieths4D.one_step_pairs
+#print axioms Aperanton.BarSevenFiftieths4D.law_of_levels_pairs
+#print axioms Aperanton.BarSevenFiftieths4D.halfMat
+#print axioms Aperanton.BarSevenFiftieths4D.quarter_add_quarter
+#print axioms Aperanton.BarSevenFiftieths4D.box_pairs
+#print axioms Aperanton.BarSevenFiftieths4D.tot_law_pairs
+#print axioms Aperanton.BarSevenFiftieths4D.polyAxis0Defect_law_pairs
+#print axioms Aperanton.BarSevenFiftieths4D.swapDefect4D_double_le_pairs
+#print axioms Aperanton.BarSevenFiftieths4D.kept_squares_pairs
+#print axioms Aperanton.BarSevenFiftieths4D.forgets_of_lt_seven_fiftieths
+#print axioms Aperanton.BarSevenFiftieths4D.tenth_of_lt_seven_fiftieths
+#print axioms Aperanton.BarSevenFiftieths4D.cold_of_lt_seven_fiftieths
+#print axioms Aperanton.BarSevenFiftieths4D.nothing_or_seven_fiftieths
+#print axioms Aperanton.BarSevenFiftieths4D.unboundedCold_iff_seven_fiftieths

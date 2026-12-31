@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FrequentBarJumpAndCorridorPatchUNB4D/FrequentBarJumpAndCorridorPatchUNB4DForged4.lean:31:19: error: Application type mismatch: The argument
+  hθ_bad
+has type
+  0 < θ
+but is expected to have type
+  4 * (4 * ↑(2 + 1) ^ 8) + 2 * 0 < θ
+in the application
+  exists_mesoscopic_patch_side_for_positive_tb_gap (Nat.le_refl 2) one_pos le_rfl hθ_bad
+LEAN_RC=1

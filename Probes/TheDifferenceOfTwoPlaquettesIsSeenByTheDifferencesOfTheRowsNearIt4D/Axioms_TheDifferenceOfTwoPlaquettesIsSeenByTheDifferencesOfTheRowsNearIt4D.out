@@ -1,0 +1,91 @@
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.norm_quat_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.norm_quat_inv_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.dev_sub_dev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.norm_turns_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.walk_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.loops_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.exists_pair_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.PairNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.PairWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.pairNear_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.pairNear_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.pairNear_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.wordLaw_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.pairWord_letter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.pair_comb_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.pair_rows_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.pair_plaquette_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.boxRow_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.loops_of_plaquettes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.gapNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.gapError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.gapRest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.gapNumber_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.gapError_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.gapRest_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.gapError_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.gap_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.sq_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.one_gap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDifferenceOfTwoPlaquettesIsSeenByTheDifferencesOfTheRowsNearIt4D.gaps_le_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

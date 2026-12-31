@@ -1,0 +1,33 @@
+'Aperanton.BilinearCurvatureAsPauliReadings4D.entry_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.chi_pair_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.curvBilinear_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.curvBilinear_eq_sum_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.curvBilinear_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.curvBilinear_eq_sum_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.curvBilinear_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.sq_curvBilinear_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.chi_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.sq_curvBilinear_le_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.stress_offDiag_eq_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.cornerDualDensity_eq_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BilinearCurvatureAsPauliReadings4D.pseudoscalar_eq_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

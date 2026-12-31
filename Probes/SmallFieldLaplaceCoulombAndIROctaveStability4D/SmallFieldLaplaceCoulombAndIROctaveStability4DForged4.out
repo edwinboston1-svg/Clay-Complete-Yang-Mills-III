@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SmallFieldLaplaceCoulombAndIROctaveStability4D/SmallFieldLaplaceCoulombAndIROctaveStability4DForged4.lean:137:29: error: Application type mismatch: The argument
+  hδ_lo_weak
+has type
+  ∀ (m : ℕ), -3 * faithfulOneLoopSlope su2F ≤ δβ m
+but is expected to have type
+  ∀ (m : ℕ), -faithfulOneLoopSlope su2F ≤ δβ m
+in the application
+  sflc_master_hLat_af_sc_and_hv_floor_weld su2L su2F su2L rfl one_pos hK_top (fun x x_1 ↦ 1) hβc hB_nn hδ_lo_weak
+LEAN_RC=1

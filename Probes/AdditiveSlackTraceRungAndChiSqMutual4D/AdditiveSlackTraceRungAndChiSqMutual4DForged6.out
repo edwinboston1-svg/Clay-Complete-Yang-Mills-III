@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AdditiveSlackTraceRungAndChiSqMutual4D/AdditiveSlackTraceRungAndChiSqMutual4DForged6.lean:28:23: error: Application type mismatch: The argument
+  hcomp_bent
+has type
+  ∀ (j N : ℕ) [inst : NeZero N],
+    swapDefect4D SU2Group C.wilsonPlaq (βs j) N ≤ W9Walk.aW 4 →
+      ∀ᶠ (K : ℕ) in atTop,
+        normTrace SU2Group (slice4 N) C.rep (βs (j + 1)) K N ≤ normTrace SU2Group (slice4 N) C.rep (βs j) K N + 1
+but is expected to have type
+  ∀ (j N : ℕ) [inst : NeZero N],
+    swapDefect4D SU2Group C.wilsonPlaq (βs j) N ≤ W9Walk.aW 4 →
+      ∀ᶠ (K : ℕ) in atTop,
+        normTrace SU2Group (slice4 N) C.rep (βs (j + 1)) K N ≤ normTrace SU2Group (slice4 N) C.rep (βs j) K N + 7 / 100
+in the application
+  unboundedCold_of_sameTime_trace_slack_walk SU2Group C βs h0 hβs htop hcomp_bent
+LEAN_RC=1

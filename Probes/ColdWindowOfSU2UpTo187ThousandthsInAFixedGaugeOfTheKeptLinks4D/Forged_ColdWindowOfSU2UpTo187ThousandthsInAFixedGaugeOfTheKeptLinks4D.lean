@@ -1,0 +1,33 @@
+/-
+  A forged claim against root 1583,
+  ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D. STAKED 2026-12-19 BEFORE THE
+  RUN: the claim below says that the cold window of SU(2) reaches the coupling `188/1000`. The
+  module holds the window up to `187/1000` and no larger coupling. The compile is to end with
+  LEAN_RC=1 and one error, a type mismatch at the term of the claim.
+-/
+import Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D
+
+set_option linter.style.header false
+
+set_option autoImplicit false
+
+open Aperanton Aperanton.ClayYangMillsDefs
+open Aperanton.LatticeGaugeModel4D Aperanton.Peristrophe
+open Aperanton.CompactSimpleGaugeData4D
+open Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D
+open Aperanton.GroundedYangMillsSimplyConnected4D Aperanton.SimpleLieKillingCasimir4D
+open Aperanton.FluxSurfaceGasTable
+open Aperanton.Su2OneLinkSharpRow4D
+open Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D
+open Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D (shc_le_of_exp_le)
+open Aperanton.OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D
+open Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D
+open Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D
+open Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D
+open Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFourthPart4D
+open Aperanton.ColdWindowOfSU2UpTo157ThousandthsByTheVarianceOfTheClassWeights4D
+open Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D
+open Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D
+
+theorem forged_su2ColdWindowUpTo_187_thousandths : SU2ColdWindowUpTo (188 / 1000) :=
+  su2ColdWindowUpTo_187_thousandths

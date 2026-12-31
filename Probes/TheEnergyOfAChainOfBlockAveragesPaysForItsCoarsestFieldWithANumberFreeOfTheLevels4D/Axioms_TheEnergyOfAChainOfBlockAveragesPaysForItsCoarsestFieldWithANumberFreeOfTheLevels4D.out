@@ -1,0 +1,389 @@
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.TwoSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.twoSided_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.twoSided_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.norm_prod_sub_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.twoSided_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.norm_mean_prod_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.offOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.offOne_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.twoSided_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.offOne_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.norm_hom_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.offOne_conj_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.offOne_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.norm_hom_sub_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.offOne_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.along' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.along_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.along_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.along_comm' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.along_one' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.along_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.along_injective' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.along_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.shift_injective' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.shift_shift_comm' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.lineHol' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.lineHol_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.lineHol_succ' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.lineHol_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.lineHol_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.lineHol_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.squareHol' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.squareHol_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.squareHol_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.squareHol_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.offOne_squareHol_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.twoStep' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.blockSite4D_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.lineHol_twoStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.squareHol_twoStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.FramedAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.FramedAverage.path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.FramedAverage.mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.FramedAverage.wt_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.FramedAverage.offOne_squareHol_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.signed' depends on axioms: [propext]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.rim' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.prod_rim' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.prod_rim_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.rimSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.list_range_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_rim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.rimSum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.rimSum_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.rimSum_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.LoopStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.FramedAverage.norm_signed_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.FramedAverage.loopStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.cell_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.pairCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.pairCost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.nearCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.nearCost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.endCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.endCost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.spread_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.FramedAverage.Near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.FramedAverage.norm_path_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.norm_step_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.exists_offset' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.norm_stapled_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.card_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_corner_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.cornerAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.cornerAverage_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.detourWt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.detourOff' does not depend on any axioms
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.detourWt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_detour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.detourAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.cornerAverage_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.detourAverage_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_injOn_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.RimIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.linkSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.linkSum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_axis_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_rimSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.rimSum_le_linkSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.four_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sq_rimSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_block_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.mean_sq_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sqrt_mean_le_of_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.num_noise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.num_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_half_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_three_quarters_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.dist_along_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.cornerAt' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.cellAt' depends on axioms: [propext, Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.cellAt_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.two_pow_le' depends on axioms: [propext]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.block_mem_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.rimIn_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.block_mem_cone_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.dbl_mem_cone_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.quarter_mem_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_cones_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.plaqs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.noise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.plaqs_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.noise_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.squares_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.level_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_axes_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sq_sum_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.linkSum_nearCost_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.linkSum_endCost_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.linkSum_spread_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.ChainSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.squares_zero_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.level_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.level_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.squares_succ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.level_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.plaqs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.cells_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_cells_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.sum_cells_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.chain_plaquettes_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.chainSteps_of_framed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.chain_energy_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.chain_energy_le_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyOfAChainOfBlockAveragesOverAllOffsets4D.chain_energy_le_detour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

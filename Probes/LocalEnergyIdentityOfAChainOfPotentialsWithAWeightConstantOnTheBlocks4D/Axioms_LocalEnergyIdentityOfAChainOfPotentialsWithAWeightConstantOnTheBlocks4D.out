@@ -1,0 +1,69 @@
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.linCondStep_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.exists_blockSite_condStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.linFwdTrans_blockWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.transSum_blockWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.stapAvg_blockWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.wPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.wPair_eq_linkPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.wPair_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.wPair_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.faceTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.faceTerm_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.wPair_stapAvg_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.inv_mul_wNormSq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.wCurlSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.wCurlSq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.curlFace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.curlFaceTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.curlFaceTerm_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.linPlaqCurl_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.wPair_eq_wCurlSq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.chain_weighted_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.chain_local_energy_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.chain_current_energy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalEnergyIdentityOfAChainOfPotentials4D.chain_energy_identity_of_weight_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,64 @@
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.sq_sum_mul_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.sum_range_three_fourths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.sum_range_two_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.blockLinkSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.blockLinkSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.linCondStep_sq_le_blockLinkSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.linFwdTrans_sq_le_blockLinkSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.transSum_sq_le_blockLinkSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.wAbsFlux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.wAbsFlux_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.wAbsFlux_le_of_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.wAbsFlux_pull_eq_dbl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.wAbsFlux_pull_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.wAbsFlux_level_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.abs_step_le_of_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.level_weight_step_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.sum_weight_blockLinkSq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.faceTerm_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.faceTerm_level_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.faceTerm_level_sq_le_of_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChain4D.sum_abs_faceTerm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

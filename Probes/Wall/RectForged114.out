@@ -1,0 +1,12 @@
+RectForged114.lean:15:49: error: Application type mismatch: The argument
+  hwide
+has type
+  2 < 3
+but is expected to have type
+  3 < 2
+in the application
+  rect_exp_moment ν
+    (Mathlib.Meta.NormNum.isNat_lt_true (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero)
+      (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)) (Eq.refl false))
+    hwide
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged14.lean:14:2: error: Type mismatch
+  (g2_classical_tier_and_spin4k_cp9_witnesses.right.right.right 2 le_rfl).right.right R hirr
+has type
+  ¬Function.Injective R.ρ
+but is expected to have type
+  Function.Injective R.ρ
+LEAN_RC=1

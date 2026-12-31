@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D/BoundaryDuhamelSingletDipoleAndHoffBSynthesis4DForged2.lean:45:25: error: Application type mismatch: The argument
+  hosc_mgf_weak
+has type
+  ymExpect4D SU2Group FC.wilsonPlaq β (cube4 M)
+      ((spanningCutSetGoodEvent4D FC ε₀ M R).indicator fun U ↦
+        Real.exp ((FC.c_R * C_ann₀)⁻¹ * ↑R ^ 2 * |osc_fluct U|)) ≤
+    M_osc
+but is expected to have type
+  ymExpect4D SU2Group FC.wilsonPlaq β (cube4 M)
+      ((spanningCutSetGoodEvent4D FC ε₀ M R).indicator fun U ↦
+        Real.exp ((FC.c_R * C_ann₀)⁻¹ * ↑R ^ 4 * |osc_fluct U|)) ≤
+    M_osc
+in the application
+  spanningCutSet_hmgf_of_duhamel_and_osc_tail FC hCann hCduh hβ_pos hβ_large hR hosc_cont hdecomp hosc_mgf_weak
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/IntraBlockHessianDecay4D/IntraBlockHessianDecay4DForged4.lean:24:2: error: Type mismatch
+  (su2_and_e8_nonTreeHess_landmarks le_rfl one_pos).right.right.left
+has type
+  nonTreeOffDiagCap 1 = 13780368
+but is expected to have type
+  nonTreeOffDiagCap 1 = 13780369
+LEAN_RC=1

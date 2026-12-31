@@ -1,0 +1,11 @@
+ConeForged118.lean:17:14: error: Application type mismatch: The argument
+  ho4'
+has type
+  ∀ (n : ℕ) (R : ↥(Matrix.orthogonalGroup (Fin 4) ℝ)) (F : ↥(OffDiagSchwartzSubmodule n)),
+    (S' n) (offDiagO4N n R F) = (S' n) F
+but is expected to have type
+  ∀ (n : ℕ) (R : ↥(Matrix.orthogonalGroup (Fin 4) ℝ)) (F : ↥(OffDiagSchwartzSubmodule n)),
+    (S n) (offDiagO4N n R F) = (S n) F
+in the application
+  cone_all hS ho4'
+LEAN_RC=1

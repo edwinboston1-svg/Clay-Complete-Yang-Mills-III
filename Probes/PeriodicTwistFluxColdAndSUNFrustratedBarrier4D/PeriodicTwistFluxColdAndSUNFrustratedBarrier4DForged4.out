@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PeriodicTwistFluxColdAndSUNFrustratedBarrier4D/PeriodicTwistFluxColdAndSUNFrustratedBarrier4DForged4.lean:32:40: error: Application type mismatch: The argument
+  hN
+has type
+  3 ≤ N
+but is expected to have type
+  4 ≤ N
+in the application
+  sun_frustrated_staple_barrier_ge_four hN
+LEAN_RC=1

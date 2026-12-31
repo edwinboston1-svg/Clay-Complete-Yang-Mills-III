@@ -1,0 +1,41 @@
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.one_ne_zero'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.one_add_one'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.sign_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.sign_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.heatKernel_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.heatKernel_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.heatKernel_eq_sum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.heatKernel_eq_sum_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.laplacian_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.laplacian_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.heatKernel_conv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.heatKernel_conv_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.heatKernel_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory.torus_sum' depends on axioms: [propext]
+LEAN_RC=0

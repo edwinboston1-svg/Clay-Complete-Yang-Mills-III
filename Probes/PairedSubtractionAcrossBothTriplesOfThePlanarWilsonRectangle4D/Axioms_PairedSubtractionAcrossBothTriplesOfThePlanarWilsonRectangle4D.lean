@@ -1,0 +1,13 @@
+import Aperanton.PairedSubtractionAcrossBothTriplesOfThePlanarWilsonRectangle4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.PlanarDifference.pole
+#print axioms Aperanton.WilsonHaarContraction4D.PlanarDifference.adjusted
+#print axioms Aperanton.WilsonHaarContraction4D.PlanarDifference.double_bound
+#print axioms Aperanton.WilsonHaarContraction4D.PlanarDifference.surrogate
+#print axioms Aperanton.WilsonHaarContraction4D.PlanarDifference.energy
+#print axioms Aperanton.WilsonHaarContraction4D.PlanarDifference.pairing
+#print axioms Aperanton.WilsonHaarContraction4D.PlanarDifference.rectangle
+#print axioms Aperanton.WilsonHaarContraction4D.PlanarDifference.strip_price
+#print axioms Aperanton.WilsonHaarContraction4D.PlanarDifference.remaining
+#print axioms Aperanton.WilsonHaarContraction4D.PlanarDifference.signed_residual
+#print axioms Aperanton.WilsonHaarContraction4D.PlanarDifference.endpoint_of_unpaid

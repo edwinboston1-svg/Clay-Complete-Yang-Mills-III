@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MandatoryCoverTwoPointAndPyramidTransfer4D/MandatoryCoverTwoPointAndPyramidTransfer4DForged1.lean:51:28: error: Application type mismatch: The argument
+  hp_of_the_good_event
+has type
+  jointTrajExpect SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq aSeq β₀ (cube4 2) 0
+      (G_good.indicator fun x ↦ 1) ≤
+    p_bad
+but is expected to have type
+  jointTrajExpect SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq aSeq β₀ (cube4 2) 0
+      (G_goodᶜ.indicator fun x ↦ 1) ≤
+    p_bad
+in the application
+  jointTrajExpect_pair_L4_goodEvent_le SU2Group
+    (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su2IsCompactConnectedSimpleLieGroup.carrier) aSeq β₀ (cube4 2)
+    0 hg_cont hψ_cont G_good hG_meas hM4 hε hp hg4 hψ4 hgood hp_of_the_good_event
+LEAN_RC=1

@@ -1,0 +1,39 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D/IdentityCoverVarianceFloorsAndContinuumSO4Discharge4DForged4.lean:102:74: error: Application type mismatch: The argument
+  hsep_bent
+has type
+  ∀ (D : ℕ),
+    ∃ f₀ g₀ v_w ε_w v_p ε_p,
+      (∀ (i : Fin D), v_w ≤ ‖(ch (embedPoly4D (properPlaqPowerWord (↑i + D + 1)))) f₀‖ ^ 2) ∧
+        (∀ (i j : Fin D),
+            i ≠ j →
+              ‖⟪(ch (embedPoly4D (properPlaqPowerWord (↑i + D + 1)))) f₀,
+                    (ch (embedPoly4D (properPlaqPowerWord (↑j + D + 1)))) f₀⟫_ℂ‖ ≤
+                ε_w) ∧
+          ↑(D - 1) * ε_w ≤ v_w ∧
+            (∀ (i : Fin D), v_p ≤ ‖(ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑i + D + 1)))) g₀‖ ^ 2) ∧
+              (∀ (i j : Fin D),
+                  i ≠ j →
+                    ‖⟪(ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑i + D + 1)))) g₀,
+                          (ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑j + D + 1)))) g₀⟫_ℂ‖ ≤
+                      ε_p) ∧
+                ↑(D - 1) * ε_p < v_p
+but is expected to have type
+  ∀ (D : ℕ),
+    ∃ f₀ g₀ v_w ε_w v_p ε_p,
+      (∀ (i : Fin D), v_w ≤ ‖(ch (embedPoly4D (properPlaqPowerWord (↑i + D + 1)))) f₀‖ ^ 2) ∧
+        (∀ (i j : Fin D),
+            i ≠ j →
+              ‖⟪(ch (embedPoly4D (properPlaqPowerWord (↑i + D + 1)))) f₀,
+                    (ch (embedPoly4D (properPlaqPowerWord (↑j + D + 1)))) f₀⟫_ℂ‖ ≤
+                ε_w) ∧
+          ↑(D - 1) * ε_w < v_w ∧
+            (∀ (i : Fin D), v_p ≤ ‖(ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑i + D + 1)))) g₀‖ ^ 2) ∧
+              (∀ (i j : Fin D),
+                  i ≠ j →
+                    ‖⟪(ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑i + D + 1)))) g₀,
+                          (ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑j + D + 1)))) g₀⟫_ℂ‖ ≤
+                      ε_p) ∧
+                ↑(D - 1) * ε_p < v_p
+in the application
+  sun_fourSector_gram_and_filtration_weld 3 (Nat.le_succ 2) M₁ K β_sc ch hsep_bent
+LEAN_RC=1

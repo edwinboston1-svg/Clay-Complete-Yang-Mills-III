@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MCTensorSO4DegenerateSystemControl4D/MCTensorSO4DegenerateSystemControl4DForged1.lean:81:22: error: Application type mismatch: The argument
+  hlim
+has type
+  IsQuotientMixedLatticeLimitAlong L F_faith ℓ_conf M₁ β_cross δβ K P_full ν S_mix
+but is expected to have type
+  IsQuotientMixedLatticeLimitAlong L F_faith ℓ_conf M₁ β_cross δβ K P_full ν (degMix S)
+in the application
+  hblock (degMix S) hlim
+LEAN_RC=1

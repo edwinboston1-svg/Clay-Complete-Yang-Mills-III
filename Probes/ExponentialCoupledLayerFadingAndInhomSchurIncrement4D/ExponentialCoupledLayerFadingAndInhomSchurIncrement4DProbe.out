@@ -1,0 +1,10 @@
+'Aperanton.ExponentialCoupledLayerFadingProbe.kat1_expLayerMacroStep_stiff_pos_and_layer_roundtrip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingProbe.kat2_inhomBlockSchurForm4D_concave_and_grad_zero_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingProbe.kat3_inhomBlockSchurForm4D_base_localCurl_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

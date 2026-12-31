@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/AdjointCompactSimpleGroup4D/AdjointCompactSimpleGroup4DForged1.lean:41:20: error: Application type mismatch: The argument
+  hβ0
+has type
+  0 ≤ β
+but is expected to have type
+  1 ≤ β
+in the application
+  hbound n hN hβ0
+LEAN_RC=1

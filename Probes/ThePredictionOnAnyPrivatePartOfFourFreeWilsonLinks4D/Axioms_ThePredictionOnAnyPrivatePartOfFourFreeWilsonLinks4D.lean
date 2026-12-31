@@ -1,0 +1,2 @@
+import Aperanton.ThePredictionOnAnyPrivatePartOfFourFreeWilsonLinks4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindEnergy.walk

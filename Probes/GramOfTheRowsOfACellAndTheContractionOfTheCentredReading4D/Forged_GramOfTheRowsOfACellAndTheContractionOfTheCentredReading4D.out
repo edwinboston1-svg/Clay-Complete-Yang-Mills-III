@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D/Forged_GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.lean:23:2: error: Type mismatch
+  sum_centredReadR_sq_le x
+has type
+  ∑ y, ∑ μ, centredReadR x y μ ^ 2 ≤ 17 / 36 * ∑ e, x e ^ 2
+but is expected to have type
+  ∑ y, ∑ μ, centredReadR x y μ ^ 2 ≤ 16 / 36 * ∑ e, x e ^ 2
+LEAN_RC=1

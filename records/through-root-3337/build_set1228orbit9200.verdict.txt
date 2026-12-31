@@ -1,0 +1,25 @@
+Set 1228orbit9200. 2026-12-28T07:26:50-05:00, master 58508faaf4a69446c6dce5ff68706a8a310bda25 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10709 jobs).
+LAKE_RC=0
+All 3138 imports together. LEAN_RC=0. Root base cc4adcd60584a93d269730d37daa0bbdcc804491.
+211156e19917381fb7352f4587ab4571238df319af8c3b4e976a98523ff95833 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group450/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group450/joined.out
+6f756327976dd0c9e751185a6fd2078caba061c2ece15a99aa7b83a5b26cdb45 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group450/build.out
+Root 3138. TheAngularPartRemovedAtEveryTiltOfAGaugePairInTheFiveWilsonPasses4D
+A gauge exchange of two boundary values cancels a compensated part of the score. For the one-changed-pin pair the result holds at every tilt, on every subset of a true trial layer and for every fresh value, both signed heads and both masks. The full density is unchanged in the formula. A scalar boundary response remains away from the midpoint. No bound on the sum.
+✔ [10709/10709] Built Aperanton.TheAngularPartRemovedAtEveryTiltOfAGaugePairInTheFiveWilsonPasses4D (34s)
+Built import. 16 public names and 9 inputs, 25 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 4 unchanged statements accepted and 4 type mismatches, LEAN_RC=1. Rejected changes: reverse the balance sign, change the middle tilt, weaken the separation, omit the removed response.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rf453/forged.lean:19:69: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rf453/forged.lean:21:48: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rf453/forged.lean:25:30: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rf453/forged.lean:45:59: error: Type mismatch
+9183359fdd6847d7dd5a5043c3a1c61ce0aff04404fa39049f4e3405b3aa12c5 *LEAN/aperanton/Aperanton/TheAngularPartRemovedAtEveryTiltOfAGaugePairInTheFiveWilsonPasses4D.lean
+a8aac6ed7ee0bf60edf5a03964c185ae0fc4a8507cc9a7d19437a08ff7b46c4b */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rf453/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rf453/good.out
+747e73ef08f001ade452f090267a972a102b7c87b8f07994e6959879ca01797a */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rf453/forged.lean
+f0df790170d7b81d7b94c58bd43ac8086fd70713f58918e3030983d426c8ad30 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/rf453/forged.out
+041c848128d4ce91134b0a21c722a9bee74fd02b6574b4f414e95ba0fff873a5 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheAngularPartRemovedAtEveryTiltOfAGaugePairInTheFiveWilsonPasses4D.olean
+4834c35b53d3b0d8306ec8f6b2ee9793e7a4214174fdc691efd2a421e4710a8d *LEAN/aperanton/Probes/TheAngularPartRemovedAtEveryTiltOfAGaugePairInTheFiveWilsonPasses4D/Axioms_TheAngularPartRemovedAtEveryTiltOfAGaugePairInTheFiveWilsonPasses4D.lean
+b824efcfb19d4197d8bc918c8f33bf555241b6256438c54df3428327f11a562b *LEAN/aperanton/Probes/TheAngularPartRemovedAtEveryTiltOfAGaugePairInTheFiveWilsonPasses4D/Axioms_TheAngularPartRemovedAtEveryTiltOfAGaugePairInTheFiveWilsonPasses4D.out

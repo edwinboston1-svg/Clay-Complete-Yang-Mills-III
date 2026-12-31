@@ -1,0 +1,21 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LogSlopeCouplingWindowUnboundedCold4D/LogSlopeCouplingWindowUnboundedCold4DForged3.lean:40:4: error: Application type mismatch: The argument
+  hslope_bad
+has type
+  ∀ (k : ℕ) (β : ℝ),
+    lastColdAt G L a (2 ^ k * M) ≤ β →
+      0 < swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) →
+        a' ≤ swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) →
+          defectSlope L.carrier.wilsonPlaq β (2 ^ k * M) ≤
+            c * swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) *
+              Real.log (1 / swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M))
+but is expected to have type
+  ∀ (k : ℕ) (β : ℝ),
+    lastColdAt G L a (2 ^ k * M) ≤ β →
+      0 < swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) →
+        swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) ≤ a' →
+          defectSlope L.carrier.wilsonPlaq β (2 ^ k * M) ≤
+            c * swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) *
+              Real.log (1 / swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M))
+in the application
+  unboundedCold_of_log_slope G L hM ha haa ha' h68 hc hslope_bad
+LEAN_RC=1

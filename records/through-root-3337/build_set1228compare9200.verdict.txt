@@ -1,0 +1,58 @@
+Set 1228compare9200. 2026-12-28T06:31:02-05:00, master b384c6746bef125319713443c633bc21fffc5837 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10715 jobs).
+LAKE_RC=0
+All 3129 imports together. LEAN_RC=0. Root base b384c6746bef125319713443c633bc21fffc5837.
+12c1d24a820c91eff1a1aff3eca94ee605e0ab36d8c4bcb929e03f3819e10a9b */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group410/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group410/joined.out
+e5e379828e29b4e6f888e6be7ac9db71dba0117b56d42c638acf681e6102ea67 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group410/build.out
+Root 3128. TheSignedWilsonWallEntropyAndTheHiddenVarianceOfBothElectricHeads4D
+The five original clean energies C and the signed endpoint sum A obey C <= 3 A + epsilon n and A <= 3 C/2 + epsilon n. The mesh threshold precedes all labels and pins. The true normalized wall Jeffreys divergence has weight J per interval. The test covers both ordered electric heads and both signs. The same-tilt loss hidden from the wall is integrated by conditional variance on a line of disjoint pairs. For positive c and an eventually bounded above schedule correction, the five weighted full variances overpay A by any prescribed multiple of n R eventually on every grid. No lower bound on the projected energy or uniform upper bound on A is asserted.
+✔ [10715/10715] Built Aperanton.TheSignedWilsonWallEntropyAndTheHiddenVarianceOfBothElectricHeads4D (64s)
+Built import. 125 public names and 25 inputs, 150 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 20 unchanged statements accepted and 20 type mismatches, LEAN_RC=1. Rejected changes: erase terminal pressure, omit next wall, reverse the comparison, change the common weight and demand unit order factor, omit the finite mesh error and reduce the signed comparison factor; omit reciprocal step, add a grid power and reverse an endpoint sign and change the sign of the pressure error. Also remove the conjugation, reverse the first endpoint comparison, change the Haar move, drop its local action cost, remove a free-window premise, reverse the subtraction, omit the source cost and double the certified hidden floor; raise the power of the certified mesh subtraction.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:29:57: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:52:60: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:58:84: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:85:36: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:114:32: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:122:39: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:151:37: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:160:82: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:167:86: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:175:79: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:181:81: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:222:115: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:227:38: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:231:53: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:234:122: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:246:50: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:251:52: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:263:66: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:281:49: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean:304:63: error: Type mismatch
+9a9f6d57c51abf7567f803234cafea58aa98771d5cf2b7127d2d1b8dced8153d *LEAN/aperanton/Aperanton/TheSignedWilsonWallEntropyAndTheHiddenVarianceOfBothElectricHeads4D.lean
+505261ab34bd0d595a34c5db2e3bd81df1fffb5cd20df7058f46ba6d7d383844 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/good.out
+e060d65c7e76e606f261d3ca29c06872c378456411c0ad2a314656cb4a4583f1 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.lean
+fc60fc8931b28e88fa960142fd70c75de9fc9fae4fa9f2161db034de678de105 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/mx413/forged.out
+a4eb47d334b351902b102762e59e7d4b31c4391b7cef24becf201bbe3c3a8f30 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheSignedWilsonWallEntropyAndTheHiddenVarianceOfBothElectricHeads4D.olean
+Root 3129. TheStartingVarianceOnAPairOfGaugeRelatedWilsonExteriors4D
+A single exterior pair with one changed fixed link costs at least 12 beta in integrated full variance for all coefficients and signs, even with no upper schedule bound. No obstruction to a projected estimate.
+✔ [10714/10715] Built Aperanton.TheStartingVarianceOnAPairOfGaugeRelatedWilsonExteriors4D (26s)
+Built import. 26 public names and 5 inputs, 31 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 4 unchanged statements accepted and 4 type mismatches, LEAN_RC=1. Rejected changes: remove a plaquette factor, change the sign of the central variation, drop the nonwrapping requirement and double the certified floor.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/st413/forged.lean:24:74: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/st413/forged.lean:28:21: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/st413/forged.lean:34:44: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/st413/forged.lean:43:57: error: Type mismatch
+92af100eb7f178865a34adb1965e86b2b6b43b48f7348c25086c8a7685a2c505 *LEAN/aperanton/Aperanton/TheStartingVarianceOnAPairOfGaugeRelatedWilsonExteriors4D.lean
+db7e17f0d8082e0f0073126f4fafacedd43ed2a51029d1b2176e048522a8a7d8 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/st413/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/st413/good.out
+c7c94b8d39f2f2f69502bacc9e4fdcc3e9f29232cf748299916bd95edc7fa104 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/st413/forged.lean
+5dc7d246de43ee2fb58dd712dea7ec65108d0a46de5118dbe9ced30aa4063cfe */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/st413/forged.out
+b4f19d2571a9cca2249d7b82eeafddc126c3b33cf16e9e81893cc4d755ee6c79 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheStartingVarianceOnAPairOfGaugeRelatedWilsonExteriors4D.olean
+e0bcd936902326cb44818f39ee67da211b3cc1fde9e62ad02abc2821584e59d9 *LEAN/aperanton/Probes/TheSignedWilsonWallEntropyAndTheHiddenVarianceOfBothElectricHeads4D/Axioms_TheSignedWilsonWallEntropyAndTheHiddenVarianceOfBothElectricHeads4D.lean
+e9914ea9a0ae231eec8c3920f6b9f3d7acbc68a9ed364a6a3d4cab27600985e9 *LEAN/aperanton/Probes/TheSignedWilsonWallEntropyAndTheHiddenVarianceOfBothElectricHeads4D/Axioms_TheSignedWilsonWallEntropyAndTheHiddenVarianceOfBothElectricHeads4D.out
+4e87b1bcba775c6a9a26073d89c7b9cc3a81feeac8f463421f7d130eeaed3cb7 *LEAN/aperanton/Probes/TheStartingVarianceOnAPairOfGaugeRelatedWilsonExteriors4D/Axioms_TheStartingVarianceOnAPairOfGaugeRelatedWilsonExteriors4D.lean
+f13d9e24f29138c246ea2b467d8b6c4672c1f97a4676771b5715538570245e55 *LEAN/aperanton/Probes/TheStartingVarianceOnAPairOfGaugeRelatedWilsonExteriors4D/Axioms_TheStartingVarianceOnAPairOfGaugeRelatedWilsonExteriors4D.out

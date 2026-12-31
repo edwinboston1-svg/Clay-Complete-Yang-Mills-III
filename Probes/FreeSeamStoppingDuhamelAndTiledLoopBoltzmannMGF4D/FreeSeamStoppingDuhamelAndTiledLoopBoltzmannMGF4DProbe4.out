@@ -1,0 +1,4 @@
+'Aperanton.FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4DProbe4.hoffB_of_freeSeam_bdryCov_and_extMGF_without_the_span_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

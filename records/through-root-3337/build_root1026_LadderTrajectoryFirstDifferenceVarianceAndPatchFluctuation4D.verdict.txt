@@ -1,0 +1,7 @@
+root 1026, LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D: the root build of 2026-12-10 01:34:00 at HEAD 417a51ce91 plus the module and its root line
+CB_RC=0
+37140:✔ [10317/10319] Built Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D (19s)
+37141:✔ [10318/10319] Built Aperanton (16s)
+37142:Build completed successfully (10319 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0

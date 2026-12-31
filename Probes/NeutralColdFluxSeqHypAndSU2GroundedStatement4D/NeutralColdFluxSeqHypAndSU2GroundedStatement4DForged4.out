@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NeutralColdFluxSeqHypAndSU2GroundedStatement4D/NeutralColdFluxSeqHypAndSU2GroundedStatement4DForged4.lean:36:38: error: Application type mismatch: The argument
+  hℓ_bad
+has type
+  0 ≤ ℓ_conf
+but is expected to have type
+  0 < ℓ_conf
+in the application
+  @su2_grounded_of_fluxSeq_and_layer2A ℓ_conf hℓ_bad
+LEAN_RC=1

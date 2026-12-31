@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D/IdentityCoverCloverCommutatorAndEvenMidpointTaylor4DForged2.lean:46:50: error: Application type mismatch: The argument
+  hβ_nn
+has type
+  0 ≤ β
+but is expected to have type
+  2 ≤ β
+in the application
+  h.right hMn hβ_nn
+LEAN_RC=1

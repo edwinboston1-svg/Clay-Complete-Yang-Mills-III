@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelContinuumDischarges4D/MultiChannelContinuumDischarges4DForged4.lean:36:40: error: Application type mismatch: The argument
+  rfl
+has type
+  0 = 0
+but is expected to have type
+  ?m.150 ≠ 0
+in the application
+  stress00_nonzero_of_trace_anomaly jw1 rfl
+LEAN_RC=1

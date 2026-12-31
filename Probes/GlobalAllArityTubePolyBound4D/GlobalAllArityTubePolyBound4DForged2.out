@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GlobalAllArityTubePolyBound4D/GlobalAllArityTubePolyBound4DForged2.lean:31:56: error: Application type mismatch: The argument
+  hC₀
+has type
+  0 ≤ C₀
+but is expected to have type
+  1 ≤ C₀
+in the application
+  tubeKernel_hasGlobalTubePolyBound hC₀
+LEAN_RC=1

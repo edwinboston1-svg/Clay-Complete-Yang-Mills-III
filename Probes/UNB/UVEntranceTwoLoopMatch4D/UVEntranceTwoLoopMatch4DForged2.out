@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/UVEntranceTwoLoopMatch4D/UVEntranceTwoLoopMatch4DForged2.lean:45:55: error: Application type mismatch: The argument
+  hβc_bad
+has type
+  betaUVFloor G L ≤ β_cross
+but is expected to have type
+  betaCrossEntranceFloor G L ≤ β_cross
+in the application
+  twoLoopSchedule_lands_in_uvTargetDressedBall G L hM₀ hβc_bad
+LEAN_RC=1

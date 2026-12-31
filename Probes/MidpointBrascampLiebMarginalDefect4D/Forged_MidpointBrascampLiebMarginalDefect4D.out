@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MidpointBrascampLiebMarginalDefect4D/Forged_MidpointBrascampLiebMarginalDefect4D.lean:16:2: error: Type mismatch
+  gaussianTwoBlock_one_marginal_parallelSum_of_fibre_and_cross zero_lt_one one_pos ?m.141 y y'
+has type
+  (boxMarginalNegLog 1 0 1 (gaussianTwoBlock 1 1 3) fun j => (y j + y' j) / 2) ≤
+    (boxMarginalNegLog 1 0 1 (gaussianTwoBlock 1 1 3) y + boxMarginalNegLog 1 0 1 (gaussianTwoBlock 1 1 3) y') / 2 -
+      1 * 3 / (1 + 3) / 8 * ∑ j, (y j - y' j) ^ 2
+but is expected to have type
+  (boxMarginalNegLog 1 0 1 (gaussianTwoBlock 1 1 3) fun j => (y j + y' j) / 2) ≤
+    (boxMarginalNegLog 1 0 1 (gaussianTwoBlock 1 1 3) y + boxMarginalNegLog 1 0 1 (gaussianTwoBlock 1 1 3) y') / 2 -
+      (1 + 3) / 8 * ∑ j, (y j - y' j) ^ 2
+LEAN_RC=1

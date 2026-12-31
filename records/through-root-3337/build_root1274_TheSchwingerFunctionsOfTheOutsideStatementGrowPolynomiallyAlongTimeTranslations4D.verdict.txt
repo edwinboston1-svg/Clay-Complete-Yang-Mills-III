@@ -1,0 +1,8 @@
+root 1274, TheSchwingerFunctionsOfTheOutsideStatementGrowPolynomiallyAlongTimeTranslations4D: the root build of 2026-12-13 04:57:27 at HEAD 6e72971fe7 plus the module and its root line
+CB_RC=0
+36988:✔ [10565/10567] Built Aperanton.TheSchwingerFunctionsOfTheOutsideStatementGrowPolynomiallyAlongTimeTranslations4D (18s)
+36989:✔ [10566/10567] Built Aperanton (16s)
+36990:Build completed successfully (10567 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 14 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

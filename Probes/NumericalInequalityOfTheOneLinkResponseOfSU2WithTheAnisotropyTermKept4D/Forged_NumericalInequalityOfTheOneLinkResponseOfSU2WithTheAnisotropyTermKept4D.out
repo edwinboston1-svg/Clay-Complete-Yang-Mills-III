@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D/Forged_NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.lean:20:2: error: Type mismatch
+  exp_twentieth
+has type
+  Real.exp (1 / 20) ≤ 1051272 / 1000000
+but is expected to have type
+  Real.exp (1 / 20) ≤ 1051271 / 1000000
+LEAN_RC=1

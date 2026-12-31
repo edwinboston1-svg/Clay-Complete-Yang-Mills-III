@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4D/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4DForged6.lean:27:22: error: Application type mismatch: The argument
+  hβ_bent
+has type
+  0 ≤ β
+but is expected to have type
+  1 ≤ β
+in the application
+  hbound hMn hM hβ_bent
+LEAN_RC=1

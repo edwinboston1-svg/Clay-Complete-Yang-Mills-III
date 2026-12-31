@@ -1,0 +1,8 @@
+import Aperanton.SignedReturnsAtEachMiddleLinkOfTheOneSidedWilsonSeamSeries4D
+
+#print axioms Aperanton.WilsonSignedReturns.group_by_link
+#print axioms Aperanton.WilsonSignedReturns.localized
+#print axioms Aperanton.WilsonSignedReturns.limit_through
+#print axioms Aperanton.WilsonSignedReturns.finite_box
+#print axioms Aperanton.WilsonSignedReturns.finite_pair
+#print axioms Aperanton.WilsonSignedReturns.weightedMove_of_returns

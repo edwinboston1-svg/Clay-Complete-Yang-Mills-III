@@ -1,0 +1,19 @@
+'Aperanton.TensorSystemBoundaryDistributionsReadTheMixedLimitAlone4D.minkowskiTubeDiff_mem_forwardTubeSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TensorSystemBoundaryDistributionsReadTheMixedLimitAlone4D.boundedImBoundaryWightman_congr_of_eqOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TensorSystemBoundaryDistributionsReadTheMixedLimitAlone4D.tubeFn_eqOn_of_same_wick_pairings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TensorSystemBoundaryDistributionsReadTheMixedLimitAlone4D.mcSystemTubeKernel_eqOn_forwardTubeSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TensorSystemBoundaryDistributionsReadTheMixedLimitAlone4D.boundaryDistOfTubeMixed_mcSystemTubeKernel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TensorSystemBoundaryDistributionsReadTheMixedLimitAlone4D.property_of_boundaryDist_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

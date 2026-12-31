@@ -1,0 +1,8 @@
+root 1259, Su2ToronEaterAdjointRigidityAndAntiperiodicGap4D: the root build of 2026-12-12 00:36:34 at HEAD 802239ac9e plus the module and its root line
+CB_RC=0
+37140:✔ [10550/10552] Built Aperanton.Su2ToronEaterAdjointRigidityAndAntiperiodicGap4D (26s)
+37141:✔ [10551/10552] Built Aperanton (44s)
+37142:Build completed successfully (10552 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 15 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

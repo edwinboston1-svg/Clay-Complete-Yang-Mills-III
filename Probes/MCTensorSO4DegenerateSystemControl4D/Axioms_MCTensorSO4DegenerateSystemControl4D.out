@@ -1,0 +1,18 @@
+'Aperanton.MCTensorSO4DegenerateSystemControl4D.boundaryDist_eq_zero_of_toBasis_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MCTensorSO4DegenerateSystemControl4D.channelState_eq_zero_of_toBasis_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MCTensorSO4DegenerateSystemControl4D.degMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MCTensorSO4DegenerateSystemControl4D.degMix_timeRefl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MCTensorSO4DegenerateSystemControl4D.degSys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MCTensorSO4DegenerateSystemControl4D.degSys_polyChannelState_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MCTensorSO4DegenerateSystemControl4D.no_universal_poly_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

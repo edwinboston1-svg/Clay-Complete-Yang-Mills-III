@@ -1,0 +1,5 @@
+import Aperanton.TheRetainedWindingSquareAtThePolynomialWilsonEndpoint4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindWindow.reverse
+#print axioms Aperanton.WilsonHaarContraction4D.WindWindow.order
+#print axioms Aperanton.WilsonHaarContraction4D.WindWindow.disjoint_old
+#print axioms Aperanton.WilsonHaarContraction4D.WindWindow.exact_mask

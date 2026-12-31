@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D/Forged_OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.lean:19:2: error: Type mismatch
+  abs_oneRungRefPickup_le G hNf hs a β Λ hF hb Vc
+has type
+  |oneRungRefPickup G hNf s a β Λ F Vc| ≤ B
+but is expected to have type
+  |oneRungRefPickup G hNf s a β Λ F Vc| ≤ B - 1
+LEAN_RC=1

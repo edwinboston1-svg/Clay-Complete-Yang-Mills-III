@@ -1,0 +1,53 @@
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.exists_doublings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.side_pow_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.exp_neg_mul_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.pow_le_exp_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.exists_part' depends on axioms: [propext]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.part_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.window_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.threshold_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.saving_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.decay_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.first_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.second_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.third_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.reference_in_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.exists_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.chance_number_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.nearRef_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceOfACellFarFromTheLeastPairIsBelowEveryPowerOfTheSide4D.chance_far_in_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

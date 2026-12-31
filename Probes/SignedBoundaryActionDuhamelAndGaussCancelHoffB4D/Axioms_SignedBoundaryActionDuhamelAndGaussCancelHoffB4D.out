@@ -1,0 +1,59 @@
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.duhamelDomExpect_ftc_signed_bdryAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.domCondExpect_sub_coldWall_le_signed_bdryCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.domCondExpect_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.duhamelDomCov_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.torusInfBall4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.signedCoordOfZMod' does not depend on any axioms
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.torusSignedCombHolonomy4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.combFixedConfig4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.combFixedConfig4D_continuous_pureGauge_one_and_gauge_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.plaqBdryDuhamelInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.plaqBdryDuhamelInt_swap_and_pureGauge_inv_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.domBdryActionCenteredDiff4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.duhamelDomCov_bdryAction_eq_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.duhamelDomCov_sub_zero_abs_le_sbag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.domCondExpect_gaugeFixed_zeroEndpoint_and_three_betaSq_rem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.hmgf_shell_of_gaugeFixed_signedBdryAction_cov_and_coldWallShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.hoffB_hlfFree_of_gaugeFixed_signedBdryAction_cov_and_coldWallShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.hoffB_hlfFree_of_combFixed_zeroEndpoint_and_covVariation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.sbagSu2Plaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.sbagSu3Carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedBoundaryActionDuhamelAndGaussCancelHoffB4D.sbag_su2_su3_pureGauge_vanishing_and_oddness_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

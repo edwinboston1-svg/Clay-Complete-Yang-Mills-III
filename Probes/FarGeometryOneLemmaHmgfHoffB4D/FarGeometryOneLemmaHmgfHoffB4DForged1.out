@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FarGeometryOneLemmaHmgfHoffB4D/FarGeometryOneLemmaHmgfHoffB4DForged1.lean:49:76: error: Application type mismatch: The argument
+  hbad
+has type
+  FarGeometryIncrementHyp L F ℓ_conf (2 * C_ann₀) δ_uv δ_band A_G M₁ K β_sc
+but is expected to have type
+  FarGeometryIncrementHyp L F ℓ_conf C_ann₀ δ_uv δ_band A_G M₁ K β_sc
+in the application
+  h.right F hplaq hℓ hC₀ hM12 huv_pos huv_le1 hε₀ hδ_band hK hβ hbad
+LEAN_RC=1

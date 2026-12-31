@@ -56,6 +56,8 @@ machine-checked here with zero `sorry` and zero custom axioms.
 
 namespace Aperanton.RadialTwoPointAndStressWard4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 
 open Filter Set Topology MeasureTheory Matrix Finset
 open scoped InnerProductSpace ComplexConjugate ENNReal
@@ -3424,16 +3426,17 @@ theorem ymExpect4D_plaqStress_symm
     {d : ℕ} (C : CompactNonAbelianGaugeCarrier G d)
     (β : ℝ) (N : Fin 4 → ℕ) [∀ κ, NeZero (N κ)]
     (μ ν : Fin 4) (x : Site4D N) (O : (Link4D N → G) → ℝ) :
-    ymExpect4D G C.wilsonPlaq β N (fun U ↦ plaqStressTensorField C.wilsonPlaq μ ν x U * O U) =
-      ymExpect4D G C.wilsonPlaq β N (fun U ↦ plaqStressTensorField C.wilsonPlaq ν μ x U * O U) := by
+    ymExpect4D G C.wilsonPlaq β N (fun U ↦ plaqStressTensorFieldCov C.wilsonPlaq μ ν x U * O U) =
+      ymExpect4D G C.wilsonPlaq β N
+        (fun U ↦ plaqStressTensorFieldCov C.wilsonPlaq ν μ x U * O U) := by
   congr 1
   funext U
-  rw [plaqStressTensorField_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv μ ν x U]
+  rw [plaqStressTensorFieldCov_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv μ ν x U]
 
 /-- **Lattice Renormalized Stress Channel Symmetry (`jw1_phi_chan_stress_symm`):**
     `jw1.φ_chan (jw1.embedTag (.stress2pp μ ν)) = jw1.φ_chan (jw1.embedTag (.stress2pp ν μ))`
     at every grid step `m`, proved directly from `jw1.hPin_stress2pp` and
-    `plaqStressTensorField_symm`. -/
+    `plaqStressTensorFieldCov_symm`. -/
 theorem jw1_phi_chan_stress_symm
     {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
     [CompactSpace G] [T2Space G] [SecondCountableTopology G]
@@ -3446,7 +3449,7 @@ theorem jw1_phi_chan_stress_symm
       jw1.φ_chan (jw1.embedTag (.stress2pp ν μ)) := by
   funext m x U
   rw [jw1.hPin_stress2pp μ ν m x U, jw1.hPin_stress2pp ν μ m x U,
-    plaqStressTensorField_symm L.carrier.wilsonPlaq L.carrier.wilsonPlaq_conj
+    plaqStressTensorFieldCov_symm L.carrier.wilsonPlaq L.carrier.wilsonPlaq_conj
       L.carrier.wilsonPlaq_inv μ ν x U]
   by_cases h : μ = ν
   · subst h; rfl

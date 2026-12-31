@@ -1,0 +1,8 @@
+the set 1221t190: the root build of 2026-12-21 00:42:53 at HEAD 1e47c7a2fe plus the module and its root line
+CB_RC=0
+37105:✔ [11225/11226] Built Aperanton (17s)
+37106:Build completed successfully (11226 jobs).
+error lines in the build: 0
+root 1933, LogSquaredControlOfTheInteractingMagneticGreenSum4D: 37104:✔ [11224/11226] Built Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 25 questions, 25 answers, 25 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

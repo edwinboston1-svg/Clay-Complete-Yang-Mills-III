@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/PathHomotopyUniversalCover4D/Forged1.lean:30:4: error: Application type mismatch: The argument
+  univCover_quotientDatum_pi1Order su2IsCompactConnectedSimpleLieGroup
+has type
+  (univCoverIsCompactConnectedSimpleLieGroup su2IsCompactConnectedSimpleLieGroup).quotientDatum.pi1Order = 1
+but is expected to have type
+  (univCoverIsCompactConnectedSimpleLieGroup su2IsCompactConnectedSimpleLieGroup).quotientDatum.pi1Order = 2
+in the application
+  Eq.trans
+    (simplyConnected_cover_of_cartanCover
+                (univCoverIsCompactConnectedSimpleLieGroup su2IsCompactConnectedSimpleLieGroup)
+                (univCoverIsCompactConnectedSimpleLieGroup su2IsCompactConnectedSimpleLieGroup)
+                (MonoidHom.id (UnivCover su2IsCompactConnectedSimpleLieGroup)) continuous_id Function.surjective_id
+                (le_of_eq_of_le MonoidHom.ker_id bot_le) rfl
+                (univCover_quotientDatum_pi1Order su2IsCompactConnectedSimpleLieGroup)).right.right.right.right.left
+    (univCover_quotientDatum_pi1Order su2IsCompactConnectedSimpleLieGroup)
+LEAN_RC=1

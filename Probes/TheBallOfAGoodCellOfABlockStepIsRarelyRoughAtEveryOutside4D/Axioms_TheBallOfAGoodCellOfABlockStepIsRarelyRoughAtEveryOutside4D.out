@@ -1,0 +1,130 @@
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.three_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.dist_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.dist_pt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.blockAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.dist_blockAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.dist_site_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.dist_coarse_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.step_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.spacing_radii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.mem_zone_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.mem_ball_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.ball_subset_zone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.good_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.notMem_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.cornerAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.pt_cornerAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.site_mem_zone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.coarse_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.eq_one_of_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.exists_chart_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.norm_quat_mul_inv_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.mem_expBoxAt_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.near_coarseAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.mem_cellBox_of_nearRef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.SmallOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.LeastOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.siteEnergy_coarse_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.exists_leastOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.isClosed_nearRef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.measurableSet_off_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.isCompact_expBoxAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.isCompact_cellBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.measurableSet_off_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.cellsFrom_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.win_up_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.small_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.inner_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.touched_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.chance_off_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.lmarginal_union_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.ball_number_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.rareHere_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepIsRarelyRoughAtEveryOutside4D.rareHere_borel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

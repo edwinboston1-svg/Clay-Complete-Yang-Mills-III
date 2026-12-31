@@ -1,0 +1,37 @@
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.duhamelIntMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.duhamelIntMean_sub_zero_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.duhamelDomCov_sub_zero_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.ballSites4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.ballSurfacePlaqDuhamelInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.ballSurfacePlaqZeroEndpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.ballSurfacePlaqSecondOrderRem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.abs_ballSurfacePlaqSecondOrderRem_le_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.sum_coldInt_plaqDeficit_le_sup_bdryActionDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.coldWall_shift_eq_ymExpect4D_combFixed_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.hoffB_hlfFree_of_combFixed_coldWallTower_and_signedDuhamel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderDuhamelMeanValueAndQuadraticCollarHoffB4D.sdmq_su2_su3_checks_beta_zero_and_pureGauge_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+the set 1224js: the build of the module of 2026-12-27 02:04:02 at HEAD 7304edb901; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D)
+18182:✔ [10523/10523] Built Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D (312s)
+18183:Build completed successfully (10523 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2906 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224js.out)
+WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D: probe LEAN_RC=0, 111 questions, 111 answers, 111 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

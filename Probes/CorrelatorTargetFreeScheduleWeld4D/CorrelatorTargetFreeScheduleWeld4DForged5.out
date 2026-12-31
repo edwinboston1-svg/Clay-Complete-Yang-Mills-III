@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorTargetFreeScheduleWeld4D/CorrelatorTargetFreeScheduleWeld4DForged5.lean:115:34: error: Application type mismatch: The argument
+  hbad
+has type
+  0 ≤ c_AF
+but is expected to have type
+  0 < c_AF
+in the application
+  reconstructWilsonOPEClauseAt4D hbad
+LEAN_RC=1

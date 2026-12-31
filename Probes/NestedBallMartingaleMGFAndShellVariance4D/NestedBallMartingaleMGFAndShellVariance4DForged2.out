@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NestedBallMartingaleMGFAndShellVariance4D/NestedBallMartingaleMGFAndShellVariance4DForged2.lean:36:72: error: Application type mismatch: The argument
+  hrR_bad
+has type
+  R ≤ r
+but is expected to have type
+  r ≤ R
+in the application
+  ymExpect4D_exp_ballCondExpect_sub_const_anti G hs β hrR_bad
+LEAN_RC=1

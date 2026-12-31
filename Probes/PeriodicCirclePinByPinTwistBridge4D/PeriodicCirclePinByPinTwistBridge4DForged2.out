@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PeriodicCirclePinByPinTwistBridge4D/PeriodicCirclePinByPinTwistBridge4DForged2.lean:28:16: error: Application type mismatch: The argument
+  hper_bad
+has type
+  ∀ (t : ℝ), F (t + 4 * Real.pi) = F t
+but is expected to have type
+  ∀ (t : ℝ), F (t + 2 * Real.pi) = F t
+in the application
+  periodic_twoPi_oscillation_le_half_pi_sq_of_secondDeriv_le zero_le_one hper_bad
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IntegratedSliceSofteningByOneLinkFlowCramerRao4D/Forged_IntegratedSliceSofteningByOneLinkFlowCramerRao4D.lean:35:2: error: Type mismatch
+  htrue
+has type
+  softFibreMean G s β κ (dp 0) ^ 2 ≤ softFibreVar G s β κ p * softFibreMean G s β κ fun U => S U ^ 2
+but is expected to have type
+  softFibreMean G s β κ (dp 0) ^ 2 ≤ softFibreVar G s β κ p
+LEAN_RC=1

@@ -1,0 +1,44 @@
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.cosh_le_exp_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.cosh_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.cosh_half_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.profile_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.profile_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.abs_profile_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.sum_weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.GapAndFall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.GapAndFall.twistedGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.card_seat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.card_cellCoord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.card_coord_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.RareAndConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.RareAndConvex.rareAndCurved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.pow_le_exp_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.profile_error_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.LawInPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.LawInPowers.rareAndCurved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.effWeight_exchange_of_gap_and_fall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAndFallOfTheSecondDerivatives4D.su2_effWeight_exchange_of_gap_and_fall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

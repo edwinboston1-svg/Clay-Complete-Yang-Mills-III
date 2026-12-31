@@ -1,0 +1,8 @@
+FailureOfUnweightedWilsonMoveContractionAtTheOffPlaneEndpointOfSU24D. start 2026-12-26 19:32:02 e61520666b.
+CB_RC=0 (lake build Aperanton.FailureOfUnweightedWilsonMoveContractionAtTheOffPlaneEndpointOfSU24D)
+✔ [10317/10317] Built Aperanton.FailureOfUnweightedWilsonMoveContractionAtTheOffPlaneEndpointOfSU24D (26s)
+Build completed successfully (10317 jobs).
+2858 registered imports checked together at 346a6021dd plus the new module. LEAN_RC=0. Import list SHA256 5f673039b54d5183487873c67891073f0e23ed76baf45fc5cbf6525e195eb05f
+Axiom probe LEAN_RC=0. 7 answers. 7 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the exact endpoint mean square 3 beta squared / 8 is replaced by 3 beta squared / 16.
+SHA256 9a16f8901b215caa5d1b045cc837bca16af25895c01140228c90ab2065cd57a6

@@ -1,0 +1,8 @@
+the set 1224nm: built with 8 other module(s) by one lake build of 2026-12-28, landed at HEAD e02382afe1 (build_b21c.out)
+CB_RC=0 (lake build of 9 targets)
+18197:✔ [10592/10603] Built Aperanton.TheFinerCellsAroundABallAreCellsOfManyLevelsWithTheSameInputs4D (15s)
+18205:Build completed successfully (10607 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (proofplan_1219/ro/mg/ic.fg.lean): LEAN_RC=1, one error, a type mismatch, no warning
+HEAD's root file with the lines of all 9 built modules (3093 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.b21c.out)
+TheFinerCellsAroundABallAreCellsOfManyLevelsWithTheSameInputs4D: probe LEAN_RC=0, 54 questions, 54 answers, 54 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

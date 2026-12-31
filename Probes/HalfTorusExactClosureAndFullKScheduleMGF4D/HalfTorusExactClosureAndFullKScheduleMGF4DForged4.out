@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HalfTorusExactClosureAndFullKScheduleMGF4D/HalfTorusExactClosureAndFullKScheduleMGF4DForged4.lean:29:38: error: Application type mismatch: The argument
+  hR_bad
+has type
+  M / 16 ≤ R
+but is expected to have type
+  R < M / 16
+in the application
+  dyadicTop_in_sixteenth_to_eighth hR hR_bad
+LEAN_RC=1

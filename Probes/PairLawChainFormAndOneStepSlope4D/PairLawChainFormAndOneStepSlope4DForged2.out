@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/exothen2/unify/pcf/probes/PairLawChainFormAndOneStepSlope4DForged2.lean:25:2: error: Type mismatch
+  hasDerivAt_defect_le_oneStep_of_chainRate hM U lam hU hU' hspec L hL k₀ hlam_pos hlam_le hκ hS1 hchain
+has type
+  ∃ A',
+    HasDerivAt (fun b => 2 * Real.log (M b ^ L).trace - Real.log (M b ^ (2 * L)).trace) A' β ∧
+      A' ≤ 2 * κ * ↑L * ∑ k ∈ univ.erase k₀, ((lam k / lam k₀) ^ (L - 1) - (lam k / lam k₀) ^ L)
+but is expected to have type
+  ∃ A',
+    HasDerivAt (fun b => 2 * Real.log (M b ^ L).trace - Real.log (M b ^ (2 * L)).trace) A' β ∧
+      A' ≤ 2 * κ * ↑L * ∑ k ∈ univ.erase k₀, ((lam k / lam k₀) ^ L - (lam k / lam k₀) ^ L)
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged3.lean:16:2: error: Type mismatch
+  freePowerLaw_r_neg8_refused_by_jw2 core
+has type
+  ¬∃ jw2 c_free, ∀ (r : ℝ), 0 < r → r ^ 8 * jw2.twoPointRadial r = c_free
+but is expected to have type
+  ∃ jw2 c_free, ∀ (r : ℝ), 0 < r → r ^ 8 * jw2.twoPointRadial r = c_free
+LEAN_RC=1

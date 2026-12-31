@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ComplexCouplingStripTwoConstants4D/ComplexCouplingStripTwoConstants4DForged2.lean:36:52: error: Application type mismatch: The argument
+  hrR_bad
+has type
+  r ≤ R
+but is expected to have type
+  r < R
+in the application
+  borelCaratheodory_complexDefect_ball C hβ₀ hR hr0 hrR_bad
+LEAN_RC=1

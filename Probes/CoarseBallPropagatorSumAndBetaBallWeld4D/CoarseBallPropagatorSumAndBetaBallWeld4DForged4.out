@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoarseBallPropagatorSumAndBetaBallWeld4D/CoarseBallPropagatorSumAndBetaBallWeld4DForged4.lean:31:42: error: Application type mismatch: The argument
+  hIR
+has type
+  Tendsto (fun m ↦ ↑(N_lat m)) atTop atTop
+but is expected to have type
+  Tendsto (fun m ↦ ↑(N_lat m) * a_lat m) atTop atTop
+in the application
+  @kir_box_eventually_of_hIR_tendsto_atTop N_lat a_lat hIR
+LEAN_RC=1

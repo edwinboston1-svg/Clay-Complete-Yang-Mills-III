@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4D/IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4DForged1.lean:38:46: error: Application type mismatch: The argument
+  hcR_bad
+has type
+  F_sc.c_R ≤ killingRatio L
+but is expected to have type
+  F_sc.c_R = killingRatio L
+in the application
+  killingRatios_eq_one_of_same_killing L F_sc hcR_bad
+LEAN_RC=1

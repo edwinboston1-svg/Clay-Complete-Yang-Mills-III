@@ -1,0 +1,15 @@
+'Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_all' depends on axioms: [propext]
+'Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_one' depends on axioms: [propext]
+'Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_two' depends on axioms: [propext]
+'Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_two'' depends on axioms: [propext]
+'Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_two''' depends on axioms: [propext]
+'Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_one'' depends on axioms: [propext]
+'Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_count_one''' depends on axioms: [propext]
+'Aperanton.BucketIdentityAndTheClassicalPlateau.bucket' depends on axioms: [propext, Quot.sound]
+'Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_entropy_one' does not depend on any axioms
+'Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_entropy_two' does not depend on any axioms
+'Aperanton.BucketIdentityAndTheClassicalPlateau.ghz_entropy_all' does not depend on any axioms
+'Aperanton.BucketIdentityAndTheClassicalPlateau.plateau' does not depend on any axioms
+'Aperanton.BucketIdentityAndTheClassicalPlateau.jump' does not depend on any axioms
+'Aperanton.BucketIdentityAndTheClassicalPlateau.jump_sub_plateau' does not depend on any axioms
+LEAN_RC=0

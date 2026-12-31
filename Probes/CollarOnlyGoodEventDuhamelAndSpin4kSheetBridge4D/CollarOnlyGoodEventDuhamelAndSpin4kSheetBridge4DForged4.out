@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D/CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DForged4.lean:89:54: error: Application type mismatch: The argument
+  hu
+has type
+  ↑d_sc - F_sc.wilsonPlaq u ≤ 2 * ↑d_sc
+but is expected to have type
+  ↑d_sc - F_sc.wilsonPlaq u ≤ centralKernelPlaqGap F_sc π_G / 4
+in the application
+  hcoerc u hu
+LEAN_RC=1

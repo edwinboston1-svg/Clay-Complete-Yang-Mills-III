@@ -1,0 +1,42 @@
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.zero_of_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.green_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.small_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.rem_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.phi_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.weighted_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.weighted_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.weighted_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.weighted_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.times_pim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.weighted_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.weighted_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedGreenRemainderAndWilsonCornerWords4D.weighted_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

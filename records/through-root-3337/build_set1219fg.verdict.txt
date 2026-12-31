@@ -1,0 +1,8 @@
+the set 1219fg: the root build of 2026-12-20 00:04:40 at HEAD 9aa5f86523 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10886/10887] Built Aperanton (17s)
+37106:Build completed successfully (10887 jobs).
+error lines in the build: 0
+root 1594, CompleteTheoryFromTheSpanningCutSetStatementWithItsGreatestGap4D: 37104:✔ [10879/10887] Built Aperanton.CompleteTheoryFromTheSpanningCutSetStatementWithItsGreatestGap4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SmallFieldLaplaceCoulombAndIROctaveStability4D/SmallFieldLaplaceCoulombAndIROctaveStability4DForged3.lean:29:42: error: Application type mismatch: The argument
+  le_rfl
+has type
+  1 ≤ 1
+but is expected to have type
+  1 < 1
+in the application
+  dyadic_octave_geom_telescoping (fun k ↦ ↑k) zero_le_one le_rfl
+LEAN_RC=1

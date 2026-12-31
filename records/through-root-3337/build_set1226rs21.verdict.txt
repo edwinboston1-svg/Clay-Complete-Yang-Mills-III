@@ -1,0 +1,8 @@
+ChangeOfLengthUnitForTheWilsonCorrelatorsAndTheirLimits4D. start 2026-12-26 00:29:27 at 3e123d7dfd
+CB_RC=0 (lake build Aperanton.ChangeOfLengthUnitForTheWilsonCorrelatorsAndTheirLimits4D)
+✔ [10300/10300] Built Aperanton.ChangeOfLengthUnitForTheWilsonCorrelatorsAndTheirLimits4D (18s)
+Build completed successfully (10300 jobs).
+2710 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs21.out)
+Axiom probe LEAN_RC=0. 13 answers. 13 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs21.fg.lean.
+SHA256 85c821fb618e7852e5f8991f7cb7587a07104a76bad122e3b9144025a3c41f68

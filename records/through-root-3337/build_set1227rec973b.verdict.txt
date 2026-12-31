@@ -1,0 +1,15 @@
+2026-12-27 23:01 EST. Manual Wilson recursion continuation. Shared leanslot rec973b-entry.
+Root base 5c5989682b60c81c2b41e87bba6a25bd84b62a61, 3052 imports.
+CB_RC=0 (lake build Aperanton.TheLargestWilsonPredictionOverAllNestedBallRadii4D Aperanton.AllFixedAnnulusOrdersFromLogarithmicTestsOnDyadicWilsonBalls4D Aperanton.TheTiedRowTargetOfSU2FromOneExteriorTestPerChannel4D Aperanton.TheJointExponentialMomentForAdaptivelyChosenWilsonHeadRadii4D)
+✔ [10844/10847] Built Aperanton.TheLargestWilsonPredictionOverAllNestedBallRadii4D (262s)
+✔ [10845/10847] Built Aperanton.AllFixedAnnulusOrdersFromLogarithmicTestsOnDyadicWilsonBalls4D (262s)
+✔ [10846/10847] Built Aperanton.TheJointExponentialMomentForAdaptivelyChosenWilsonHeadRadii4D (28s)
+✔ [10847/10847] Built Aperanton.TheTiedRowTargetOfSU2FromOneExteriorTestPerChannel4D (29s)
+Build completed successfully (10847 jobs).
+Build errors 0. Warnings naming the new modules 0. Dependencies have older warnings.
+Joined.lean exact base import list followed by 4 new imports (3056 imports), LEAN_RC=0, no diagnostics.
+TheLargestWilsonPredictionOverAllNestedBallRadii4D: probe LEAN_RC=0, 19 questions, 19 answers inside [propext, Classical.choice, Quot.sound].
+AllFixedAnnulusOrdersFromLogarithmicTestsOnDyadicWilsonBalls4D: probe LEAN_RC=0, 7 questions, 7 answers inside [propext, Classical.choice, Quot.sound].
+TheTiedRowTargetOfSU2FromOneExteriorTestPerChannel4D: probe LEAN_RC=0, 14 questions, 14 answers inside [propext, Classical.choice, Quot.sound].
+TheJointExponentialMomentForAdaptivelyChosenWilsonHeadRadii4D: probe LEAN_RC=0, 19 questions, 19 answers inside [propext, Classical.choice, Quot.sound].
+Forged.lean on the built imports LEAN_RC=1, two errors. Replacing r^(4k) by 1 and retaining the entire deletion exponent instead of gamma/12 both failed.

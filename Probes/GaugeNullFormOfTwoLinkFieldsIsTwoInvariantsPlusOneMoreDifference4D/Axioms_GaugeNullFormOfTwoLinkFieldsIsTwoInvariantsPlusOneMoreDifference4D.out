@@ -1,0 +1,259 @@
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.stepNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.zd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.zd_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.exists_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_sub_zero_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_single_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.zTaylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.zTaylor_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.zd_zTaylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_sub_zTaylor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.red' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.cc' does not depend on any axioms
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.red_cc' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.red_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.red_add_single' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sdiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.l2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.pairAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.l2_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.l2_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_pairAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.zd_pairAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.pairAt_sdiff_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_pairAt_sub_zTaylor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.stepNorm_cc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.stepNorm_cc_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_sdiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_pairAt_zero_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.pairAt_self_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.l2_le_of_sum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_pairAt_zero_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.stepNorm_cc_le_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_sum_mul_pairAt_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_mul_zTaylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.farAbs_le_of_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_stiffTensor_le_of_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_firstMoment_le_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.crossKernel_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.farTotal_le_of_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_sum_mul_pairAt_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_kd_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_maxwellTensor_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_anisoTensor_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_sum2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_sum3_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_modelTensor_contraction_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.dirPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.anisoPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.anisoPair_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.linOrientedCurl_eq_sdiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.pairAt_zero_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.curlPair_eq_half_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_linOrientedCurl_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.curlPair_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.anisoPair_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sdiff_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_pairAt_second_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.linOrientedCurl_sub_latticeGrad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.curlPair_sub_latticeGrad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.anisoPair_sub_latticeGrad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.l2_dirPart_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sdiff_dirPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.linkNormSq_nonneg'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.l2_sdiff_dirPart_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.l2_sdiff_sdiff_dirPart_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.kernelForm_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.kernelForm_sub_latticeGrad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.side_pow_four_mul_farTotal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_refNumbers_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_kernelForm_sub_mass_sub_invariants_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_gaugeNullForm_sub_twoInvariants_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_gaugeNullForm_sub_twoInvariants_le_of_sum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_gaugeNullForm_self_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.anisoPairIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.anisoPairIn_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.coordField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.linOrientedCurl_coordField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.linPlaqCurl_coordField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.maxwellCur_coordField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_coord_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.coarseCurlForm_nonneg_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_coarseCurlForm_coordField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_linkNormSq_coordField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_curlPair_coordField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.sum_anisoPair_coordField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.innerForm_sub_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_gaugeNullForm_sub_twoInvariants_le_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullFormOfTwoLinkFieldsIsTwoInvariantsPlusOneMoreDifference4D.abs_gaugeNullForm_sub_twoInvariants_le_inner_of_sum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

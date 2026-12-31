@@ -1,0 +1,4 @@
+'Aperanton.WilsonHaarContraction4D.TouchingPrice.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.TouchingPrice.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.TouchingPrice.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.TouchingPrice.forward' depends on axioms: [propext, Classical.choice, Quot.sound]

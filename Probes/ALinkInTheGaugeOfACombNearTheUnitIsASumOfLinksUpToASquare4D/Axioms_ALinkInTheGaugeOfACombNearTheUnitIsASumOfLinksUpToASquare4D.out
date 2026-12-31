@@ -1,0 +1,102 @@
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.dev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.dev_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.norm_dev_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.norm_dev_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.dev_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.norm_dev_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.norm_dev_inv_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.Second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_letter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_norm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.sumField' depends on axioms: [Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.combLink' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_seg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_comb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_combLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_pullBack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.second_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.wire_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.seg_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.comb_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.combLink_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.lineHol_map' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.comb_map' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.combLink_map' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.pullBack_map' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.combSum' depends on axioms: [propext, Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.combSum_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.combSum_map' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.dev_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.norm_sum_dev_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.norm_sum_dev_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D.abs_sq_sum_dev_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,8 @@
+the set 1220wt34: the root build of 2026-12-20 02:00:01 at HEAD e272156a01 plus the module and its root line
+CB_RC=0
+37105:✔ [10924/10925] Built Aperanton (28s)
+37106:Build completed successfully (10925 jobs).
+error lines in the build: 0
+root 1632, AllSignedMomentsOfTheWilsonAnnulusAsOneMicroscopicPairing4D: 37104:✔ [10923/10925] Built Aperanton.AllSignedMomentsOfTheWilsonAnnulusAsOneMicroscopicPairing4D (30s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

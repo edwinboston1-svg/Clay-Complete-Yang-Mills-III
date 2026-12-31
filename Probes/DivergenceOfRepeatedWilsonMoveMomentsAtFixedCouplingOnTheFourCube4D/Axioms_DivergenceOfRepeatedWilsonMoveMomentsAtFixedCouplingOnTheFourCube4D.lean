@@ -1,0 +1,10 @@
+import Aperanton.DivergenceOfRepeatedWilsonMoveMomentsAtFixedCouplingOnTheFourCube4D
+
+#print axioms Aperanton.WilsonRepetition.staple_vanishes
+#print axioms Aperanton.WilsonRepetition.flat
+#print axioms Aperanton.WilsonRepetition.response
+#print axioms Aperanton.WilsonRepetition.response_cont
+#print axioms Aperanton.WilsonRepetition.derivative_field
+#print axioms Aperanton.WilsonRepetition.large_repetitions
+#print axioms Aperanton.WilsonRepetition.failure_at_fixed_coupling
+#print axioms Aperanton.WilsonRepetition.divergence_at_fixed_coupling

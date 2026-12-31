@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HaarIdentityOfTheCentredStapledKernel4D/Forged_HaarIdentityOfTheCentredStapledKernel4D.lean:31:2: error: Type mismatch
+  integral_centred_stapledBlockKer_su2 hNf hs hs_conj a hW hWg V
+has type
+  ∫ (U : Link4D Nf → SU2Group),
+      stapledBlockKer SU2Group s a U (gaugeTransform4D (fun y => blockCentre U y) V) * W U ∂linkHaar4D SU2Group Nf =
+    stepStapledWeight SU2Group s a W V
+but is expected to have type
+  ∫ (U : Link4D Nf → SU2Group),
+      stapledBlockKer SU2Group s a U (gaugeTransform4D (fun y => blockCentre U y) V) * W U ∂linkHaar4D SU2Group Nf =
+    2 * stepStapledWeight SU2Group s a W V
+LEAN_RC=1

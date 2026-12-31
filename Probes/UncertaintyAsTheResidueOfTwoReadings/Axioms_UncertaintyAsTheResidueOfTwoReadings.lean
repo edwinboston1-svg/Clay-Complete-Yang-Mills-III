@@ -1,0 +1,14 @@
+import Aperanton.UncertaintyAsTheResidueOfTwoReadings
+
+set_option autoImplicit false
+
+#print axioms Aperanton.UncertaintyAsTheResidueOfTwoReadings.uncertainty_sum
+#print axioms Aperanton.UncertaintyAsTheResidueOfTwoReadings.uncertainty_floor
+#print axioms Aperanton.UncertaintyAsTheResidueOfTwoReadings.bell_window_count
+#print axioms Aperanton.UncertaintyAsTheResidueOfTwoReadings.bell_window_Z_count
+#print axioms Aperanton.UncertaintyAsTheResidueOfTwoReadings.bell_window_X_count
+#print axioms Aperanton.UncertaintyAsTheResidueOfTwoReadings.bell_uncertainty
+#print axioms Aperanton.UncertaintyAsTheResidueOfTwoReadings.yState_window_count
+#print axioms Aperanton.UncertaintyAsTheResidueOfTwoReadings.yState_Z_count
+#print axioms Aperanton.UncertaintyAsTheResidueOfTwoReadings.yState_X_count
+#print axioms Aperanton.UncertaintyAsTheResidueOfTwoReadings.yState_uncertainty

@@ -1,0 +1,5 @@
+'Aperanton.WilsonBetweenBoxes4D.fixed_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBetweenBoxes4D.fixed_time_excited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBetweenBoxes4D.CubeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBetweenBoxes4D.all_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBetweenBoxes4D.first_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

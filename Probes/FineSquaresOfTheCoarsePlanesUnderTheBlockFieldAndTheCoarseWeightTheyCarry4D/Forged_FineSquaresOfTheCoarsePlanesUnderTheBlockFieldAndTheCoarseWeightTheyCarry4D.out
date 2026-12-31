@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D/Forged_FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D.lean:31:61: error: Application type mismatch: The argument
+  hF
+has type
+  Continuous F
+but is expected to have type
+  L.Nodup
+in the application
+  @integral_prod_fineQuad_mul_comp_pathBlockConf G inst✝⁹ inst✝⁸ ?m.110 ?m.111 ?m.112 ?m.113 ?m.114 ?m.115 Nc Nf ?m.118
+    ?m.119 hNf f hf hfc L hF
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GramSliceTraceDerivativeAndRayleighSlope4D/GramSliceTraceDerivativeAndRayleighSlope4DForged1.lean:30:2: error: Type mismatch
+  hasDerivAt_matrix_pow_trace_eq_nsmul hderiv 2
+has type
+  HasDerivAt (fun b ↦ (T b ^ 2).trace) (2 • (T β ^ (2 - 1) * T').trace) β
+but is expected to have type
+  HasDerivAt (fun b ↦ (T b ^ 2).trace) (T β ^ 1 * T').trace β
+LEAN_RC=1

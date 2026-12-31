@@ -1,0 +1,137 @@
+import Aperanton.IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4D
+
+/-! Control 5 of `IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4D`:
+the scale of the two-loop matching offered as non-negative and not positive. -/
+
+set_option autoImplicit false
+
+open Filter Topology MeasureTheory Finset
+open scoped InnerProductSpace ComplexConjugate
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
+open Aperanton.LatticeGaugeModel4D Aperanton.Peristrophe
+open Aperanton.ContinuumRungBridge4D Aperanton.ContinuumO4Restoration4D
+open Aperanton.ClaySpecCellReflection4D Aperanton.ClaySpecSmearedField4D
+open Aperanton.ClaySpecFieldAlgebra4D Aperanton.ClaySpecLatticeVariance4D
+open Aperanton.WilsonTimeSymmetries4D
+open Aperanton.GaugeCurvatureDualAndStress4D Aperanton.LatticeStressSliceAndWard4D
+open Aperanton.LorentzForwardTube4D Aperanton.OSGlobalPoincareGroupLaw4D
+open Aperanton.ClaySpecEuclideanModel4D Aperanton.OffDiagSchwingerCompactness4D
+open Aperanton.OffDiagTubePolyBoundAndLocality4D
+open Aperanton.OffDiagOSDatum Aperanton.OffDiagGapMesh
+open Aperanton.OSPoincareAndTube4D Aperanton.OSBorchersPositivityAndWightmanTarget4D
+open Aperanton.OSRealTime Aperanton.OffDiagTimeGap Aperanton.OffDiagBoostCurves
+open Aperanton.RadialTwoPointAndStressWard4D
+open Aperanton.CompactSimpleGaugeData4D
+open Aperanton.CarrierSmallBallRate4D
+open Aperanton.SimpleLieMatrixReduction4D Aperanton.SimpleLieKillingCasimir4D
+open Aperanton.SimpleLieSharpRateAndE8Group4D
+open Aperanton.TwoLoopRescaledSchedule4D Aperanton.RescaledScheduleGroundedBridge4D
+open Aperanton.GroundedYangMillsSimplyConnected4D
+open Aperanton.PerturbativeUVDriftCone4D
+open Aperanton.RescaledOffDiagShellBound4D Aperanton.ShortDistanceVarianceFloor4D
+open Aperanton.FaithfulRescaledCubeField4D Aperanton.UVOctaveScales4D
+open Aperanton.LatticeGroup4D
+open SignedPerm4
+open Aperanton.UVMultiscalePolymerDescent4D
+open Aperanton.UVCompositeOperatorLocalization4D
+open Aperanton.UVShortDistanceAFAndAnnulus4D
+open Aperanton.UVCurvedCollarAndLatticeAF4D
+open Aperanton.UVCurvedDuhamelCollarAndContinuumAF4D
+open Aperanton.UVSignedPerm384AndLayer2ASynthesis4D
+open Aperanton.QuotientCoverAndUVEquiv4D Aperanton.QuotientTwoBridgeCorrelator4D
+open Aperanton.QuotientMonopoleAndTwistDecoupling4D
+open Aperanton.QuotientContinuumUniversality4D
+open Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D
+open Aperanton.MultiChannelOffDiagExtraction4D Aperanton.MultiChannelOSReconstruction4D
+open Aperanton.MultiChannelGoodEventAndContinuumSynthesis4D
+open Aperanton.MultiChannelLatticeUVAndCover4D
+open Aperanton.MultiChannelContinuumDischarges4D
+open Aperanton.MultiChannelWightmanAndEMT4D
+open Aperanton.MultiChannelGlaserBoostAndOPE4D
+open Aperanton.MultiChannelCurvedUVAndOPEDischarge4D
+open Aperanton.MixCenteredCurvatureRenormTower4D
+open Aperanton.PeterWeylFiniteCenterCore
+open Aperanton.ClayCompleteJaffeWittenTarget4D
+open Aperanton.SubExpMGFFourLayerMasterWeld4D
+open Aperanton.CorrelatorAsymptoticFreedomTarget4D
+open Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D
+open Aperanton.IdentityCoverLayer3BBridgeDischarge4D
+open Aperanton.IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4D
+open Aperanton.IdentityCoverClusterDischarge4D
+open Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D
+open Aperanton.SubExpMGFCoverCorrelatorScheduleWeld4D
+open Aperanton.IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4D
+
+noncomputable section
+
+example
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G] [SimplyConnectedSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) (F_sc : FaithfulGaugeCarrier G L.repDim)
+    (hplaq : F_sc.wilsonPlaq = L.carrier.wilsonPlaq) (hcR : F_sc.c_R = killingRatio L)
+    {d_F : ℕ} (F_faith : FaithfulGaugeCarrier G d_F)
+    {ℓ_conf : ℝ} (hℓ : 0 < ℓ_conf) {M₁ : ℕ} [NeZero M₁]
+    {β_cross : ℝ} {δβ : ℕ → ℝ}
+    (hβ_pos : ∀ m : ℕ, 0 < twoLoopBetaSchedule G L β_cross δβ m)
+    (hβ_top : Tendsto (twoLoopBetaSchedule G L β_cross δβ) atTop atTop)
+    (K : ℕ → ℕ) (hK_top : Tendsto K atTop atTop) (hKm : ∀ m : ℕ, m ≤ K m)
+    (hcold : ∀ m : ℕ,
+      swapDefect4D G L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ m)
+        (dyadicConfBase M₁ m) ≤ 1 / 80)
+    {ν : ℕ → ℕ} (hν : StrictMono ν)
+    {C₀ : ℝ} (hC₀ : 1 ≤ C₀)
+    (S : ∀ n : ℕ, OffDiagSchwartzSubmodule n →ₗ[ℂ] ℂ)
+    (hlaws : OffDiagLimitLaws C₀ S)
+    (ho4 : ∀ (n : ℕ) (Q : Matrix.orthogonalGroup (Fin 4) ℝ)
+      (F_s : OffDiagSchwartzSubmodule n), S n (offDiagO4N n Q F_s) = S n F_s)
+    (hreal : ∀ (n : ℕ) (F_s : OffDiagSchwartzSubmodule n),
+      (∀ x : SpacetimeN n, (F_s.1 x).im = 0) → (S n F_s).im = 0)
+    (hconv : ∀ (n : ℕ) (F_s : OffDiagSchwartzSubmodule n),
+      Tendsto (fun k : ℕ ↦
+        latticeSchwinger L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ (ν k))
+          (cube4 (twoLoopTorusSide M₁ K (ν k))) (twoLoopSpacing ℓ_conf M₁ (ν k))
+          (rescaledCubeField L.carrier
+            (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₁) (ν k))
+            (twoLoopBetaSchedule G L β_cross δβ (ν k)) (cube4 (twoLoopTorusSide M₁ K (ν k))))
+          n F_s.1)
+        atTop (𝓝 (S n F_s)))
+    (hEuc : EuclideanFields S (C₀ * (2 ^ 16 * Real.pi ^ 4)) 8)
+    (hgap : Aperanton.W4Bridge.OSHasMassGap (osDataOfOffDiag (hlaws.osHyp hC₀))
+      (Real.log (20 / 17) / ℓ_conf))
+    (hUrs : ∃ T_u : SeparatedTestQuadruple4D, ursellCumulant4 S T_u ≠ 0)
+    {c_AF : ℝ} (hc_AF : 0 < c_AF)
+    (hLat_af : ∀ ε : ℝ, 0 < ε → ∃ r₀ : ℝ, 0 < r₀ ∧
+      ∀ (r : ℝ), 0 < r → r ≤ r₀ → ∀ {δ : ℝ}, 0 < δ → 4 * δ ≤ r →
+      ∀ᶠ k : ℕ in atTop, ∀ x : SpacetimeN 2,
+        euclidNormSq4 (x 0) ≤ δ ^ 2 →
+        euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+        r ^ 8 * (Real.log (1 / r)) ^ 2 *
+          |siteCorr L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ (ν k))
+            (cube4 (twoLoopTorusSide M₁ K (ν k))) (twoLoopSpacing ℓ_conf M₁ (ν k))
+            (rescaledCubeField L.carrier
+              (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₁) (ν k))
+              (twoLoopBetaSchedule G L β_cross δβ (ν k))
+              (cube4 (twoLoopTorusSide M₁ K (ν k)))) 2 x -
+            twoPointRadialAF c_AF (euclidNorm4 (x 0 - x 1))| ≤ ε)
+    {Λ_YM : ℝ} (hbad : 0 ≤ Λ_YM)
+    (mdl₂ : ℝ → ℝ) (hmdl₂_cont : ContinuousOn mdl₂ (Set.Ioi 0))
+    (hmdl₂_eq : ∀ᶠ r : ℝ in nhdsWithin 0 (Set.Ioi 0),
+      mdl₂ r = twoLoopModelRadial c_AF (twoLoopRatio4D G L) Λ_YM r)
+    (hLat_af2 : LatticeTwoPointMatch L (fun k ↦ twoLoopTorusSide M₁ K (ν k))
+      (fun k ↦ Nat.pos_of_ne_zero (NeZero.ne (twoLoopTorusSide M₁ K (ν k))))
+      (fun k ↦ twoLoopSpacing ℓ_conf M₁ (ν k))
+      (fun k ↦ twoLoopBetaSchedule G L β_cross δβ (ν k))
+      (fun k ↦ rescaledCubeField L.carrier
+        (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₁) (ν k))
+        (twoLoopBetaSchedule G L β_cross δβ (ν k))
+        (cube4 (twoLoopTorusSide M₁ K (ν k))))
+      (twoLoopMatchWeight (twoLoopRatio4D G L) Λ_YM) mdl₂)
+    (hce : Layer3BIdentityCoverCloverAndEvenJetKernelHyp F_sc L F_faith ℓ_conf M₁ β_cross δβ
+      (twoLoopBetaSchedule G L β_cross δβ) K ν hC₀ S hlaws ho4 hreal) :
+    Nonempty (ClayCompleteCorrelatorYangMills4D G L) :=
+  clayCompleteCorrelator_of_identityCover_cloverAndEvenJet_at_latticeLimit L F_sc hplaq hcR F_faith
+    hℓ hβ_pos hβ_top K hK_top hKm hcold hν hC₀ S hlaws ho4 hreal hconv hEuc hgap hUrs hc_AF hLat_af
+    hbad mdl₂ hmdl₂_cont hmdl₂_eq hLat_af2 hce
+
+end

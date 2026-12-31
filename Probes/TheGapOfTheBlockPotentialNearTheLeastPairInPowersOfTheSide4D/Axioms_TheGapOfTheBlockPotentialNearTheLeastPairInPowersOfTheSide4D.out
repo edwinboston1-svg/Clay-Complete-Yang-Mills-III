@@ -1,0 +1,40 @@
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.sideNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.mul_le_one_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.sideNumber_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.frame_sharpness_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.pow_le_pow_of_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.sharp_of_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.loss_of_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.exists_large_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.regularSite_of_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.regularSite_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.meanAtMost_everywhere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.gap_near_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheGapOfTheBlockPotentialNearTheLeastPairInPowersOfTheSide4D.rows_everywhere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

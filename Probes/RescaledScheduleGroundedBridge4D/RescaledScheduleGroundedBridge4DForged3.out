@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/w2_stepd_rescaled/RescaledScheduleGroundedBridge4DForged3.lean:48:4: error: Application type mismatch: The argument
+  hv₀_forged
+has type
+  0 ≤ v₀
+but is expected to have type
+  0 < v₀
+in the application
+  rescaled_limit_variance_floor C N_lat a_lat β_lat Z_lat R hR t₀ ht₀ f hf_bdd hf_pos hv₀_forged
+LEAN_RC=1

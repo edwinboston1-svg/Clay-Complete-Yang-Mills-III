@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StaticFarOutsideMixingAndPropBColdBox4D/StaticFarOutsideMixingAndPropBColdBox4DForged4.lean:58:54: error: Application type mismatch: The argument
+  hm_bad
+has type
+  0 ≤ m
+but is expected to have type
+  0 < m
+in the application
+  propBPrime_peierls_badOutside_weld hs hb hβ hCg hCp hm_bad
+LEAN_RC=1

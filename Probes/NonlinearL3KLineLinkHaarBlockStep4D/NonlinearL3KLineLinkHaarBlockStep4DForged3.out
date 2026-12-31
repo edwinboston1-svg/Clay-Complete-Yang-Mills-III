@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NonlinearL3KLineLinkHaarBlockStep4D/NonlinearL3KLineLinkHaarBlockStep4DForged3.lean:38:4: error: Application type mismatch: The argument
+  hZg_bad
+has type
+  0 ≤
+    ∫ (U : Link4D N → SUNGroup 3) in klineSmallFieldEvent4D (SUNGroup 3) (sunFundRep 3) ε,
+      W_gauss U ∂linkHaar4D (SUNGroup 3) N
+but is expected to have type
+  0 <
+    ∫ (U : Link4D N → SUNGroup 3) in klineSmallFieldEvent4D (SUNGroup 3) (sunFundRep 3) ε,
+      W_gauss U ∂linkHaar4D (SUNGroup 3) N
+in the application
+  f hZg_bad
+LEAN_RC=1

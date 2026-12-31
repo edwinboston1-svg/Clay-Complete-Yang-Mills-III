@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSignedPerm384AndLayer2ASynthesis4D/UVSignedPerm384AndLayer2ASynthesis4DForged3.lean:32:12: error: Application type mismatch: The argument
+  hL_bad
+has type
+  1 ≤ L
+but is expected to have type
+  2 ≤ L
+in the application
+  hf1 hL_bad
+LEAN_RC=1

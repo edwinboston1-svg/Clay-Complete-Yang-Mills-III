@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WindowRecordOfColdBoxAndUnboundedColdIff4D/WindowRecordOfColdBoxAndUnboundedColdIff4DForged4.lean:35:38: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (U : Link4D Nf → G), -1 ≤ w U
+but is expected to have type
+  ∀ (U : Link4D Nf → G), 0 ≤ w U
+in the application
+  blockWeight_two_sided G hs hb a hw hbad
+LEAN_RC=1

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorTargetFreeScheduleWeld4D/CorrelatorTargetFreeScheduleWeld4DForged4.lean:334:37: error: Application type mismatch: The argument
+  hbad
+has type
+  0 ≤ Λ_YM
+but is expected to have type
+  0 < Λ_YM
+in the application
+  clayCompleteCorrelator_of_freeSchedule_centeredRenorm_and_ward_ope L F_faith N_sub a_sub ha_pos ha_zero hIR β_sub
+    hβ_pos hβ_top Z_sub hC₀ S hlaws hconv_G ho4 hreal hEuclid hgap hSchw1_zero hUrs hc_AF hLat_af hbad
+LEAN_RC=1

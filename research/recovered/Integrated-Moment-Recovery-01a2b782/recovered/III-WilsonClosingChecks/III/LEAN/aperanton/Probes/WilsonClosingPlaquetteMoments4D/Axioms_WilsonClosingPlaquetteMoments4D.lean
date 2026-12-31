@@ -1,0 +1,11 @@
+import Aperanton.WilsonClosingPlaquetteMoments4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonClosingPlaquetteMoments4D.envelope
+#print axioms Aperanton.WilsonClosingPlaquetteMoments4D.absorb
+#print axioms Aperanton.WilsonClosingPlaquetteMoments4D.inverse_density_remainder
+#print axioms Aperanton.WilsonClosingPlaquetteMoments4D.joint_increment
+#print axioms Aperanton.WilsonClosingPlaquetteMoments4D.posterior_direction
+#print axioms Aperanton.WilsonClosingPlaquetteMoments4D.gaussian_response
+#print axioms Aperanton.WilsonClosingPlaquetteMoments4D.cap_exponent

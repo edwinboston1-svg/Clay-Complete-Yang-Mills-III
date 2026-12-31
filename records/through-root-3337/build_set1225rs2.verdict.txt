@@ -1,0 +1,8 @@
+SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D. start 2026-12-25 20:22:06 at 40a16b2866
+CB_RC=0 (lake build Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D)
+✔ [10505/10505] Built Aperanton.SecondMomentOfTheWilsonSeamProjectedOntoTheTwoCutsOfASlab4D (24s)
+Build completed successfully (10505 jobs).
+2674 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs2.out)
+Axiom probe LEAN_RC=0. 33 answers. 33 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs2.fg.lean.
+SHA256 c417ae5ffdb5a0ce03f15a8c0c5fcaaef727dd850a4a5428e0724524385e6eea

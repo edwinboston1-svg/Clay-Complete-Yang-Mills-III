@@ -1,0 +1,8 @@
+the set 1220tex: the root build of 2026-12-20 12:05:39 -05:00 at HEAD 77d6d23a44 plus the module and its root line
+CB_RC=0
+✔ [11021/11022] Built Aperanton (23s)
+Build completed successfully (11022 jobs).
+error lines in the build: 0
+root 1729, ThermalTraceOfWilsonTransportsWithArbitraryExteriorData4D: ✔ [10282/10282] Built Aperanton.ThermalTraceOfWilsonTransportsWithArbitraryExteriorData4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 28 questions, 28 answers, 28 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

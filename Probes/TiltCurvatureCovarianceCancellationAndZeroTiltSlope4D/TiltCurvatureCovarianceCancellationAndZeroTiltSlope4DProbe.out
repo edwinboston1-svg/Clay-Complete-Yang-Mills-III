@@ -1,0 +1,7 @@
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlopeProbe.kat1_su2_cell_decomp_seam_card_and_geom_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlopeProbe.kat2_su2_tiltSlope_zero_and_canonical_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

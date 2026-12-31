@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedShellAffineLSISubGamma4D/CurvedShellAffineLSISubGamma4DForged4.lean:48:40: error: Application type mismatch: The argument
+  hw_bad
+has type
+  ∀ k < N_shells, 0 ≤ w_sh k ∧ w_sh k ≤ 100
+but is expected to have type
+  ∀ k < N_shells, 0 ≤ w_sh k ∧ w_sh k ≤ 1
+in the application
+  hmain hβ hR N_shells w_sh c_sh θ_sh hw_bad
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1214ef: the root build of 2026-12-16 00:41:16 at HEAD 3f66f58f6c plus the modules and their root lines
+CB_RC=0
+37058:✔ [10683/10684] Built Aperanton (25s)
+37059:Build completed successfully (10684 jobs).
+error lines in the build: 0
+root 1391, BlockIntegralRankMTailAndLinearTransport4D: 37057:✔ [10323/10684] Built Aperanton.BlockIntegralRankMTailAndLinearTransport4D (35s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

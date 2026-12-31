@@ -1,0 +1,8 @@
+the set 1221dxb: root 1969 in place; the build of the module of 2026-12-22 00:22:05 at HEAD f0c4e21aa7
+CB_RC=0 (lake build Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D)
+18175:✔ [10169/10169] Built Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D (23s)
+18176:Build completed successfully (10169 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the module has no importer in the library and the root file is unchanged
+ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D: probe LEAN_RC=0, 79 questions, 79 answers, 79 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+the forged claim STDLIB/build/aperanton/exothen2/unify/hand_20261210b/proofplan_1219/dx/dx.fg2.lean: LEAN_RC=1, 1 error line(s), 1 type mismatch(es)

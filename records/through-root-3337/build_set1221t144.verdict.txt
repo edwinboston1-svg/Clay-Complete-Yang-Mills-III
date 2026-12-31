@@ -1,0 +1,8 @@
+the set 1221t144: the root build of 2026-12-20 19:37:50 at HEAD edc3710a9e plus the module and its root line
+CB_RC=0
+37105:✔ [11154/11155] Built Aperanton (18s)
+37106:Build completed successfully (11155 jobs).
+error lines in the build: 0
+root 1862, SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D: 37104:✔ [11153/11155] Built Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 33 questions, 33 answers, 33 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

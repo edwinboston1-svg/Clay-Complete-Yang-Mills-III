@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GramSliceTraceDerivativeAndRayleighSlope4D/GramSliceTraceDerivativeAndRayleighSlope4DForged3.lean:37:91: error: Application type mismatch: The argument
+  hβ
+has type
+  0 ≤ β
+but is expected to have type
+  0 < β
+in the application
+  hasDerivAt_gramSlice_entry SU3Group M su3FundRep hβ
+LEAN_RC=1

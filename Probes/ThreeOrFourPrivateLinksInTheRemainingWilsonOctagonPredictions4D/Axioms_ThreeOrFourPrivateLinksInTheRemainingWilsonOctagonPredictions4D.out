@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.PrivateOctagon.triple_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.PrivateOctagon.located' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.PrivateOctagon.cost' depends on axioms: [propext, Classical.choice, Quot.sound]

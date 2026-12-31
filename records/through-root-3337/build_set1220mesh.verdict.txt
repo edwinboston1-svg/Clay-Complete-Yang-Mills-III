@@ -1,0 +1,8 @@
+the set 1220mesh: the root build of 2026-12-20 16:00:18 -05:00 at HEAD 0cb8ad9f64 plus the module and its root line
+CB_RC=0
+✔ [11086/11087] Built Aperanton (21s)
+Build completed successfully (11087 jobs).
+error lines in the build: 0
+root 1794, DeficitOfTheWilsonLawOnInterlacedSlices4D: ✔ [10312/10312] Built Aperanton.DeficitOfTheWilsonLawOnInterlacedSlices4D (33s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 14 questions, 14 answers, 14 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

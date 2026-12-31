@@ -1,0 +1,27 @@
+/-- At base radius b the interface has 28h³+12h² links,
+    h = 2b-1. The two forest pieces have 4h³ and h⁴-(h-1)⁴ links. -/
+theorem separator_balance (h : ℤ) :
+    28*h^3 + 12*h^2 =
+      (4*h^3 + (h^4 - (h-1)^4)) + (20*h^3 + 18*h^2 - 4*h + 1) := by
+  ring
+
+/-- Exact remaining link count summed over radii R+1 through 2R.
+    Four readings per copy per round are charged on these links. -/
+theorem layer_count (R : ℕ) :
+    (∑ j ∈ range R, (let h := 2*((R : ℤ)+(j : ℤ)+1)-1
+                      20*h^3 + 18*h^2 - 4*h + 1)) =
+    600*(R : ℤ)^4 + 168*(R : ℤ)^3 - 72*(R : ℤ)^2 - 5*(R : ℤ) := by
+  let F : ℤ → ℤ := fun x ↦ 40*x^4 + 24*x^3 - 24*x^2 - 5*x
+  have key (j : ℕ) :
+      (let h := 2*((R : ℤ)+(j : ℤ)+1)-1
+       20*h^3 + 18*h^2 - 4*h + 1) =
+      F ((R : ℤ) + ((j+1 : ℕ) : ℤ)) - F ((R : ℤ)+(j : ℤ)) := by
+    dsimp [F]
+    push_cast
+    ring
+  simp_rw [key]
+  rw [sum_range_sub (fun j : ℕ ↦ F ((R : ℤ)+(j : ℤ)))]
+  dsimp [F]
+  push_cast
+  ring
+

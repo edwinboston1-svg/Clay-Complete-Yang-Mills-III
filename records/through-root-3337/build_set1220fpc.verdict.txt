@@ -1,0 +1,8 @@
+the set 1220fpc: the root build of 2026-12-20 08:16:58 -05:00 at HEAD 07ee7a0462 plus the module and its root line
+CB_RC=0
+✔ [10983/10984] Built Aperanton (23s)
+Build completed successfully (10984 jobs).
+error lines in the build: 0
+root 1691, FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D: ✔ [10241/10241] Built Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 52 questions, 52 answers, 52 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

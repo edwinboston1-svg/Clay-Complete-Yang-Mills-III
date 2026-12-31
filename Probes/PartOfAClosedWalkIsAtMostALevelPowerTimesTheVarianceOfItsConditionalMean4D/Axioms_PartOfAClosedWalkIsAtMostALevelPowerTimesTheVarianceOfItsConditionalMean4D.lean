@@ -1,0 +1,16 @@
+import Aperanton.PartOfAClosedWalkIsAtMostALevelPowerTimesTheVarianceOfItsConditionalMean4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PartOfAWalkInTheMean4D.wcov_self_le_mul_wint_sq
+#print axioms Aperanton.PartOfAWalkInTheMean4D.two_mul_pow_mul_one_div
+#print axioms Aperanton.PartOfAWalkInTheMean4D.sum_idx_eq_sum_fibre
+#print axioms Aperanton.PartOfAWalkInTheMean4D.sum_fibre_wcov_condList_le_wcov
+#print axioms Aperanton.PartOfAWalkInTheMean4D.choicePart
+#print axioms Aperanton.PartOfAWalkInTheMean4D.sum_restCoef_wcov_eq_sum_choicePart
+#print axioms Aperanton.PartOfAWalkInTheMean4D.choicePart_nonneg
+#print axioms Aperanton.PartOfAWalkInTheMean4D.choicePart_of_walkJ
+#print axioms Aperanton.PartOfAWalkInTheMean4D.choicePart_le_of_sector
+#print axioms Aperanton.PartOfAWalkInTheMean4D.choicePart_walkChoice_le_wcov
+#print axioms Aperanton.PartOfAWalkInTheMean4D.choicePart_walkChoice_le_second_moment
+#print axioms Aperanton.PartOfAWalkInTheMean4D.choicePart_walkChoice_le

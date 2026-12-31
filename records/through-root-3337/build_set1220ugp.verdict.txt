@@ -1,0 +1,8 @@
+the set 1220ugp: the root build of 2026-12-20 08:35:17 -05:00 at HEAD 7b8871344f plus the module and its root line
+CB_RC=0
+✔ [10984/10985] Built Aperanton (40s)
+Build completed successfully (10985 jobs).
+error lines in the build: 0
+root 1692, UniformGaugeProjectionOfTheFullWilsonSlab4D: ✔ [10242/10242] Built Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D (42s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 64 questions, 64 answers, 64 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

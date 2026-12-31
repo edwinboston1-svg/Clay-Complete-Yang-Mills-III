@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientCoverAndUVEquiv4D/QuotientCoverAndUVEquiv4DForged1.lean:35:2: error: Type mismatch
+  ymExpect4D_eq_carrierRange L β N hcont hfac
+has type
+  ymExpect4D G L.carrier.wilsonPlaq β N F_G =
+    ymExpect4D (↥(carrierRange L)) (carrierRangeGaugeCarrier L).wilsonPlaq β N F_H
+but is expected to have type
+  ymExpect4D G L.carrier.wilsonPlaq β N F_G =
+    ymExpect4D (↥(carrierRange L)) (carrierRangeGaugeCarrier L).wilsonPlaq β' N F_H
+LEAN_RC=1

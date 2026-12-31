@@ -1,0 +1,181 @@
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.mul_integral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.abs_mul_integral_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.abs_sub_le_of_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.bddMeas_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.bddMeas_abs'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.bddMeas_integral_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.integral_comp_of_measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.measurePreserving_sumGlue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.measurePreserving_patchNonTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.glueIdxEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.measurePreserving_regGlueOut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.measurePreserving_treeGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.glued' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.continuous_glued' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.ringMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.isProb_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.isProb_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.bddMeas_ringMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.integral_eq_ringMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.massIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.bddMeas_massIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.integral_eq_massIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.RegionFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.regionFn_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.RegionFn.abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.bddMeas_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.readIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.readIn_insideOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.bddMeas_readIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.gauge_of_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.OutsideUpTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.outsideUpTo_of_regionFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.outsideUpTo_of_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.RingDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.RingDensity.massIn_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.RingDensity.integral_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.RingDensity.integral_eq'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.RingDensity.ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.RingDensity.cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.densMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.densMean_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.densMean_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.abs_densMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.densMean_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.cov_cutoff_arith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.densMean_cov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.abs_log_fourPoint_arith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.abs_log_integrals_fourPoint_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.exp_mul_kerStepWeight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.densMean_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.regionFn_kerQuot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.kerQuot_mul_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.kerStepMean_cut_le_of_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.abs_kerStepMean_cov_le_of_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.abs_log_kerStepWeight_fourPoint_le_of_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.abs_log_mul_fourPoint_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.le_top_add_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.ringDensity_of_chartFourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.ringDensity_held_of_ringData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencePassesToTheNextLevelAcrossARing4D.abs_log_kerStepWeight_fourPoint_le_of_ringData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,8 @@
+import Aperanton.RationalCostsForBothOrientationsOfTheSignedSixLinkWilsonPrediction4D
+#print axioms Aperanton.WilsonHaarContraction4D.HingeTariff.two_upper
+#print axioms Aperanton.WilsonHaarContraction4D.HingeTariff.planar_upper
+#print axioms Aperanton.WilsonHaarContraction4D.HingeTariff.two_cost
+#print axioms Aperanton.WilsonHaarContraction4D.HingeTariff.planar_cost
+#print axioms Aperanton.WilsonHaarContraction4D.HingeTariff.cheaper
+#print axioms Aperanton.WilsonHaarContraction4D.HingeTariff.same
+#print axioms Aperanton.WilsonHaarContraction4D.HingeTariff.strict_threshold

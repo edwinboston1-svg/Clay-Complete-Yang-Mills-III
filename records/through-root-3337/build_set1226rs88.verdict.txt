@@ -1,0 +1,8 @@
+SimpleChronologicalPathsInTheSignedWilsonSeamPropagation4D. start 2026-12-26 19:52:25 d542e5d7ce.
+CB_RC=0 (lake build Aperanton.SimpleChronologicalPathsInTheSignedWilsonSeamPropagation4D)
+✔ [10344/10344] Built Aperanton.SimpleChronologicalPathsInTheSignedWilsonSeamPropagation4D (39s)
+Build completed successfully (10344 jobs).
+2864 imports through this entry. Checked in one joint file based on 3385500d70 with roots through the repeated moment result. LEAN_RC=0. Import prefix SHA256 d8e333b5fe09461c592b8e68b47c887ae34f5974b8537f6b126f4cb981f93b68
+Axiom probe LEAN_RC=0. 5 answers. 5 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the number of complete sweeps in the support witness is increased by one.
+SHA256 c67fa634288dcedfcb6898776bf428ec5b008bbfe41b8c9876c2100b8ad52a36

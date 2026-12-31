@@ -1,0 +1,31 @@
+'Aperanton.ConstantPyramidFiltrationPointwiseRungTelescope4D.stapledBlockKer_zero_sharpness_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPyramidFiltrationPointwiseRungTelescope4D.iterTrajBoltzmann_zero_bot_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPyramidFiltrationPointwiseRungTelescope4D.trajCondExpect_zero_bot_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPyramidFiltrationPointwiseRungTelescope4D.pyrCondExpect_zero_bot_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPyramidFiltrationPointwiseRungTelescope4D.bottleneckSpanBump4D_shift_castSite_congr_off_pyrLinkPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPyramidFiltrationPointwiseRungTelescope4D.fluctuating_rungTerm_exp_moment_blowup_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPyramidFiltrationPointwiseRungTelescope4D.constantPyrFiltration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPyramidFiltrationPointwiseRungTelescope4D.walshRungTermsUVWindow_of_pointwise_pyrExpect_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPyramidFiltrationPointwiseRungTelescope4D.walshRungTermsAlongReadSchedules_of_pointwise_pyrExpect_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPyramidFiltrationPointwiseRungTelescopeProbe.probe_su2_zero_sharpness_and_blowup_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

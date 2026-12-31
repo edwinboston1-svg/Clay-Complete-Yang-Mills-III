@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NonTrivialCenterBridgeCollarAndDuhamelMatch4D/NonTrivialCenterBridgeCollarAndDuhamelMatch4DForged1.lean:27:64: error: Application type mismatch: The argument
+  hquot
+has type
+  1 ≤ F.pi1Order
+but is expected to have type
+  2 ≤ F.pi1Order
+in the application
+  (card_quotientTag20_eq_ten_and_iff_pi1Order_ge_two.right.right F).mpr hquot
+LEAN_RC=1

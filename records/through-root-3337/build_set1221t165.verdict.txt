@@ -1,0 +1,8 @@
+the set 1221t165: the root build of 2026-12-20 22:41:52 at HEAD 1ae46085d7 plus the module and its root line
+CB_RC=0
+37105:✔ [11191/11192] Built Aperanton (20s)
+37106:Build completed successfully (11192 jobs).
+error lines in the build: 0
+root 1899, AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D: 37104:✔ [11190/11192] Built Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 43 questions, 43 answers, 43 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

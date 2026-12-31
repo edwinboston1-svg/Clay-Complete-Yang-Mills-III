@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Decimation/PerfectDecimationForged3.lean:15:2: error: Type mismatch
+  turan_upper hκ
+has type
+  (2 + √(4 + 2 / 3 * κ ^ 2)) * hbJ 4 κ ≤ 3 * hbJ 2 κ
+but is expected to have type
+  (2 + √(4 + κ ^ 2)) * hbJ 4 κ ≤ 3 * hbJ 2 κ
+LEAN_RC=1

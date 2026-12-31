@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HopfLiouvilleBianchi4D/StrophalosForged4.lean:18:68: error: Application type mismatch: The argument
+  hℓ
+has type
+  0 ≤ ℓ
+but is expected to have type
+  1 ≤ ℓ
+in the application
+  hopf_jacobi_identity_and_integral_spectral_gap_ge_two r hℓ
+LEAN_RC=1

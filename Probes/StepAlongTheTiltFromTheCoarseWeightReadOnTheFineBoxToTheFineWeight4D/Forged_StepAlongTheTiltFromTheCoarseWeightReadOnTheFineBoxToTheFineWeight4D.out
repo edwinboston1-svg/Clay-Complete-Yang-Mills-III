@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D/Forged_StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.lean:24:2: error: Type mismatch
+  readDefect_one G s b hβ N
+has type
+  readDefect G s b β N 1 = swapDefect4D G s β (2 * N)
+but is expected to have type
+  readDefect G s b β N 1 = swapDefect4D G s β N
+LEAN_RC=1

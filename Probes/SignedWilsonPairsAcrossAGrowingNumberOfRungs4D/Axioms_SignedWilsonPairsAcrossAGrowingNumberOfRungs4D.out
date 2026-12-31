@@ -1,0 +1,33 @@
+'Aperanton.SignedWilsonPairsAcrossAGrowingNumberOfRungs4D.decay_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonPairsAcrossAGrowingNumberOfRungs4D.radii_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonPairsAcrossAGrowingNumberOfRungs4D.physical_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonPairsAcrossAGrowingNumberOfRungs4D.physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonPairsAcrossAGrowingNumberOfRungs4D.correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonPairsAcrossAGrowingNumberOfRungs4D.scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonPairsAcrossAGrowingNumberOfRungs4D.scaled_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonPairsAcrossAGrowingNumberOfRungs4D.prefixFits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonPairsAcrossAGrowingNumberOfRungs4D.prefix_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonPairsAcrossAGrowingNumberOfRungs4D.actual_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonPairsAcrossAGrowingNumberOfRungs4D.growing_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TangentialCollarSmoothedEventAndZeroCutExclusion4D/TangentialCollarSmoothedEventAndZeroCutExclusion4DForged2.lean:38:62: error: Application type mismatch: The argument
+  hfit_bent
+has type
+  r ≤ M
+but is expected to have type
+  4 * r + 3 ≤ M
+in the application
+  tangentialCollarPlaq_links_in_thinCollar hfit_bent
+LEAN_RC=1

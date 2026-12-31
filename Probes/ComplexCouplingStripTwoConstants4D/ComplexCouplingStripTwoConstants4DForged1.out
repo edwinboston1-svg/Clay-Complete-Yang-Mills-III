@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ComplexCouplingStripTwoConstants4D/ComplexCouplingStripTwoConstants4DForged1.lean:43:69: error: Application type mismatch: The argument
+  hA_bad
+has type
+  swapDefect4D G (charPlaq G R) β N ≤ 1 / 80
+but is expected to have type
+  swapDefect4D G (charPlaq G R) β N ≤ 1 / 900
+in the application
+  swapDefect4D_cold_of_hadamard_excitedTrace G R hβ hβ' h02 hβ'mem N hA_bad
+LEAN_RC=1

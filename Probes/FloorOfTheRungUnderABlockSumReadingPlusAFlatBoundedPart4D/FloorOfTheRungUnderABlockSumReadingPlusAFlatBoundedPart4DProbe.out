@@ -1,0 +1,4 @@
+'Aperanton.BlockSumFloorProbe.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BlockSumFloorProbe.ka2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BlockSumFloorProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

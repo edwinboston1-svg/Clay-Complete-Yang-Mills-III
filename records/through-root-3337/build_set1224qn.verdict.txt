@@ -1,0 +1,8 @@
+the set 1224qn: built with 3 other module(s) by one lake build of 2026-12-27, landed at HEAD 6efb8f8fe3 (build_1227f.out)
+CB_RC=0 (lake build of 4 targets)
+18203:✔ [10515/10515] Built Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D (29s)
+18204:Build completed successfully (10515 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (joined run): m5a OK errors=1 type mismatches=1 in the forged theorem=true warnings=0 notes=0, LEAN_RC=1
+a root file with the lines of all 4 built modules (3008 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.1227f.out); roots of HEAD left out because they have no compiled file here: 0 
+LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D: probe LEAN_RC=0, 71 questions, 71 answers, 70 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

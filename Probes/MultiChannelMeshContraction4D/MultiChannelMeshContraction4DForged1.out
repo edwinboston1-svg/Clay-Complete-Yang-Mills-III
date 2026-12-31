@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelMeshContraction4D/MultiChannelMeshContraction4DForged1.lean:82:55: error: Application type mismatch: The argument
+  hcold
+has type
+  ∀ (m : ℕ), swapDefect4D G (charPlaq G R) (β m) (dyadicConfBase M₁ m) ≤ 1 / 8
+but is expected to have type
+  ∀ (m : ℕ), swapDefect4D G (charPlaq G R) (β m) (dyadicConfBase M₁ m) ≤ 1 / 80
+in the application
+  mc_meshContraction_twoLoop R hℓ M₁ K hK_top hKm β hβ hcold
+LEAN_RC=1

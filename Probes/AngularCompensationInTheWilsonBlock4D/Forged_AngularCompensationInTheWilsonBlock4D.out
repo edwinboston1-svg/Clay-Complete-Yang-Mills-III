@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AngularCompensationInTheWilsonBlock4D/Forged_AngularCompensationInTheWilsonBlock4D.lean:27:2: error: Type mismatch
+  angular_compensation U a ℓ
+has type
+  a * ∫ (V : Link4D Nc → SU2Group), stapledBlockKer SU2Group chi a U V * angular U ℓ (V ℓ) ∂linkHaar4D SU2Group Nc =
+    3 / 2 - WilsonStapleRadialResponse4D.residual (a * pathRadius U ℓ)
+but is expected to have type
+  a * ∫ (V : Link4D Nc → SU2Group), stapledBlockKer SU2Group chi a U V * angular U ℓ (V ℓ) ∂linkHaar4D SU2Group Nc =
+    3 / 2 + WilsonStapleRadialResponse4D.residual (a * pathRadius U ℓ)
+LEAN_RC=1

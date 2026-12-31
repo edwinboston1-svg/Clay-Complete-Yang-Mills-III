@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DerivativeOfTheCentredPathOfSU2AtTheIdentity4D/Forged_DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.lean:22:2: error: Type mismatch
+  centredPathMean_lin hm0 hm ℓ
+has type
+  frobNorm (centredPathMean U ℓ - 1 - centredLin (dev su2FundRep U) ℓ) ≤ 181 * m ^ 2
+but is expected to have type
+  frobNorm (centredPathMean U ℓ - 1 - centredLin (dev su2FundRep U) ℓ) ≤ 180 * m ^ 2
+LEAN_RC=1

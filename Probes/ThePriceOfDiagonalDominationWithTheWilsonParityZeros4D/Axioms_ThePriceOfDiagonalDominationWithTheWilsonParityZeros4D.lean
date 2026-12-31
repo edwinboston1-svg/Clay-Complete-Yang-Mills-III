@@ -1,0 +1,22 @@
+import Aperanton.ThePriceOfDiagonalDominationWithTheWilsonParityZeros4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.four_free
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.panel
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.panel_size
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.panel_member
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.Signature
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.signature
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.panelFiber
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.same_band
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.deleted_row
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.mask
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.domain
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.majorizes
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.viaTests
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.trace_zero
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.sameCorrection
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.panel_test
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.charge
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.correction_cost
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.parity_price
+#print axioms Aperanton.WilsonHaarContraction4D.DiagonalTests.required_correction

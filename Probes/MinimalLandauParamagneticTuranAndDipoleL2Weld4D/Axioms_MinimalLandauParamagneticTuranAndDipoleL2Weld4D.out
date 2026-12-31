@@ -1,0 +1,25 @@
+'Aperanton.MinimalLandauParamagneticTuranAndDipoleL2Weld4D.su2_minimalLandau_globalMax_divZero_and_gaugeInv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MinimalLandauParamagneticTuranAndDipoleL2Weld4D.su2ParamagneticScore4_gaugeInv_abelianZero_and_su2Nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MinimalLandauParamagneticTuranAndDipoleL2Weld4D.probGibbsExpect_sq_ge_cov_sq_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MinimalLandauParamagneticTuranAndDipoleL2Weld4D.pinned_twistDeficit_le_diamag_sub_paramagnetic_cov_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MinimalLandauParamagneticTuranAndDipoleL2Weld4D.wilson_linkLevel_submul_and_turan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MinimalLandauParamagneticTuranAndDipoleL2Weld4D.vesFoilWeight_pos_strictMonoOn_and_violates_turan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MinimalLandauParamagneticTuranAndDipoleL2Weld4D.tentAnnulus_curl_link_l2_le_inv_pow6_and_pow4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MinimalLandauParamagneticTuranAndDipoleL2Weld4D.dipole_subGaussian_of_tentAnnulus_l2_and_coercivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

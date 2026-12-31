@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CentralCoverClusterAndBridgeDischarge4D/CentralCoverClusterAndBridgeDischarge4DForged2.lean:64:17: error: Application type mismatch: The argument
+  hKm
+has type
+  Tendsto K atTop atTop
+but is expected to have type
+  ∀ (m : ℕ), m ≤ K m
+in the application
+  layer3B_of_centralCover_clusterFree F_sc π_G L F_faith hℓ β_cross δβ β_sc K ν₀ hC₀ S hlaws ho4 hreal hK_top hKm
+LEAN_RC=1

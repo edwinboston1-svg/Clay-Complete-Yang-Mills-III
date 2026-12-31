@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D/BoundaryDuhamelSingletDipoleAndHoffBSynthesis4DForged4.lean:51:52: error: Application type mismatch: The argument
+  LT.lt.le hβ_pos
+has type
+  0 ≤ β
+but is expected to have type
+  (FC.c_R * C_ann₀)⁻¹ * C_duh / Real.log 2 ≤ β
+in the application
+  @spanningCutSet_hmgf_of_duhamel_and_osc_tail SU2Group inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance 2 FC ε₀ β C_ann₀ C_duh M_osc hCann hCduh hβ_pos
+    (LT.lt.le hβ_pos)
+LEAN_RC=1

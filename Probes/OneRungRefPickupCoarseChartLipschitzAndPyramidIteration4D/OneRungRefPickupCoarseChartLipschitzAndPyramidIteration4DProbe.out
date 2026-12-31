@@ -1,0 +1,7 @@
+'Aperanton.OneRungRefPickupCoarseChartLipschitzProbe.su2_oneRungRefPickupCarrier_const_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzProbe.cushion_and_sixteenth_rung_sum_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

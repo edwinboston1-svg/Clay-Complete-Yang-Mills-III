@@ -1,0 +1,6 @@
+import Aperanton.FourthStatementIsItsSmallFieldFormAndForcesACumulantFloor4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FourthStatementIsItsSmallFieldFormAndForcesACumulantFloor4D.condBox_iff_smallFieldTransfer
+#print axioms Aperanton.FourthStatementIsItsSmallFieldFormAndForcesACumulantFloor4D.condFloor_and_ratio_of_condBox

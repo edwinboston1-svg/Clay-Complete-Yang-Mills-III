@@ -1,0 +1,23 @@
+Set 1227ring9200, root 3017. 2026-12-27T19:16:03-05:00. Initial build tree 98c7cbb4eef842adf60a74047b461dcdba0fe590.
+Module OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D
+Original source of the whole-strip geometry and paired transfer. No spectral or exponential estimate is inferred.
+CB_RC=0
+✔ [10133/10133] Built Aperanton.OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D (68s)
+Build completed successfully (10133 jobs).
+LAKE_RC=0
+Joined entire candidate root with no omissions, LEAN_RC=0, base 98c7cbb4eef842adf60a74047b461dcdba0fe590.
+Axiom probes on the built module, 15 public declarations and two dependencies, 17 replies restricted to propext, Classical.choice, Quot.sound, or none. LEAN_RC=0.
+forged.lean with four type mismatches, LEAN_RC=1. Positive exponent, omitted covariance error, deleted base form and forced near attachment.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/forged.lean:56:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/forged.lean:70:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/forged.lean:76:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/forged.lean:86:2: error: Type mismatch
+e5af45dd5cd252664f78d758c5992b7fd1cc6dbfc2578e40623bae162809328d *LEAN/aperanton/Aperanton/OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.lean
+9fbf16058fac51f9a7b8aef3a2fedbfe876fe45027563d150ea166104216d908 *LEAN/aperanton/Probes/OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D/Axioms_OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.lean
+1574fd7786b37a553d99706f96db7ad532b78fee5c621ba10945eb7aeb5848af *LEAN/aperanton/Probes/OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D/Axioms_OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.out
+0e60de2195a9acb76fb400348e08ad1c35ce7e766ff093e913d4c2fa1eb62fec */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/joined.out
+1369f7c9ee7267391fe8d46c35cf420886856969f03379bef07fddc43ccc2958 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/forged.lean
+a09b1c74eae7740170bf2fe1d9fb181be01d8d8f76e4ed622e34259c9147d8f2 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/forged.out
+b7a89e7b7085953dc1ce8047e3c8da3ac008d35b1b536d15e54cd5306a9a304b */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/build.out
+d2ef11e5b2795931c9cba387842ec14c111bdc9e9ecec939f2e69c1d58e9838f *LEAN/aperanton/.lake/build/lib/lean/Aperanton/OppositeTiltsAtTheFirstLossOfTheJointWilsonVariance4D.olean

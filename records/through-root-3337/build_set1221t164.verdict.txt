@@ -1,0 +1,8 @@
+the set 1221t164: the root build of 2026-12-20 22:36:07 at HEAD 493b651942 plus the module and its root line
+CB_RC=0
+37105:✔ [11190/11191] Built Aperanton (21s)
+37106:Build completed successfully (11191 jobs).
+error lines in the build: 0
+root 1898, SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D: 37104:✔ [11189/11191] Built Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 27 questions, 27 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

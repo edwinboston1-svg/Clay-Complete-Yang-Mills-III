@@ -1,0 +1,8 @@
+the set 1220psw: the root build of 2026-12-20 08:01:55 -05:00 at HEAD e219394228 plus the module and its root line
+CB_RC=0
+✔ [10981/10982] Built Aperanton (21s)
+Build completed successfully (10982 jobs).
+error lines in the build: 0
+root 1689, OnePinnedSliceAndTheWilsonVacuumFraction4D: ✔ [10240/10240] Built Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D (35s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 54 questions, 54 answers, 54 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

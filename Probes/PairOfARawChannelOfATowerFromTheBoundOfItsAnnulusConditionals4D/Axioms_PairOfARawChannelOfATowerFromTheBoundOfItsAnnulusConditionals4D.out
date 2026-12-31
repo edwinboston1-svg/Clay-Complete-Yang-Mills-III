@@ -1,0 +1,6 @@
+'Aperanton.PairOfARawChannelOfATower4D.tendsto_level_mul_twoLoopSpacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfARawChannelOfATower4D.tower_rawChannel_pair_le_of_annulusBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D/IdentityCoverCloverCommutatorAndEvenMidpointTaylor4DForged4.lean:36:86: error: Application type mismatch: The argument
+  hδ_nn
+has type
+  0 ≤ δ
+but is expected to have type
+  0 < δ
+in the application
+  uvAnnulusRadius_eventually_ge_rung_and_combesThomas_weibull.right.left M₁ hℓ hδ_nn
+LEAN_RC=1

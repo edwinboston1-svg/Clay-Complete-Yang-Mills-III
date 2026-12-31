@@ -1,0 +1,43 @@
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.patch_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.coveredEnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.viable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.pays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.payment_of_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.shell_already_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.square_reach' depends on axioms: [propext, Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.depth_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.initial_on_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.persistent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.remaining_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalFloorsFromOneSmearedWilsonComparison4D.signed_condition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

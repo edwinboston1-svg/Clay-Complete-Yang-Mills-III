@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SmoothConvexFibreExtensionAndPureUVCollar4D/SmoothConvexFibreExtensionAndPureUVCollar4DForged3.lean:26:4: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  -1 ≤ β
+but is expected to have type
+  0 ≤ β
+in the application
+  extendedFibre_agreement_and_midpoint_strong_convexity (fun x x_1 ↦ 1) (fun x ↦ 1) hβ_bad
+LEAN_RC=1

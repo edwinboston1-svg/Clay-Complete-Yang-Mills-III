@@ -1,0 +1,8 @@
+the set 1227t4: built with 3 other module(s) by one lake build of 2026-12-27, landed at HEAD 2c9d0a0096 (build_tie_0822.out)
+CB_RC=0 (lake build of 4 targets)
+18229:✔ [10466/10466] Built Aperanton.EndTheoremOfSU2OnTheTargetWithTiedRows4D (23s)
+18230:Build completed successfully (10466 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim, on the built module: M4 OK forged_rowsKeepOwnTerm_along: errors=1 type mismatches=1 other messages=0, LEAN_RC=1
+a root file with the lines of all 4 built modules (2935 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.tie_0822.out); roots of HEAD left out because they have no compiled file here: 0 
+EndTheoremOfSU2OnTheTargetWithTiedRows4D: probe LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

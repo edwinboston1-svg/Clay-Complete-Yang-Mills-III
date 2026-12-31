@@ -1,0 +1,7 @@
+the set 1220ds: the build of the module of 2026-12-20 21:16:22 at HEAD 110cc1b8ae; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.SplitOfTheDeterminantOfTheBlockHessianIntoTracesASumOverSetsOfSitesAndARemainder4D)
+17669:✔ [9631/9631] Built Aperanton.SplitOfTheDeterminantOfTheBlockHessianIntoTracesASumOverSetsOfSitesAndARemainder4D (18s)
+17670:Build completed successfully (9631 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 1880 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1220ds.out)
+SplitOfTheDeterminantOfTheBlockHessianIntoTracesASumOverSetsOfSitesAndARemainder4D: probe LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,8 @@
+the set 1220wt28: the root build of 2026-12-20 01:35:15 at HEAD ce2c4a78d7 plus the module and its root line
+CB_RC=0
+37105:✔ [10916/10917] Built Aperanton (15s)
+37106:Build completed successfully (10917 jobs).
+error lines in the build: 0
+root 1624, UniformOperatorBoundsOnAllWilsonAliasSums4D: 37104:✔ [10915/10917] Built Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D (17s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

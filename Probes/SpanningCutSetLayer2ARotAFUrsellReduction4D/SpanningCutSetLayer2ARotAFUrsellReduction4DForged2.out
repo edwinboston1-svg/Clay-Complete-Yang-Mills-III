@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetLayer2ARotAFUrsellReduction4D/SpanningCutSetLayer2ARotAFUrsellReduction4DForged2.lean:40:18: error: Application type mismatch: The argument
+  hsp_only
+has type
+  ∀ (g : SignedPerm4) (x : SpacetimeN 2), K ((o4EquivN 2 (toOrthogonal g)) x) = K x
+but is expected to have type
+  ∀ (Q : ↥(Matrix.orthogonalGroup (Fin 4) ℝ)) (x : SpacetimeN 2), K ((o4EquivN 2 Q) x) = K x
+in the application
+  (Classical.choose_spec (schwartzO4N_mul_o4Kernel_contDiff2_and_fderiv2_le F_s hsep)).right K zero_le_one hsp_only
+LEAN_RC=1

@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Spin4kAndQuotientBridgeIIDuhamelCollar4D/Spin4kAndQuotientBridgeIIDuhamelCollar4DForged9.lean:95:48: error: Application type mismatch: The argument
+  hcold_sc
+has type
+  ∀ (m : ℕ),
+    swapDefect4D SU2Group F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤ 1 / 8
+but is expected to have type
+  ∀ (m : ℕ),
+    swapDefect4D SU2Group F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤
+      1 / 80
+in the application
+  centralCover_clusterFree_clayComplete4D_of_collarDuhamel su2IsCompactConnectedSimpleLieGroup F_sc
+    su2IsCompactConnectedSimpleLieGroup (MonoidHom.id SU2Group) (carrierOnto su2IsCompactConnectedSimpleLieGroup)
+    continuous_id Measure.map_id (carrierOntoCont su2IsCompactConnectedSimpleLieGroup)
+    (carrierOntoSurj su2IsCompactConnectedSimpleLieGroup) (identityKerFin SU2Group)
+    (carrierOntoKerFin su2IsCompactConnectedSimpleLieGroup) (fun x ↦ rfl) hℓ hβ_sc₀ hδ_sc_lo hδ_sc_zero hcold_sc
+LEAN_RC=1

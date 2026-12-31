@@ -1,0 +1,29 @@
+Set 1227ray9200, root 3018. 2026-12-27T19:42:45-05:00. Initial build tree 548c2b1005b6431cb6758cfc5eb68cc930922fdc.
+Module TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D
+Signed integral to annulus moment with the cost at the inner surface explicit. Uniform price still open.
+CB_RC=0
+✔ [10467/10477] Built Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D (101s)
+Build completed successfully (10713 jobs).
+LAKE_RC=0
+Joined entire candidate root with no omissions plus all three additions, LEAN_RC=0, base d419f19f1828de4b9bad1df74913f1f435a5903f.
+Axioms on the built module, 33 replies restricted to propext, Classical.choice, Quot.sound, or none. LEAN_RC=0.
+Negative controls against the imports, LEAN_RC=1. Ten type mismatches including the Taylor weight, signs, exception, radius, quadratic excess and power.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.lean:36:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.lean:50:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.lean:72:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.lean:118:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.lean:134:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.lean:152:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.lean:158:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.lean:172:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.lean:180:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.lean:197:2: error: Type mismatch
+fec405d476d7d6c80de78aa7345e6e7630aca407fd472be94f79a23adc5559ba *LEAN/aperanton/Aperanton/TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.lean
+38cdc105247c3cbaa3ea990d2a9fa3a3271d5d8c06e5ca16ada8151cebfe4bd9 *LEAN/aperanton/Probes/TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D/Axioms_TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.lean
+9adc35104bfba23ffaf82cca72492a6d3f23175a53219fcdde4aa49646c9a494 *LEAN/aperanton/Probes/TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D/Axioms_TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.out
+ecf9fbb4d6e7e21a3d738fad36b52fcb4cea8d9a24b59662d404b8b16ab78d33 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/pair/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/pair/joined.out
+48f7b5168b25d3afd65a2e24e255601c536c3bbb58e5afd81db5c59cc4e10b4c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.lean
+db8771bf4a9987b7b99d6b202b80b96944aa2758320e6d4499c1ceb0a2c15df9 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/em/forged.out
+926c00dfffd22bef82f51a049bf46182ff019f4e61a6eaaf7aa5a2992880df5a */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/pair/build.out
+e9631ebbec9b1532971c83472720e9a05850cecbc5ae352f408f627779f170ee *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.olean

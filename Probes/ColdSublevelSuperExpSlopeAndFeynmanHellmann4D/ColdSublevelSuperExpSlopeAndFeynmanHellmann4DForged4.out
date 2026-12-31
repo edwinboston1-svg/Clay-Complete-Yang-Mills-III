@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdSublevelSuperExpSlopeAndFeynmanHellmann4D/ColdSublevelSuperExpSlopeAndFeynmanHellmann4DForged4.lean:39:22: error: Application type mismatch: The argument
+  hA_bad
+has type
+  A ≤ 2
+but is expected to have type
+  A ≤ 1 / 4
+in the application
+  spectralDefect_deriv_le_of_gap_beta_ratio univ 1 m m' β hm_pos hA_bad
+LEAN_RC=1

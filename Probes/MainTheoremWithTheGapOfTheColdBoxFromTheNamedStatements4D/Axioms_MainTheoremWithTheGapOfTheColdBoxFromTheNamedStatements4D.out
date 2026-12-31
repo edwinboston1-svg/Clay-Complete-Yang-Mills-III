@@ -1,0 +1,13 @@
+'Aperanton.MainTheoremWithTheGapOfTheColdBoxFromTheNamedStatements4D.groundedGap_of_lastCold_forward_twoLoop_invSq_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MainTheoremWithTheGapOfTheColdBoxFromTheNamedStatements4D.groundedGap_of_uv_coldTilt_twoLoop_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MainTheoremWithTheGapOfTheColdBoxFromTheNamedStatements4D.groundedGap_of_uvSandwich_and_named_statements_along_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MainTheoremWithTheGapOfTheColdBoxFromTheNamedStatements4D.clayComplete4D_with_gap_of_uvSandwich_and_named_statements_along_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

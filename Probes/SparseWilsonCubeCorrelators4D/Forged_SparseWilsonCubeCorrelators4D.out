@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SparseWilsonCubeCorrelators4D/Forged_SparseWilsonCubeCorrelators4D.lean:27:2: error: Type mismatch
+  scaled_cost F ℓ M ε p n m
+has type
+  Z F ℓ M m ^ n * cost F M ε p m =
+    Z F ℓ M 0 ^ n * ((2 * ↑M) ^ 4 * 486 ^ cutoff F ε p) * Real.exp (↑m * (4 * ↑n * Real.log 2 - 2 * rate p))
+but is expected to have type
+  Z F ℓ M m ^ n * cost F M ε p m =
+    Z F ℓ M 0 ^ n * ((2 * ↑M) ^ 4 * 486 ^ cutoff F ε p) * Real.exp (↑m * (4 * ↑n * Real.log 2 - 3 * rate p))
+LEAN_RC=1

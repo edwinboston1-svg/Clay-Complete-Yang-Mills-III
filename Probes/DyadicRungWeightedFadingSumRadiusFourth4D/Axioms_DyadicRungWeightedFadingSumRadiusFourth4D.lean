@@ -1,0 +1,10 @@
+import Aperanton.DyadicRungWeightedFadingSumRadiusFourth4D
+
+open Aperanton.DyadicRungWeightedFadingSumRadiusFourth4D
+
+#print axioms sum_two_pow_below_le
+#print axioms sum_dyadic_above_le
+#print axioms sum_dyadic_above_le_two
+#print axioms sum_sixteenth_pow_mul_le
+#print axioms natCast_pow_mul_pow_le
+#print axioms sum_sixteenth_pow_mul_fading_le

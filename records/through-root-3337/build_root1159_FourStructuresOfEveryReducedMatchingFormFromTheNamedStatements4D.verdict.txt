@@ -1,0 +1,8 @@
+root 1159, FourStructuresOfEveryReducedMatchingFormFromTheNamedStatements4D: the root build of 2026-12-10 21:28:48 at HEAD 6fe3c7ec01 plus the module and its root line
+CB_RC=0
+37140:✔ [10450/10452] Built Aperanton.FourStructuresOfEveryReducedMatchingFormFromTheNamedStatements4D (21s)
+37141:✔ [10451/10452] Built Aperanton (18s)
+37142:Build completed successfully (10452 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 5 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

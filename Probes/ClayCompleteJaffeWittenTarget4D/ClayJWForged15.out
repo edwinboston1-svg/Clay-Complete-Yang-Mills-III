@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged15.lean:11:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged15.lean:18:2: error: Type mismatch
+  (clayComplete_refutes_gff_by_ursell4_and_af_log Q one_pos).right.left 18 one_pos 2
+has type
+  ¬Tendsto (fun s ↦ s ^ 8 * Real.log (1 / s) ^ 2 * gffTwoPoint 18 (fun t ↦ 1 * t ^ (-2 * 2)) s) (𝓝[>] 0)
+      (𝓝 Q.jw2_asymptotic_freedom.c_AF)
+but is expected to have type
+  Tendsto (fun s ↦ s ^ 8 * Real.log (1 / s) ^ 2 * gffTwoPoint 18 (fun t ↦ 1 * t ^ (-2 * 2)) s) (𝓝[>] 0)
+    (𝓝 Q.jw2_asymptotic_freedom.c_AF)
+LEAN_RC=1

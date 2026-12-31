@@ -1,0 +1,7 @@
+import Aperanton.MidpointFiniteModeNecessaryConditions4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.MidpointFiniteModeNecessaryConditions4D.finiteMode_asymptotic_o4_equivariance
+#print axioms Aperanton.MidpointFiniteModeNecessaryConditions4D.finiteMode_polylog_bound_on_shells
+#print axioms Aperanton.MidpointFiniteModeNecessaryConditions4D.finiteMode_of_vanishing_on_shells

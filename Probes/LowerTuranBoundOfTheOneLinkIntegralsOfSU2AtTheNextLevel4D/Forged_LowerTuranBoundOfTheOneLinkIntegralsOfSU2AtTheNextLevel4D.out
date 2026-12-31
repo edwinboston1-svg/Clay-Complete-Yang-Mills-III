@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D/Forged_LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.lean:19:2: error: Type mismatch
+  turan_lower_next hκ
+has type
+  √(36 + κ ^ 2) * hbJ 6 κ ≤ 5 * hbJ 4 κ
+but is expected to have type
+  √(36 + κ ^ 2) * hbJ 6 κ ≤ 4 * hbJ 4 κ
+LEAN_RC=1

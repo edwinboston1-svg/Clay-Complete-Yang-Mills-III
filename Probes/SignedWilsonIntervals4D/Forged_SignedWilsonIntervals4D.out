@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SignedWilsonIntervals4D/Forged_SignedWilsonIntervals4D.lean:29:2: error: Type mismatch
+  select_interval F N hl hlu hs
+has type
+  ∃ t ∈ Icc l u, swapDefect4D G F.wilsonPlaq t N ≤ 1 / 45
+but is expected to have type
+  ∃ t ∈ Icc l u, swapDefect4D G F.wilsonPlaq t N ≤ 1 / 80
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1220lcp: the root build of 2026-12-20 13:33:31 -05:00 at HEAD 3b7fd0a52f plus the module and its root line
+CB_RC=0
+✔ [11040/11041] Built Aperanton (25s)
+Build completed successfully (11041 jobs).
+error lines in the build: 0
+root 1748, LocalConditionalProjectionsOfABoundedWilsonSignal4D: ✔ [10289/10289] Built Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 77 questions, 77 answers, 76 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

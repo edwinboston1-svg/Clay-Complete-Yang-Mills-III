@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelOffDiagExtraction4D/MultiChannelOffDiagExtraction4DForged3.lean:29:34: error: Application type mismatch: The argument
+  hΩ_bad
+has type
+  ‖Ω‖ = r_bad
+but is expected to have type
+  ‖Ω‖ = 1
+in the application
+  schwartz_ball_rescaling_pin Ω hΩ_bad
+LEAN_RC=1

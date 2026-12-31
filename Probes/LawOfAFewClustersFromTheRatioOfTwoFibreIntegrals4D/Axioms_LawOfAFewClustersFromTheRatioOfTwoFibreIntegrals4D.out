@@ -1,0 +1,103 @@
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.nearNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.nearLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.nearNum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.nearNum_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.isProbabilityMeasure_nearLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.nearLaw_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.nearLaw_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.pi_tilted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.pi_nearLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.near_pos_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.self_int_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.jointLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.totalNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.clusterDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.clusterNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.ClusterFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.integral_mul_clusterDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.clusterDensity_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.clusterNum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.measurable_clusterDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.clusterDensity_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.isProbabilityMeasure_jointLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.integral_clusterDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.clusterNum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.abs_clusterDensity_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.abs_mean_sub_density_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.abs_mean_sub_response_le_of_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.far_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.integral_jointLaw_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.integral_jointLaw_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.ManyFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.ManyFrame.frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.clusterLaw_of_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewClustersFromTheRatioOfTwoFibreIntegrals4D.abs_mean_sub_law_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

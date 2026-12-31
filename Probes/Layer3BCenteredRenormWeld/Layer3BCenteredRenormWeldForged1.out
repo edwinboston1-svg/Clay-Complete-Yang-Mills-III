@@ -1,0 +1,28 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer3BCenteredRenormWeld/Layer3BCenteredRenormWeldForged1.lean:335:26: error: Application type mismatch: The argument
+  hconv_G
+has type
+  ∀ (n : ℕ) (F_s : ↥(OffDiagSchwartzSubmodule n)),
+    Tendsto
+      (fun k =>
+        (latticeSchwinger L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ (ν k))
+            (cube4 (twoLoopTorusSide M₀ K (ν k))) (twoLoopSpacing ℓ_conf M₀ (ν k))
+            (rescaledCubeField L.carrier (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀) (ν k))
+              (twoLoopBetaSchedule G L β_cross δβ (ν k)) (cube4 (twoLoopTorusSide M₀ K (ν k))))
+            n)
+          ↑F_s)
+      atTop (𝓝 (2 * (S n) F_s))
+but is expected to have type
+  ∀ (n : ℕ) (F_s : ↥(OffDiagSchwartzSubmodule n)),
+    Tendsto
+      (fun k =>
+        (latticeSchwinger L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ (ν k))
+            (cube4 (twoLoopTorusSide M₀ K (ν k))) (twoLoopSpacing ℓ_conf M₀ (ν k))
+            (rescaledCubeField L.carrier (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀) (ν k))
+              (twoLoopBetaSchedule G L β_cross δβ (ν k)) (cube4 (twoLoopTorusSide M₀ K (ν k))))
+            n)
+          ↑F_s)
+      atTop (𝓝 ((S n) F_s))
+in the application
+  layer3B_clayComplete_of_mcFullyCenteredRenorm_and_ward_ope L F_faith hℓ hβc hδ_lo hδ_zero K hK_top hν hC₀ S hlaws
+    hconv_G
+LEAN_RC=1

@@ -1,0 +1,10 @@
+import Aperanton.ThreeNewEdgesAndOneSeparatedReturnOnWilsonDetours4D
+#print axioms Aperanton.WilsonHaarContraction4D.DetourRows.detour_total
+#print axioms Aperanton.WilsonHaarContraction4D.DetourRows.fixed_geometry
+#print axioms Aperanton.WilsonHaarContraction4D.DetourRows.row_cell
+#print axioms Aperanton.WilsonHaarContraction4D.DetourRows.shortRows
+#print axioms Aperanton.WilsonHaarContraction4D.DetourRows.charged
+#print axioms Aperanton.WilsonHaarContraction4D.DetourRows.separate_orders
+#print axioms Aperanton.WilsonHaarContraction4D.DetourRows.inside_unpaid
+#print axioms Aperanton.WilsonHaarContraction4D.DetourRows.short_price
+#print axioms Aperanton.WilsonHaarContraction4D.DetourRows.signed_remainder

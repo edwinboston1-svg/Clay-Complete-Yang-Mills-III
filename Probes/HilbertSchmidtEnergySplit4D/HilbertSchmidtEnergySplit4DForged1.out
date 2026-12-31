@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HilbertSchmidtEnergySplit4D/HilbertSchmidtEnergySplit4DForged1.lean:25:52: error: Application type mismatch: The argument
+  hn
+has type
+  2 * a + 1 = n
+but is expected to have type
+  2 * a = n
+in the application
+  wilsonPartition4D_even_add_le G R hβ Ms a b n m k hn
+LEAN_RC=1

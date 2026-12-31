@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MCTensorSO4DegenerateSystemControl4D/MCTensorSO4DegenerateSystemControl4DForged2.lean:51:58: error: Application type mismatch: The argument
+  hα_bad
+has type
+  sys.toBasis α = fun₀ | u => 1
+but is expected to have type
+  sys.toBasis α = 0
+in the application
+  channelState_eq_zero_of_toBasis_eq_zero sys hTimeRefl α hα_bad
+LEAN_RC=1

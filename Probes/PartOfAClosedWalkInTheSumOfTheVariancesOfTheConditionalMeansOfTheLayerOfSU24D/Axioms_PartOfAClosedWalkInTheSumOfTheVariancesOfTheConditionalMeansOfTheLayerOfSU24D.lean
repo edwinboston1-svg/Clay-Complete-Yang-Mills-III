@@ -1,0 +1,25 @@
+import Aperanton.PartOfAClosedWalkInTheSumOfTheVariancesOfTheConditionalMeansOfTheLayerOfSU24D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.exists_coef_of_rank_one
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.wcov_const_mul_self
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.wcov_self_le_of_abs_le
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.condList_const_mul
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.sum_ft_fibre
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.exists_coef_ft_of_sector
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.sum_fibre_wcov_condList_le
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.mem_filter_toList_univ
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.prod_eq_pow_length_of_nodup
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.suppOf
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.suppList_mk
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.nodup_suppOf
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.mem_suppOf
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.restCoef_le_cf
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.sum_fibre_restCoef_le
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.walkChoice
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.walkChoice_val_of_mem
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.walkChoice_val_of_not_mem
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.mem_suppOf_walkChoice
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.prod_cutCoef_walkChoice
+#print axioms Aperanton.ChoiceWithASectorOfRankOne4D.walk_part_of_variances_le

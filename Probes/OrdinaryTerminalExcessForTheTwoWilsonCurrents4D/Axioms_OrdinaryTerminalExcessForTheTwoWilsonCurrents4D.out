@@ -1,0 +1,52 @@
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.excess_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.scalar_young' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.imbalance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.shortfall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.opposite_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.opposite_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.one_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.opposite_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.ramp_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.opposite_ramps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.first_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.at_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.three_directions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdinaryTerminalExcessForTheTwoWilsonCurrents4D.allowance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

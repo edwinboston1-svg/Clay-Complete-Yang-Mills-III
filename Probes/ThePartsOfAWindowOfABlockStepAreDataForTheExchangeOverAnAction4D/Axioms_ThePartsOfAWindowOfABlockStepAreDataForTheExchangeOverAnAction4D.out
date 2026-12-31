@@ -1,0 +1,107 @@
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.rel_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.heightSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.mem_heightSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.close_heightSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.heightSet_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.card_heightSet_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.abs_part_close_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.window_heights' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.exists_height_block' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.finePart_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.mem_of_finePart_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.part_near_wall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.closeLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.mem_closeLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.linkFour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.linkFour_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.linkSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.sq_linkSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.linkSize_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.link_le_linkSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.squareSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.squareSum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.squareSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.square_le_squareSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.nearBlock_of_heights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.nearBlock_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.closeLinks_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.sum_near_squares_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.innerSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.outerSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.deepSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.siteWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.siteSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.sizes_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.slope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePartsOfAWindowOfABlockStepAreDataForTheExchangeOverAnAction4D.parts_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CouplingWeightedUR6bAndColoredSlabContraction4D/CouplingWeightedUR6bAndColoredSlabContraction4DForged1.lean:22:33: error: Application type mismatch: The argument
+  hslope_bad
+has type
+  ∀ (k : ℕ) (β : ℝ),
+    lastColdOf G L₀ (2 ^ k * 1) ≤ β →
+      swapDefect4D G L₀.carrier.wilsonPlaq β (2 ^ k * 1) ≤ 1 / 80 →
+        defectSlope L₀.carrier.wilsonPlaq β (2 ^ k * 1) ≤ Real.exp β * (↑k + 1)
+but is expected to have type
+  ∀ (k : ℕ) (β : ℝ),
+    lastColdOf G L₀ (2 ^ k * 1) ≤ β →
+      swapDefect4D G L₀.carrier.wilsonPlaq β (2 ^ k * 1) ≤ 1 / 75 →
+        defectSlope L₀.carrier.wilsonPlaq β (2 ^ k * 1) ≤ Real.exp β * (↑k + 1)
+in the application
+  unboundedCold_of_continuous_linear_slopes G L₀ Nat.one_pos Real.continuous_exp hslope_bad
+LEAN_RC=1

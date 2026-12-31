@@ -1,0 +1,8 @@
+TheForceCorrectionInTheProjectedWilsonSeamOverAnExactTwoLoopAdvance4D. start 2026-12-25 23:23:15 at 8bbe018cce
+CB_RC=0 (lake build Aperanton.TheForceCorrectionInTheProjectedWilsonSeamOverAnExactTwoLoopAdvance4D)
+✔ [10529/10529] Built Aperanton.TheForceCorrectionInTheProjectedWilsonSeamOverAnExactTwoLoopAdvance4D (20s)
+Build completed successfully (10529 jobs).
+2693 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs14.out)
+Axiom probe LEAN_RC=0. 20 answers. 20 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs14.fg.lean.
+SHA256 4f1a18f4521a9596d049b4282fff7e9ebc04c3759228506f383d870f405071e4

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PatchCombAxialGaugeAndLogSlopeWindowUNB4D/PatchCombAxialGaugeAndLogSlopeWindowUNB4DForged2.lean:52:76: error: Application type mismatch: The argument
+  hm_forged
+has type
+  ∀ (ρ : Fin 4), m ≤ N ρ
+but is expected to have type
+  ∀ (ρ : Fin 4), m < N ρ
+in the application
+  patchCombTree_card_and_interior_gauge_fixing hm hm_forged
+LEAN_RC=1

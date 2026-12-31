@@ -1,0 +1,7 @@
+PositiveExponentialSumsForThePolynomialWilsonPartition4D. start 2026-12-26 04:33:07 at b64117caa7
+CB_RC=0 (lake build Aperanton.PositiveExponentialSumsForThePolynomialWilsonPartition4D)
+Build completed successfully (10397 jobs).
+2754 registered imports within combined check of 2755. LEAN_RC=0 (rootcheck.set1226rs49.out)
+Axiom probe LEAN_RC=0. 1 answers. 1 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs49.fg.lean in combined control file.
+SHA256 1705c46251538a5ecf01a26e0c862e2a106f482cba4ccc9cc3795091fc6e8825

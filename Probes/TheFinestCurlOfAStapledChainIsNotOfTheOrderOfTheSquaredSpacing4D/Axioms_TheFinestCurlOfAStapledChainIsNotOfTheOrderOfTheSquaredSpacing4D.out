@@ -1,0 +1,101 @@
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.rowR_zero_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.rowDot_zero_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.edgeCorner' does not depend on any axioms
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.backDiff_pull_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.exists_backDiff_pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.exists_backDiff_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.abs_linOrientedCurl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.abs_maxwellCur_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.eq_maxwellCur_of_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.jump_le_of_finest_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.linkPair_add_smul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.pairing_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.energy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.payNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.payNum_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.curlForm_le_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.neg_one_pow_val_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.sgn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.board' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.abs_sgn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.sgn_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.linPlaqCurl_board' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.abs_comp_flip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.abs_linPlaqCurl_board_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.card_le_curlForm_board' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.sum_sgn_mul_backDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.linkPair_board_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.exists_jump_of_board' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.exists_large_finest_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.exists_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.no_rate_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFinestCurlOfAStapledChainIsNotOfTheOrderOfTheSquaredSpacing4D.no_rate_below_of_lifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

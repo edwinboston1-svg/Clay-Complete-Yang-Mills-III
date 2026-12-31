@@ -1,0 +1,7 @@
+import Aperanton.TheTwoExactCountsOfTheDisjointSkewRowsAndTheReadHinges4D
+#print axioms Aperanton.WilsonHaarContraction4D.SkewCensus.strip_card
+#print axioms Aperanton.WilsonHaarContraction4D.SkewCensus.translates
+#print axioms Aperanton.WilsonHaarContraction4D.SkewCensus.skew_card
+#print axioms Aperanton.WilsonHaarContraction4D.SkewCensus.disjoint_iff
+#print axioms Aperanton.WilsonHaarContraction4D.SkewCensus.by_shape
+#print axioms Aperanton.WilsonHaarContraction4D.SkewCensus.counts

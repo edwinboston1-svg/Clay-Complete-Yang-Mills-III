@@ -1,0 +1,8 @@
+root 1110, BlockRescalingOfTheWilsonSymbolHalvesTheSpacing4D: the root build of 2026-12-10 17:40:25 at HEAD 38f4365ea5 plus the module and its root line
+CB_RC=0
+37140:✔ [10401/10403] Built Aperanton.BlockRescalingOfTheWilsonSymbolHalvesTheSpacing4D (20s)
+37141:✔ [10402/10403] Built Aperanton (18s)
+37142:Build completed successfully (10403 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 7 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

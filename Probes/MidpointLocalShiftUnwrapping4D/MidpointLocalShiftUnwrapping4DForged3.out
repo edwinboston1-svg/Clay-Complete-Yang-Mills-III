@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MidpointLocalShiftUnwrapping4D/MidpointLocalShiftUnwrapping4DForged3.lean:35:43: error: Application type mismatch: The argument
+  hb1_bad
+has type
+  bS x₁ 1 = bS x₂ 1
+but is expected to have type
+  bS x₁ 0 = bS x₂ 0
+in the application
+  swapInner_congr_boundary SU2Group (charPlaq SU2Group su2FundRep) β (spaceSides 2) 2 hb1_bad
+LEAN_RC=1

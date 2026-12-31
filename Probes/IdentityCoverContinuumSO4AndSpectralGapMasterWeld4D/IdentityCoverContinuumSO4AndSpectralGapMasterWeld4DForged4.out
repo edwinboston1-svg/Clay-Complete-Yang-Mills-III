@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D/IdentityCoverContinuumSO4AndSpectralGapMasterWeld4DForged4.lean:128:28: error: Application type mismatch: The argument
+  hplaq
+has type
+  F_sc.wilsonPlaq 1 = L.carrier.wilsonPlaq 1
+but is expected to have type
+  F_sc.wilsonPlaq = L.carrier.wilsonPlaq
+in the application
+  @nonPrimaryReflReduced_of_continuumSO4Master G iG1 iG2 iG3 iG4 iG5 iG6 iG7 iG8 iG9 d_sc d_F F_sc L F_faith hplaq
+LEAN_RC=1

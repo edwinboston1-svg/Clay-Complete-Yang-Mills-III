@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged144.lean:15:17: error: Application type mismatch: The argument
+  hinv
+has type
+  ∀ (p : Plane4) (u : G), w p u⁻¹ = w p u
+but is expected to have type
+  ∀ (p : Plane4) (a u : G), w p (a * u * a⁻¹) = w p u
+in the application
+  halfW_gaugeBot hinv
+LEAN_RC=1

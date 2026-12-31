@@ -1,0 +1,9 @@
+RhombusFnForged122.lean:20:24: error: Application type mismatch: The argument
+  hs
+has type
+  |s| < τ2
+but is expected to have type
+  |s| < τ
+in the application
+  gFun_mul_I hS ho4 x k hs
+LEAN_RC=1

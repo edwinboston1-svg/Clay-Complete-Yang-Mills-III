@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SlabTwoSliceReduction4D/SlabTwoSliceReduction4DForged1.lean:41:55: error: Application type mismatch: The argument
+  hF_loc
+has type
+  ∀ (U₁ U₂ : Link4D (cons4 L Ms) → G), (∀ (e : Link4D (cons4 L Ms)), slabClosed a (w + 1) e → U₁ e = U₂ e) → F U₁ = F U₂
+but is expected to have type
+  ∀ (U₁ U₂ : Link4D (cons4 L Ms) → G), (∀ (e : Link4D (cons4 L Ms)), slabClosed a w e → U₁ e = U₂ e) → F U₁ = F U₂
+in the application
+  ymExpect4D_mul_slab_eq G hs β a hw1 hwL hH hF hH_ext hF_loc
+LEAN_RC=1

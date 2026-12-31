@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FixedOctaveSmallFieldTruncationAndCoulombAF4D/FixedOctaveSmallFieldTruncationAndCoulombAF4DForged4.lean:115:12: error: Application type mismatch: The argument
+  hβc_nonneg
+has type
+  0 ≤ β_cross
+but is expected to have type
+  2 * faithfulOneLoopSlope su2F ≤ β_cross
+in the application
+  @fosc_master_hLat_af_sc_and_hv_floor_of_smallField_laplace (SUNGroup 2) (SUNGroup 2) inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance inferInstance inferInstance su2L 2 su2F su2L rfl 1 one_pos 2
+    inferInstance id (fun x x_1 ↦ 1) β_cross hβc_nonneg
+LEAN_RC=1

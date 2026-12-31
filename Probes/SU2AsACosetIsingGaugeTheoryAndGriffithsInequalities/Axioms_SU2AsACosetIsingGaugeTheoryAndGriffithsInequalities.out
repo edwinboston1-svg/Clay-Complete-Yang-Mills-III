@@ -1,0 +1,10 @@
+'Aperanton.SU2AsACosetIsingGaugeTheoryAndGriffithsInequalities.coset_sum_eq_ising' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2AsACosetIsingGaugeTheoryAndGriffithsInequalities.griffiths_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2AsACosetIsingGaugeTheoryAndGriffithsInequalities.griffiths_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

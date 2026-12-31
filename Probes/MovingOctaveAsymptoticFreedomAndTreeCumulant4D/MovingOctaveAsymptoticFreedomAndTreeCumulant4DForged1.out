@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MovingOctaveAsymptoticFreedomAndTreeCumulant4D/MovingOctaveAsymptoticFreedomAndTreeCumulant4DForged1.lean:39:73: error: Application type mismatch: The last
+  hr_pos
+argument has type
+  0 < r
+but is expected to have type
+  r ≤ movingOctaveRadiusCap ℓ_conf M₁
+in the application
+  movingOctaveSel_spacing_and_log_window hℓ hM₁ q_uv hr_pos hr_pos
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1227t2: built with 3 other module(s) by one lake build of 2026-12-27, landed at HEAD 2abccd2fc9 (build_tie_0822.out)
+CB_RC=0 (lake build of 4 targets)
+18146:✔ [10120/10127] Built Aperanton.EndTheoremWithTheRowsOfTheTargetInSight4D (582s)
+18230:Build completed successfully (10466 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim, on the built module: M2 OK forged_body_is_the_statement: errors=1 type mismatches=1 other messages=0, LEAN_RC=1
+a root file with the lines of all 4 built modules (2935 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.tie_0822.out); roots of HEAD left out because they have no compiled file here: 0 
+EndTheoremWithTheRowsOfTheTargetInSight4D: probe LEAN_RC=0, 9 questions, 9 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

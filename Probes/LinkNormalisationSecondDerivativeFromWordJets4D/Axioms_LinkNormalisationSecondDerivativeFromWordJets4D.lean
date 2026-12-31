@@ -1,0 +1,7 @@
+import Aperanton.LinkNormalisationSecondDerivativeFromWordJets4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LinkNormalisationSecondDerivativeFromWordJets4D.hasDerivAt_re_trace_mul_const
+#print axioms Aperanton.LinkNormalisationSecondDerivativeFromWordJets4D.hasDerivAt_charPlaq_mul_right
+#print axioms Aperanton.LinkNormalisationSecondDerivativeFromWordJets4D.card_mul_deriv_deriv_log_linkNorm_of_word_jets

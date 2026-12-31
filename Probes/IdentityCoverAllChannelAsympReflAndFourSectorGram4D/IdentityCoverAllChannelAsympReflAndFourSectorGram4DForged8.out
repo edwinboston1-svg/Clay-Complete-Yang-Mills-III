@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverAllChannelAsympReflAndFourSectorGram4D/IdentityCoverAllChannelAsympReflAndFourSectorGram4DForged8.lean:122:67: error: Application type mismatch: The argument
+  hall
+has type
+  1 ≤ ℓ_conf → Layer3BIdentityCoverAllChanReflMinimalAtLatticeLimitHyp su2IsCompactConnectedSimpleLieGroup F_sc ℓ_conf
+but is expected to have type
+  Layer3BIdentityCoverAllChanReflMinimalAtLatticeLimitHyp su2IsCompactConnectedSimpleLieGroup F_sc ℓ_conf
+in the application
+  clayComplete4D_of_simplyConnected_allChanReflMinimal su2IsCompactConnectedSimpleLieGroup F_sc hplaq hcR hℓ hβ_sc₀
+    hδ_sc_lo hδ_sc_zero hcold_sc (fun {M₁} [NeZero M₁] ↦ hlayer2A_span) hall
+LEAN_RC=1

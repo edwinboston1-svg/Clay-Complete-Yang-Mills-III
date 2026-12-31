@@ -1,0 +1,52 @@
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.BoundedSecond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.sum_sq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.cell_le_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.abs_second_dev_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.boundedSecond_plaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.boundedSecond_own' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.cost_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.small_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.boundedSecond_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.lineNumber_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.valueEnergy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.boundedSecond_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.meanSite_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.meanValue_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.eventually_abs_second_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.abs_second_derivative_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryTermOfTheBlockPotentialHasSecondDerivativesBoundedFromBothSides4D.abs_second_derivative_density_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

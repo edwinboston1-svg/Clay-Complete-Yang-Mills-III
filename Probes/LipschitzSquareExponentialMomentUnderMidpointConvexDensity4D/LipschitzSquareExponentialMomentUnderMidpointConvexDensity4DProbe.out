@@ -1,0 +1,7 @@
+'Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.boxProbExpect_exp_abs_sq_sub_secondMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.condMeanV_succ_exp_abs_sq_sub_secondMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

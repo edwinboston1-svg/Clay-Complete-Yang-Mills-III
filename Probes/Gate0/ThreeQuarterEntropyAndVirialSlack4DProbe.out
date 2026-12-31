@@ -1,0 +1,6 @@
+'k1_threeQuarter_singleton_sixteenth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k2_threeQuarter_zero_weight_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k3_su2_threeQuarter_entropy_eventually_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k4_oneSided_slack_const_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k5_meanField_nu1_violates_linear_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

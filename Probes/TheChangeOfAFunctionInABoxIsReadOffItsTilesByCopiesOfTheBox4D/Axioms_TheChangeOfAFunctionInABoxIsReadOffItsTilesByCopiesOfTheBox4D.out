@@ -1,0 +1,98 @@
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.rise_getD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.fall_getD' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.excursion_getD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.repeats_getD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.tentHeight' does not depend on any axioms
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.wordHeight_allCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.isoMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.isoMap_fit' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.InHalf' does not depend on any axioms
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.halfShift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.tent_on_half' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.ringHeight_allCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.InCopy' does not depend on any axioms
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.copyMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.pullBack_run_on_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.NearSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.BoxExchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.innerBox' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.mem_of_pullBack_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.inHalf_of_within' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.inHalf_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.exists_inHalf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.halfStart' does not depend on any axioms
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.within_halfStart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.val_of_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.card_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.mem_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.within_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.inCopy_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.onCopies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.onCopies_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.onCopies_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.inCopy_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.copy_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.one_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.copies_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D.abs_sub_le_tiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

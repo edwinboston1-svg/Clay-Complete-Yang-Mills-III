@@ -1,0 +1,40 @@
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.projected_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.reflectedPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.reflectedPair_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.reflectedPair_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.reflectedPair_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.slope_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.magnetic_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.arc_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.density_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D.arc_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

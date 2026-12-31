@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PlaquetteSetLargeFieldBoundAllClasses4D/Forged_PlaquetteSetLargeFieldBoundAllClasses4D.lean:23:2: error: Type mismatch
+  wilsonProb4D_plaquetteSet_rough_le_pow n hN n' hn' hs hs_conj hs_inv hmax hW h1W hm hβ P hP hε
+has type
+  wilsonProb4D G s β N {U | ∀ p ∈ P, δ ≤ s 1 - s (plaquetteHolonomy4D U p)} ≤
+    (((probHaar G) W).toReal⁻¹ ^ 16 * Real.exp (-(β * δ / 4))) ^ ((P.card + 23) / 24)
+but is expected to have type
+  wilsonProb4D G s β N {U | ∀ p ∈ P, δ ≤ s 1 - s (plaquetteHolonomy4D U p)} ≤
+    (((probHaar G) W).toReal⁻¹ ^ 16 * Real.exp (-(β * δ / 4))) ^ P.card
+LEAN_RC=1

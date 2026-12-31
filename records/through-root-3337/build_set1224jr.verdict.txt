@@ -1,0 +1,7 @@
+the set 1224jr: the build of the module of 2026-12-27 00:54:12 at HEAD daed28634c; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D)
+18196:✔ [10619/10619] Built Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D (32s)
+18197:Build completed successfully (10619 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2903 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224jr.out)
+NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D: probe LEAN_RC=0, 87 questions, 87 answers, 85 with every axiom inside [propext, Classical.choice, Quot.sound], 2 with no axiom

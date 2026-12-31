@@ -1,0 +1,8 @@
+the set 1215sab: the root build of 2026-12-15 21:42:17 at HEAD 43703322da plus the modules and their root lines
+CB_RC=0
+37058:✔ [10676/10677] Built Aperanton (22s)
+37059:Build completed successfully (10677 jobs).
+error lines in the build: 0
+root 1384, SlopeAtTheBarFromTheSizesOfTheTwoTotalsOffTheDial4D: 33145:✔ [9749/10677] Built Aperanton.SlopeAtTheBarFromTheSizesOfTheTwoTotalsOffTheDial4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

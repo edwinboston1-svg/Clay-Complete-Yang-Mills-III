@@ -1,0 +1,10 @@
+import Aperanton.SameBoxPowerBoundForTheRisingWilsonSlope4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SameBoxPowerBoundForTheRisingWilsonSlope4D.trace_shift
+#print axioms Aperanton.SameBoxPowerBoundForTheRisingWilsonSlope4D.all_copies
+#print axioms Aperanton.SameBoxPowerBoundForTheRisingWilsonSlope4D.layer_shift
+#print axioms Aperanton.SameBoxPowerBoundForTheRisingWilsonSlope4D.same_box
+#print axioms Aperanton.SameBoxPowerBoundForTheRisingWilsonSlope4D.su2_slope
+#print axioms Aperanton.SameBoxPowerBoundForTheRisingWilsonSlope4D.defect_floor

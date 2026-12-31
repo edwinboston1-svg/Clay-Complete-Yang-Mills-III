@@ -1,0 +1,13 @@
+'Aperanton.WeightedContractionOfTheStapledAverage4D.exists_grad_stapAvg_sub_eq_centredReadR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedContractionOfTheStapledAverage4D.sum_block_links_eq_blockLinkSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedContractionOfTheStapledAverage4D.exists_grad_wNormSq_stapAvg_sub_le_dbl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedContractionOfTheStapledAverage4D.exists_grad_wNormSq_stapAvg_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

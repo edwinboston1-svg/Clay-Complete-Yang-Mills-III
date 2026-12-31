@@ -1,0 +1,5 @@
+'probe_localCarrierLogRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_card_boxPlaqs4D_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_unitary_plaqDeficit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_quartic_sixteenth_vs_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

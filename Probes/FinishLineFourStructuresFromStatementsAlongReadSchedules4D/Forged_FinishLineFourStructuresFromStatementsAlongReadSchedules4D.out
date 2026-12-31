@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FinishLineFourStructuresFromStatementsAlongReadSchedules4D/Forged_FinishLineFourStructuresFromStatementsAlongReadSchedules4D.lean:73:2: error: Type mismatch
+  not_condPlanarSquareBox_at_every_divergent_schedule L_sc F_sc hplaq hℓ
+has type
+  ¬∀ {M₁ : ℕ} [inst : NeZero M₁] (K : ℕ → ℕ) (β_sc : ℕ → ℝ),
+      Tendsto K atTop atTop → Tendsto β_sc atTop atTop → SpanningCutSetCondPlanarSquareBoxHyp L_sc F_sc hℓ M₁ K β_sc
+but is expected to have type
+  ∀ (K : ℕ → ℕ) (β_sc : ℕ → ℝ),
+    Tendsto K atTop atTop → Tendsto β_sc atTop atTop → SpanningCutSetCondPlanarSquareBoxHyp L_sc F_sc hℓ M₁✝ K β_sc
+the following variables have been introduced by the implicit lambda feature
+  M₁✝ : ℕ
+  inst✝ : NeZero M₁✝
+you can disable implicit lambdas using `@` or writing a lambda expression with `{}` or `[]` binder annotations.
+LEAN_RC=1

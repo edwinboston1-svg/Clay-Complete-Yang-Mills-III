@@ -1,0 +1,16 @@
+'Aperanton.AtEveryOutsideTheFieldOfAStepIsOneFieldAtARateThatReadsTheRowsAlone4D.StepActionTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepIsOneFieldAtARateThatReadsTheRowsAlone4D.OneUpToATurnTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepIsOneFieldAtARateThatReadsTheRowsAlone4D.two_bound_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepIsOneFieldAtARateThatReadsTheRowsAlone4D.two_pairs_one_two_of_plaquettes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepIsOneFieldAtARateThatReadsTheRowsAlone4D.one_field_two_at_every_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

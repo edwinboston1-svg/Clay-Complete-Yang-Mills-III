@@ -1,0 +1,11 @@
+import Aperanton.AllMixedOrdersOfTheRepeatedFourBondRowsAtTheWilsonEndpoint4D
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.sixUp_iff
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.exact_cost
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.all_small
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.deep_small
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.gram_radius
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.ordered_gram
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.price_small
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.radius_ineq
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.absorbed
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.endpoint_of_sixUp

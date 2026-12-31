@@ -1,0 +1,7 @@
+the set 1223hd: the build of the module of 2026-12-23 07:54:26 at HEAD dd6e90164d, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D)
+9104:✔ [9167/9167] Built Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D (17s)
+9105:Build completed successfully (9167 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2222 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1223hd.out)
+ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D: no probe and no forged claim were run.

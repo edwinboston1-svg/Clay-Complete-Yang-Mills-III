@@ -1,0 +1,112 @@
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.Close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.abs_linePull_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.sum_blockWeight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.stepGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.linkLaw_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.frameDensity_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.towerDensity_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.effWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.effWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.effWeight_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.linePull_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.gain_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.gain_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.abs_gain_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.measurable_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.towerMean_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.abs_log_sub_log_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.squash' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.squash_width_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.squash_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.exp_eq_squash' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.abs_log_mean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.effWeight_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.ShortPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.abs_mixed_log_effWeight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.effWeight_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.circ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.sq_norm_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.sq_norm_circ_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.norm_circ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.norm_circ_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.circ_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.imag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.exists_imag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.exists_circ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerWithASideForEachStep4D.su2_shortPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

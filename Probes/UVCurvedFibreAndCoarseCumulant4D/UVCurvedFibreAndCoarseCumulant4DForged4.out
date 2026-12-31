@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedFibreAndCoarseCumulant4D/UVCurvedFibreAndCoarseCumulant4DForged4.lean:49:2: error: Type mismatch
+  (pyrCollarOsc_and_goodEvent_deviation_le G hs aSeq β₀ z hF hF_loc V ω).right.right.right G_good hG_meas hB_nn hε_nn
+    hF_bdd hgood
+has type
+  |pyrCondExpect G s aSeq β₀ M r R z F V ω - iterCondExpect G s aSeq β₀ (cube4 M) r F V| ≤
+    ε_osc + 2 * B_raw * iterTrajExpect G s aSeq β₀ (cube4 M) r V (G_goodᶜ.indicator fun x ↦ 1)
+but is expected to have type
+  |pyrCondExpect G s aSeq β₀ M r R z F V ω - iterCondExpect G s aSeq β₀ (cube4 M) r F V| ≤
+    ε_osc + B_raw * iterTrajExpect G s aSeq β₀ (cube4 M) r V (G_goodᶜ.indicator fun x ↦ 1)
+LEAN_RC=1

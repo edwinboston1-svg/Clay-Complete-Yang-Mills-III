@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HilbertSchmidtThermalShift4D/HilbertSchmidtThermalShift4DProbe.lean:16:17: error(lean.unknownIdentifier): Unknown identifier `ContUnitaryRep`
+
+Note: It is not possible to treat `ContUnitaryRep` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HilbertSchmidtThermalShift4D/HilbertSchmidtThermalShift4DProbe.lean:35:17: error(lean.unknownIdentifier): Unknown identifier `ContUnitaryRep`
+
+Note: It is not possible to treat `ContUnitaryRep` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+LEAN_RC=1

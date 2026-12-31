@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedPyramidAndBoxCumulant4D/UVCurvedPyramidAndBoxCumulant4DForged2.lean:41:13: error: Application type mismatch: The argument
+  hr_bad
+has type
+  0 ≤ r
+but is expected to have type
+  1 ≤ r
+in the application
+  pyrCondExpect_sub_eq_intervalIntegral_collarCov G hs aSeq β₀ hr_bad
+LEAN_RC=1

@@ -1,0 +1,12 @@
+Sets 1227rec973, 2026-12-27, manual continuation. Shared leanslot rec973-cell-entry.
+Root base 6fc071eaf3591e5fad5731dc3b52b1de67fad7b3, 2961 imports.
+CB_RC=0 (lake build Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D Aperanton.SixStaplesAtEveryOutsideOfAFreeWilsonWindow4D)
+18207:✔ [10491/10492] Built Aperanton.SixStaplesAtEveryOutsideOfAFreeWilsonWindow4D (39s)
+18208:✔ [10492/10492] Built Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D (50s)
+18209:Build completed successfully (10492 jobs).
+Build errors 0. Warnings naming either module 0.
+Joined.lean exact base import list followed by both modules (2963 imports), LEAN_RC=0, errors 0.
+WilsonPredictableEntropyAndTheExactInnerPressure4D: probe LEAN_RC=0, 31 questions, 31 answers inside [propext, Classical.choice, Quot.sound].
+SixStaplesAtEveryOutsideOfAFreeWilsonWindow4D: probe LEAN_RC=0, 5 questions, 5 answers inside [propext, Classical.choice, Quot.sound].
+Forged.lean on the built imports LEAN_RC=1, two errors. Omitting the inner square root gives a type mismatch at growing_head_entropy. Increasing the requested rate by one in six_at_every_outside fails at the original rate hypothesis.
+Independent whole-source check retry3.lean on these proofs and the two older form modules LEAN_RC=0, 99 reports. All but private Plane use only propext, Classical.choice and Quot.sound. Plane uses no axioms.

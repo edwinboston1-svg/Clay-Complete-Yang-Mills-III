@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D/IdentityCoverShellCovWardLimitAndOPEDefectDischarge4DForged4.lean:75:35: error: Application type mismatch: The argument
+  hz_nn
+has type
+  0 ≤ euclidNorm4 z
+but is expected to have type
+  euclidNorm4 z ≤ 1
+in the application
+  gball_ope_defect_of_symMidpoint_and_cellLip G s β E_ope x₀ z u_L u_R hz_pos hz_nn
+LEAN_RC=1

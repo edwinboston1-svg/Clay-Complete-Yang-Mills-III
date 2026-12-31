@@ -1,0 +1,8 @@
+SignedCancellationBetweenSuccessiveWilsonBoxesAlongTheTwoLoopSteps4D. start 2026-12-25 22:56:53 at 73aba14e77
+CB_RC=0 (lake build Aperanton.SignedCancellationBetweenSuccessiveWilsonBoxesAlongTheTwoLoopSteps4D)
+✔ [10527/10527] Built Aperanton.SignedCancellationBetweenSuccessiveWilsonBoxesAlongTheTwoLoopSteps4D (19s)
+Build completed successfully (10527 jobs).
+2689 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs11.out)
+Axiom probe LEAN_RC=0. 31 answers. 31 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs11.fg.lean.
+SHA256 e9e6065af8942c8f7065d3543f295ae705dbd7d13ac4030abeb654906260480a

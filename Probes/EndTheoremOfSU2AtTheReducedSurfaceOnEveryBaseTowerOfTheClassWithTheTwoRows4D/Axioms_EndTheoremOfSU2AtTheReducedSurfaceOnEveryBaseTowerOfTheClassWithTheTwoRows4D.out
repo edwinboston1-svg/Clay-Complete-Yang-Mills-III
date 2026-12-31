@@ -1,0 +1,21 @@
+'Aperanton.EndTheoremOfSU2AtTheReducedSurface4D.centredShiftScale_idcRawField_exponent_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2AtTheReducedSurface4D.kroneckerThetaSign_nonTag_curvQuad_0123' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2AtTheReducedSurface4D.canonicalReflWiredPUV_loopPoly_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2AtTheReducedSurface4D.fourKindTower_curvDiff_floor_at_exponents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2AtTheReducedSurface4D.ReducedEveryLimitConjunctsOfTheTowerAtScheduleLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2AtTheReducedSurface4D.su2_reducedTowerStatement_of_three_carries_on_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2AtTheReducedSurface4D.su2_complete_of_cold_schedule_frequent_steps_and_reduced_statements_on_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

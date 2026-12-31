@@ -1,0 +1,10 @@
+'Aperanton.PuncturedRingChartEquipartitionProbe.su2_flat_in_softGoodExterior_prsbBottleneck_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionProbe.uvWindow_pyramid_height_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionProbe.even_chartBox_first_and_secondMoment_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

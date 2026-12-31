@@ -1,0 +1,8 @@
+the set 1220wt50: the root build of 2026-12-20 02:51:22 at HEAD 834ec260a9 plus the module and its root line
+CB_RC=0
+37105:✔ [10943/10944] Built Aperanton (22s)
+37106:Build completed successfully (10944 jobs).
+error lines in the build: 0
+root 1651, ConditionalCovarianceAndEndpointProductOfTheBlockedWilsonResponse4D: 37104:✔ [10942/10944] Built Aperanton.ConditionalCovarianceAndEndpointProductOfTheBlockedWilsonResponse4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

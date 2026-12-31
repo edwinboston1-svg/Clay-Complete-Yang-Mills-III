@@ -1,0 +1,8 @@
+the set 1218uw: the root build of 2026-12-18 21:08:01 at HEAD b7a55df6e1 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10791/10792] Built Aperanton (25s)
+37106:Build completed successfully (10792 jobs).
+error lines in the build: 0
+root 1499, OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D: 37104:✔ [10790/10792] Built Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D (29s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 26 questions, 26 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

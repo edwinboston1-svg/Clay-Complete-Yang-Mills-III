@@ -1,0 +1,5 @@
+Paper SHA256 6b8f468150a9bb7a32b0e143fe0557d16f03265dd230a184192a4908a48cb8d2
+Patch arithmetic 22742/2325 722/1395 53899/2500 lower exponent using 22/7 2641051/660000 quarter threshold refused
+Posterior identities and compensator inequalities on exact mesh 9801
+Tangent checks at 80 digits 38025 unsmoothed slope control refused
+Nested ball clearance and scale ratio 4096..239999

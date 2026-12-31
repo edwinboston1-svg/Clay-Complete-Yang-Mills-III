@@ -18,7 +18,7 @@ four zero-`sorry`, zero-custom-`axiom` theorem families (`ILWA1`–`ILWA4`):
   Reduction for `#26`):**
   1. `latWardCloverDefect` & `latRenormSymDivStress_iso_aniso_trace_decomp` (`W = 0`):
      Decomposes `latRenormSymDivStress` pointwise on every link configuration `U` into isotropic
-     symmetric plaquette divergence `a⁻¹ * Z_2pp_diag * latSymDivStress`, off-diagonal anisotropy
+     symmetric plaquette divergence `a⁻¹ * Z_2pp_diag * latSymDivStressCov`, off-diagonal anisotropy
      symmetric difference, and `0^{++}` trace-mixing gradient (cancelling `c_trace_sub`
      identically).
   2. `latRenormSymDivStress_schwinger_contact_and_offDiag_clover_eq`:
@@ -79,6 +79,8 @@ Politzer 1973), and hypercubic reflection parity cancellation of odd Taylor mome
 set_option autoImplicit false
 
 namespace Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D
+
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
 
 open Filter Set Topology MeasureTheory Finset
 open scoped InnerProductSpace ComplexConjugate
@@ -178,7 +180,7 @@ def latWardCloverDefect
 
 /-- **`ILWA1a` (`latRenormSymDivStress_iso_aniso_trace_decomp` — zero open hypotheses):**
     Exact all-configuration algebraic decomposition of `latRenormSymDivStress` into:
-    1. isotropic symmetric plaquette divergence `a⁻¹ * P.Z_2pp_diag k * latSymDivStress`,
+    1. isotropic symmetric plaquette divergence `a⁻¹ * P.Z_2pp_diag k * latSymDivStressCov`,
     2. off-diagonal anisotropy symmetric difference across `μ ∈ Finset.univ.erase ν`, and
     3. `0^{++}` trace-mixing symmetric difference (with exact cancellation of `P.c_trace_sub k`). -/
 theorem latRenormSymDivStress_iso_aniso_trace_decomp
@@ -192,25 +194,25 @@ theorem latRenormSymDivStress_iso_aniso_trace_decomp
     (P : CurvatureRenormTower4D) (a : ℝ) (k : ℕ) (ν : Fin 4)
     (x : Site4D (cube4 (N_lat k))) (U : Link4D (cube4 (N_lat k)) → G) :
     latRenormSymDivStress C R_aux N_lat φ_0pp P a k ν x U =
-      a⁻¹ * P.Z_2pp_diag k * latSymDivStress C.wilsonPlaq ν x U +
+      a⁻¹ * P.Z_2pp_diag k * latSymDivStressCov C.wilsonPlaq ν x U +
       (2 * a)⁻¹ * (P.Z_2pp_off k - P.Z_2pp_diag k) *
         (∑ μ ∈ Finset.univ.erase ν,
-          (plaqStressTensorField C.wilsonPlaq μ ν (x + Pi.single μ 1) U -
-            plaqStressTensorField C.wilsonPlaq μ ν (x - Pi.single μ 1) U)) +
+          (plaqStressTensorFieldCov C.wilsonPlaq μ ν (x + Pi.single μ 1) U -
+            plaqStressTensorFieldCov C.wilsonPlaq μ ν (x - Pi.single μ 1) U)) +
       (8 * a)⁻¹ * P.Z_trace_mix k *
         (φ_0pp k (x + Pi.single ν 1) U - φ_0pp k (x - Pi.single ν 1) U) := by
   let f_st : Fin 4 → ℝ := fun μ ↦
-    plaqStressTensorField C.wilsonPlaq μ ν (x + Pi.single μ 1) U -
-      plaqStressTensorField C.wilsonPlaq μ ν (x - Pi.single μ 1) U
-  have hsym_div : latSymDivStress C.wilsonPlaq ν x U = (1 / 2 : ℝ) * ∑ μ : Fin 4, f_st μ := by
-    unfold latSymDivStress latSymDiffStress shiftSite4DBack
+    plaqStressTensorFieldCov C.wilsonPlaq μ ν (x + Pi.single μ 1) U -
+      plaqStressTensorFieldCov C.wilsonPlaq μ ν (x - Pi.single μ 1) U
+  have hsym_div : latSymDivStressCov C.wilsonPlaq ν x U = (1 / 2 : ℝ) * ∑ μ : Fin 4, f_st μ := by
+    unfold latSymDivStressCov latSymDiffStressCov shiftSite4DBack
     rw [← Finset.mul_sum]
     congr 1
     refine Finset.sum_congr rfl fun μ _ ↦ ?_
     dsimp only [f_st]
     rw [shiftSite4D_eq_add_single,
-      plaqStressTensorField_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv ν μ,
-      plaqStressTensorField_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv ν μ]
+      plaqStressTensorFieldCov_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv ν μ,
+      plaqStressTensorFieldCov_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv ν μ]
   have hsum_split : (∑ μ : Fin 4,
         (latticeChannelObs4D C R_aux N_lat φ_0pp P (embedTag4D (.stress2pp μ ν)) k
             (x + Pi.single μ 1) U -
@@ -276,7 +278,7 @@ private lemma continuous_latWardCloverDefect
       Continuous (latticeChannelObs4D C R_aux N_lat φ_0pp P (embedTag4D (.stress2pp μ ν)) k y) := by
     intro μ y
     refine (continuous_const.mul
-      (continuous_plaqStressTensorField C.continuous_wilsonPlaq μ ν y)).add ?_
+      (continuous_plaqStressTensorFieldCov C.continuous_wilsonPlaq μ ν y)).add ?_
     split_ifs
     · exact continuous_const.mul ((continuous_const.mul (hφ_cont k y)).sub continuous_const)
     · exact continuous_const
@@ -1806,7 +1808,7 @@ theorem spanningCutSet_clayComplete4D_of_simplyConnected_anomalyAndOPEKernel
     3. Positive deep-UV radius cap `0 < movingOctaveRadiusCap 1 2` and positive log constant
        `0 < movingOctaveBetaLogConst (sunFaithfulGaugeCarrier 2 _) 1 2 0 (2 * c₁) 0`;
     4. Exact off-grid midpoint inversion symmetry `symMidpointPairExpect ... (-w) =
-       symMidpointPairExpect ... w` on `SU3Group` `plaqStressTensorField` (`T_{01} × T_{01}`). -/
+       symMidpointPairExpect ... w` on `SU3Group` `plaqStressTensorFieldCov` (`T_{01} × T_{01}`). -/
 theorem su2_and_su3_ward_clover_and_shortDist_concrete
     {M r_pair : ℕ} [NeZero M]
     (P : CurvatureRenormTower4D) (a β : ℝ) (ν : Fin 4)
@@ -1817,11 +1819,11 @@ theorem su2_and_su3_ward_clover_and_shortDist_concrete
     (z_sites : Fin 2 → Site4D (cube4 M)) (x₀ w : Spacetime4) :
     latRenormSymDivStress su3GaugeCarrier su3GaugeCarrier.rep (fun _ ↦ M)
         (fun _ ↦ plaqCubeCellField su3GaugeCarrier.wilsonPlaq) P a 0 ν x U₃ =
-      a⁻¹ * P.Z_2pp_diag 0 * latSymDivStress su3GaugeCarrier.wilsonPlaq ν x U₃ +
+      a⁻¹ * P.Z_2pp_diag 0 * latSymDivStressCov su3GaugeCarrier.wilsonPlaq ν x U₃ +
       (2 * a)⁻¹ * (P.Z_2pp_off 0 - P.Z_2pp_diag 0) *
         (∑ μ ∈ Finset.univ.erase ν,
-          (plaqStressTensorField su3GaugeCarrier.wilsonPlaq μ ν (x + Pi.single μ 1) U₃ -
-            plaqStressTensorField su3GaugeCarrier.wilsonPlaq μ ν (x - Pi.single μ 1) U₃)) +
+          (plaqStressTensorFieldCov su3GaugeCarrier.wilsonPlaq μ ν (x + Pi.single μ 1) U₃ -
+            plaqStressTensorFieldCov su3GaugeCarrier.wilsonPlaq μ ν (x - Pi.single μ 1) U₃)) +
       (8 * a)⁻¹ * P.Z_trace_mix 0 *
         (plaqCubeCellField su3GaugeCarrier.wilsonPlaq (x + Pi.single ν 1) U₃ -
           plaqCubeCellField su3GaugeCarrier.wilsonPlaq (x - Pi.single ν 1) U₃) ∧
@@ -1832,11 +1834,11 @@ theorem su2_and_su3_ward_clover_and_shortDist_concrete
     0 < movingOctaveBetaLogConst (sunFaithfulGaugeCarrier 2 (by decide)) 1 2 0
       (2 * faithfulOneLoopSlope (sunFaithfulGaugeCarrier 2 (by decide))) 0 ∧
     symMidpointPairExpect SU3Group su3GaugeCarrier.wilsonPlaq β M r_pair x₀ a
-        (plaqStressTensorField su3GaugeCarrier.wilsonPlaq 0 1)
-        (plaqStressTensorField su3GaugeCarrier.wilsonPlaq 0 1) W₃ (-w) =
+        (plaqStressTensorFieldCov su3GaugeCarrier.wilsonPlaq 0 1)
+        (plaqStressTensorFieldCov su3GaugeCarrier.wilsonPlaq 0 1) W₃ (-w) =
       symMidpointPairExpect SU3Group su3GaugeCarrier.wilsonPlaq β M r_pair x₀ a
-        (plaqStressTensorField su3GaugeCarrier.wilsonPlaq 0 1)
-        (plaqStressTensorField su3GaugeCarrier.wilsonPlaq 0 1) W₃ w := by
+        (plaqStressTensorFieldCov su3GaugeCarrier.wilsonPlaq 0 1)
+        (plaqStressTensorFieldCov su3GaugeCarrier.wilsonPlaq 0 1) W₃ w := by
   have h1 := latRenormSymDivStress_iso_aniso_trace_decomp su3GaugeCarrier su3GaugeCarrier.rep
     (fun _ ↦ M) (fun _ ↦ plaqCubeCellField su3GaugeCarrier.wilsonPlaq) P a 0 ν x U₃
   have hcon_zero : spectatorLinkContactOp (sunGaugeCarrier 2 (by decide)).wilsonPlaq β (0 : Fin 2)
@@ -1878,7 +1880,7 @@ theorem su2_and_su3_ward_clover_and_shortDist_concrete
     linarith
   have h5 := (symMidpoint_diag_exact_even_and_oddTaylor_ope_bound SU3Group
     su3GaugeCarrier.wilsonPlaq β (M := M) (r_pair := r_pair) (K_ord := 0)).1
-    x₀ w a (plaqStressTensorField su3GaugeCarrier.wilsonPlaq 0 1) W₃
+    x₀ w a (plaqStressTensorFieldCov su3GaugeCarrier.wilsonPlaq 0 1) W₃
   exact ⟨h1, h2, hcap, hlog_c, h5⟩
 
 end

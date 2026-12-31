@@ -1,0 +1,114 @@
+Set 1229momfreshc1b15042. 2026-12-29T22:29:05-05:00. Root 3284. TheCorrelatedMomentsOfWilsonWallFailures4D
+Base at build d51be0b46e54437036a7e472438154a34543e298. Base at joined check d51be0b46e54437036a7e472438154a34543e298.
+Registry base d51be0b46e54437036a7e472438154a34543e298.
+FIFO leanslot codex-momfresh-c1b15042-work2. Acquired 2026-12-29T22:22:26-05:00. LEAN_NUM_THREADS=1.
+Inputs 3241 at 59cef422a298ef9e942e1b64473b71aba8e15c25 and 3243 at 8d426223412b8159f61aa2fd91af6982df598458.
+Imports 3247 at 6fea7c22328cd22919107f2fc775511d35e046d6 and 3248 at f8bd97780125cda70900a44fae823969df945453.
+Upstream 3250 at 7d1ed30f647d0cdce6df74ca9b1d4d8adcfed06d.
+Upstream 3251 at a6d070da12856b71cf86fd4fc86cd36c4b64a28a.
+Upstream 3259 at 1d2118f50ad0a76d01e82866334f99bb55c775af.
+Upstream 3267 at 09b9800e68eb2347e65d1716401ed9983f5cdcb1.
+Upstream 3268 at 5f315e60f529f073bc2f7fb95cab4d649cbfe55a.
+Direct import TheConditionalHazardsOfWilsonWallSurvival4D at b56fe3de28402ed96ce39434e11f419a6c80f99f.
+Upstream 3262 at 8500dd370549f6eee400111b03b2bb2cc83f1427.
+SHA256 relative to LEAN/aperanton
+90b93f1c48c4610eb0c5c700675038797e1df6e584f669acea512c548cc6f811 *Aperanton/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.lean
+a450579b4b6f977c687b6186e7663829dcff39ac80dd0ba002dc29186846c5f5 *.lake/build/lib/lean/Aperanton/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.olean
+267583b78769b0b7c12aeb9557c78e2b03436667eb4654e87dbd56b3f49a3d44 *Aperanton/TheCovariancePreservedAcrossAllFiveSignedWilsonWalls4D.lean
+b9a67bc8987904234adae2cada0b4336d3dc6b634fb0e1cb2190d21f63a54ec4 *.lake/build/lib/lean/Aperanton/TheCovariancePreservedAcrossAllFiveSignedWilsonWalls4D.olean
+29eb9470b2d91cc25f11d90bec67943ee6a20c0c35aa5c2635b65e84b68733e2 *Aperanton/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.lean
+351a71b5425d1c22d37ed2ac0f2c2f06f749838e3f6fcfb2cc61ba7eb1424b9e *.lake/build/lib/lean/Aperanton/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.olean
+1b9a13a1fb79d78e9edf08ddf6b4a9538a76e6f78266c1a0c9b4afebbae5d5c8 *Aperanton/TheSignedTimeDifferencesOnTheInitialFifthWilsonWall4D.lean
+9f066161c1b67e6e08bd955261571c12dd068f32ea62c3c40a7d388843f59068 *.lake/build/lib/lean/Aperanton/TheSignedTimeDifferencesOnTheInitialFifthWilsonWall4D.olean
+107e133fbba40dbcbb605536ead0df28caaea2ab25c98bfff76a1eea318dd55d *Aperanton/SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D.lean
+c87312ef2b67342373baf859b60511e26143587342750dd7829fa8dadee56af1 *.lake/build/lib/lean/Aperanton/SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D.olean
+bcca4a6a52d9d0a84c6ffc9cccaaeaea608337eb8b46e6305d8df8223a78dee8 *Aperanton/AnAbsoluteBudgetForWilsonExcursionsOnOneCommonFifthPassBlock4D.lean
+6f0ce9ff454d5591ccf3e085bdd0b4fc650479775fd8756530ef25b3ac5bea17 *.lake/build/lib/lean/Aperanton/AnAbsoluteBudgetForWilsonExcursionsOnOneCommonFifthPassBlock4D.olean
+85ec03dd7753f0671b09672408e45d534dda6142932fc86e2f499835d9fa50da *Aperanton/TheCommonWilsonPredictionsAcrossChangesOfTheNormalizedTilt4D.lean
+ff6c0d86ce4f0ed97afbf52d1758da8c334a5446dc3d90e72fb96ccc9f771694 *.lake/build/lib/lean/Aperanton/TheCommonWilsonPredictionsAcrossChangesOfTheNormalizedTilt4D.olean
+9c9ca7d56d899a7469ae404d4249440e37b4ac7cb743fc43b2f46615354c17ca *Aperanton/TheConditionalCostOfReversalsInTheWilsonBand4D.lean
+0cac40cd56c2e18ebc65e9eb567639ad06d13c153f06fcad588f458ca4ab6eac *.lake/build/lib/lean/Aperanton/TheConditionalCostOfReversalsInTheWilsonBand4D.olean
+076d1716eb9a8673e58a49bb2400bd133d591b3804f8375d05ec1b0183a86416 *Aperanton/TheFailureProbabilityOfAReplacementWilsonWall4D.lean
+f3abe2c4b0ed41e46574ab10fa765ed51c9ab603a776ac214e994afa6ed3bf13 *.lake/build/lib/lean/Aperanton/TheFailureProbabilityOfAReplacementWilsonWall4D.olean
+d2e21d08f9c0c35658a1d11aedfa38c46cacdb906a11769093d2e694a6ad2e9a *Aperanton/HalfAnchorFailuresUnderTheNormalizedWilsonRedraw4D.lean
+ca4cbfd5ea53a1129924c26433c63b772dee00d8b9fa5851a5fa274fc34809a8 *.lake/build/lib/lean/Aperanton/HalfAnchorFailuresUnderTheNormalizedWilsonRedraw4D.olean
+acc8d5d3102ddc1c2b88b36464157141b4e9fb9c7808c581913228687fd5be2d *Aperanton/SignedCovarianceOfTheFirstWilsonFailure4D.lean
+f16672f43faa45c1278e7a86f7e93f8ab16231a7dc60a6e573e5a5e213530304 *.lake/build/lib/lean/Aperanton/SignedCovarianceOfTheFirstWilsonFailure4D.olean
+164b089e3cc9115b7c722cd94cc91029e9e5a1e70c4a982a3ef7681707e7df9f *Aperanton/TheConditionalHazardsOfWilsonWallSurvival4D.lean
+545512715c5edd88090a480da6e83d0c6379b38a81d40b9cee924b083e5cf0d1 *.lake/build/lib/lean/Aperanton/TheConditionalHazardsOfWilsonWallSurvival4D.olean
+13ece8743e6cfdd58b99a3ad4db4f3ec98652fcffcba3df9bd11857542bab450 *Aperanton/TheCorrelatedMomentsOfWilsonWallFailures4D.lean
+3adb5e378161c29bd6331593c4215023396b35f3ac374512f6b53d242a7056c9 *.lake/build/lib/lean/Aperanton/TheCorrelatedMomentsOfWilsonWallFailures4D.olean
+9bb816557529ac159d14d18afdc26fe90fca22ff80dd7d4636a6a8fb55deb285 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/build.out
+bfe3318b13a3f43f40fa0316b793dd4b4546ac156af175de3d99e1c5deb2efe6 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/source
+716c750954d895b5982c41955cfe485fd3fb8f68e4cfa35d8f1c6781fd550a98 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/parents
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/mp4.out
+Isolated source mp4. LEAN_RC=0. Target CB_RC=0.
+✔ [10743/10743] Built Aperanton.TheCorrelatedMomentsOfWilsonWallFailures4D (22s)
+Build completed successfully (10743 jobs).
+LAKE_RC=0
+All 3284 imports together. LEAN_RC=0.
+5b90f0c7b4b0388258f031467333f71c318c62eb505e17c55729476395228542 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/base.lean
+9226d6d899882b5b2e219e8087f81a851864ce3c1b200db3917f8283ce688ea7 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/joined.out
+6 theorems, 2 definitions and 442 inherited names. All 450 replies limited to propext, Classical.choice, Quot.sound or none. LEAN_RC=0.
+Check the original joint fifth and the full pinned mixed matrix on repeated terminal occurrences.
+Check zero-loss and two equal losses including the two off-diagonal terms.
+All four examples checked in specialization. LEAN_RC=0.
+Exact inputs and altered controls in STDLIB/build/aperanton/momfresh_1229_c1b15042.
+12 matching declarations accepted. LEAN_RC=0. One mismatch per altered application. LEAN_RC=1.
+Each original statement must elaborate. Each alteration must cause a single type mismatch at its predicted application.
+1. moments change ∑ j ∈ J, C i j to ∑ j ∈ J, C i i
+2. moments change min (m i) (m j) to m i * m j
+3. moments change m i + m j - 1 to m i + m j
+4. dual_price change 0 ≤ D V ∧ to 0 ≤ D V + 1 ∧
+5. dual_price change 2*r*m - r^2*s to 2*r*m + r^2*s
+6. ratio_charge change max 0 (wallSignal to max 1 (wallSignal
+7. ratio_charge change let c := m^2/s to let c := m/s
+8. ratio_charge change 5*b*c ≤ 2*D to 5*b*c ≤ D
+9. ratio_charge change Z ≤ p*b*(1-c) to Z ≤ p*b*c
+10. ratio_charge change 3*m^2 < s to 4*m^2 < s
+11. ratio_charge change c < 1/3 to c < 1/4
+12. ratio_charge change let s := average β t Y v to let s := average β t Y u
+
+Eight explicit unfolding pairs. Reject changed joint denominator, held pin denominator, tilt time, fastened normalizer, clipping coefficient, pretrial record, occurrence index and tariff coefficient. Require exactly one mismatch per application.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:67:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:78:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:89:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:101:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:113:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:130:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:147:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:164:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:181:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:198:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:215:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean:232:20: error: Type mismatch
+8 explicit unfolding controls accepted. LEAN_RC=0. 8 mismatches refused at the applications. LEAN_RC=1.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/changedLaw.lean:76:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/changedLaw.lean:95:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/changedLaw.lean:114:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/changedLaw.lean:127:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/changedLaw.lean:139:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/changedLaw.lean:147:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/changedLaw.lean:154:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/changedLaw.lean:162:17: error: Type mismatch
+87e85bfe792d1d697cb0220a2b42efbcca5901fb5ab2f2f956094272b4e4be06 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/controls.plan
+00666df325c0d387ea6b490dbbb98e052b1629aed0e8c9a8a1592033d9476eb1 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/good.out
+74e641f0d980c7d10dcf9eaa78cd89179ce707575f8499acfbabc4d747c1e24d */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.lean
+7c3e8076763ca1ae9e970241783f06bd74536d4f9b29474328c1f46d43024463 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/forged.out
+0d3bbab7ad40e80faa057d36ac3f7f05f99f85037e3fbcad2beb954cebc8277d */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/correctLaw.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/correctLaw.out
+ddfe961696dd58badb66cdc9ca0ffb95f07253d78f7829e0e4f2b0a950a47a94 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/changedLaw.lean
+0f36351ea4f25cc4bfd497d01270475fbdaddf65751f2d38753030fed7f2f14e */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/changedLaw.out
+8e842158b9669c1a42ab1706b7956a1fcde13fa1a45ed59429a2f4cb85949b0b */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/specialization.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/specialization.out
+48c2a45190f4e0bb3262e74251c51ca0d2c4ccde7c07b360ebd2e5a2340bacbe */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/probe.lean
+aaca5badcb5ee07d77f80ac3c3f68e0dd8493c382a0444ae844b0b35f229b900 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/momfresh_1229_c1b15042/probe.out
+5 times the nonnegative anchor weight times the squared mean over second moment is bounded by twice the mean excursion tariff. The zero-loss contribution has the correct sign.
+Positive retained charge forces the ratio strictly below 1/3 at positive mean. All occurrences and both orders of every pair are included.
+The two remaining integrals, physical O(n) bound and mass gap are open.
+48c2a45190f4e0bb3262e74251c51ca0d2c4ccde7c07b360ebd2e5a2340bacbe *LEAN/aperanton/Probes/TheCorrelatedMomentsOfWilsonWallFailures4D/Axioms_TheCorrelatedMomentsOfWilsonWallFailures4D.lean
+aaca5badcb5ee07d77f80ac3c3f68e0dd8493c382a0444ae844b0b35f229b900 *LEAN/aperanton/Probes/TheCorrelatedMomentsOfWilsonWallFailures4D/Axioms_TheCorrelatedMomentsOfWilsonWallFailures4D.out
+8e842158b9669c1a42ab1706b7956a1fcde13fa1a45ed59429a2f4cb85949b0b *LEAN/aperanton/Probes/TheCorrelatedMomentsOfWilsonWallFailures4D/Specialization_TheCorrelatedMomentsOfWilsonWallFailures4D.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c *LEAN/aperanton/Probes/TheCorrelatedMomentsOfWilsonWallFailures4D/Specialization_TheCorrelatedMomentsOfWilsonWallFailures4D.out

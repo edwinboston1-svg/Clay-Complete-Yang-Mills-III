@@ -1,0 +1,10 @@
+import Aperanton.TwoDifferentSkewPredictionsForEachSignedWilsonStrip4D
+#print axioms Aperanton.WilsonHaarContraction4D.DualPrediction.simultaneous
+#print axioms Aperanton.WilsonHaarContraction4D.DualPrediction.signed_identity
+#print axioms Aperanton.WilsonHaarContraction4D.DualPrediction.restored
+#print axioms Aperanton.WilsonHaarContraction4D.DualPrediction.residual_price
+#print axioms Aperanton.WilsonHaarContraction4D.DualPrediction.simultaneous_price
+#print axioms Aperanton.WilsonHaarContraction4D.DualPrediction.exact_cell
+#print axioms Aperanton.WilsonHaarContraction4D.DualPrediction.both_prices
+#print axioms Aperanton.WilsonHaarContraction4D.DualPrediction.source_rows
+#print axioms Aperanton.WilsonHaarContraction4D.DualPrediction.build_choice

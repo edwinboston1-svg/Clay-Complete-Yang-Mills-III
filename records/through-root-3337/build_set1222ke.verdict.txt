@@ -1,0 +1,7 @@
+the set 1222ke: the build of the module of 2026-12-22 21:23:27 at HEAD 869c75c35a; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.StencilOfCoarseFieldsAtAnExactFrameAndTheFramesOfItsClassicalPoints4D)
+18069:✔ [9996/9996] Built Aperanton.StencilOfCoarseFieldsAtAnExactFrameAndTheFramesOfItsClassicalPoints4D (18s)
+18070:Build completed successfully (9996 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2127 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222ke.out)
+StencilOfCoarseFieldsAtAnExactFrameAndTheFramesOfItsClassicalPoints4D: probe LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

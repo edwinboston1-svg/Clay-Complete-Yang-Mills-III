@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovariantStapledHessianWeld4D/Forged1.lean:24:2: error: Type mismatch
+  (covariant_walsh_fiber_curl_ge_two_normSq su2IsCompactConnectedSimpleLieGroup (fun x ↦ rfl) hX hfiber).right
+has type
+  2 * totalLieWalshNormSq su2IsCompactConnectedSimpleLieGroup X ≤ ∑ p, frobNorm (linPlaqCurl X p) ^ 2
+but is expected to have type
+  3 * totalLieWalshNormSq su2IsCompactConnectedSimpleLieGroup X ≤ ∑ p, frobNorm (linPlaqCurl X p) ^ 2
+LEAN_RC=1

@@ -1,0 +1,10 @@
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.cleanGroup_centered_reduction_on_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.multiplicativeRoughStep_split_bound_on_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.nestedRoughGroups_joint_contraction_on_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,10 @@
+root 1034, WalshRungTermsAndThePyramidMeanAtEveryExterior4D: the root build of 2026-12-10 02:56:32 at HEAD 61d5ebef77 plus the module, its root line, and the corrected docstring of root 1030's module
+CB_RC=0
+37140:✔ [10324/10327] Built Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D (19s)
+37141:✔ [10325/10327] Built Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D (44s)
+37142:✔ [10326/10327] Built Aperanton (16s)
+37143:Build completed successfully (10327 jobs).
+warning lines in the build that name the two modules: 0
+error lines in the build: 0
+scratch compile with the library's linter set (try 2): LEAN_RC=0, no error, no warning
+probe: LEAN_RC=0, 14 statements, every axiom set [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+'Aperanton.ClayCompleteJaffeWittenTarget4DProbe2.kat_master_synthesis_rung3_bridge_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4DProbe2.kat_master_synthesis_slope_bridge_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4DProbe2.kat_master_synthesis_monopole_peierls_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

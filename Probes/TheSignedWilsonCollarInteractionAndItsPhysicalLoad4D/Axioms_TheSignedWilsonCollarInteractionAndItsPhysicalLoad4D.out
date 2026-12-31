@@ -1,0 +1,270 @@
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.fromLeft' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.fromRight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.assembled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.on_record' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.edge_again' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.edge_jump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.edge_far_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.contact_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.oddError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.odd_posterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.odd_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.odd_normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.combinedError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.oddReading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.next_odd_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.fit_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.fit_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.oddWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.rawSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.signed_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.fluxSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.resolved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.no_scalar_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.interaction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.signed_interaction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.signedSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.record_31b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.schur_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.damp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.damp_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.damping_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.like_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.step_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.gamma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.signed_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.spanBack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.lengthAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.back_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.sum_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.step_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.scalar_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.radius' does not depend on any axioms
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.radius_succ' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.radius_step' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.radius_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.tested' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.start_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.fluxAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.priceAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.load_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.form_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.returnCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.scalar_24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.full_31b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.inner_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.signed_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.left_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.contact_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.schur_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.clip_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.full_separator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.common_history' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.filtered_history' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.first_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.first_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.inner_odd_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.scaled_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.scaled_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.physical_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.damping_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.necessary_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.equal_drop_damping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.bounded_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.uniform_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.insideJump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.inner_jumps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.inner_combined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.innerInteraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.projected_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.project_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.mixed_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.test_record' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.test_odd_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.response_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D.response_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,8 @@
+import Aperanton.SpatialTransferAndWedgeBoosts4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SpatialTransferAndWedgeBoosts4D.timeTransfer_injective
+#print axioms Aperanton.SpatialTransferAndWedgeBoosts4D.transfer_separated_from_vacuum
+#print axioms Aperanton.SpatialTransferAndWedgeBoosts4D.timeTransfer_ne_boostInvariant
+#print axioms Aperanton.SpatialTransferAndWedgeBoosts4D.boostInvariant_ne_normalized_transfer

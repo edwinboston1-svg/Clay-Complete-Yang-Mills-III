@@ -1,0 +1,8 @@
+the set 1220wt03: the root build of 2026-12-20 00:25:06 at HEAD 5a74497e06 plus the module and its root line
+CB_RC=0
+37105:✔ [10892/10893] Built Aperanton (16s)
+37106:Build completed successfully (10893 jobs).
+error lines in the build: 0
+root 1600, MicroscopicStiffnessAtArbitraryWilsonDepth4D: 37104:✔ [10891/10893] Built Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,8 @@
+SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D. start 2026-12-25 22:41:44 at ce7b1e18d5
+CB_RC=0 (lake build Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D)
+✔ [10526/10526] Built Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D (22s)
+Build completed successfully (10526 jobs).
+2686 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs10.out)
+Axiom probe LEAN_RC=0. 28 answers. 28 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs10.fg.lean.
+SHA256 b1f03920f19086277e02c2efb835cafb4d6f0d1aa96861dc430cf6ef2987bc71

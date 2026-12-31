@@ -1,0 +1,8 @@
+the set 1220tcm: the root build of 2026-12-20 07:07:25 -05:00 at HEAD 281b2d9293 plus the module and its root line
+CB_RC=0
+✔ [10976/10977] Built Aperanton (15s)
+Build completed successfully (10977 jobs).
+error lines in the build: 0
+root 1684, TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D: ✔ [10238/10238] Built Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 34 questions, 34 answers, 34 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

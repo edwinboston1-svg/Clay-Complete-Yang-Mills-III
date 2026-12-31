@@ -1,0 +1,130 @@
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.part_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.Mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.mid_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.mid_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.mid_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.mid_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.mid_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.mid_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.mid_mul_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends_le_of_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends_mul_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends_le_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends_le_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.ends_conj_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.four_inner_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second_sq_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second_sq_dist_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second_sq_dist_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.gibbsMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.continuous_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.weight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.gibbsMean_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.gibbsMean_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.gibbsMean_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.gibbsMean_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.gibbsMean_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.sq_gibbsMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.log_weight_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second_log_weight_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.gibbsMean_self_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

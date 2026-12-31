@@ -1,0 +1,15 @@
+import Aperanton.APrivateLinkVarianceFloorForTheSignedWilsonExchangeRows4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.tilt_floor
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.prediction
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.trace_test
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.private_cost
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.weighted_gram
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.signed_mask
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.discount
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.compressed_trace
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.no_strip_relation
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.improved_exchange
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.joint_after_private
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.signed_private
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateBond.endpoint_of_price

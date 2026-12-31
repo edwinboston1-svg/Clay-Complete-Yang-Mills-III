@@ -1,0 +1,17 @@
+import Aperanton.TheSecondInputOfTheExchangeFromTheFinestLevelDownToTheCoarsest4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.TwistedGap
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.TwistedGap.four_values
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.Good
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.good_of_free
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.coreOf
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.rimOf
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.Bowl
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.Bowls
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.continuousOn_finerLog
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.fourValuesHere_of_bowl
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.BallNumbers
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.forgetsHere_of_bowls
+#print axioms Aperanton.SecondInputFromTheFinestLevelDown4D.exchange_of_bowls

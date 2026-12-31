@@ -1,0 +1,6 @@
+import Aperanton.TreeLevelDimensionSixRemainderOfTheWilsonCellPerRung4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TreeLevelDimensionSixRemainderOfTheWilsonCellPerRung4D.sixteen_pow_mul_spacing
+#print axioms Aperanton.TreeLevelDimensionSixRemainderOfTheWilsonCellPerRung4D.cellDeficit_const_after_rungs

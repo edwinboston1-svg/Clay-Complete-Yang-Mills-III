@@ -1,0 +1,54 @@
+/-- If each conditional probability of a particular noisy word is within
+    eps of the same reference, a bounded site's projected shift is small.
+    Variable w is the pre-word mass and q is likelihood / reference. -/
+theorem projected_word {ι : Type*} (s : Finset ι) (w q x : ι → ℝ)
+    (eps M m : ℝ) (he : 0 ≤ eps) (he' : eps < 1) (hm : 0 ≤ M)
+    (hw : ∀ i ∈ s, 0 ≤ w i) (hn : ∑ i ∈ s, w i = 1)
+    (hq : ∀ i ∈ s, |q i - 1| ≤ eps)
+    (hx : ∀ i ∈ s, |x i - m| ≤ M)
+    (hc : ∑ i ∈ s, w i * x i = m) :
+    |(∑ i ∈ s, w i * q i * x i) / (∑ i ∈ s, w i * q i) - m| ≤
+      eps * M / (1 - eps) := by
+  have lower : 1 - eps ≤ ∑ i ∈ s, w i * q i := by
+    calc
+      _ = ∑ i ∈ s, w i * (1 - eps) := by rw [← sum_mul, hn, one_mul]
+      _ ≤ _ := by
+        apply sum_le_sum
+        intro i hi
+        exact mul_le_mul_of_nonneg_left (by linarith [(abs_le.mp (hq i hi)).1]) (hw i hi)
+  have hp : 0 < 1 - eps := sub_pos.mpr he'
+  have hpos := hp.trans_le lower
+  have identity :
+      (∑ i ∈ s, w i * q i * x i) - m * (∑ i ∈ s, w i * q i) =
+      ∑ i ∈ s, w i * (q i - 1) * (x i - m) := by
+    calc
+      _ = ((∑ i ∈ s, w i * q i * x i) - m * (∑ i ∈ s, w i * q i)) -
+              ((∑ i ∈ s, w i * x i) - m * (∑ i ∈ s, w i)) := by rw [hn, hc]; ring
+      _ = _ := by
+        simp only [mul_sum, ← sum_sub_distrib]
+        apply sum_congr rfl
+        intro i _
+        ring
+  rw [div_sub' _ _ _ hpos.ne', abs_div, abs_of_pos hpos]
+  apply le_trans _ (div_le_div_of_nonneg_left (mul_nonneg he hm) hp lower)
+  apply div_le_div_of_nonneg_right _ hpos.le
+  rw [identity]
+  apply le_trans (abs_sum_le_sum_abs _ _)
+  calc
+    _ ≤ ∑ i ∈ s, w i * eps * M := by
+      apply sum_le_sum
+      intro i hi
+      rw [abs_mul, abs_mul, abs_of_nonneg (hw i hi)]
+      exact mul_le_mul (mul_le_mul_of_nonneg_left (hq i hi) (hw i hi))
+        (hx i hi) (abs_nonneg _) (mul_nonneg (hw i hi) he)
+    _ = _ := by rw [← sum_mul, ← sum_mul, hn, one_mul]
+
+/-- Exact finite signed adjoint cancellation in the coarse face array. -/
+theorem corrected_gain {ι κ : Type*} (s : Finset ι) (t : Finset κ)
+    (k g : ι → ℝ) (chi : κ → ℝ) (d : κ → ι → ℝ) :
+    (∑ i ∈ s, (k i + ∑ a ∈ t, d a i * chi a) * g i) -
+      (∑ a ∈ t, chi a * ∑ i ∈ s, d a i * g i) =
+    ∑ i ∈ s, k i * g i := by
+  simp only [add_mul, sum_add_distrib, sum_mul, mul_sum]
+  rw [add_sub_cancel_left] <;> try rfl
+

@@ -1,0 +1,40 @@
+import Aperanton.EndTheoremOfSU2WithEveryStateProvedOnTheTowerOfScalarLoopRows4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ScalarLoopRows4D.RotationConjunctAtRanksHyp
+#print axioms Aperanton.ScalarLoopRows4D.ChargeRelationAtSignsHyp
+#print axioms Aperanton.ScalarLoopRows4D.EveryLimitConjunctsAtSignsHyp
+#print axioms Aperanton.ScalarLoopRows4D.everyLimitConjuncts_of_lattice_overlaps
+#print axioms Aperanton.ScalarLoopRows4D.scaledChannel
+#print axioms Aperanton.ScalarLoopRows4D.ReflectionAsymptoticsHyp
+#print axioms Aperanton.ScalarLoopRows4D.ReflectedPairFloorHyp
+#print axioms Aperanton.ScalarLoopRows4D.reducedTowerBounds_of_statements_at_ranks
+#print axioms Aperanton.ScalarLoopRows4D.wiredExponent_wireChannel
+#print axioms Aperanton.ScalarLoopRows4D.kroneckerThetaSign_wireChannel
+#print axioms Aperanton.ScalarLoopRows4D.withCurvExponent_wiredExponent
+#print axioms Aperanton.ScalarLoopRows4D.annulusBound_of_wired
+#print axioms Aperanton.ScalarLoopRows4D.reflectionAsymptotics_of_wired
+#print axioms Aperanton.ScalarLoopRows4D.reducedTowerBounds_of_scalar_rows
+#print axioms Aperanton.ScalarLoopRows4D.pathHolonomy_degenerate_append
+#print axioms Aperanton.ScalarLoopRows4D.oneLink
+#print axioms Aperanton.ScalarLoopRows4D.holonomy_oneLink
+#print axioms Aperanton.ScalarLoopRows4D.exists_char_re_ne
+#print axioms Aperanton.ScalarLoopRows4D.figEightHead_repeated_nontrivial
+#print axioms Aperanton.ScalarLoopRows4D.figEight_row_repeated
+#print axioms Aperanton.ScalarLoopRows4D.latticeMixedSchwinger_zero_left
+#print axioms Aperanton.ScalarLoopRows4D.no_overlap_floor_of_zero_row
+#print axioms Aperanton.ScalarLoopRows4D.no_overlap_floor_at_every_head
+#print axioms Aperanton.ScalarLoopRows4D.withEntries
+#print axioms Aperanton.ScalarLoopRows4D.wordLapEntry
+#print axioms Aperanton.ScalarLoopRows4D.loopLapEntry
+#print axioms Aperanton.ScalarLoopRows4D.polyBounds_withLapEntries
+#print axioms Aperanton.ScalarLoopRows4D.RowData.withLap
+#print axioms Aperanton.ScalarLoopRows4D.polyBounded_withLap
+#print axioms Aperanton.ScalarLoopRows4D.su2ScalarTower
+#print axioms Aperanton.ScalarLoopRows4D.su2WiredTower
+#print axioms Aperanton.ScalarLoopRows4D.su2_word_field
+#print axioms Aperanton.ScalarLoopRows4D.su2_loop_field
+#print axioms Aperanton.ScalarLoopRows4D.su2_states_of_scalar_rows
+#print axioms Aperanton.ScalarLoopRows4D.su2_complete_of_cold_schedule_on_scalar_loop_rows
+#print axioms Aperanton.ScalarLoopRows4D.su2_complete_of_cold_schedule_on_scalar_loop_rows_and_tensor_rows

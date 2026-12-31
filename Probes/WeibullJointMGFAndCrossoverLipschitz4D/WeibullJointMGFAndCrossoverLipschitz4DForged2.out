@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WeibullJointMGFAndCrossoverLipschitz4D/WeibullJointMGFAndCrossoverLipschitz4DForged2.lean:20:52: error: Application type mismatch: The argument
+  hL_weak
+has type
+  1 ≤ L
+but is expected to have type
+  2 ≤ L
+in the application
+  @higherPower_linearMGF_exponent_unbounded L hL_weak
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1220plr: the root build of 2026-12-20 16:59:55 -05:00 at HEAD cd1550a879 plus the module and its root line
+CB_RC=0
+✔ [11105/11106] Built Aperanton (19s)
+Build completed successfully (11106 jobs).
+error lines in the build: 0
+root 1813, TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D: ✔ [10321/10321] Built Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 28 questions, 28 answers, 28 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

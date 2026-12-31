@@ -1,0 +1,7 @@
+the set 1222oa, entered on the fast path: the build of the module of 2026-12-25 14:22:22 at HEAD 3a477d0c08
+CB_RC=0 (lake build Aperanton.RangeOfTheRegionalQuotientFromRelativeMixingAndTheChartMidpointOfTheFirstLevel4D)
+18196:✔ [10512/10512] Built Aperanton.RangeOfTheRegionalQuotientFromRelativeMixingAndTheChartMidpointOfTheFirstLevel4D (21s)
+18197:Build completed successfully (10512 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2618 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222oa.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of RangeOfTheRegionalQuotientFromRelativeMixingAndTheChartMidpointOfTheFirstLevel4D were not run (the user's order of 2026-12-22)

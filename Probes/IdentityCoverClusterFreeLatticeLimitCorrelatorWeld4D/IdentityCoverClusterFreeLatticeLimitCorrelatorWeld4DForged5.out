@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4D/IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4DForged5.lean:135:4: error: Application type mismatch: The argument
+  hbad
+has type
+  0 ≤ Λ_YM
+but is expected to have type
+  0 < Λ_YM
+in the application
+  clayCompleteCorrelator_of_identityCover_cloverAndEvenJet_at_latticeLimit L F_sc hplaq hcR F_faith hℓ hβ_pos hβ_top K
+    hK_top hKm hcold hν hC₀ S hlaws ho4 hreal hconv hEuc hgap hUrs hc_AF hLat_af hbad
+LEAN_RC=1

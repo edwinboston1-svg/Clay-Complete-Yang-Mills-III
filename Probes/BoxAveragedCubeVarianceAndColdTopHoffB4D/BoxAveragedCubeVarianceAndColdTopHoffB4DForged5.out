@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxAveragedCubeVarianceAndColdTopHoffB4D/BoxAveragedCubeVarianceAndColdTopHoffB4DForged5.lean:38:78: error: Application type mismatch: The argument
+  hcold₁_bent
+has type
+  ∀ (m : ℕ), swapDefect4D (SUNGroup 2) (sunFaithfulGaugeCarrier 2 ⋯).wilsonPlaq (β_sc m) (dyadicConfBase 8 m) ≤ 1 / 75
+but is expected to have type
+  ∀ (m : ℕ), swapDefect4D (SUNGroup 2) (sunFaithfulGaugeCarrier 2 ⋯).wilsonPlaq (β_sc m) (dyadicConfBase 8 m) ≤ 1 / 80
+in the application
+  cold_macroTop_boxAveraged_var_tendsto_zero (SUNGroup 2) (sunFaithfulGaugeCarrier 2 le_rfl) 8 hK_top hβ_pos hcold₁_bent
+LEAN_RC=1

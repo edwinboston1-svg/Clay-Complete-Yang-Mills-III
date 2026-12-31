@@ -1,0 +1,11 @@
+import Aperanton.ExactAreaLawOfParityGaugeTheory
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ExactAreaLawOfParityGaugeTheory.sum_prod_bool
+#print axioms Aperanton.ExactAreaLawOfParityGaugeTheory.sgn_true
+#print axioms Aperanton.ExactAreaLawOfParityGaugeTheory.sgn_false
+#print axioms Aperanton.ExactAreaLawOfParityGaugeTheory.sum_parity_weighted
+#print axioms Aperanton.ExactAreaLawOfParityGaugeTheory.prod_inside_outside
+#print axioms Aperanton.ExactAreaLawOfParityGaugeTheory.prod_outside_inside
+#print axioms Aperanton.ExactAreaLawOfParityGaugeTheory.area_law

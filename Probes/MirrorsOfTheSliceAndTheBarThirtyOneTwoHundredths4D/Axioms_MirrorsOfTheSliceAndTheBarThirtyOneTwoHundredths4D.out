@@ -1,0 +1,101 @@
+'Aperanton.BarThirtyOneTwoHundredths4D.shift_same' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.shift_ne' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.flipSite' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.backSite' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.flipSite_same' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.flipSite_ne' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.backSite_same' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.backSite_ne' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.flipSite_flipSite' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.backSite_backSite' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.flipSite_shift_same' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.shift_backSite' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.flipSite_shift' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.backSite_shift' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.flipSite_sub' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.backSite_sub' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.flipSite_comm' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.flipSite_backSite' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.flipSite_of_add_self' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.flipEquiv' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.backEquiv' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorLink' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorLink_same' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorLink_ne' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorLink_snd' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorLink_mirrorLink' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorLink_comm' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorEquiv' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorField' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorField_same' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorField_ne' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorField_gauge' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.hol_mirror_off' depends on axioms: [propext, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.hol_mirror_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.hol_mirror_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.rootFaces_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.Backwards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorWay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorWay_mirrorWay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorWay_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.moveWay_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.moveWay_mirrorWay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.feat_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.integral_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.freeFeat_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.step_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.eq_mirrorWay_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorOf_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorOf_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mul_mirrorOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorOf_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorOf_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorOf_turnOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrorOf_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.bothWays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.bothBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.mirrors_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.totOf_law_mirrors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.keptOf_law_mirrors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.reached_law_mirrors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.defect_double_mirrors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.kept_squares_mirrors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.cold_of_box_under_the_mirrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.wilson_box_under_the_mirrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.cold_back_through_a_step_mirrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.losesLessThanATenth_of_mirrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.cold_of_each_step_mirrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.cold_of_each_step_at_one_box_mirrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.levelDefect_double_mirrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.levelLoses_of_mirrors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.levelLoses_of_curvature_mirrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.cold_box_of_a_loss_at_every_level_mirrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.wilson_cold_levels_mirrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.unboundedCold_of_each_zoom_mirrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BarThirtyOneTwoHundredths4D.one_zoom_keeps_thirty_one_two_hundredths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D/IdentityCoverContinuumSO4AndSpectralGapMasterWeld4DForged2.lean:132:33: error: Application type mismatch: The argument
+  hK_top
+has type
+  ∀ (m : ℕ), 1 ≤ K m
+but is expected to have type
+  Tendsto K atTop atTop
+in the application
+  canonicalTower_ward_four_way_iff L F_faith hℓ M₁ β_cross δβ K hK_top
+LEAN_RC=1

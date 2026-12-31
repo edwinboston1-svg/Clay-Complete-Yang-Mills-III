@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TangentialCollarSmoothedEventAndZeroCutExclusion4D/TangentialCollarSmoothedEventAndZeroCutExclusion4DForged1.lean:40:90: error: Application type mismatch: The argument
+  hδ_bent
+has type
+  4 < δ_col
+but is expected to have type
+  δ_col ≤ 4
+in the application
+  su2LandauCollarFoil_cutoff_refused_by_tangentialCollar hr hfit hδ_bent
+LEAN_RC=1

@@ -1,0 +1,8 @@
+root 1069, SixteenMassesOfTheHessianFormAreAtMostTheirFarLayerSums4D: the root build of 2026-12-10 10:23:09 at HEAD c0f38dbb9d plus the module and its root line
+CB_RC=0
+37140:✔ [10360/10362] Built Aperanton.SixteenMassesOfTheHessianFormAreAtMostTheirFarLayerSums4D (22s)
+37141:✔ [10361/10362] Built Aperanton (18s)
+37142:Build completed successfully (10362 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 6 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

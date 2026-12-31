@@ -1,0 +1,16 @@
+Roots 3235 through 3236 on 06c5d62520f7a4f598e0572d2878649782f1b9f0. Both signed differences in a planar rectangle, with both shorter loops restored.
+The residual upper bound, full H12/F12 endpoint and mass gap remain open.
+TARGETS_RC=0 (lake build on paired planar and length-dependent tests)
+Build completed successfully (10346 jobs).
+COMBINED_RC=0 for 3236 imports, byte matched to the registered file.
+AGGREGATE_RC=0 (lake build Aperanton)
+Build completed successfully (12549 jobs).
+PROBE_RC=0 on 17 named declarations. Only propext, Classical.choice and Quot.sound allowed. 12 controls on transfer, arithmetic and residual thresholds.
+CONTROL_RC=1 with five type mismatches as expected. Reduce the strip multiplier, drop the other charges, raise the allowable residual, or omit a mixed or octagon price.
+fcfbef96aaf0a22c21b6eb13e1b4b73eaa58ee9b5854217a43567668217ecb13 *Aperanton.lean
+c63714dbb8b1eda727488799434b28ac04574fbd7d0266e2c7370b6387305262 *Aperanton/PairedSubtractionAcrossBothTriplesOfThePlanarWilsonRectangle4D.lean
+6244773f9a7bd759fc72da2f6b5dde2930f5a95def10557e027d8b9ee4434738 *Probes/PairedSubtractionAcrossBothTriplesOfThePlanarWilsonRectangle4D/Axioms_PairedSubtractionAcrossBothTriplesOfThePlanarWilsonRectangle4D.lean
+b1149c392bf7b9e6a1bbfad30f35578abd951e20b0336e550ffd3255f0adc932 *Probes/PairedSubtractionAcrossBothTriplesOfThePlanarWilsonRectangle4D/Axioms_PairedSubtractionAcrossBothTriplesOfThePlanarWilsonRectangle4D.out
+aaf48e7c05bb86f50a6827dbed99bde2cf0a081fe3d17fe1bb5e1ffc31675937 *Aperanton/TheSixAndEightStepCorrelationRowsWithTheirOwnWilsonWeights4D.lean
+4bff6d7506f8709577b9309bdaeed5be59578d622a9a4c10a42777067ac1208e *Probes/TheSixAndEightStepCorrelationRowsWithTheirOwnWilsonWeights4D/Axioms_TheSixAndEightStepCorrelationRowsWithTheirOwnWilsonWeights4D.lean
+08ac1ce7bb9e08a2d98e50e76ef0576269e47b1acbd0ff97b280ec7734c7ccef *Probes/TheSixAndEightStepCorrelationRowsWithTheirOwnWilsonWeights4D/Axioms_TheSixAndEightStepCorrelationRowsWithTheirOwnWilsonWeights4D.out

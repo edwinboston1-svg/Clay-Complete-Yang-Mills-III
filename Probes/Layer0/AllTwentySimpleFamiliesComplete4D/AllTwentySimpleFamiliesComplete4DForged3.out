@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/AllTwentySimpleFamiliesComplete4D/AllTwentySimpleFamiliesComplete4DForged3.lean:44:45: error: Application type mismatch: The argument
+  hObs
+has type
+  Measurable Obs
+but is expected to have type
+  Continuous Obs
+in the application
+  (hpull β).right.right Obs hObs
+LEAN_RC=1

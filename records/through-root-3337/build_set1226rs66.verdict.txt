@@ -1,0 +1,8 @@
+FourCutTestsOfThePositivePartOfTheOpenWilsonSlab4D. start 2026-12-26 11:43:07 at 6a42b2c19b
+CB_RC=0 (lake build Aperanton.FourCutTestsOfThePositivePartOfTheOpenWilsonSlab4D)
+✔ [10659/10659] Built Aperanton.FourCutTestsOfThePositivePartOfTheOpenWilsonSlab4D (64s)
+Build completed successfully (10659 jobs).
+2797 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs66.out)
+Axiom probe LEAN_RC=0. 50 answers. 50 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in batch1226obsLandArs.fg.lean.
+SHA256 41957da230c50e1fc7813f9a40f6037a014368034dd5394a8d6e82c95c8ff451

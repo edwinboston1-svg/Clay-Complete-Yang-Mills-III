@@ -1,0 +1,7 @@
+the set 1224ky: the build of the module of 2026-12-24 09:02:45 at HEAD c1a8a89e97; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.SecondMirrorOfTheCrossedBoxAndTheEndlessWorld4D)
+6175:✔ [9083/9083] Built Aperanton.SecondMirrorOfTheCrossedBoxAndTheEndlessWorld4D (60s)
+6176:Build completed successfully (9083 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2485 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224ky.out)
+SecondMirrorOfTheCrossedBoxAndTheEndlessWorld4D: probe LEAN_RC=0, 229 questions, 229 answers, 223 with every axiom inside [propext, Classical.choice, Quot.sound], 6 with no axiom

@@ -1,0 +1,35 @@
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.trace2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.lieDim_su2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.chartSlope_su2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.smallSide_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.matrixSets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.borelSpace_matrixSets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.tracePull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.continuous_seatExp_trace2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.tracePull_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.su2_effWeight_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.su2_integral_effWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveWeightOfATowerOfSU2FromTwoRates4D.su2_swapDefect4D_eq_effWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

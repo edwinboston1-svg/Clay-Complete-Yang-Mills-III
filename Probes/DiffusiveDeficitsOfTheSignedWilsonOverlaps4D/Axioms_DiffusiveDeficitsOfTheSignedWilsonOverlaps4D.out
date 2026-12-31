@@ -1,0 +1,156 @@
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.orbit_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.distance_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.distance_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.redraw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.redraw_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.turn_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.short_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.major' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.major_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.major_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.redraw_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.powers_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.time_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.redraw_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.signed_correlation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.arrival_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.two_coordinate_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.row_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.moments_of_locality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.signed_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.test_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.test_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.coordinate_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.filtered_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.optimal_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.difference_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.orthogonal_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.differences_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.residual_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.residual_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.residual_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.residual_heat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.residual_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.joint_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.gram_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.pair_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.pair_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.pair_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.filterValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.filter_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.filter_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiffusiveDeficitsOfTheSignedWilsonOverlaps4D.filtered_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

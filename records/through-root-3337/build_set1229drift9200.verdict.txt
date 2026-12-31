@@ -1,0 +1,45 @@
+Set 1229drift9200. 2026-12-29T03:49:55-05:00, master d8f965b3eda160a43c16f8a10a9bfc9e217540d8 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10720 jobs).
+LAKE_RC=0
+All 3216 imports together. LEAN_RC=0. Root base d8f965b3eda160a43c16f8a10a9bfc9e217540d8.
+19585aa25570c10058ccd0231235d7da132e92e80895c933c169ac45f780b633 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group780/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group780/joined.out
+ad63e59db1ceea53ad60cfa2b70a861908a001330224593086b558f52641010c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group780/build.out
+Root 3216. TheStartingPredictionAndIntegratedSlopeOnTheFifthWilsonWall4D
+Both signed electric heads with mixed exteriors. Price the fifth pass by the first four retained costs, the initial square tested at the current tilt, integrated squared conditional variance difference with the outer law held fixed, a weighted tail and a vanishing per-centre error. At a compatible unit complement the zero-tilt latent row has ratio exp(24 beta). No assertion that the signed initial prediction vanishes. At spacing 2^-m, separation parameter 16, unit coefficients and the specified two-loop coupling, the upper price obtained by adding the actual two mean increases and paying the explicit tail diverges for every split time. This is an obstruction to that estimate only. The original uniform signed O(n) bound and the continuum gap remain open.
+✔ [10720/10720] Built Aperanton.TheStartingPredictionAndIntegratedSlopeOnTheFifthWilsonWall4D (24s)
+Built import. 44 public names and 29 inputs, 73 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 23 original signatures accepted and 23 altered conclusions rejected with type mismatches, LEAN_RC=1.
+Altered the slope and energy comparisons, zero criterion, integrated derivative, endpoint averaging equality, split and schedule tests, fifth-step and tuple conclusions, row test, rescaling, mean increases and final price obstruction.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:32:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:39:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:48:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:54:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:61:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:67:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:75:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:81:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:89:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:107:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:120:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:138:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:164:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:169:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:179:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:183:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:189:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:196:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:208:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:214:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:220:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:226:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean:243:2: error: Type mismatch
+9233c86aaddb417c2a859284dc3e7e9afe56ac40702e3d9843a61abd6b5a52bf *LEAN/aperanton/Aperanton/TheStartingPredictionAndIntegratedSlopeOnTheFifthWilsonWall4D.lean
+1fac26a20eb283d5db6770b02f3dfdf8b0a82d18f81c66756df927505678ecfa */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/good.out
+76d22a964b42cf6585296217f7bfc1161233de3278aadc6bf4f4ba7fe8472866 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.lean
+259bd062e17be38e80f08813b7dffff20c3dacc3779df56e5cd0a3f78a755e6c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length784/forged.out
+9a186717a5aa217623ec2c1a4f51379cd609f4afb95b28307a0358483ada149b *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheStartingPredictionAndIntegratedSlopeOnTheFifthWilsonWall4D.olean
+63ab16f1af9d72b1c3d1395ed6162f1309d26f6cd330bc2058833d7e55d70f52 *LEAN/aperanton/Probes/TheStartingPredictionAndIntegratedSlopeOnTheFifthWilsonWall4D/Axioms_TheStartingPredictionAndIntegratedSlopeOnTheFifthWilsonWall4D.lean
+f4abe87e780b5056417100b929b0428610a41507f81cb148202b46781026ff49 *LEAN/aperanton/Probes/TheStartingPredictionAndIntegratedSlopeOnTheFifthWilsonWall4D/Axioms_TheStartingPredictionAndIntegratedSlopeOnTheFifthWilsonWall4D.out

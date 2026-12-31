@@ -1,0 +1,9 @@
+the set 1220asp: the root build of 2026-12-20 15:29:06 -05:00 at HEAD 82321354bd plus the module and its root line
+CB_RC=0
+✔ [11073/11074] Built Aperanton (18s)
+Build completed successfully (11074 jobs).
+error lines in the build: 0
+The aggregate includes GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D at root 1779, its position after 7f51e718d9 preceded 0f78b5224a. The initial 1220gis build used line 1778 on 946039a460.
+root 1781, AveragedSpatialSignalForFullWilsonColumnLayers4D: ✔ [10306/10306] Built Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 17 questions, 17 answers, 17 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

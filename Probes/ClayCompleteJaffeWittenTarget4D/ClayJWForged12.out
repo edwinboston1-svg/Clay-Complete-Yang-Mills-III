@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged12.lean:10:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged12.lean:11:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged12.lean:18:2: error: Type mismatch
+  (finiteRankChannelTower_refused_by_jw1 core 6).left
+has type
+  ¬∃ jw1 B,
+      ∀ (w : DisplacedPlaqMonomial4D),
+        IsProperPlaqWord4D w → jw1.channelState (jw1.embedPoly w) ∈ Submodule.span ℂ (Set.range B)
+but is expected to have type
+  ∃ jw1 B,
+    ∀ (w : DisplacedPlaqMonomial4D),
+      IsProperPlaqWord4D w → jw1.channelState (jw1.embedPoly w) ∈ Submodule.span ℂ (Set.range B)
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/lanes2026-11-15/main/wall/BoostTranslateForged112.lean:16:35: error: Application type mismatch: The argument
+  hQ
+has type
+  Q.O4Adm (rot01Angle σ)
+but is expected to have type
+  Q.O4Adm (rot01Angle (-σ))
+in the application
+  kern_rot_translate ho4 hρc hρ hP hQ
+LEAN_RC=1

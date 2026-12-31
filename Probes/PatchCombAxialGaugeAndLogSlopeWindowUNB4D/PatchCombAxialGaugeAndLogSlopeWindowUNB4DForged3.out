@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PatchCombAxialGaugeAndLogSlopeWindowUNB4D/PatchCombAxialGaugeAndLogSlopeWindowUNB4DForged3.lean:58:18: error: Application type mismatch: The argument
+  hm_forged
+has type
+  0 ≤ m
+but is expected to have type
+  1 ≤ m
+in the application
+  cutMidSlab_patch_holleyStroock_gap_pos_unconditional hN2 L hs hb β hτ hu hm_forged
+LEAN_RC=1

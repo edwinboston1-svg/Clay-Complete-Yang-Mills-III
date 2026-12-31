@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D/Forged_CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D.lean:20:56: error: Application type mismatch: The argument
+  hh
+has type
+  ∀ t ∈ Set.Ioo 0 T, g t < 0 → h t ≤ c
+but is expected to have type
+  ∀ t ∈ Set.Ioo 0 T, 0 < g t → h t ≤ c
+in the application
+  slope_le_of_second_deriv_le_where_pos hT hg hs hs0 hc hh
+LEAN_RC=1

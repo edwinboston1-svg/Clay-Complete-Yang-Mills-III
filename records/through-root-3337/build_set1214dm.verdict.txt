@@ -1,0 +1,8 @@
+the set 1214dm: the root build of 2026-12-15 19:20:07 at HEAD 415416ea0d plus the modules and their root lines
+CB_RC=0
+37044:✔ [10663/10664] Built Aperanton (20s)
+37045:Build completed successfully (10664 jobs).
+error lines in the build: 0
+root 1371, SectorSplitOfABlockMatrixAndTheGainAtSecondOrder4D: 3344:✔ [9138/10664] Built Aperanton.SectorSplitOfABlockMatrixAndTheGainAtSecondOrder4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 14 questions, 14 answers, 14 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

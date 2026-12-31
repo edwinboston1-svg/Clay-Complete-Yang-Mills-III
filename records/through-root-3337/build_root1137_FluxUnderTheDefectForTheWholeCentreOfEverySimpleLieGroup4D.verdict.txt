@@ -1,0 +1,8 @@
+root 1137, FluxUnderTheDefectForTheWholeCentreOfEverySimpleLieGroup4D: the root build of 2026-12-10 19:25:58 at HEAD 144ef475b5 plus the module and its root line
+CB_RC=0
+37140:✔ [10428/10430] Built Aperanton.FluxUnderTheDefectForTheWholeCentreOfEverySimpleLieGroup4D (17s)
+37141:✔ [10429/10430] Built Aperanton (17s)
+37142:Build completed successfully (10430 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 11 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

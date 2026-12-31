@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TwoPointTruncatedBoundByConditionalVariance4D/TwoPointTruncatedBoundByConditionalVariance4DForged1.lean:46:70: error: Application type mismatch: The argument
+  hsep_bad
+has type
+  4 * R + 2 ≤ torusInfDist M x y
+but is expected to have type
+  4 * R + 3 ≤ torusInfDist M x y
+in the application
+  abs_ymExpect4D_centred_pair_le_condSecondMoment G hs β hR hr_le x y hsep_bad
+LEAN_RC=1

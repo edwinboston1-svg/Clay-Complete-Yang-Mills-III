@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedSaddleCompositeOpRG4D/UVCurvedSaddleCompositeOpRG4DForged4.lean:25:12: error: Application type mismatch: The argument
+  hctad_bad
+has type
+  0 ≤ c_tad
+but is expected to have type
+  0 < c_tad
+in the application
+  @hf hctad_bad
+LEAN_RC=1

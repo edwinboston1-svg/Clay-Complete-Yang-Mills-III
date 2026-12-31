@@ -1,0 +1,7 @@
+the set 1222lx, entered on the fast path: the build of the module of 2026-12-23 12:24:22 at HEAD e745af9176
+CB_RC=0 (lake build Aperanton.LadderLawOfTheTopPairAndTheAnnulusBoundForAFieldCorrectedAtTheTopStep4D)
+18059:✔ [9951/9951] Built Aperanton.LadderLawOfTheTopPairAndTheAnnulusBoundForAFieldCorrectedAtTheTopStep4D (26s)
+18060:Build completed successfully (9951 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2276 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222lx.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of LadderLawOfTheTopPairAndTheAnnulusBoundForAFieldCorrectedAtTheTopStep4D were not run (the user's order of 2026-12-22)

@@ -1,0 +1,10 @@
+'Aperanton.WilsonRows.spatial_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRows.thermal_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRows.insertion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRows.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRows.wilson_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRows.diagonal_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRows.diagonal_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRows.signed_insertions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRows.connected_wilson' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

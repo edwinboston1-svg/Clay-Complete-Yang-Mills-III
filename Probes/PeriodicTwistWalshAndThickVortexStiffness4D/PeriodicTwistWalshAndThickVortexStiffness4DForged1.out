@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PeriodicTwistWalshAndThickVortexStiffness4D/PeriodicTwistWalshAndThickVortexStiffness4DForged1.lean:35:63: error: Application type mismatch: The argument
+  hy1_bad
+has type
+  y ≤ 1
+but is expected to have type
+  y < 1
+in the application
+  su2_swapDefect4D_le_of_neutralCold_of_twistRatio_ge hβ L hy0 hy1_bad
+LEAN_RC=1

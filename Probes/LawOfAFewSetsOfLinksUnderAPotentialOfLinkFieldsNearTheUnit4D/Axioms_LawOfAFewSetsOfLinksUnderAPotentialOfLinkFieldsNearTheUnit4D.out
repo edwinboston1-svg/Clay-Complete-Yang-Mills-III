@@ -1,0 +1,187 @@
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.linkLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.LinkChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.LinkChart.log_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.norm_mul_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.LinkChart.ex_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.exists_linkChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.glue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.glue_own' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.glue_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.measurePreserving_glue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.linkLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.movedGlue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.measurePreserving_movedGlue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.measurePreserving_jointLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.SetFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.movedDir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.shiftOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.moveOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.cutTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.pointOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.nearOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.DirOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.movedDir_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.movedDir_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.movedDir_own' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.movedDir_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.movedDir_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.dirOn_movedDir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.dirOn_moveOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.measurable_shiftOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.expMove_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.expMove_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.expMove_moveOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.expMove_movedDir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.expMove_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.farPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.FarPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.norm_moveOf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.LinkChart.near_ex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.near_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.abs_smul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.nearMoves_of_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.measurableSet_nearOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.nearOn_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.continuous_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.exists_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.integrableOn_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.manyFrame_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.clusterFrame_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.moveOf_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.mixed_moveOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.integrableOn_restPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.measurePreserving_shifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.integral_linkLaw_own' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.rough_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.abs_clusterNum_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.abs_responseSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.setIntegral_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.abs_selfPot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.abs_selfForm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.abs_mean_sub_response_of_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfAFewSetsOfLinksUnderAPotentialOfLinkFieldsNearTheUnit4D.nearValues_of_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

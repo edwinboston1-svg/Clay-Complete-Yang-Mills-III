@@ -1,0 +1,8 @@
+the set 1220bbs: the root build of 2026-12-20 13:17:35 -05:00 at HEAD 46399f0284 plus the module and its root line
+CB_RC=0
+✔ [11035/11036] Built Aperanton (22s)
+Build completed successfully (11036 jobs).
+error lines in the build: 0
+root 1743, BoundedBoundarySignalsOnTheWilsonTransferStrip4D: ✔ [10288/10288] Built Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D (32s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 47 questions, 47 answers, 47 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KLineSchwingerPullbackAndHStepDischarge4D/KLineSchwingerPullbackAndHStepDischarge4DForged4.lean:50:40: error: Application type mismatch: The argument
+  hobs2
+has type
+  ∀ (x : SpacetimeN n),
+    F x ≠ 0 → |siteCorr su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β_f N_f a_f φ_f n x - mid x| ≤ 2 * ε_obs
+but is expected to have type
+  ∀ (x : SpacetimeN n),
+    F x ≠ 0 → |siteCorr su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β_f N_f a_f φ_f n x - mid x| ≤ ε_obs
+in the application
+  norm_latticeSchwinger_step_sub_le_of_siteCorr_split (SUNGroup 3)
+    su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β_f β_c N_f N_c a_f a_c φ_f φ_c n F mid hobs2
+LEAN_RC=1

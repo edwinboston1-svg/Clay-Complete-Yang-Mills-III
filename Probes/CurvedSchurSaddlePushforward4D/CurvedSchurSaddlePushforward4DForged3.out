@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedSchurSaddlePushforward4D/CurvedSchurSaddlePushforward4DForged3.lean:30:2: error: Type mismatch
+  haarChartConst_nonTree_doubled_cover_sq_eq H hCl M₀
+has type
+  (haarChartConst H hCl ^ (49 * ∏ μ, boxHalf4D M₀ μ)) ^ 2 = haarChartConst H hCl ^ (49 * ∏ μ, boxFull4D M₀ μ)
+but is expected to have type
+  haarChartConst H hCl ^ (49 * ∏ μ, boxHalf4D M₀ μ) = haarChartConst H hCl ^ (49 * ∏ μ, boxFull4D M₀ μ)
+LEAN_RC=1

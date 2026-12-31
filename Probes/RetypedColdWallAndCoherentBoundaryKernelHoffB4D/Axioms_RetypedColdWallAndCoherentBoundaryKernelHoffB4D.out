@@ -1,0 +1,16 @@
+'Aperanton.RetypedColdWallAndCoherentBoundaryKernelHoffB4D.hmgf_shell_of_retypedColdWall_and_gaugeFixed_signedBdryAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetypedColdWallAndCoherentBoundaryKernelHoffB4D.hoffB_hlfFree_of_retypedColdWall_and_gaugeFixed_signedBdryAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetypedColdWallAndCoherentBoundaryKernelHoffB4D.coldDomain_shift_eq_neg_mean_response_and_firstMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetypedColdWallAndCoherentBoundaryKernelHoffB4D.hoffB_hlfFree_of_combFixed_ballAndStopDom_without_coldBallShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetypedColdWallAndCoherentBoundaryKernelHoffB4D.rcbk_su2_su3_firstMoment_and_quartic_exp_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

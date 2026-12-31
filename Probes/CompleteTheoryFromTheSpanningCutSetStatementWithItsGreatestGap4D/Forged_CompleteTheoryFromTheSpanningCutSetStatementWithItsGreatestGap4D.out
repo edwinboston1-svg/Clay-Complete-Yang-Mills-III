@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CompleteTheoryFromTheSpanningCutSetStatementWithItsGreatestGap4D/Forged_CompleteTheoryFromTheSpanningCutSetStatementWithItsGreatestGap4D.lean:48:13: error: Type mismatch
+  Nat.le_refl m
+has type
+  m ≤ m
+but is expected to have type
+  m ≤ 0
+LEAN_RC=1

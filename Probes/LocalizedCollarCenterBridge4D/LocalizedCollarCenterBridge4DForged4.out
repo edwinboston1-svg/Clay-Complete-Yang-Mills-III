@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LocalizedCollarCenterBridge4D/LocalizedCollarCenterBridge4DForged4.lean:94:12: error: Application type mismatch: The argument
+  hr_bad
+has type
+  0 ≤ r_UV
+but is expected to have type
+  0 < r_UV
+in the application
+  hfn hr_bad
+LEAN_RC=1

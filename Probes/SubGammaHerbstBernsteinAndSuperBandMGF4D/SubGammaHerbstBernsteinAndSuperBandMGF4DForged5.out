@@ -1,0 +1,21 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubGammaHerbstBernsteinAndSuperBandMGF4D/SubGammaHerbstBernsteinAndSuperBandMGF4DForged5.lean:66:77: error: Application type mismatch: The argument
+  hvar_bent
+has type
+  (((F.c_R * C_ann₀)⁻¹ * ↑R ^ 4) ^ 2 / 2 * Real.exp (2 * ((F.c_R * C_ann₀)⁻¹ * ↑R ^ 4)) *
+      ymExpect4D SU2Group F.wilsonPlaq β (cube4 (twoLoopTorusSide M₁ K m)) fun U ↦
+        (ballCondExpect SU2Group F.wilsonPlaq β (twoLoopTorusSide M₁ K m) (R + (R + n_cut)) 0
+              (plaqCubeCellField F.wilsonPlaq 0) U -
+            ymExpect4D SU2Group F.wilsonPlaq β (cube4 (twoLoopTorusSide M₁ K m)) (plaqCubeCellField F.wilsonPlaq 0)) ^
+          2) ≤
+    1
+but is expected to have type
+  (((F.c_R * C_ann₀)⁻¹ * ↑R ^ 4) ^ 2 / 2 * Real.exp (2 * ((F.c_R * C_ann₀)⁻¹ * ↑R ^ 4)) *
+      ymExpect4D SU2Group F.wilsonPlaq β (cube4 (twoLoopTorusSide M₁ K m)) fun U ↦
+        (ballCondExpect SU2Group F.wilsonPlaq β (twoLoopTorusSide M₁ K m) (R + (R + n_cut)) 0
+              (plaqCubeCellField F.wilsonPlaq 0) U -
+            ymExpect4D SU2Group F.wilsonPlaq β (cube4 (twoLoopTorusSide M₁ K m)) (plaqCubeCellField F.wilsonPlaq 0)) ^
+          2) ≤
+    3 / 5
+in the application
+  h M₁ K m hβ_ge hcold hR1 hM_big c_sh θ_sh hc_nn hθ_half hsum_sh hcond_sh hvar_bent
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OptimalFourDimSymBoxContraction4D/OptimalFourDimSymBoxContraction4DForged4.lean:28:76: error: Application type mismatch: The argument
+  hbudget_bad
+has type
+  ∀ (m : ℕ), a₀ + ∑ i ∈ Finset.range m, ε i ≤ 1 / 40
+but is expected to have type
+  ∀ (m : ℕ), a₀ + ∑ i ∈ Finset.range m, ε i ≤ 1 / 45
+in the application
+  cold_sides_of_additive_chain_under_one_fortyfifth G R βs S ε hbase hstep hbudget_bad
+LEAN_RC=1

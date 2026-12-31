@@ -1,0 +1,8 @@
+root 1065, SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D: the root build of 2026-12-10 09:51:45 at HEAD 88357e58da plus the module and its root line
+CB_RC=0
+37140:✔ [10356/10358] Built Aperanton.SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D (22s)
+37141:✔ [10357/10358] Built Aperanton (20s)
+37142:Build completed successfully (10358 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 8 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Spin4kAndQuotientBridgeIIDuhamelCollar4D/Spin4kAndQuotientBridgeIIDuhamelCollar4DForged8.lean:82:4: error: Application type mismatch: The argument
+  hcol_hyp
+has type
+  1 ≤ ℓ_conf →
+    CollarDuhamelLayer3AHyp F_sc su2IsCompactConnectedSimpleLieGroup (MonoidHom.id SU2Group)
+      (carrierOnto su2IsCompactConnectedSimpleLieGroup) ⋯ ⋯ ⋯ ⋯ ⋯ ℓ_conf
+but is expected to have type
+  CollarDuhamelLayer3AHyp F_sc su2IsCompactConnectedSimpleLieGroup (MonoidHom.id SU2Group)
+    (carrierOnto su2IsCompactConnectedSimpleLieGroup) ⋯ ⋯ ⋯ ⋯ ⋯ ℓ_conf
+in the application
+  @minimalLayer3A_of_collarDuhamel SU2Group SU2Group su2Subgroup.toGroup instTopologicalSpaceSubtype
+    (Subgroup.instIsTopologicalGroupSubtypeMem su2Subgroup) instCompactSpaceSU2Group instT2SpaceSubtype
+    instSecondCountableSU2Group instMeasurableSpaceSU2Group instBorelSpaceSU2Group su2Subgroup.toGroup
+    instTopologicalSpaceSubtype (Subgroup.instIsTopologicalGroupSubtypeMem su2Subgroup) instCompactSpaceSU2Group
+    instT2SpaceSubtype instSecondCountableSU2Group instMeasurableSpaceSU2Group instBorelSpaceSU2Group d_sc F_sc
+    su2IsCompactConnectedSimpleLieGroup (MonoidHom.id SU2Group) (carrierOnto su2IsCompactConnectedSimpleLieGroup)
+    continuous_id (carrierOntoCont su2IsCompactConnectedSimpleLieGroup)
+    (carrierOntoSurj su2IsCompactConnectedSimpleLieGroup) (identityKerFin SU2Group)
+    (carrierOntoKerFin su2IsCompactConnectedSimpleLieGroup) ℓ_conf hcol_hyp
+LEAN_RC=1

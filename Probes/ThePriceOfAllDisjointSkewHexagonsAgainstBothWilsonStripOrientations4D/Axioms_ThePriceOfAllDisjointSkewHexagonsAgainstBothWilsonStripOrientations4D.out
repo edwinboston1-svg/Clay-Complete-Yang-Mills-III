@@ -1,0 +1,8 @@
+'Aperanton.WilsonHaarContraction4D.DisjointSkew.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.DisjointSkew.per_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.DisjointSkew.per_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.DisjointSkew.size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.DisjointSkew.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.DisjointSkew.directed_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.DisjointSkew.with_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.DisjointSkew.endpoint_of_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]

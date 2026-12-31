@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MidpointLocalShiftUnwrapping4D/MidpointLocalShiftUnwrapping4DForged2.lean:38:19: error: Application type mismatch: The argument
+  hsub_bad
+has type
+  swapDefect4D SU2Group (charPlaq SU2Group su2FundRep) β (2 + 1) ≤ 5
+but is expected to have type
+  swapDefect4D SU2Group (charPlaq SU2Group su2FundRep) β (2 + 1) ≤ 1 / 75
+in the application
+  @defectSlope_le_of_sublevel_midpoint_cov SU2Group inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance (charPlaq SU2Group su2FundRep)
+    (continuous_charPlaq SU2Group su2FundRep) β hβ 2 two_pos hsub_bad
+LEAN_RC=1

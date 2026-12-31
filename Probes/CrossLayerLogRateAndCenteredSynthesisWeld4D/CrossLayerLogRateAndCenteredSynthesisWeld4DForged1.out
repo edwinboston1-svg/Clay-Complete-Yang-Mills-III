@@ -1,0 +1,37 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/CrossLayerLogRateAndCenteredSynthesisWeld4DForged1.lean:38:42: error: Application type mismatch: The argument
+  hG_bad
+has type
+  G_good.Nonempty
+but is expected to have type
+  MeasurableSet G_good
+in the application
+  @And.right
+    (∀ (W : Link4D (cube4 4) → SU2Group),
+      |annulusCondCentred SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq 2 4 1 (fun x x_1 => 0) 0 W| ≤
+        2 * 1)
+    (∀ (G_good : Set (Link4D (cube4 4) → SU2Group)),
+      MeasurableSet G_good →
+        ∀ {ε_good : ℝ},
+          0 ≤ ε_good →
+            (∀ (r : ℕ),
+                1 ≤ r →
+                  r < 2 * 1 →
+                    ∀ W₀ ∈ G_good,
+                      ∀ W₁ ∈ G_good,
+                        |ballCondExpect SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq 2 4 r 0
+                                (fun x => 0) W₁ -
+                              ballCondExpect SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq 2 4 r 0
+                                (fun x => 0) W₀| ≤
+                          ε_good) →
+              ∀ W ∈ G_good,
+                |annulusCondCentred SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq 2 4 1
+                      (fun x x_1 => 0) 0 W| ≤
+                  ε_good +
+                    2 * 1 *
+                      ymExpect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq 2 (cube4 4)
+                        (G_goodᶜ.indicator fun x => 1))
+    (abs_annulusCondCentred_le_of_goodEvent SU2Group
+      (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su2IsCompactConnectedSimpleLieGroup.carrier) 2 4 1 0
+      (fun x x_1 => 0) (fun x => continuous_const) (fun x x_1 x_2 => rfl) zero_le_one hB)
+    G_good hG_bad
+LEAN_RC=1

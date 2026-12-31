@@ -1,0 +1,8 @@
+the set 1219src3: the root build of 2026-12-20 00:01:54 at HEAD cb07dace83 plus the module and its root line
+CB_RC=0
+37105:✔ [10885/10886] Built Aperanton (16s)
+37106:Build completed successfully (10886 jobs).
+error lines in the build: 0
+root 1593, AnnulusCubeSourceThroughTwoWilsonBlocks4D: 37104:✔ [10884/10886] Built Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

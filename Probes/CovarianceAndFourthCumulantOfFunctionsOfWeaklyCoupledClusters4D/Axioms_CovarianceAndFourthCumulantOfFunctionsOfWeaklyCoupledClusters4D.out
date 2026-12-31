@@ -1,0 +1,148 @@
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.endSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.endWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.endWord_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.card_endSet_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.prod_endWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.Unseen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.unseen_of_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.prod_mul_coupling_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.measurable_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.integrable_mul_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.integral_prod_mul_coupling_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.taylor_factor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.integrable_mul_small_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.integrable_mul_small_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.abs_integral_mul_exp_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.abs_integral_sub_tilt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.abs_mean_in_field_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.LowOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.lowOrder_of_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.lowOrder_of_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.NearFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.NearLegs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.NearTilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.onSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.onSet_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.onSet_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.onSet_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.onSet_meas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.onSet_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.onSet_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.onSet_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.orderTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.abs_orderTerm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.abs_integral_exp_sub_orderTerm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.abs_integral_tilt_sub_orderTerm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.orderTerm_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.abs_number_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.rawCumFour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.potCumFour_eq_rawCumFour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.abs_mul_le_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.sizes_of_means' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.abs_pair_product_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.abs_rawCumFour_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.ClusterLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.ClusterLaw.lowOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.ClusterLaw.abs_mean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.ClusterLaw.abs_cov_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndFourthCumulantOfFunctionsOfWeaklyCoupledClusters4D.ClusterLaw.abs_cumFour_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

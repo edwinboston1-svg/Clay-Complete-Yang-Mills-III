@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4D/Forged_CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4D.lean:22:66: error: Application type mismatch: The argument
+  hbud
+has type
+  a + s₀ + w / 2 ≤ B
+but is expected to have type
+  a + s₀ + w / 2 < B
+in the application
+  le_second_order_of_second_deriv_le_where_le hf hg h0 hs hs0 hw0 hbud
+LEAN_RC=1

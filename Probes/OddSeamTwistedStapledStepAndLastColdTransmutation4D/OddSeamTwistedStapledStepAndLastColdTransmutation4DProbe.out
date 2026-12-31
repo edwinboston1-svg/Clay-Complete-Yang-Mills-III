@@ -1,0 +1,10 @@
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutationProbe.kat1_su2_oddSeam_vs_evenSeam_two_to_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutationProbe.kat2_u1_foil_and_fixedBar_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutationProbe.kat3_su2_above_window_and_transmutation_refs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

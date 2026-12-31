@@ -1,0 +1,8 @@
+the set 1220u4p: the root build of 2026-12-20 17:13:13 -05:00 at HEAD 09f8af20b7 plus the module and its root line
+CB_RC=0
+✔ [11109/11110] Built Aperanton (23s)
+Build completed successfully (11110 jobs).
+error lines in the build: 0
+root 1817, TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D: ✔ [10317/10317] Built Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D (31s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 35 questions, 35 answers, 35 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

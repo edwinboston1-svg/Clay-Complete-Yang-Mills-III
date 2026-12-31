@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SingleAsymptoticFreedomCorrelatorClayWeld4D/SingleAsymptoticFreedomCorrelatorClayWeld4DForged2.lean:85:92: error: Application type mismatch: The argument
+  hbad
+has type
+  LatticeTwoPointMatch L N_lat hN_pos a_lat β_lat φ_lat (fun r ↦ r ^ 8 * |twoLoopLog κ Λ r| ^ 2) mdl₂
+but is expected to have type
+  LatticeTwoPointMatch L N_lat hN_pos a_lat β_lat φ_lat (twoLoopMatchWeight κ Λ) mdl₂
+in the application
+  latticeLeadingMatch_of_twoLoopMatch L N_lat hN_pos a_lat β_lat φ_lat c κ hΛ mdl₂ hmdl₂_eq hbad
+LEAN_RC=1

@@ -1,0 +1,206 @@
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.rad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sits.step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sits.facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sits.finer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sits.anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Near.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Near.move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Inside.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.inside_or_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.joins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.mem_joins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.exists_of_mem_joins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.sum_biUnion_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.sum_joins_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.kids' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.mates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.trees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.chains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.mem_kids' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.mem_mates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.singleton_mem_trees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.sum_insert_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.sum_trees_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.sum_chains_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.dist_le_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.raise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sound.weaken' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sound.add_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.raise_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Drawn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.off_of_not_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Drawn.sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.marks_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Drawn.off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sound.down' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sound.fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sound.low_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sound.split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.zone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.mem_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.mem_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.mem_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.mem_zone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.mem_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.self_mem_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.reads_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.inside_of_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.link_of_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Sound.not_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.Apart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarksShellsAndTreesOfCellsOfManyLevels4D.Cells.sum_family_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVContractibleAxialGaugeAndPyramidCollar4D/UVContractibleAxialGaugeAndPyramidCollar4DForged1.lean:58:12: error: Application type mismatch: The argument
+  hbox_bad
+has type
+  δ ≤ ↑(twoLoopTorusSide 1 id 1) * twoLoopSpacing 1 1 1
+but is expected to have type
+  2 * δ ≤ ↑(twoLoopTorusSide 1 id 1) * twoLoopSpacing 1 1 1
+in the application
+  hf hbox_bad
+LEAN_RC=1

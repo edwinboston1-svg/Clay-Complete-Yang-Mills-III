@@ -1,0 +1,7 @@
+'Aperanton.OuterShellCondMeanExponentialMomentProbe.kat1_unitary_identity_deficit_zero_and_frob_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentProbe.kat2_stride10_collar3_disjoint_and_hole_nesting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

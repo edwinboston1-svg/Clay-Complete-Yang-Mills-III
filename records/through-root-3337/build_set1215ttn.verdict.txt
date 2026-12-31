@@ -1,0 +1,8 @@
+the set 1215ttn: the root build of 2026-12-15 21:46:48 at HEAD b80df5b4d9 plus the modules and their root lines
+CB_RC=0
+37058:✔ [10677/10678] Built Aperanton (22s)
+37059:Build completed successfully (10678 jobs).
+error lines in the build: 0
+root 1385, TheTwoTotalsNearTheDialAndAFourthPowerGain4D: 37057:✔ [10507/10678] Built Aperanton.TheTwoTotalsNearTheDialAndAFourthPowerGain4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

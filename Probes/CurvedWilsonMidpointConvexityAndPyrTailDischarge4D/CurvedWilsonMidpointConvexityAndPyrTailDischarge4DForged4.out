@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedWilsonMidpointConvexityAndPyrTailDischarge4D/CurvedWilsonMidpointConvexityAndPyrTailDischarge4DForged4.lean:102:47: error: Application type mismatch: The argument
+  hη₀
+has type
+  0 ≤ η₀
+but is expected to have type
+  0 < η₀
+in the application
+  hweld aSeq hη₀
+LEAN_RC=1

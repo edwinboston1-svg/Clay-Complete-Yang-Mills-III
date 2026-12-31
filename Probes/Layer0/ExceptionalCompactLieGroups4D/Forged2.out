@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/ExceptionalCompactLieGroups4D/Forged2.lean:25:50: error: Application type mismatch: The argument
+  h
+has type
+  IsExceptionalFamily CompactSimpleGaugeFamily.g2
+but is expected to have type
+  IsExceptionalFamily (CompactSimpleGaugeFamily.suSC 2 ?m.5)
+in the application
+  exceptional7_central_cover_and_plaquette_largeField (CompactSimpleGaugeFamily.suSC 2 ?m.5) h
+LEAN_RC=1

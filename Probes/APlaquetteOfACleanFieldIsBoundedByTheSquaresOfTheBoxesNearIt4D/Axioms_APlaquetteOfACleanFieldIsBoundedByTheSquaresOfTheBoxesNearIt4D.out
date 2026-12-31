@@ -1,0 +1,37 @@
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.plaqSum' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.plaqSum_eq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.plaqSum_map' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.rowForm_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.sq_norm_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.sq_norm_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.SeesPlaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.sees_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.sq_plaquette_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.norm_dev_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.linksOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D.sq_plaquette_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

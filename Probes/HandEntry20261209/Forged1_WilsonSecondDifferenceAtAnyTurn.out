@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HandEntry20261209/Forged1_WilsonSecondDifferenceAtAnyTurn.lean:25:2: error: Type mismatch
+  htrue
+has type
+  2 * wilsonAction4D (charPlaq G R) β U - wilsonAction4D (charPlaq G R) β (transMove hNf σ₀ W U) -
+      wilsonAction4D (charPlaq G R) β (transMove hNf σ₀ W⁻¹ U) ≤
+    ∑ X, ∑ ξ, ∑ pq, transPlaqTerm R hNf β σ₀ W U X ξ pq
+but is expected to have type
+  2 * wilsonAction4D (charPlaq G R) β U - wilsonAction4D (charPlaq G R) β (transMove hNf σ₀ W U) -
+      wilsonAction4D (charPlaq G R) β (transMove hNf σ₀ W⁻¹ U) ≤
+    0
+LEAN_RC=1

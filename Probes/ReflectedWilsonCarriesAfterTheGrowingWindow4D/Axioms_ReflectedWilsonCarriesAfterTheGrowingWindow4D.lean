@@ -1,0 +1,13 @@
+import Aperanton.ReflectedWilsonCarriesAfterTheGrowingWindow4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ReflectedWilsonCarriesAfterTheGrowingWindow4D.common_depth
+#print axioms Aperanton.ReflectedWilsonCarriesAfterTheGrowingWindow4D.start
+#print axioms Aperanton.ReflectedWilsonCarriesAfterTheGrowingWindow4D.selected
+#print axioms Aperanton.ReflectedWilsonCarriesAfterTheGrowingWindow4D.covered
+#print axioms Aperanton.ReflectedWilsonCarriesAfterTheGrowingWindow4D.PrefixEstimate
+#print axioms Aperanton.ReflectedWilsonCarriesAfterTheGrowingWindow4D.genuine_prefix
+#print axioms Aperanton.ReflectedWilsonCarriesAfterTheGrowingWindow4D.Suffix
+#print axioms Aperanton.ReflectedWilsonCarriesAfterTheGrowingWindow4D.splice
+#print axioms Aperanton.ReflectedWilsonCarriesAfterTheGrowingWindow4D.two_original_pairs

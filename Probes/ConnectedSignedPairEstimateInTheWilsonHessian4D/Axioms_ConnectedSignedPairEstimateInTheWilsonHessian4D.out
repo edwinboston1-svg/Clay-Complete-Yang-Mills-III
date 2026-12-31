@@ -1,0 +1,5 @@
+'Aperanton.WilsonConnected.m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConnected.pairMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConnected.connected_pair_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConnected.connected_trace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

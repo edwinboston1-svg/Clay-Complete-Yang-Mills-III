@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MidpointLocalShiftUnwrapping4D/MidpointLocalShiftUnwrapping4DForged1.lean:36:2: error: Type mismatch
+  defectSlope_eq_neg_sixteen_pow4_exp_swapDefect_mul_ymCov4D_midpoint SU2Group (continuous_charPlaq SU2Group su2FundRep)
+    hβ two_pos
+has type
+  defectSlope (charPlaq SU2Group su2FundRep) β (2 + 1) =
+    -16 * ↑(2 + 1) ^ 4 * Real.exp (swapDefect4D SU2Group (charPlaq SU2Group su2FundRep) β (2 + 1)) *
+      ymCov4D SU2Group (charPlaq SU2Group su2FundRep) β (cons4 (2 + 1) (spaceSides 2))
+        (midpointPlaqSum SU2Group (charPlaq SU2Group su2FundRep) 2 ⋯)
+        (swapInner (charPlaq SU2Group su2FundRep) β (spaceSides 2) 2)
+but is expected to have type
+  defectSlope (charPlaq SU2Group su2FundRep) β (2 + 1) =
+    16 * ↑(2 + 1) ^ 4 * Real.exp (swapDefect4D SU2Group (charPlaq SU2Group su2FundRep) β (2 + 1)) *
+      ymCov4D SU2Group (charPlaq SU2Group su2FundRep) β (cons4 (2 + 1) (spaceSides 2))
+        (midpointPlaqSum SU2Group (charPlaq SU2Group su2FundRep) 2 ⋯)
+        (swapInner (charPlaq SU2Group su2FundRep) β (spaceSides 2) 2)
+LEAN_RC=1

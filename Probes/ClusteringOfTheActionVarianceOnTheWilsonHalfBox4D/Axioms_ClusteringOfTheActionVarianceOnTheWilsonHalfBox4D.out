@@ -1,0 +1,6 @@
+'Aperanton.WilsonVarianceCluster.susceptibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonVarianceCluster.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonVarianceCluster.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonVarianceCluster.half_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonVarianceCluster.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

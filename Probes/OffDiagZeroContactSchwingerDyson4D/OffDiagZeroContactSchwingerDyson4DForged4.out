@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OffDiagZeroContactSchwingerDyson4D/OffDiagZeroContactSchwingerDyson4DForged4.lean:71:94: error: Application type mismatch: The argument
+  hIR
+has type
+  Tendsto (fun k ↦ ↑(N_lat k)) atTop atTop
+but is expected to have type
+  Tendsto (fun k ↦ ↑(N_lat k) * a_lat k) atTop atTop
+in the application
+  @offDiag_latticeMixedSchwinger_eq_anomDiff_and_tendsto_iff G ?m.260 inst✝⁷ ?m.262 ?m.263 ?m.264 ?m.265 ?m.266 ?m.267 s
+    hs N_lat ?m.269 a_lat β_G ha_pos ha_zero hIR
+LEAN_RC=1

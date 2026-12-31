@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelLatticeUVAndCover4D/MultiChannelLatticeUVAndCover4DForged4.lean:111:11: error: Application type mismatch: The argument
+  hθ_bad
+has type
+  ∀ (α : FullChannelIdx4D), 0 ≤ θ_sign α
+but is expected to have type
+  ∀ (α : FullChannelIdx4D), θ_sign α * θ_sign α = 1
+in the application
+  mixed_cellRefl0_schwinger_and_os_gap_transfer (fun x => 4) (fun x => Exists.intro 2 rfl) a_lat β_G β_sc ha_pos ha_zero
+    hIR (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq so3IsCompactConnectedSimpleLieGroup.carrier)
+    (CompactNonAbelianGaugeCarrier.wilsonPlaq_conj so3IsCompactConnectedSimpleLieGroup.carrier)
+    (CompactNonAbelianGaugeCarrier.wilsonPlaq_inv so3IsCompactConnectedSimpleLieGroup.carrier)
+    su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq φ_G φ_sc (fun x x_1 => 1) hr_zero hloc hcont θ_sign hθ_bad
+LEAN_RC=1

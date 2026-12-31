@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/All20FamiliesSpanningCutSetAndHlfFreeHoffB4D/All20FamiliesSpanningCutSetAndHlfFreeHoffB4DForged1.lean:37:10: error: Application type mismatch: The argument
+  le_rfl
+has type
+  0 ≤ 0
+but is expected to have type
+  0 < 0
+in the application
+  @h le_rfl
+LEAN_RC=1

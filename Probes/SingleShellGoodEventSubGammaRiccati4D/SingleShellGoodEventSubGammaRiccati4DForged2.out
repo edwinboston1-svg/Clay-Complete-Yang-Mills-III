@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SingleShellGoodEventSubGammaRiccati4D/SingleShellGoodEventSubGammaRiccati4DForged2.lean:39:11: error: Application type mismatch: The argument
+  hlam_bad
+has type
+  lam * σ_max ^ 2 ≤ 1
+but is expected to have type
+  2 * lam * σ_max ^ 2 < 1
+in the application
+  h hlam_bad
+LEAN_RC=1

@@ -1,0 +1,9 @@
+import Aperanton.TheSixMixedTermsInTheMeanSquaredStapleOfTheFourSiteWilsonSlice4D
+#print axioms Aperanton.WilsonHaarContraction4D.HingeEnergy.rim_mean
+#print axioms Aperanton.WilsonHaarContraction4D.HingeEnergy.two_incident
+#print axioms Aperanton.WilsonHaarContraction4D.HingeEnergy.staple_second
+#print axioms Aperanton.WilsonHaarContraction4D.HingeEnergy.tilt
+#print axioms Aperanton.WilsonHaarContraction4D.HingeEnergy.free_product
+#print axioms Aperanton.WilsonHaarContraction4D.HingeEnergy.walk_price
+#print axioms Aperanton.WilsonHaarContraction4D.HingeEnergy.realize_incident
+#print axioms Aperanton.WilsonHaarContraction4D.HingeEnergy.flip

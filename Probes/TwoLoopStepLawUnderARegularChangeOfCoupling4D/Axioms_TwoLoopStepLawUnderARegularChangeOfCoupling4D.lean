@@ -1,0 +1,7 @@
+import Aperanton.TwoLoopStepLawUnderARegularChangeOfCoupling4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TwoLoopStepLawUnderARegularChangeOfCoupling4D.abs_regular_sub_le
+#print axioms Aperanton.TwoLoopStepLawUnderARegularChangeOfCoupling4D.regular_change_twoLoop_steps
+#print axioms Aperanton.TwoLoopStepLawUnderARegularChangeOfCoupling4D.exists_unique_lambda_and_hasymp_of_regular_change

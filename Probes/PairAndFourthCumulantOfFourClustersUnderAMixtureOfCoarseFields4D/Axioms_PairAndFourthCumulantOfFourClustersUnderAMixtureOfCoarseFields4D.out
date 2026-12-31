@@ -1,0 +1,110 @@
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.abs_expSegment_sub_second_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.abs_two_moves_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.rightDers_sum_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.hess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.backNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.second_lift_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.rightDers_two_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.restPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.NearMoves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.NearMoves.abs_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.selfPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.abs_mean_sub_response_le_of_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.sum_four_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.selfForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.crossForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.half_form_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.carries' depends on axioms: [propext]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.backLeg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.backForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.backCur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.backLeg_none' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.backLeg_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.pairForm_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.pairSum_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.pairEntry_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.response_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.clusterLaw_of_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.pairValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.fourValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.NearValues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.nearValues_of_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.abs_mixture_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.NearValues.mixture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.pair_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.exists_pair_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.NearValues.abs_cov_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairAndFourthCumulantOfFourClustersUnderAMixtureOfCoarseFields4D.NearValues.abs_cumFour_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

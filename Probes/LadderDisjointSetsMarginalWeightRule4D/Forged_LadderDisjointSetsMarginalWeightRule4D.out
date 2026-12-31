@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LadderDisjointSetsMarginalWeightRule4D/Forged_LadderDisjointSetsMarginalWeightRule4D.lean:28:2: error: Type mismatch
+  trajCondExpect_union_eq_trajCondExpectW G hs aSeq β₀ Nc r P_a P_b hdisj V hΨ hΨ_off ω
+has type
+  trajCondExpect G s aSeq β₀ Nc r (fun q => P_a q ∨ P_b q) Ψ V ω =
+    trajCondExpectW G Nc r (trajCondPartition G s aSeq β₀ Nc r P_a V) P_b Ψ ω
+but is expected to have type
+  trajCondExpect G s aSeq β₀ Nc r (fun q => P_a q ∨ P_b q) Ψ V ω =
+    trajCondExpectW G Nc r (iterTrajBoltzmann G s aSeq β₀ Nc r V) P_b Ψ ω
+LEAN_RC=1

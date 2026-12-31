@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StapledStepAtColdTiltsAndSelfResettingGain4D/StapledStepAtColdTiltsAndSelfResettingGain4DForged1.lean:20:62: error: Application type mismatch: The argument
+  hgap
+has type
+  swapDefect4D G s b L + ε ≤ bar
+but is expected to have type
+  swapDefect4D G s b L + ε < bar
+in the application
+  swapDefect4D_le_of_stapledStepBoundAtCold G hs a hβ hb hε L hgap
+LEAN_RC=1

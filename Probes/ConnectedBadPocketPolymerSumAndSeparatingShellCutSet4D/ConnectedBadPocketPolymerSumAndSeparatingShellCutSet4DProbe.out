@@ -1,0 +1,10 @@
+'Aperanton.ConnectedBadPocketPolymerSumProbe.kat1_singleton_pocket_and_empty_bad_separatingShell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedBadPocketPolymerSumProbe.kat2_su2_spanningBadPocket_volume_free_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedBadPocketPolymerSumProbe.kat3_ballCondExpect_cleanUniv_exact_centering' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

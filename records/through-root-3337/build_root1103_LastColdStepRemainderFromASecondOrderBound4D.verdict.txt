@@ -1,0 +1,8 @@
+root 1103, LastColdStepRemainderFromASecondOrderBound4D: the root build of 2026-12-10 16:52:30 at HEAD e2f0dd2e39 plus the module and its root line
+CB_RC=0
+37140:✔ [10394/10396] Built Aperanton.LastColdStepRemainderFromASecondOrderBound4D (23s)
+37141:✔ [10395/10396] Built Aperanton (19s)
+37142:Build completed successfully (10396 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 2 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

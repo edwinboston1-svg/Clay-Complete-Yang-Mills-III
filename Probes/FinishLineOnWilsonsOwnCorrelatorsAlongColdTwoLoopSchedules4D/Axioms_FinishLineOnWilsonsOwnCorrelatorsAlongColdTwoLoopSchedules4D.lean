@@ -1,0 +1,5 @@
+import Aperanton.FinishLineOnWilsonsOwnCorrelatorsAlongColdTwoLoopSchedules4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FinishLineOnWilsonsOwnCorrelatorsAlongColdTwoLoopSchedules4D.claim

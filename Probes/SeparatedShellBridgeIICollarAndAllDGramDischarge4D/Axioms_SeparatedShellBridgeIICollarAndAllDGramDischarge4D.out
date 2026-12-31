@@ -1,0 +1,22 @@
+'Aperanton.SeparatedShellBridgeIICollarAndAllDGramDischarge4D.allArity_siteCorr_centering_shift_eq_empty_add_geTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedShellBridgeIICollarAndAllDGramDischarge4D.bridgeII_centering_shift_tendsto_zero_of_meanDiff_and_subCorr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedShellBridgeIICollarAndAllDGramDischarge4D.separatedShellCollarBridgeII_of_combesThomas_near4_and_meanShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedShellBridgeIICollarAndAllDGramDischarge4D.spin4k_and_all20_wall3A_of_combesThomas_near4_and_meanShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedShellBridgeIICollarAndAllDGramDischarge4D.linearIndependent_of_normalized_gram_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedShellBridgeIICollarAndAllDGramDischarge4D.dim_filtration_unbounded_of_normalized_gram_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedShellBridgeIICollarAndAllDGramDischarge4D.d3_scaling_hierarchy_normalized_gram_and_zeroMeanShift_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

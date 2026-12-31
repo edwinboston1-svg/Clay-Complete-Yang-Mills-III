@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ZeroSharpnessRungCutsTheLadder4D/Forged_ZeroSharpnessRungCutsTheLadder4D.lean:38:2: error: Type mismatch
+  htrue
+has type
+  OscLe (levelBlock s aSeq β Nc r j₀ φ) 0
+but is expected to have type
+  OscLe (levelBlock s aSeq β Nc r j₀ φ) (-1)
+LEAN_RC=1

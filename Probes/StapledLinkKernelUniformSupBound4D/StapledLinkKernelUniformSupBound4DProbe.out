@@ -1,0 +1,7 @@
+'Aperanton.StapledLinkKernelUniformSupBound4D.stapledLinkKer_le_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkKernelUniformSupBound4D.simple_stapledLinkKer_le_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

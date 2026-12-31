@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelTraceAnomalyAndScaleExclusion4D/MultiChannelTraceAnomalyAndScaleExclusion4DForged2.lean:30:69: error: Application type mismatch: The argument
+  hΔ_bad
+has type
+  0 ≤ Δ
+but is expected to have type
+  0 < Δ
+in the application
+  mass_gap_refutes_ir_scale_invariance_and_power_law_tail F hΔ_bad
+LEAN_RC=1

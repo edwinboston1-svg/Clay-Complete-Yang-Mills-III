@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FarGeometryCorrelatorClayWeld4D/FarGeometryCorrelatorClayWeld4DForged1.lean:92:17: error: Application type mismatch: The argument
+  hbad
+has type
+  UnboundedCold fun β N ↦ swapDefect4D G L.carrier.wilsonPlaq β (2 * N)
+but is expected to have type
+  UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq)
+in the application
+  h F_faith hℓ hbad
+LEAN_RC=1

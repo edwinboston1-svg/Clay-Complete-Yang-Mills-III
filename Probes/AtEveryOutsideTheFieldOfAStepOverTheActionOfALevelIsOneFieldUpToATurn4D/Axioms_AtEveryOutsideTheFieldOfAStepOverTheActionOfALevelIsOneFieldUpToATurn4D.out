@@ -1,0 +1,37 @@
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.placeBox_pt_subset' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.shift_mem_place' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.mem_of_shift_mem' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.corners_mem' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.blockBase_pt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.inner_box_subset' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.siteRest_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.clean_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.cannotSaveOver_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.StepAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.OneUpToATurnOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.over_bound_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.two_pairs_one_over_of_plaquettes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AtEveryOutsideTheFieldOfAStepOverTheActionOfALevelIsOneFieldUpToATurn4D.one_field_over_at_every_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

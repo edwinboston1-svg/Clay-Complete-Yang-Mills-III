@@ -1,0 +1,8 @@
+root 1046, WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D: the root build of 2026-12-10 06:00:39 at HEAD e73d56c9d5 plus the module and its root line
+CB_RC=0
+37140:✔ [10337/10339] Built Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D (31s)
+37141:✔ [10338/10339] Built Aperanton (31s)
+37142:Build completed successfully (10339 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 27 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+SignedComparisonAtEveryLevelOfTheSU2WilsonHierarchyInTheDecimationWindow4D. start 2026-12-26 16:33:56 58db929e68.
+CB_RC=0 (lake build Aperanton.SignedComparisonAtEveryLevelOfTheSU2WilsonHierarchyInTheDecimationWindow4D)
+✔ [10217/10217] Built Aperanton.SignedComparisonAtEveryLevelOfTheSU2WilsonHierarchyInTheDecimationWindow4D (19s)
+Build completed successfully (10217 jobs).
+2824 registered imports checked together at 58db929e68 plus the new module. LEAN_RC=0. Import list SHA256 b1664f8949329cad8b9887e6c56e7539230b680816b4e320d2dae390b950a1a1
+Axiom probe LEAN_RC=0. 6 answers. 6 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when twice the certified upper endpoint is requested.
+SHA256 502eb142e81cfb6c671b70cf348255be2ab06454f2428ceece10a3e732b03e67

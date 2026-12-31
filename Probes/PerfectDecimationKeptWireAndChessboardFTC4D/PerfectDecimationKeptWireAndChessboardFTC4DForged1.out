@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PerfectDecimationKeptWireAndChessboardFTC4D/PerfectDecimationKeptWireAndChessboardFTC4DForged1.lean:24:12: error: Application type mismatch: The argument
+  hK_weak
+has type
+  ∀ (u₀ : KeptLink (boxFull4D 1) → SU2Group),
+    ∫ (V : Link4D (boxFull4D 1) → SU2Group), K u₀ V ∂linkHaar4D SU2Group (boxFull4D 1) ≤ 1
+but is expected to have type
+  ∀ (u₀ : KeptLink (boxFull4D 1) → SU2Group),
+    ∫ (V : Link4D (boxFull4D 1) → SU2Group), K u₀ V ∂linkHaar4D SU2Group (boxFull4D 1) = 1
+in the application
+  integral_coarseKeptBoltzmann_eq_decimated (continuous_charPlaq SU2Group su2FundRep) β hK_cont hK_weak
+LEAN_RC=1

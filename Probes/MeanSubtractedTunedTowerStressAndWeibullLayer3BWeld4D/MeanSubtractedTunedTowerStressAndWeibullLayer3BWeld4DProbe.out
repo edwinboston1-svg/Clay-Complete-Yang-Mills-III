@@ -1,0 +1,13 @@
+'Aperanton.MeanSubtractedTunedTowerProbe.kat1_wickProperSubList_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerProbe.kat2_su2_meanSubtractedTunedTower_classLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerProbe.kat3_sun2_stress_dichotomy_cube4_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerProbe.kat4_multinomial_and_zero_beta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

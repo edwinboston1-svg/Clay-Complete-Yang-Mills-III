@@ -1,0 +1,8 @@
+the set 1221t204: the root build of 2026-12-21 02:05:11 at HEAD ad9c0301b9 plus the module and its root line
+CB_RC=0
+37105:✔ [11241/11242] Built Aperanton (19s)
+37106:Build completed successfully (11242 jobs).
+error lines in the build: 0
+root 1949, UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D: 37104:✔ [11240/11242] Built Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 46 questions, 46 answers, 46 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

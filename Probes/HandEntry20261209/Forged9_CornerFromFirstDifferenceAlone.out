@@ -1,0 +1,27 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HandEntry20261209/Forged9_CornerFromFirstDifferenceAlone.lean:39:2: error: Type mismatch
+  htrue
+has type
+  |2 * charPlaq G R (plaquetteHolonomy4D U (blockSite4D X ξ, pq)) -
+          charPlaq G R (plaquetteHolonomy4D (transMove hNf σ₀ W U) (blockSite4D X ξ, pq)) -
+        charPlaq G R (plaquetteHolonomy4D (transMove hNf σ₀ W⁻¹ U) (blockSite4D X ξ, pq))| ≤
+    frobNorm 1 *
+          frobNorm
+              (R.ρ (plaquetteHolonomy4D (transMove hNf σ₀ W U) (blockSite4D X ξ, pq)) -
+                R.ρ (plaquetteHolonomy4D U (blockSite4D X ξ, pq))) ^
+            2 +
+        2 * coarsePlaqTurnDist R W X pq ^ 4 +
+      2 * coarsePlaqTurnDist R W X pq ^ 2 *
+        (frobNorm (R.ρ (plaquetteHolonomy4D U (blockSite4D X ξ, pq)) - 1) +
+          frobNorm
+            (R.ρ (plaquetteHolonomy4D (transMove hNf σ₀ W U) (blockSite4D X ξ, pq)) -
+              R.ρ (plaquetteHolonomy4D U (blockSite4D X ξ, pq))))
+but is expected to have type
+  |2 * charPlaq G R (plaquetteHolonomy4D U (blockSite4D X ξ, pq)) -
+          charPlaq G R (plaquetteHolonomy4D (transMove hNf σ₀ W U) (blockSite4D X ξ, pq)) -
+        charPlaq G R (plaquetteHolonomy4D (transMove hNf σ₀ W⁻¹ U) (blockSite4D X ξ, pq))| ≤
+    frobNorm 1 *
+      frobNorm
+          (R.ρ (plaquetteHolonomy4D (transMove hNf σ₀ W U) (blockSite4D X ξ, pq)) -
+            R.ρ (plaquetteHolonomy4D U (blockSite4D X ξ, pq))) ^
+        2
+LEAN_RC=1

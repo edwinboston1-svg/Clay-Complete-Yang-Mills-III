@@ -1,0 +1,8 @@
+the set 1220cpw: the root build of 2026-12-20 08:49:02 -05:00 at HEAD a49d949e89 plus the module and its root line
+CB_RC=0
+✔ [10986/10987] Built Aperanton (29s)
+Build completed successfully (10987 jobs).
+error lines in the build: 0
+root 1694, ColdPinProbabilityAndTheMeanWilsonBoundaryWave4D: ✔ [10243/10243] Built Aperanton.ColdPinProbabilityAndTheMeanWilsonBoundaryWave4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 62 questions, 62 answers, 62 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,11 @@
+import Aperanton.MeasurementDividesTheBondAndPrimeDimension
+
+set_option autoImplicit false
+
+#print axioms Aperanton.MeasurementDividesTheBondAndPrimeDimension.thickness_dvd
+#print axioms Aperanton.MeasurementDividesTheBondAndPrimeDimension.thickness_attains
+#print axioms Aperanton.MeasurementDividesTheBondAndPrimeDimension.thickness_prime
+#print axioms Aperanton.MeasurementDividesTheBondAndPrimeDimension.card_divisors_prime
+#print axioms Aperanton.MeasurementDividesTheBondAndPrimeDimension.composite_same_rank_different_thickness
+#print axioms Aperanton.MeasurementDividesTheBondAndPrimeDimension.partial_cut
+#print axioms Aperanton.MeasurementDividesTheBondAndPrimeDimension.card_divisors_four

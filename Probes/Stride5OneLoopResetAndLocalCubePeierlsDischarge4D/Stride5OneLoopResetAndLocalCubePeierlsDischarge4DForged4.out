@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Stride5OneLoopResetAndLocalCubePeierlsDischarge4D/Stride5OneLoopResetAndLocalCubePeierlsDischarge4DForged4.lean:54:18: error: Application type mismatch: The argument
+  hbase
+has type
+  ∀ m < m_reset + 4,
+    swapDefect4D (SUNGroup 2) (sunFaithfulGaugeCarrier 2 ⋯).wilsonPlaq
+        (faithfulTwoLoopBetaSchedule (sunFaithfulGaugeCarrier 2 ⋯) β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤
+      1 / 80
+but is expected to have type
+  ∀ m < m_reset + 5,
+    swapDefect4D (SUNGroup 2) (sunFaithfulGaugeCarrier 2 ⋯).wilsonPlaq
+        (faithfulTwoLoopBetaSchedule (sunFaithfulGaugeCarrier 2 ⋯) β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤
+      1 / 80
+in the application
+  hcold_and_clayComplete_of_postBulkWindow_and_highBetaStride5.right.right.left (sunFaithfulGaugeCarrier 2 le_rfl)
+    hβ_sc₀ hδ_lo hδ_zero m_reset hCs hβr1 h720 hbase
+LEAN_RC=1

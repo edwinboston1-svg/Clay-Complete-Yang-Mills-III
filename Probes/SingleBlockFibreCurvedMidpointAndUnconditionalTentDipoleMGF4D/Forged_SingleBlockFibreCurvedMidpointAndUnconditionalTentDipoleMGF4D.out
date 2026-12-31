@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D/Forged_SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D.lean:15:2: error: Type mismatch
+  (kappaBlockFibre_pos_and_zero_a_foil Aperanton.ClayYangMillsDefs.su2IsCompactConnectedSimpleLieGroup).right.left
+has type
+  sharpNonTreeCoercivityConst 0 = 0
+but is expected to have type
+  sharpNonTreeCoercivityConst 0 = 1
+LEAN_RC=1

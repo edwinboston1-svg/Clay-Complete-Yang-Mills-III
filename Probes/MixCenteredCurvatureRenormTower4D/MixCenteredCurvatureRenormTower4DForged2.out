@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MixCenteredCurvatureRenormTower4D/MixCenteredCurvatureRenormTower4DForged2.lean:76:12: error: Application type mismatch: The argument
+  hMix_bad
+has type
+  ∀ (i j k l : Fin 4) (m : ℕ) (a b c d' : Fin 4),
+    base.curvQuadMix j i k l m b a c d' = -base.curvQuadMix i j k l m a b c d' ∧
+      base.curvQuadMix i j l k m a b d' c = base.curvQuadMix i j k l m a b c d' ∧
+        base.curvQuadMix k l i j m c d' a b = base.curvQuadMix i j k l m a b c d'
+but is expected to have type
+  ∀ (i j k l : Fin 4) (m : ℕ) (a b c d' : Fin 4),
+    base.curvQuadMix j i k l m b a c d' = base.curvQuadMix i j k l m a b c d' ∧
+      base.curvQuadMix i j l k m a b d' c = base.curvQuadMix i j k l m a b c d' ∧
+        base.curvQuadMix k l i j m c d' a b = base.curvQuadMix i j k l m a b c d'
+in the application
+  mcMixCenteredRenormTower_mix_and_sub_symmetries C R_aux N_lat β_lat base hZ_symm hMix_bad
+LEAN_RC=1

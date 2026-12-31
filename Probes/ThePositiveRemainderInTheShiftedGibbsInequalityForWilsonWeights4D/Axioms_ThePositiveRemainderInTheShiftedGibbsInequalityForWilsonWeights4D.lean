@@ -1,0 +1,20 @@
+import Aperanton.ThePositiveRemainderInTheShiftedGibbsInequalityForWilsonWeights4D
+#print axioms Aperanton.GibbsContrast4D.cosh_floor
+#print axioms Aperanton.GibbsContrast4D.balance
+#print axioms Aperanton.GibbsContrast4D.tangent
+#print axioms Aperanton.GibbsContrast4D.pressure
+#print axioms Aperanton.GibbsContrast4D.ratio
+#print axioms Aperanton.GibbsContrast4D.normalized
+#print axioms Aperanton.GibbsContrast4D.gm_sub
+#print axioms Aperanton.GibbsContrast4D.sum_ratio
+#print axioms Aperanton.GibbsContrast4D.shifted
+#print axioms Aperanton.GibbsContrast4D.diff
+#print axioms Aperanton.GibbsContrast4D.center
+#print axioms Aperanton.GibbsContrast4D.balanced
+#print axioms Aperanton.GibbsContrast4D.centered_square
+#print axioms Aperanton.GibbsContrast4D.balanced_square
+#print axioms Aperanton.GibbsContrast4D.opposite
+#print axioms Aperanton.GibbsContrast4D.observed
+#print axioms Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second_log_weight_ge
+#print axioms Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.gibbsMean
+#print axioms Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.gibbsMean_mono

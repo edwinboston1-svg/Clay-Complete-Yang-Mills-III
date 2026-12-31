@@ -1,0 +1,26 @@
+'Aperanton.SquareRuleOfTheLongPeriodicChain.pow_apply_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.pow_apply_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.pow_diag_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.trace_pow_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.slice_share_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.ratio_sum_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.perron_basis_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.perron_basis_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.perron_basis_dot_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.pow_diag_div_trace_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.slice_expectation_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.dot_pow_mulVec_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRuleOfTheLongPeriodicChain.quadratic_pow_div_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

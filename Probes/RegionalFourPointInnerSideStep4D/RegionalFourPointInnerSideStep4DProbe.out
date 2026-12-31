@@ -1,0 +1,7 @@
+'Aperanton.RegionalFourPointInnerSideStep4D.regTreeGaugeIntegral_fourPoint_innerSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.stepSetIntegral_fourPoint_regNonTree_of_treeGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

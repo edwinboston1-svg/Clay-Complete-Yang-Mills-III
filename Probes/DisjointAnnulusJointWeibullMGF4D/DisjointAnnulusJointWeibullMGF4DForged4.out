@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DisjointAnnulusJointWeibullMGF4D/DisjointAnnulusJointWeibullMGF4DForged4.lean:48:42: error: Application type mismatch: The argument
+  hG_ext_bad
+has type
+  ∀ (U₁ U₂ : Link4D (cube4 8) → SU2Group),
+    (∀ (e : Link4D (cube4 8)), ballLinkPred 8 1 z e → U₁ e = U₂ e) → G_ext U₁ = G_ext U₂
+but is expected to have type
+  ∀ (U₁ U₂ : Link4D (cube4 8) → SU2Group),
+    (∀ (e : Link4D (cube4 8)), ¬ballLinkPred 8 1 z e → U₁ e = U₂ e) → G_ext U₁ = G_ext U₂
+in the application
+  ymExpect4D_mul_ballCondExpect_le_measurable_bdd SU2Group
+    (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su2IsCompactConnectedSimpleLieGroup.carrier) β z hG_meas
+    hΦ_meas hG_nn hG_bdd hΦ_nn hΦ_bdd zero_le_one hG_ext_bad
+LEAN_RC=1

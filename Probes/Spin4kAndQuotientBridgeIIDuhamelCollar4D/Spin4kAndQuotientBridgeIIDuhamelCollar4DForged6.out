@@ -1,0 +1,31 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Spin4kAndQuotientBridgeIIDuhamelCollar4D/Spin4kAndQuotientBridgeIIDuhamelCollar4DForged6.lean:67:19: error: Application type mismatch: The argument
+  hη_b
+has type
+  ∀ τ ∈ Set.Icc 0 (1 / 2),
+    ∀ q ∈ ballCollarPlaqFinset M R z,
+      |duhamelActionCovPair (ballLinkHaar SU2Group M R z)
+            (fun u_in ↦ ballBulkAction s β M R z u_in + ballCollarAction s β M R z W₀ u_in)
+            (fun u_in ↦ ballBulkAction s β M R z u_in + ballCollarAction s β M R z W₁ u_in)
+            (fun u_in ↦ Y (patchBallLinks M R z u_in fun x ↦ 1))
+            (fun u_in ↦
+              β *
+                (s (plaquetteHolonomy4D (patchBallLinks M R z u_in W₁) q) -
+                  s (plaquetteHolonomy4D (patchBallLinks M R z u_in W₀) q)))
+            τ| ≤
+        η_col
+but is expected to have type
+  ∀ τ ∈ Set.Icc 0 1,
+    ∀ q ∈ ballCollarPlaqFinset M R z,
+      |duhamelActionCovPair (ballLinkHaar SU2Group M R z)
+            (fun u_in ↦ ballBulkAction s β M R z u_in + ballCollarAction s β M R z W₀ u_in)
+            (fun u_in ↦ ballBulkAction s β M R z u_in + ballCollarAction s β M R z W₁ u_in)
+            (fun u_in ↦ Y (patchBallLinks M R z u_in fun x ↦ 1))
+            (fun u_in ↦
+              β *
+                (s (plaquetteHolonomy4D (patchBallLinks M R z u_in W₁) q) -
+                  s (plaquetteHolonomy4D (patchBallLinks M R z u_in W₀) q)))
+            τ| ≤
+        η_col
+in the application
+  (ballCondExpect_sub_eq_intervalIntegral_collarPlaqCov_and_le hs β hr z hY_cont hY_loc W₀ W₁).right hη_nn hη_b
+LEAN_RC=1

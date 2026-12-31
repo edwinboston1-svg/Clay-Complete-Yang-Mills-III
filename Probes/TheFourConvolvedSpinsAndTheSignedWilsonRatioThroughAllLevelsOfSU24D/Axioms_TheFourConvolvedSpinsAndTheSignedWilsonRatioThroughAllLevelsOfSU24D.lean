@@ -1,0 +1,9 @@
+import Aperanton.TheFourConvolvedSpinsAndTheSignedWilsonRatioThroughAllLevelsOfSU24D
+
+#print axioms Aperanton.WilsonInverseStep.spinDensity
+#print axioms Aperanton.WilsonInverseStep.spin_cut_four
+#print axioms Aperanton.WilsonInverseStep.first_box_sum
+#print axioms Aperanton.WilsonInverseStep.first_spin_range
+#print axioms Aperanton.WilsonInverseStep.all_levels_spin_window
+#print axioms Aperanton.WilsonInverseStep.no_hot_to_cold_spin_window
+#print axioms Aperanton.WilsonInverseStep.spin_window_all_sides

@@ -89,6 +89,8 @@ set_option autoImplicit false
 
 namespace Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 open Filter Set Topology MeasureTheory Matrix Finset
 open scoped InnerProductSpace ComplexConjugate
 open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
@@ -267,7 +269,7 @@ private lemma continuous_stress2pp_obs_icce
       (embedTag4D (.stress2pp μ ν)) k y) := by
   unfold latticeChannelObs4D embedTag4D
   refine (continuous_const.mul
-    (continuous_plaqStressTensorField C.continuous_wilsonPlaq μ ν y)).add ?_
+    (continuous_plaqStressTensorFieldCov C.continuous_wilsonPlaq μ ν y)).add ?_
   split_ifs
   · exact continuous_const.mul ((continuous_const.mul (hφ_c k y)).sub continuous_const)
   · exact continuous_const
@@ -414,8 +416,8 @@ theorem ymExpect4D_linkMulRight_and_origin_cloverDefect_sd
           intro x v U
           simp only [latticeChannelObs4D, embedTag4D, Function.Embedding.inl_apply]
           split_ifs
-          · rw [plaqStressTensorField_shift, hφ_sh k x v U]
-          · rw [plaqStressTensorField_shift]
+          · rw [plaqStressTensorFieldCov_shift, hφ_sh k x v U]
+          · rw [plaqStressTensorFieldCov_shift]
         rw [hsum0, mul_zero]
       have hsd0 : ymExpect4D G C.wilsonPlaq β (cube4 (N_lat k))
           (localFiniteStepSDOp C.wilsonPlaq β e_at g_step K_pre 0) = 0 := by

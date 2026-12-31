@@ -1,0 +1,10 @@
+Probes/Options/OptionsForged126.lean:21:71: error: Application type mismatch: The argument
+  charPlaq_negOne_mul
+has type
+  ∀ (u : SU2Group), charPlaq SU2Group su2FundRep (su2NegOne * u) = -charPlaq SU2Group su2FundRep u
+but is expected to have type
+  ∀ (a : SU2Twists) (ν : Fin 4) (u : SU2Group),
+    charPlaq SU2Group su2FundRep (su2SignTwists.τ a ν * u) = charPlaq SU2Group su2FundRep u
+in the application
+  sectorwiseCold_iff_cold_of_blind SU2Group su2FundRep L su2SignTwists charPlaq_negOne_mul
+LEAN_RC=1

@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FullEnergySpectrum4D/Forged_FullEnergySpectrum4D.lean:32:2: error: Type mismatch
+  finite_positive_mass Q
+has type
+  ∃ m,
+    0 < m ∧
+      Q.jw1_local_poly.Δ_full ≤ m ∧
+        IsLeast (energySpectrum Q ∩ Ioi 0) m ∧ IsGreatest {d | 0 < d ∧ Disjoint (energySpectrum Q) (Ioo 0 d)} m
+but is expected to have type
+  ∃ m,
+    0 < m ∧
+      m ≤ Q.jw1_local_poly.Δ_full ∧
+        IsLeast (energySpectrum Q ∩ Ioi 0) m ∧ IsGreatest {d | 0 < d ∧ Disjoint (energySpectrum Q) (Ioo 0 d)} m
+LEAN_RC=1

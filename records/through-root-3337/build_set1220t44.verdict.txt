@@ -1,0 +1,8 @@
+the set 1220t44: the root build of 2026-12-20 12:39:00 at HEAD 1d2fdc7103 plus the module and its root line
+CB_RC=0
+37105:✔ [11026/11027] Built Aperanton (17s)
+37106:Build completed successfully (11027 jobs).
+error lines in the build: 0
+root 1734, UniformFourthMomentOfTransportedPauliCurrentsOnACut4D: 37104:✔ [11025/11027] Built Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 13 questions, 13 answers, 13 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

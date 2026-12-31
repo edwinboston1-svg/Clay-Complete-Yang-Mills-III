@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/All20FamiliesLayer3ATransferMasterWeld4D/All20FamiliesLayer3ATransferMasterWeld4DForged4.lean:96:70: error: Application type mismatch: The argument
+  hℓ
+has type
+  0 ≤ ℓ_conf
+but is expected to have type
+  0 < ℓ_conf
+in the application
+  @spanningCutSet_fourLayer_clayComplete4D_of_minimal_layer3A G_sc G inst✝¹⁷ inst✝¹⁶ inst✝¹⁵ inst✝¹⁴ inst✝¹³ inst✝¹²
+    inst✝¹¹ inst✝¹⁰ inst✝⁹ inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³ inst✝² inst✝¹ L_sc d_sc F_sc L π_G π hπG_cont
+    hπG_haar hπ_cont hπ_surj hπG_ker_fin hπ_ker_fin hcompat ℓ_conf hℓ
+LEAN_RC=1

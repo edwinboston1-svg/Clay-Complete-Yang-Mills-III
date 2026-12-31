@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TwoLoopScheduleColdnessAndSlopeBridge4D/TwoLoopScheduleColdnessAndSlopeBridge4DForged2.lean:57:69: error: Application type mismatch: The argument
+  h68_bad
+has type
+  a' ^ 2 ≤ a
+but is expected to have type
+  68 * a' ^ 2 ≤ a
+in the application
+  hcold_sc_of_twoBar_logSlope F_sc hM₀ hβ_sc₀ hδ_sc_lo ha haa' ha'80 h68_bad
+LEAN_RC=1

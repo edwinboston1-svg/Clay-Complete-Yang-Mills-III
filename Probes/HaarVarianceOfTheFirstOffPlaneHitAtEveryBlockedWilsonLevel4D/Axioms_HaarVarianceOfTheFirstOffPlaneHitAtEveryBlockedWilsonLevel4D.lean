@@ -1,0 +1,4 @@
+import Aperanton.HaarVarianceOfTheFirstOffPlaneHitAtEveryBlockedWilsonLevel4D
+
+#print axioms Aperanton.WilsonBlockedHit.initial_hit
+#print axioms Aperanton.WilsonBlockedHit.blocked_hit

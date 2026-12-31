@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WindowRecordOfColdBoxAndUnboundedColdIff4D/WindowRecordOfColdBoxAndUnboundedColdIff4DForged2.lean:33:46: error: Application type mismatch: The argument
+  hbad
+has type
+  swapDefect4D G (charPlaq G R) β N ≤ 1 / 40
+but is expected to have type
+  swapDefect4D G (charPlaq G R) β N ≤ 1 / 80
+in the application
+  swapDefect4D_two_pow_mul_le_of_cold G R β N hbad
+LEAN_RC=1

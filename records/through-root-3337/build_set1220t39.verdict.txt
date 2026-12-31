@@ -1,0 +1,8 @@
+the set 1220t39: the root build of 2026-12-20 11:47:27 at HEAD 0af26724e5 plus the module and its root line
+CB_RC=0
+37105:✔ [11018/11019] Built Aperanton (18s)
+37106:Build completed successfully (11019 jobs).
+error lines in the build: 0
+root 1726, DiscreteHarmonicAveragingOnFourDimensionalShells: 37104:✔ [11017/11019] Built Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 40 questions, 40 answers, 40 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

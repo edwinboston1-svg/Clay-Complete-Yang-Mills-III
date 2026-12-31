@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4D/IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4DForged3.lean:98:11: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (m : ℕ), m ≤ K m + 1
+but is expected to have type
+  ∀ (m : ℕ), m ≤ K m
+in the application
+  reduced_of_clusterFree_of_nonneg L F_sc hℓ F_faith β_cross δβ β_sc K ν₀ hC₀ S hlaws ho4 hreal hβ0 hK_top hbad
+LEAN_RC=1

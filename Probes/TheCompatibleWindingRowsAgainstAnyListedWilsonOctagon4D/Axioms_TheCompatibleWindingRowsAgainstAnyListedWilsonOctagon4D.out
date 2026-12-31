@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.WindColumn.direction_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindColumn.one_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindColumn.count' depends on axioms: [propext, Classical.choice, Quot.sound]

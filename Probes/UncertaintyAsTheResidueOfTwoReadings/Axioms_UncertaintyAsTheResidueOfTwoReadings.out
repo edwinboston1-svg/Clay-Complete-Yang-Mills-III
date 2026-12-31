@@ -1,0 +1,11 @@
+'Aperanton.UncertaintyAsTheResidueOfTwoReadings.uncertainty_sum' depends on axioms: [propext, Quot.sound]
+'Aperanton.UncertaintyAsTheResidueOfTwoReadings.uncertainty_floor' depends on axioms: [propext, Quot.sound]
+'Aperanton.UncertaintyAsTheResidueOfTwoReadings.bell_window_count' depends on axioms: [propext]
+'Aperanton.UncertaintyAsTheResidueOfTwoReadings.bell_window_Z_count' depends on axioms: [propext]
+'Aperanton.UncertaintyAsTheResidueOfTwoReadings.bell_window_X_count' depends on axioms: [propext]
+'Aperanton.UncertaintyAsTheResidueOfTwoReadings.bell_uncertainty' depends on axioms: [propext, Quot.sound]
+'Aperanton.UncertaintyAsTheResidueOfTwoReadings.yState_window_count' depends on axioms: [propext]
+'Aperanton.UncertaintyAsTheResidueOfTwoReadings.yState_Z_count' depends on axioms: [propext]
+'Aperanton.UncertaintyAsTheResidueOfTwoReadings.yState_X_count' depends on axioms: [propext]
+'Aperanton.UncertaintyAsTheResidueOfTwoReadings.yState_uncertainty' depends on axioms: [propext, Quot.sound]
+LEAN_RC=0

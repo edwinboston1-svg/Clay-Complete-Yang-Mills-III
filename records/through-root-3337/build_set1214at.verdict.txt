@@ -1,0 +1,8 @@
+the set 1214at: the root build of 2026-12-15 02:34:48 at HEAD a0c2a87688 plus the modules and their root lines
+CB_RC=0
+37032:✔ [10622/10623] Built Aperanton (25s)
+37033:Build completed successfully (10623 jobs).
+error lines in the build: 0
+root 1330, AbsenceOfZerosOfThePartitionFunctionsAloneGivesColdBoxesAtUnboundedCouplings4D: 37031:✔ [10491/10623] Built Aperanton.AbsenceOfZerosOfThePartitionFunctionsAloneGivesColdBoxesAtUnboundedCouplings4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 37 questions, 37 answers, 37 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

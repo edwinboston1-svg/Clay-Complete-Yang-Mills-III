@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AnnulusOrdersFromTheOrdersOfTheConditionalMeanAtEachRadius4D/Forged_AnnulusOrdersFromTheOrdersOfTheConditionalMeanAtEachRadius4D.lean:30:43: error: Application type mismatch: The argument
+  hle
+has type
+  ∀ (x : Ω), X x ≤ ∑ j, Xj j x
+but is expected to have type
+  ∀ (x : Ω), X x ≤ ∑ j, 1 / ↑R * Xj j x
+in the application
+  orders_of_average hw hp hR hXm hx hb hX0 hle
+LEAN_RC=1

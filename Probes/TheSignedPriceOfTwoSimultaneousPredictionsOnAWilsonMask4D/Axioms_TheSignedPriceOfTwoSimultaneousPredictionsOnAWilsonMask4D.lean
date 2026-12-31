@@ -1,0 +1,5 @@
+import Aperanton.TheSignedPriceOfTwoSimultaneousPredictionsOnAWilsonMask4D
+#print axioms Aperanton.WilsonHaarContraction4D.KernelChordPrice.difference
+#print axioms Aperanton.WilsonHaarContraction4D.KernelChordPrice.optimum
+#print axioms Aperanton.WilsonHaarContraction4D.KernelChordPrice.price
+#print axioms Aperanton.WilsonHaarContraction4D.KernelChordPrice.savings

@@ -1,0 +1,8 @@
+the set 1218ts: the root build of 2026-12-18 00:38:21 at HEAD 48714f4e7e plus the modules and their root lines
+CB_RC=0
+37105:✔ [10765/10766] Built Aperanton (35s)
+37106:Build completed successfully (10766 jobs).
+error lines in the build: 0
+root 1473, ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D: 31936:✔ [9680/10766] Built Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 25 questions, 25 answers, 25 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

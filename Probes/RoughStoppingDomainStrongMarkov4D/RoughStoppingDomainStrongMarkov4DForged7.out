@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RoughStoppingDomainStrongMarkov4D/RoughStoppingDomainStrongMarkov4DForged7.lean:61:14: error: Application type mismatch: The argument
+  hsmall_weak
+has type
+  (1 - Real.cos (↑q * Real.pi / ↑m)) / 6 ≤ δ₀
+but is expected to have type
+  (1 - Real.cos (↑q * Real.pi / ↑m)) / 6 < δ₀
+in the application
+  su2_stoppingDomain_vacuum_constField_and_roughRay_foils hR hM hq1 hqm hδ0_pos hδ0_le2 hsmall_weak
+LEAN_RC=1

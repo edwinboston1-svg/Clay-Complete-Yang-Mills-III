@@ -1,0 +1,7 @@
+import Aperanton.SU2AsACosetIsingGaugeTheoryAndGriffithsInequalities
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SU2AsACosetIsingGaugeTheoryAndGriffithsInequalities.coset_sum_eq_ising
+#print axioms Aperanton.SU2AsACosetIsingGaugeTheoryAndGriffithsInequalities.griffiths_first
+#print axioms Aperanton.SU2AsACosetIsingGaugeTheoryAndGriffithsInequalities.griffiths_second

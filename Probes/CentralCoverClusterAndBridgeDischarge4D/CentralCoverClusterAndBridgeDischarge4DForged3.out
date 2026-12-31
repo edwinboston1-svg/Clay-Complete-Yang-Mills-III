@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CentralCoverClusterAndBridgeDischarge4D/CentralCoverClusterAndBridgeDischarge4DForged3.lean:51:23: error: Application type mismatch: The argument
+  hpi1
+has type
+  L.quotientDatum.pi1Order = 1
+but is expected to have type
+  SimplyConnectedSpace G
+in the application
+  @h5 L_sc hπG_cent hpi1
+LEAN_RC=1

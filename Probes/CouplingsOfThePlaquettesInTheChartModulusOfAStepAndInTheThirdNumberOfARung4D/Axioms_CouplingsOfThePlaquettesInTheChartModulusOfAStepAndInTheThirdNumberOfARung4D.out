@@ -1,0 +1,79 @@
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.abs_midpoint_sub_le_of_secondDiffLe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.midConvexOn_of_secondDiffLe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.stepChartPot_mul_exp_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.stepChartPot_mul_exp_midConvexOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.secondDiffLe_plaquette_regChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.secondDiffLe_couplingAction_regChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.sum_abs_weight_plaqLinkSq_regChart_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.stepChartPot_couplings_midConvexOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.stepChartPot_couplings_midConvexOn_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.continuous_couplingAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.stepChartPot_couplings_plaqDipole_cosh_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.wilsonBoltzmann4D_mul_exp_couplingAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.couplingWeight_stepChartPot_midConvexOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.stepSetCondExpectW_mul_of_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.relativeW_mul_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.couplingAction_patchLinks_of_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.relativeW_couplings_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.faceSum_eq_couplingAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.stressCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.abs_stressCoupling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.stressSum_eq_couplingAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.abs_cellCoeffR_le_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.rungStressCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.rungStress_eq_couplingAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.abs_rungStressCoupling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingsOfThePlaquettesInTheChartModulusOfAStepAndInTheThirdNumberOfARung4D.hasDerivAt_expCov_rungStressThird' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

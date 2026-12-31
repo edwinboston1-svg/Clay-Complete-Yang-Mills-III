@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdWindowOfSU2UpTo157ThousandthsByTheVarianceOfTheClassWeights4D/Forged_ColdWindowOfSU2UpTo157ThousandthsByTheVarianceOfTheClassWeights4D.lean:41:2: error: Type mismatch
+  su2ColdWindowUpTo_157_thousandths
+has type
+  SU2ColdWindowUpTo (157 / 1000)
+but is expected to have type
+  SU2ColdWindowUpTo (158 / 1000)
+LEAN_RC=1

@@ -1,0 +1,10 @@
+import Aperanton.TheChanceOfLeavingABoxAtEveryOutsideHasALowerBoundFromTheKernelAlone4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.turnedOn
+#print axioms Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.patchLinks_turnedOn
+#print axioms Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.measurePreserving_turnedOn
+#print axioms Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.exp_half_le_of_box_held
+#print axioms Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.exp_half_le_of_stapled_box
+#print axioms Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.exp_half_le_of_stapled_box_held

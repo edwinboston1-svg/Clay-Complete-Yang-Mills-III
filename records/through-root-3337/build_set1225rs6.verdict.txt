@@ -1,0 +1,8 @@
+SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D. start 2026-12-25 21:28:25 at 56a4a2a919
+CB_RC=0 (lake build Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D)
+✔ [10520/10520] Built Aperanton.SignedAreaOfTheMagneticDifferencesAcrossWholeWilsonCrossings4D (28s)
+Build completed successfully (10520 jobs).
+2679 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs6.out)
+Axiom probe LEAN_RC=0. 33 answers. 33 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs6.fg.lean.
+SHA256 65e7e550389d49d415fda28d0a2ed59313e3cfcb63b3a717139ad6379e18601c

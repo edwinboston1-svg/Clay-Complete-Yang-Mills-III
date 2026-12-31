@@ -1,0 +1,45 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AxisSwapSymmetryGapAndKlineGradedKPDischarge4D/AxisSwapSymmetryGapAndKlineGradedKPDischarge4DForged6.lean:60:70: error: Application type mismatch: The argument
+  hmatch_bent
+has type
+  ∃ β_hi C_rect A ρ,
+    0 ≤ β_hi ∧
+      0 ≤ C_rect ∧
+        0 ≤ A ∧
+          0 < ρ ∧
+            ρ < 1 ∧
+              gradedKPDobrushinAlpha (↑d) β_hi C_rect A ρ ≤ 1 / 2 ∧
+                ∀ (L_half : ℕ) [inst : NeZero L_half],
+                  128 * gradedKPSqLogCutoff L_half A ρ ^ 2 ≤ 2 * L_half →
+                    32 * ↑(2 * L_half) ^ 4 * (A * ρ ^ (gradedKPSqLogCutoff L_half A ρ + 1) / (1 - ρ)) ≤ 1 / 1440 →
+                      ∀ (B : ℝ),
+                        ∃ β a c_bulk β_eff c_rect η_h η_f K_max w,
+                          B ≤ β ∧
+                            1 ≤ β ∧
+                              |β_eff| ≤ β_hi ∧
+                                |c_rect| ≤ C_rect ∧
+                                  (∀ k ∈ Finset.Icc 1 K_max, Continuous[Pi.topologicalSpace, _] (w k)) ∧
+                                    (∀ k ∈ Finset.Icc 1 K_max, ∀ (P : PatchLinkIdx k → G), |w k P| ≤ A * ρ ^ k) ∧
+                                      2 * η_h + η_f ≤ 1 / 40 ∧
+                                        (∀ (V_h : Link4D (boxHalf4D (2 * L_half)) → G),
+                                            |Real.log
+                                                    (klineSmallFieldEffBoltzmann4D G F.rep β a
+                                                      (klineBalabanEpsilon4D d L_half β) V_h) -
+                                                  (c_bulk * ↑(Fintype.card (Site4D (boxHalf4D (2 * L_half)))) +
+                                                        wilsonAction4D (charPlaq G F.rep) β_eff V_h +
+                                                      c_rect * symanzikRectAction4D (charPlaq G F.rep) V_h +
+                                                    ∑ k ∈ Finset.Icc 1 K_max, ∑ x, w k (patchAt4D k V_h x))| ≤
+                                              η_h) ∧
+                                          ∀ (V_f : Link4D (boxFull4D (2 * L_half)) → G),
+                                            |Real.log
+                                                    (klineSmallFieldEffBoltzmann4D G F.rep β a
+                                                      (klineBalabanEpsilon4D d L_half β) V_f) -
+                                                  (c_bulk * ↑(Fintype.card (Site4D (boxFull4D (2 * L_half)))) +
+                                                        wilsonAction4D (charPlaq G F.rep) β_eff V_f +
+                                                      c_rect * symanzikRectAction4D (charPlaq G F.rep) V_f +
+                                                    ∑ k ∈ Finset.Icc 1 K_max, ∑ x, w k (patchAt4D k V_f x))| ≤
+                                              η_f
+but is expected to have type
+  KlineCoarseSymanzikKPMatchHyp F
+in the application
+  klineGradedKPEntrance_and_unboundedCold_of_coarseSymanzikKPMatch F hmatch_bent
+LEAN_RC=1

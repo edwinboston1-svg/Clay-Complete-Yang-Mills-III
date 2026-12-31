@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorFinishLineScoreboardFromNamedStatements4D/Forged_CorrelatorFinishLineScoreboardFromNamedStatements4D.lean:8:44: error: Application type mismatch: The argument
+  cold_threshold_lt_step_bar
+has type
+  1 / 80 < 1 / 75
+but is expected to have type
+  1 / 75 < 1 / 80
+in the application
+  le_of_lt cold_threshold_lt_step_bar
+LEAN_RC=1

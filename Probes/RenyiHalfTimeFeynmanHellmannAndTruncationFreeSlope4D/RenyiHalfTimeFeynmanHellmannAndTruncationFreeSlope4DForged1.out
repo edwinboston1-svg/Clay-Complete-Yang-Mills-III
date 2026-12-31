@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4DForged1.lean:32:75: error: Application type mismatch: The argument
+  ht_bent
+has type
+  ∀ (i : Fin 1), t i ≤ 0
+but is expected to have type
+  ∀ (i : Fin 1), 0 < t i
+in the application
+  weighted_log_inv_le_two_log_ratio_and_renyiHalf ht_bent
+LEAN_RC=1

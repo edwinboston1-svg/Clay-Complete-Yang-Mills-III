@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-17 07:52:20 at HEAD 5580546bb0 plus the changes, 1462 root lines
+modules: GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D
+CB_RC=0
+37105:✔ [10754/10755] Built Aperanton (20s)
+37106:Build completed successfully (10755 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D: LEAN_RC=0, 16 asked, 16 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

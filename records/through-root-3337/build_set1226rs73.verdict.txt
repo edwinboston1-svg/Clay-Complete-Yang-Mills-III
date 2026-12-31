@@ -1,0 +1,8 @@
+TheFourConvolvedSpinsAndTheSignedWilsonRatioThroughAllLevelsOfSU24D. start 2026-12-26 17:23:54 d9a5fe0b01.
+CB_RC=0 (lake build Aperanton.TheFourConvolvedSpinsAndTheSignedWilsonRatioThroughAllLevelsOfSU24D)
+✔ [10328/10328] Built Aperanton.TheFourConvolvedSpinsAndTheSignedWilsonRatioThroughAllLevelsOfSU24D (30s)
+Build completed successfully (10328 jobs).
+2831 registered imports checked together at 6c697f5404 plus the new module. LEAN_RC=0. Import list SHA256 224f409f1e722757e224988098d59198a8b2728aa947753c6545357125205547
+Axiom probe LEAN_RC=0. 7 answers. 7 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the permitted coupling is doubled to 371/1000.
+SHA256 e4c424b3770b077a17f730a41935ed248a49d5529305567c83e8903385eb2f25

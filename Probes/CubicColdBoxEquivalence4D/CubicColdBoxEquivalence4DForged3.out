@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CubicColdBoxEquivalence4D/CubicColdBoxEquivalence4DForged3.lean:26:2: error: Type mismatch
+  (cubicDefect_eight_mul_le_bar_of_swapDefect_le_bar SU2Group su2FundRep hβ hN hbar).right
+has type
+  cubicDefect SU2Group su2FundRep β (8 * N) ≤ 1 / 80
+but is expected to have type
+  cubicDefect SU2Group su2FundRep β (4 * N) ≤ 1 / 80
+LEAN_RC=1

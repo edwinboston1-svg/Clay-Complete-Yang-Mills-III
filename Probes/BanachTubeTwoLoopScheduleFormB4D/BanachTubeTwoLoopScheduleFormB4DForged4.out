@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BanachTubeTwoLoopScheduleFormB4D/BanachTubeTwoLoopScheduleFormB4DForged4.lean:31:4: error: Application type mismatch: The argument
+  hc_weak
+has type
+  0 ≤ c_inst
+but is expected to have type
+  0 < c_inst
+in the application
+  mesoscopic_dyadicL2_polymer_and_aniso_tendsto_zero k₁ β_min φ w hc_weak
+LEAN_RC=1

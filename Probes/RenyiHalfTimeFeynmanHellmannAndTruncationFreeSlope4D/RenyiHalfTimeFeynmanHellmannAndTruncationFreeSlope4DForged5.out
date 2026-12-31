@@ -1,0 +1,35 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4DForged5.lean:41:82: error: Application type mismatch: The argument
+  hev_bent
+has type
+  ∀ᶠ (K : ℕ) in atTop,
+    ∃ i₀ σ,
+      gramModeRatio SU2Group M R β₀ K i₀ = 1 ∧
+        gramModeRatio SU2Group M R β₁ K (σ i₀) = 1 ∧
+          (∀ (i : SliceMode M 2 K),
+              0 < gramModeRatio SU2Group M R β₁ K (σ i) →
+                0 < gramModeRatio SU2Group M R β₀ K i ∧
+                  Real.log (gramModeRatio SU2Group M R β₁ K (σ i)) ≤
+                    (1 - 2 * c_dn) * Real.log (gramModeRatio SU2Group M R β₀ K i)) ∧
+            ∀ (i : SliceMode M 2 K),
+              0 < gramModeRatio SU2Group M R β₀ K i →
+                0 < gramModeRatio SU2Group M R β₁ K (σ i) ∧
+                  (1 + c_up) * Real.log (gramModeRatio SU2Group M R β₀ K i) ≤
+                    Real.log (gramModeRatio SU2Group M R β₁ K (σ i))
+but is expected to have type
+  ∀ᶠ (K : ℕ) in atTop,
+    ∃ i₀ σ,
+      gramModeRatio SU2Group M R β₀ K i₀ = 1 ∧
+        gramModeRatio SU2Group M R β₁ K (σ i₀) = 1 ∧
+          (∀ (i : SliceMode M 2 K),
+              0 < gramModeRatio SU2Group M R β₁ K (σ i) →
+                0 < gramModeRatio SU2Group M R β₀ K i ∧
+                  Real.log (gramModeRatio SU2Group M R β₁ K (σ i)) ≤
+                    (1 - c_dn) * Real.log (gramModeRatio SU2Group M R β₀ K i)) ∧
+            ∀ (i : SliceMode M 2 K),
+              0 < gramModeRatio SU2Group M R β₀ K i →
+                0 < gramModeRatio SU2Group M R β₁ K (σ i) ∧
+                  (1 + c_up) * Real.log (gramModeRatio SU2Group M R β₀ K i) ≤
+                    Real.log (gramModeRatio SU2Group M R β₁ K (σ i))
+in the application
+  exactAxis0Defect_twoCoupling_step_le_of_gramModeRatio SU2Group R hβ₀ hβ₁ hcdn0 hcdn1 hcup0 L M hev_bent
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1219dg: the root build of 2026-12-19 22:10:08 at HEAD 717cff29aa plus the modules and their root lines
+CB_RC=0
+37105:✔ [10855/10856] Built Aperanton (16s)
+37106:Build completed successfully (10856 jobs).
+error lines in the build: 0
+root 1563, SecondOrderCoefficientAtTheTopConvergesUnderAGrowingDefectBound4D: 37072:✔ [10281/10856] Built Aperanton.SecondOrderCoefficientAtTheTopConvergesUnderAGrowingDefectBound4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,13 @@
+'Aperanton.IntegratedSliceStiffnessTwoLoopStepProbe.probe_su2_twoLoop_ratio_and_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessTwoLoopStepProbe.probe_boxParity_zero_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessTwoLoopStepProbe.probe_twoLadder_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessTwoLoopStepProbe.probe_su2_stepInvariant_forces_51_div_121' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,8 @@
+the set 1220wt43: the root build of 2026-12-20 02:14:37 at HEAD 06e1e60586 plus the module and its root line
+CB_RC=0
+37105:✔ [10929/10930] Built Aperanton (16s)
+37106:Build completed successfully (10930 jobs).
+error lines in the build: 0
+root 1637, AliasEnergyAndFirstDifferenceOfTheCentredCornerAverage4D: 37104:✔ [10928/10930] Built Aperanton.AliasEnergyAndFirstDifferenceOfTheCentredCornerAverage4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

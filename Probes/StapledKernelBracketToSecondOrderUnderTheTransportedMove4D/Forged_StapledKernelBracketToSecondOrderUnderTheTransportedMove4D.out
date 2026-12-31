@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StapledKernelBracketToSecondOrderUnderTheTransportedMove4D/Forged_StapledKernelBracketToSecondOrderUnderTheTransportedMove4D.lean:14:2: error: Type mismatch
+  htrue
+has type
+  Real.exp x ≤ Real.cosh ε + Real.sinh ε / ε * x
+but is expected to have type
+  Real.exp x ≤ Real.cosh ε
+LEAN_RC=1

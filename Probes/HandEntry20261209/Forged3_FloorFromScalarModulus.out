@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HandEntry20261209/Forged3_FloorFromScalarModulus.lean:36:2: error: Type mismatch
+  htrue
+has type
+  (κ / Λ - (κ / Λ) ^ 2 / (α + κ / Λ)) * ∑ j, c j ^ 2 ≤
+    α * ∑ j, c j ^ 2 -
+      α ^ 2 *
+        ((boxProbExpect D a b (blockKernelPotential W B α y c t) fun x => blockVariable B c x ^ 2) -
+          boxProbExpect D a b (blockKernelPotential W B α y c t) (blockVariable B c) ^ 2)
+but is expected to have type
+  (κ - κ ^ 2 / (α + κ)) * ∑ j, c j ^ 2 ≤
+    α * ∑ j, c j ^ 2 -
+      α ^ 2 *
+        ((boxProbExpect D a b (blockKernelPotential W B α y c t) fun x => blockVariable B c x ^ 2) -
+          boxProbExpect D a b (blockKernelPotential W B α y c t) (blockVariable B c) ^ 2)
+LEAN_RC=1

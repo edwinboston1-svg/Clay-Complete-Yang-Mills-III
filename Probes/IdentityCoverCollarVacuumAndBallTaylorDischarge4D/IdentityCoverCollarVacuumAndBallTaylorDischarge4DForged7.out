@@ -1,0 +1,19 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverCollarVacuumAndBallTaylorDischarge4D/IdentityCoverCollarVacuumAndBallTaylorDischarge4DForged7.lean:70:28: error: Application type mismatch: The argument
+  hcov_shell
+has type
+  ∀ U ∈ E_good,
+    ∀ (j : Fin R),
+      ∀ t ∈ Set.Icc 0 1,
+        ∀ p ∈ collarBoundaryPlaqs M (R + ↑j) 0,
+          |duhamelSinglePlaqCollarCov SU2Group s β M (R + ↑j) 0 (ψ 0) 1 U p t| ≤
+            max 0 c_shell / ↑(R + ↑j + 2) ^ (p_uv + 2)
+but is expected to have type
+  ∀ U ∈ E_good,
+    ∀ (j : Fin R),
+      ∀ t ∈ Set.Icc 0 1,
+        ∀ p ∈ collarBoundaryPlaqs M (R + ↑j) 0,
+          |duhamelSinglePlaqCollarCov SU2Group s β M (R + ↑j) 0 (ψ 0) 1 U p t| ≤
+            max 0 c_shell / ↑(R + ↑j + 2) ^ (p_uv + 3)
+in the application
+  collarWeibullMGF_of_singlePlaq_shellCov SU2Group hs β hR1 ψ hψ_cont hψ_loc c_shell p_uv L_w E_good hcov_shell
+LEAN_RC=1

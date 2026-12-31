@@ -1,0 +1,33 @@
+'Aperanton.SummableSignedWilsonRowErrorsOnThePowerWindow4D.weighted_pseudo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableSignedWilsonRowErrorsOnThePowerWindow4D.weighted_stress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableSignedWilsonRowErrorsOnThePowerWindow4D.weighted_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableSignedWilsonRowErrorsOnThePowerWindow4D.weighted_pseudo_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableSignedWilsonRowErrorsOnThePowerWindow4D.weighted_stress_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableSignedWilsonRowErrorsOnThePowerWindow4D.decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableSignedWilsonRowErrorsOnThePowerWindow4D.decay_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableSignedWilsonRowErrorsOnThePowerWindow4D.decay_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableSignedWilsonRowErrorsOnThePowerWindow4D.weighted_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableSignedWilsonRowErrorsOnThePowerWindow4D.decay_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableSignedWilsonRowErrorsOnThePowerWindow4D.weighted_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

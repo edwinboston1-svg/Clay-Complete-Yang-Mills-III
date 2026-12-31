@@ -1,0 +1,7 @@
+import Aperanton.RepeatedVisitsInTheSignedDerivativeOfTheSU2WilsonMove4D
+
+#print axioms Aperanton.WilsonRepeatedResponse.star_product_rate
+#print axioms Aperanton.WilsonRepeatedResponse.star_product
+#print axioms Aperanton.WilsonRepeatedResponse.move_derivative_product
+#print axioms Aperanton.WilsonRepeatedResponse.move_path_bound
+#print axioms Aperanton.WilsonRepeatedResponse.move_path_summable

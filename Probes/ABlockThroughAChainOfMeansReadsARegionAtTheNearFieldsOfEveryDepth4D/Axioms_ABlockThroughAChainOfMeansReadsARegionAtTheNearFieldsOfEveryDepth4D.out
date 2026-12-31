@@ -1,0 +1,163 @@
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.bddMeas_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.indicator_one_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.bddMeas_indicator_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.IsLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.isLin_of_isMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.lin_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.mean_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.StepChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.stepChain_of_meanChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.stepsTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.StepChain.stepsTo_meas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.StepChain.stepsTo_isMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.StepChain.telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.runs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.runs_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.runs_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.runWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.bddMeas_runWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.one_le_runWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.lin_runWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.lin_runWeight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.runWeight_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.roughOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.roughOf_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.StepChain.runs_behind_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.sum_run_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.Shares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.LevelWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.LevelBlocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.Shares.v_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.LevelBlocks.abs_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.NearBlocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.RareRuns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.Shares.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.NearBlocks.dist_meas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.RareRuns.run_behind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.runW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.NearBlocks.abs_le_runWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.RareRuns.mean_runWeight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.RareRuns.mean_dirty_runWeight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.RareRuns.levelWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.NearBlocks.abs_block_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.cutPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.NearBlocks.abs_cutPart_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.NearBlocks.abs_step_sub_cutPart_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.near_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.Shares.share_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.shares_of_fall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.floor_of_running' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.bddMeas_bool' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.isMean_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.isMean_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.floor_carried' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockThroughAChainOfMeansReadsARegionAtTheNearFieldsOfEveryDepth4D.kept_rough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

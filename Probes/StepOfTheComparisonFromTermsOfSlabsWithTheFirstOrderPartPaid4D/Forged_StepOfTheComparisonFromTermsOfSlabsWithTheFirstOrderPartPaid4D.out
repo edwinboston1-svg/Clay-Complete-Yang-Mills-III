@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StepOfTheComparisonFromTermsOfSlabsWithTheFirstOrderPartPaid4D/Forged_StepOfTheComparisonFromTermsOfSlabsWithTheFirstOrderPartPaid4D.lean:25:62: error: Application type mismatch: The argument
+  h
+has type
+  StapledSlabSandwich R a b β σ δ K
+but is expected to have type
+  StapledSlabSandwich R ?m.146 β b σ δ K
+in the application
+  swapDefect4D_le_of_stapledSlabSandwich R hb hβ K hr hr40 hσ h
+LEAN_RC=1

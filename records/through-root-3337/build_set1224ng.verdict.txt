@@ -1,0 +1,8 @@
+the set 1224ng: built with 0 other module(s) by one lake build of 2026-12-28, landed at HEAD c1a72f48ed (build_b21a.out)
+CB_RC=0 (lake build of 10 targets)
+1:✔ [2815/2824] Built Aperanton.OneBallForgetsWhatIsBeyondItByATwistedSecondDerivative4D (13s)
+18202:Build completed successfully (10607 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (proofplan_1219/ro/mg/tl.fg.lean): LEAN_RC=1, one error, a type mismatch, no warning
+HEAD's root file with the lines of all 1 built modules (3084 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.b21a.out)
+OneBallForgetsWhatIsBeyondItByATwistedSecondDerivative4D: probe LEAN_RC=0, 39 questions, 39 answers, 39 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

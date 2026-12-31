@@ -1,0 +1,8 @@
+the set 1214gb: the root build of 2026-12-17 08:17:47 at HEAD 5add81f969 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10755/10756] Built Aperanton (22s)
+37106:Build completed successfully (10756 jobs).
+error lines in the build: 0
+root 1463, StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D: 37104:✔ [10754/10756] Built Aperanton.StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

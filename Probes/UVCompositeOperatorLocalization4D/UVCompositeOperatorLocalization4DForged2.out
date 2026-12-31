@@ -1,0 +1,23 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCompositeOperatorLocalization4D/UVCompositeOperatorLocalization4DForged2.lean:56:2: error: Type mismatch
+  (rescaled_hoffB_linear_factorial_of_simple L hℓ hC_ann huv_pos huv_le1 hK_top β_lat hann_uv).right k hδ
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ y ∈ offDiagShell4D k δ,
+      y ∈ ballN k (↑(twoLoopTorusSide M₀ K m) * twoLoopSpacing ℓ_conf M₀ m / 4) →
+        |siteCorr L.carrier.wilsonPlaq (β_lat m) (cube4 (twoLoopTorusSide M₀ K m)) (twoLoopSpacing ℓ_conf M₀ m)
+              (rescaledCubeField L.carrier (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀) m) (β_lat m)
+                (cube4 (twoLoopTorusSide M₀ K m)))
+              k y| ≤
+          (2 * (24 ^ 4 * C_ann) * (1 + δ_uv ^ (-7))) ^ k * ↑k.factorial * (1 + δ ^ (-(4 * ↑k + 3)))
+but is expected to have type
+  let C_lin := 2 * (24 ^ 4 * C_ann) * (1 + δ_uv ^ (-7));
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ y ∈ offDiagShell4D k δ,
+      y ∈ ballN k (↑(twoLoopTorusSide M₀ K m) * twoLoopSpacing ℓ_conf M₀ m / 4) →
+        |siteCorr L.carrier.wilsonPlaq (β_lat m) (cube4 (twoLoopTorusSide M₀ K m)) (twoLoopSpacing ℓ_conf M₀ m)
+              (fun x U ↦
+                canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀) m *
+                  plaqCubeCellField L.carrier.wilsonPlaq x U)
+              k y| ≤
+          C_lin ^ k * ↑k.factorial * (1 + δ ^ (-(4 * ↑k + 3)))
+LEAN_RC=1

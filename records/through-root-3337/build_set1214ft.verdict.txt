@@ -1,0 +1,8 @@
+the set 1214ft: the root build of 2026-12-17 06:04:44 at HEAD a44442d55b plus the modules and their root lines
+CB_RC=0
+37105:✔ [10750/10751] Built Aperanton (19s)
+37106:Build completed successfully (10751 jobs).
+error lines in the build: 0
+root 1458, GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D: 37104:✔ [10749/10751] Built Aperanton.GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

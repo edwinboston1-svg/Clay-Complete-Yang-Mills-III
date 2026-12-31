@@ -1,0 +1,8 @@
+the set 1220t54: the root build of 2026-12-20 13:49:16 at HEAD 17a550d2e7 plus the module and its root line
+CB_RC=0
+37105:✔ [11043/11044] Built Aperanton (28s)
+37106:Build completed successfully (11044 jobs).
+error lines in the build: 0
+root 1751, FiniteCurlTestsOnTheIntegerLattice4D: 37104:✔ [11042/11044] Built Aperanton.FiniteCurlTestsOnTheIntegerLattice4D (29s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 25 questions, 25 answers, 25 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

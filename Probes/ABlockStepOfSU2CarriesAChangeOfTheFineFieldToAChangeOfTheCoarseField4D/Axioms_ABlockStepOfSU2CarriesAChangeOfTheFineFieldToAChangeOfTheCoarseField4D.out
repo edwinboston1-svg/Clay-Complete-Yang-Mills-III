@@ -1,0 +1,427 @@
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.expMom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_expMomKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_expMom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.hasDerivAt_unit_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.hasDerivAt_expMom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.expMom_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.hasDerivAt_pow_mul_expMom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.QuatFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.lpair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.quat_parseval_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_lpair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.lpair_smul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.lpair_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.lpair_neg_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.lpair_smul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.pairCLM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.pairCLM_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.hasFDerivAt_lpair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.rightDer_pair_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.sum_rightDer_pair_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.QuatHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.linkMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.linkMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.linkRadial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.linkRadialDer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_linkMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_linkMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.linkMass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.lawInvariant_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.integral_pair_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.hasDerivAt_integral_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.hasDerivAt_linkMass_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.hasDerivAt_linkMoment_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_radialKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_linkRadial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.hasDerivAt_linkRadial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.linkRadial_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.hasDerivAt_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.hasDerivAt_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fderiv_eq_of_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.deriv_mem_of_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.linkLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.linkFlux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.lpair_zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.lpair_zero_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fderiv_lpair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_linkLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fderiv_linkLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fderiv_linkLog_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_linkFlux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fderiv_linkLog_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.rightDer_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.sum_rightDer_combination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.flux_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.linkFlux_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.paramMean_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.paramMean_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.paramMean_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.linDer_paramMean_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.paramMean_div_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fderiv_paramFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.dirAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fieldDiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.CarriesChange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.FrameAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.avgVelocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fineCLM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.velocity_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.avgStepPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.avgStepFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.carriedFlux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.carriedRest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_avgStepPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_avgVelocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_carriedIntegrand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_avgStepFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fderiv_avgStepPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.lawInvariant_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.logChange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.coarseDiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fineDiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.pointwise_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.carriesChange_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.contDiff_fieldDiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.CarriesChange.sub_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fieldDiv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.carriesChange_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.FrameMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.stepPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.avgStepFree_eq_stepPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.levelPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.ladderPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.ladderFlux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.ladderRest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.ladderPot_eq_levelPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.ladderRest_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.ladder_carriesChange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.levelPot_sub_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.betweenAverages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.frameAverage_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.two_ladders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.Mat2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2Dir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.quatSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.mem_quatSpace_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.quat_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.quat_mul_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.quat_star_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2Dir_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2Dir_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2Dir_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2_parseval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.quatFrame_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.quat_one_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.det_eq_one_of_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.exp_mem_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2Move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2_mem_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2Lie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2Hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2Hom_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.exists_su2Hom_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.unitaryHom_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.mul_star_of_unitaryHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2Hom_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2Hom_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.quatHom_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.stapledMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.fieldWordVal_pathWord_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.linkExponent_eq_lpair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.jointPotential_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.stepFree_eq_stepPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.frameMap_stapledMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.frameAverage_stapledMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.exp_neg_avgStepPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.wilsonFieldPotential_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.exists_level_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.exists_level_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2_plaq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ABlockStepOfSU2CarriesAChangeOfTheFineFieldToAChangeOfTheCoarseField4D.su2_exists_level_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

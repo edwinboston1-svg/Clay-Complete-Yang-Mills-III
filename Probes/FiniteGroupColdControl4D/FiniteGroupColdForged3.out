@@ -1,0 +1,5 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FiniteGroupColdControl4D/FiniteGroupColdForged3.lean:19:3: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  NeZero 0
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+LEAN_RC=1

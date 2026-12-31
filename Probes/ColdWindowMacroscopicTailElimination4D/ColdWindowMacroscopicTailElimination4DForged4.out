@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdWindowMacroscopicTailElimination4D/ColdWindowMacroscopicTailElimination4DForged4.lean:77:11: error: Application type mismatch: The argument
+  hM_bad
+has type
+  8 ≤ M_mgf
+but is expected to have type
+  12 ≤ M_mgf
+in the application
+  h hM_bad
+LEAN_RC=1

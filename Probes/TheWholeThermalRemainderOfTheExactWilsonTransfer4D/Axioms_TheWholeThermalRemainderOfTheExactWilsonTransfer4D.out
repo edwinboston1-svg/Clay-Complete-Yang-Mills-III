@@ -1,0 +1,58 @@
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.subtractMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.subtract_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.subtract_evolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.finite_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.remainder_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.remainder_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.doubled_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.thermal_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.power_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.slab_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.doubled_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.strip_constants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.normalizedCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.circle_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.wilson_thermal_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.circle_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.wilson_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWholeThermalRemainderOfTheExactWilsonTransfer4D.stopped_pair_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

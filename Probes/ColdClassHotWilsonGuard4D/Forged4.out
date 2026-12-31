@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdClassHotWilsonGuard4D/Forged4.lean:18:2: error: Type mismatch
+  exists_threshold_wilsonTheory_notMem_of_coldAt L hcold
+has type
+  ∃ b, ∀ (β : ℝ), b < β → 0 ≤ β → wilsonTheory G ⋯ β ∉ 𝒜
+but is expected to have type
+  ∀ (β : ℝ), 0 ≤ β → wilsonTheory G ⋯ β ∉ 𝒜
+LEAN_RC=1

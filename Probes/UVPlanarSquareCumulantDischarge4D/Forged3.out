@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVPlanarSquareCumulantDischarge4D/Forged3.lean:60:55: error: Application type mismatch: The argument
+  hS1_bad
+has type
+  ∀ (F : ↥(OffDiagSchwartzSubmodule 1)), (S_gff 1) F = 1
+but is expected to have type
+  ∀ (F : ↥(OffDiagSchwartzSubmodule 1)), (S_gff 1) F = 0
+in the application
+  wick_gff_foil_ursellCumulant4_eq_zero L F_car S_gff hS1_bad
+LEAN_RC=1

@@ -1,0 +1,35 @@
+import Aperanton.WilsonRectanglePairedCollarIncrements4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.Obs
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.radius
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.free
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.cube_free
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.covered
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.exterior
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.cell
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.bracket
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.redraw
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.symmetry
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.positive
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.sub_left
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.sub_right
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.add_right
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.scale_right
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.exterior_redraw
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.keep
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.move
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.move_loss
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.contact
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.loss_le
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.link_contact
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.branches
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.back
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.backward
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.conserved
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.monotone_count
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.signed_count
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.folded
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.paired
+#print axioms Aperanton.WilsonRectanglePairedCollarIncrements4D.diagonal_cap

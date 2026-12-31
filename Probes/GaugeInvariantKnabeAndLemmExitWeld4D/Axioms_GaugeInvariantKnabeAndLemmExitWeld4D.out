@@ -1,0 +1,44 @@
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.IsInteriorPatchSite4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.IsInteriorPatchGaugeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.isInteriorPatchGaugeInvariant_patchUpdate_of_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.interiorWitnessSite4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.isInteriorPatchSite4D_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.interior_link_obs_not_interiorPatchGaugeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.isGaugeInvariantObs_dressedCutMidBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.isGaugeInvariantObs_condExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.isGaugeInvariantObs_condExp_dressedCutMid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.isGaugeInvariantObs_heatBathStep_iter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.knabe_gaugeInv_dressedCutMid_poincare_of_interiorGaugeInv_patch_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.exists_logExitRadius_and_side_for_lemmKnabe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.mandatoryCover_shooting_and_lemmKnabe_formB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.bareWilson_oneStep_and_tower_to_lemmKnabe_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantKnabeAndLemmExitWeld4D.bareWilson_oneStep_and_tower_to_lemmKnabe_formB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

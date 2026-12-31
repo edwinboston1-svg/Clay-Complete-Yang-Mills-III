@@ -1,0 +1,5 @@
+import Aperanton.PositiveExponentialSumsForThePolynomialWilsonPartition4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonExpansion.partition

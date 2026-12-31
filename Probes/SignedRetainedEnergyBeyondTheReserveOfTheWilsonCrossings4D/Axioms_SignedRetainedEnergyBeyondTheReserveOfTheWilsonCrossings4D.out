@@ -1,0 +1,64 @@
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.weight_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.signedMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.overflow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.bonus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.bonus_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.remainder_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.signed_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.signed_cumulative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.logStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.logStep_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.mass_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.logStep_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.magnetic_cumulative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.gain_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.line_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.signed_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D.actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

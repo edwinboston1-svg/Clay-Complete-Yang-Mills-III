@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HilbertSchmidtSlopeAndTwoPointWeld4D/HilbertSchmidtSlopeAndTwoPointWeld4DForged3.lean:26:2: error: Type mismatch
+  sq_mul_defectSlope_le G R hβ N b c hN
+has type
+  (β * defectSlope (charPlaq G R) β (2 * N)) ^ 2 ≤
+    (4 * ↑N) ^ 2 * (Real.exp (swapDefect4D G (charPlaq G R) β (2 * N)) - 1) *
+      (pairE G R β (2 * N) (slice4 N) layerSlab (fun x => 1) (2 * b) (2 * c) -
+        meanE G R β (2 * N) (slice4 N) layerSlab (fun x => 1) (1 + 1 + 2 * b + 2 * c) ^ 2)
+but is expected to have type
+  (β * defectSlope (charPlaq G R) β (2 * N)) ^ 2 ≤
+    θ * (4 * ↑N) ^ 2 * (Real.exp (swapDefect4D G (charPlaq G R) β (2 * N)) - 1) *
+      (pairE G R β (2 * N) (slice4 N) layerSlab (fun x => 1) (2 * b) (2 * c) -
+        meanE G R β (2 * N) (slice4 N) layerSlab (fun x => 1) (1 + 1 + 2 * b + 2 * c) ^ 2)
+LEAN_RC=1

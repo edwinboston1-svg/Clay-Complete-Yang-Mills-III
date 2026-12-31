@@ -1,0 +1,94 @@
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.incSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.incSum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.exists_const_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.sum_links_le_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.sum_links_up_le_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.sum_inc_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.NoDiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.noDiv_of_leastFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.abs_cost_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.cost_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.half_incSum_le_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.exists_unit_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.re_mul_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.link_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.card_sites_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.near_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.exists_const_of_least_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.leastFrame_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.log_weight_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.abs_log_weight_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.atPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.unitFrame_atPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.exists_atPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.siteEnergy_shifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.leastCorner_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.frameCostIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.log_siteNorm_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.incSum_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.exists_lower_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.normaliser_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeastFramesOfACubeAndTheirNormaliserChangeByAPowerOfTheSide4D.abs_log_frames_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

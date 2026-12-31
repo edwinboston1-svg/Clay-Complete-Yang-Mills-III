@@ -1,0 +1,7 @@
+the set 1222rd: built with 7 other module(s) by one lake build on 2026-12-27, landed at HEAD c3d0bed61b (build_vf_1227_1837.out); the root file is not rebuilt
+CB_RC=0 (lake build Aperanton.TheWeightOfABlockStepWithFramesIsTheExponentialOfItsEnergiesUpToCountedNumbers4D Aperanton.TheEnergyInsideAWindowOfABlockStepIsSmallExceptWithASmallChanceAtEveryOutside4D Aperanton.TwoPairsOfFieldsAndFramesWithPartsSwappedTheAlgebraOfTheirEnergies4D Aperanton.TwoFieldsOnOneBoxAndTheLargestDifferenceOfTheTransitionsBetweenTwoBoxes4D Aperanton.TheCubeOfACoarseSiteOfABlockStepReadAsABoxWithItsFramesAndItsLines4D Aperanton.OneGaugeForTwoPairsOfFieldAndFramesByTheMeanOverTheShiftedBlocks4D Aperanton.SwappingAPartOfOnePairIntoTheOtherLowersTheEnergyOfACoarseSiteOfABlockStep4D Aperanton.AFrameThatCannotBeLoweredByMuchIsRegularInOneBoxOfABlockStep4D)
+18196:✔ [10597/10607] Built Aperanton.TwoPairsOfFieldsAndFramesWithPartsSwappedTheAlgebraOfTheirEnergies4D (84s)
+18204:Build completed successfully (10609 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the root file of HEAD with the lines of all 8 built module(s) (3016 import lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.vf_1227_1837.out); roots of HEAD left out because they have no compiled file here: 0: 
+TwoPairsOfFieldsAndFramesWithPartsSwappedTheAlgebraOfTheirEnergies4D: probe LEAN_RC=0, 91 questions, 91 answers, 91 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

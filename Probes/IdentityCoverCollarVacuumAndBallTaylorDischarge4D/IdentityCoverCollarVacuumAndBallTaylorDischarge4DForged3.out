@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverCollarVacuumAndBallTaylorDischarge4D/IdentityCoverCollarVacuumAndBallTaylorDischarge4DForged3.lean:34:71: error: Application type mismatch: The argument
+  hz_nn
+has type
+  0 ≤ euclidNorm4 z
+but is expected to have type
+  euclidNorm4 z ≤ 1
+in the application
+  rho_mul_inv_pow9_le_rpow_opeRem E_ope K_ord hz_pos hz_nn
+LEAN_RC=1

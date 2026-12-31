@@ -1,0 +1,8 @@
+the set 1221t146: the root build of 2026-12-20 19:55:08 at HEAD d198e93f41 plus the module and its root line
+CB_RC=0
+37105:✔ [11158/11159] Built Aperanton (20s)
+37106:Build completed successfully (11159 jobs).
+error lines in the build: 0
+root 1866, QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D: 37104:✔ [11157/11159] Built Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 26 questions, 26 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

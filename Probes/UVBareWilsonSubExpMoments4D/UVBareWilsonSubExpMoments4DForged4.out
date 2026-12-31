@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVBareWilsonSubExpMoments4D/UVBareWilsonSubExpMoments4DForged4.lean:28:12: error: Application type mismatch: The argument
+  hc1_bad
+has type
+  0 ≤ c₁
+but is expected to have type
+  0 < c₁
+in the application
+  hf1 hc1_bad
+LEAN_RC=1

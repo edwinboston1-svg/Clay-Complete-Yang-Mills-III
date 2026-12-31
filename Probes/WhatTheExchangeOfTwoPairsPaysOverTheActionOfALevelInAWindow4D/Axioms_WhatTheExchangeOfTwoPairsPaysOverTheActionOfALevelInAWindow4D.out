@@ -1,0 +1,120 @@
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.blockOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.mem_blockOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.coarseHeight' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.block_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.block_heights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.blocksSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.mem_blocksSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.sum_blocks_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.card_blockOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.nearNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.nearNumber_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.sum_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.block_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.sum_linkFour_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.sum_squareSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.sum_sqrt_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.siteGap_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.siteGap_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.gap_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.blockGap_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.site_error_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.block_error_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.siteError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.siteError_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.blockNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.block_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.sizes_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.block_error_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.block_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.swapWeight_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.siteError_le_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.block_weight_rim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.sum_inner_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.sum_rim_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.gain_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.pay_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.payNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.blockNumber_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.smallNumber_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WhatTheExchangeOfTwoPairsPaysOverTheActionOfALevelInAWindow4D.window_pays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

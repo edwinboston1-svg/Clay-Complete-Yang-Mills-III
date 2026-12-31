@@ -1,0 +1,8 @@
+the set 1220w11: the root build of 2026-12-20 07:36:41 at HEAD d970f00351 plus the module and its root line
+CB_RC=0
+37105:✔ [10978/10979] Built Aperanton (21s)
+37106:Build completed successfully (10979 jobs).
+error lines in the build: 0
+root 1686, SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D: 37104:✔ [10977/10979] Built Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D (29s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 221 questions, 221 answers, 221 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

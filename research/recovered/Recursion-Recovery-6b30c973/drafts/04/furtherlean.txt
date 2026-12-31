@@ -1,0 +1,45 @@
+/-- Divide by the actual product of linear propagation factors at one step. -/
+theorem normalize_step {a b p x y e : ℝ} (ha : 0 < a) (hp : 0 < p)
+    (hs : y ≤ a*x+b*x^2+e) :
+    y/(p*a) ≤ x/p + (b*p/a)*(x/p)^2 + e/(p*a) := by
+  apply le_trans (div_le_div_of_nonneg_right hs (mul_pos hp ha).le)
+  apply le_of_eq
+  field_simp
+  <;> ring
+
+/-- Reciprocal telescoping up to the first zero, for a finite physical depth. -/
+theorem reciprocal_budget (y c : ℕ → ℝ) (N : ℕ)
+    (hy : ∀ i ≤ N, 0 < y i) (hc : ∀ i, 0 ≤ c i)
+    (step : ∀ i < N, y (i+1) ≤ y i + c i * y i ^ 2)
+    (hd : 0 < 1 - y 0 * (∑ i ∈ range N, c i)) :
+    y N ≤ y 0 / (1 - y 0 * (∑ i ∈ range N, c i)) := by
+  have h : (∑ i ∈ range N, (1/y (i+1) - 1/y i)) ≥ ∑ i ∈ range N, -c i := by
+    refine sum_le_sum ?_
+    intro i hi
+    have lt := mem_range.mp hi
+    linarith [reciprocal_step (hy i lt.le) (hy (i+1) lt) (hc i) (step i lt)]
+  have h' := sum_range_sub (fun i ↦ 1 / y i) N
+  simp only [sum_neg_distrib] at h
+  have hp := hy 0 (Nat.zero_le N)
+  have hn := hy N le_rfl
+  have hrec : 1/y 0 - (∑ i ∈ range N, c i) ≤ 1/y N := by
+    linarith
+  rw [le_div_iff₀ hn, sub_mul, div_mul_eq_mul_div, sub_le_iff_le_add, div_le_iff₀ hp] at hrec
+  rw [le_div_iff₀ hd]
+  linarith
+
+/-- Centering the multiplier at the target retains the exact evidence denominator. -/
+theorem projected_price_iff {weighted evidence q : ℝ} (he : 0 < evidence) :
+    weighted / evidence ≤ q ↔ weighted - q * evidence ≤ 0 := by
+  rw [div_le_iff₀ he, sub_nonpos]
+
+/-- The rough union lower bound meets the bare upper bound in (15). -/
+theorem price_floor {p p0 loss cost : ℝ} (hp0 : 0 < p0)
+    (hl : Real.exp (-(2/3)*cost-loss) ≤ p)
+    (hb : p0 ≤ Real.exp (-(15/16)*cost+loss)) :
+    Real.exp (13/48*cost-2*loss) ≤ p / p0 := by
+  rw [le_div_iff₀ hp0]
+  refine le_trans (mul_le_mul_of_nonneg_left hb (Real.exp_pos _).le) ?_
+  rw [← Real.exp_add]
+  exact le_trans (Real.exp_le_exp.mpr (by linarith)) hl
+

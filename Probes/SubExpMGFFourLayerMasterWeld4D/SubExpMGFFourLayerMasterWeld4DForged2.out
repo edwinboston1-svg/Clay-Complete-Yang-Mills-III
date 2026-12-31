@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubExpMGFFourLayerMasterWeld4D/SubExpMGFFourLayerMasterWeld4DForged2.lean:30:90: error: Application type mismatch: The argument
+  hM_bad
+has type
+  0 ≤ M_mgf
+but is expected to have type
+  1 ≤ M_mgf
+in the application
+  faithful_layer2A_of_subexp_mgf_midpointTendsto_and_coarseAF L_sc F_sc hℓ hC₀ hM_bad
+LEAN_RC=1

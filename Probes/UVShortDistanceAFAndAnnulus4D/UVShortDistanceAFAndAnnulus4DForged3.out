@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVShortDistanceAFAndAnnulus4D/UVShortDistanceAFAndAnnulus4DForged3.lean:32:57: error: Application type mismatch: The argument
+  ha_bad
+has type
+  a ≤ r_uv / 10
+but is expected to have type
+  a ≤ r_uv / 400
+in the application
+  afAlignedRefBump4D_shift_alignment s β N hr_uv ha_pos ha_bad
+LEAN_RC=1

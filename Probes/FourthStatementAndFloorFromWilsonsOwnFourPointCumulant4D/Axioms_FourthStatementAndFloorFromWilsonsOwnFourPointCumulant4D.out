@@ -1,0 +1,7 @@
+'Aperanton.FourthStatementAndFloorFromWilsonsOwnFourPointCumulant4D.condPlanarSquareBox_of_unconditioned_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthStatementAndFloorFromWilsonsOwnFourPointCumulant4D.cubeFieldFourPointFloor_of_treeLevel_lower_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

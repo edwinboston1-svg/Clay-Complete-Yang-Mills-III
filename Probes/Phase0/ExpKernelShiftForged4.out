@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Phase0/ExpKernelShiftForged4.lean:14:2: error: Type mismatch
+  gammaTrunc_le_shiftConst hβ b N
+has type
+  gammaTrunc β b N ≤ PositiveFormShift.shiftConst 1 β (b ^ 2)
+but is expected to have type
+  gammaTrunc β b N ≤ PositiveFormShift.shiftConst 0 β (b ^ 2)
+LEAN_RC=1

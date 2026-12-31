@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D/Forged_IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.lean:32:2: error: Type mismatch
+  htrue
+has type
+  (lam - lam ^ 2 / (α + lam)) * ∑ j, c j ^ 2 ≤
+    α * ∑ j, c j ^ 2 -
+      α ^ 2 *
+        ((boxProbExpect D a b (blockKernelPotential W B α y c t) fun x => blockVariable B c x ^ 2) -
+          boxProbExpect D a b (blockKernelPotential W B α y c t) (blockVariable B c) ^ 2)
+but is expected to have type
+  lam * ∑ j, c j ^ 2 ≤
+    α * ∑ j, c j ^ 2 -
+      α ^ 2 *
+        ((boxProbExpect D a b (blockKernelPotential W B α y c t) fun x => blockVariable B c x ^ 2) -
+          boxProbExpect D a b (blockKernelPotential W B α y c t) (blockVariable B c) ^ 2)
+LEAN_RC=1

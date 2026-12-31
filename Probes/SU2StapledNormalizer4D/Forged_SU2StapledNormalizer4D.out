@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SU2StapledNormalizer4D/Forged_SU2StapledNormalizer4D.lean:19:2: error: Type mismatch
+  dispersion_eq U ℓ
+has type
+  dispersion U ℓ = 1 - pathRadius U ℓ ^ 2
+but is expected to have type
+  dispersion U ℓ = 1 + pathRadius U ℓ ^ 2
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubGammaHerbstBernsteinAndSuperBandMGF4D/SubGammaHerbstBernsteinAndSuperBandMGF4DForged2.lean:35:60: error: Application type mismatch: The argument
+  hθt_bad
+has type
+  θ * |t| ≤ 2
+but is expected to have type
+  θ * |t| < 1
+in the application
+  herbst_lsi_subgamma_bernstein_mgf_le μ_f hX_m hX_b hmean hlsi hθt_bad
+LEAN_RC=1

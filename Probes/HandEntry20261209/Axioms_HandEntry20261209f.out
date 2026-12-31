@@ -1,0 +1,34 @@
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.frobNorm_rho_conj_sub_conj_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.frobNorm_rho_fourConj_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.frobNorm_rho_cornerWord_firstDifference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.frobNorm_rho_transMove_corner_firstDifference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.frobNorm_rho_transMove_interior_firstDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.frobNorm_rho_transMove_exitFst_firstDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.frobNorm_rho_transMove_exitFst_firstDifference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.frobNorm_rho_transMove_exitSnd_firstDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.frobNorm_rho_transMove_exitSnd_firstDifference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.stapled_integratedSlice_secondDifference_le_firstTerms_add_carrierTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.stapled_integratedSlice_secondDifference_le_turnTerms_add_carrierTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

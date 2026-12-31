@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NeutralDefectLevelSplitAndLandauSlope4D/NeutralDefectLevelSplitAndLandauSlope4DForged4.lean:45:39: error: Application type mismatch: The argument
+  hflux_bad
+has type
+  ∀ (b : ℝ),
+    lastColdOf SU2Group L₀ N ≤ b →
+      neutralDefect SU2Group L₀.carrier.wilsonPlaq b N τ ≤ 19 / 1500 →
+        fluxSum SU2Group L₀.carrier.wilsonPlaq b (boxHalf4D N) τ ≤ 8
+but is expected to have type
+  ∀ (b : ℝ),
+    lastColdOf SU2Group L₀ N ≤ b →
+      neutralDefect SU2Group L₀.carrier.wilsonPlaq b N τ ≤ 19 / 1500 →
+        fluxSum SU2Group L₀.carrier.wilsonPlaq b (boxHalf4D N) τ ≤ 1 / 3000
+in the application
+  lastColdOf_double_of_neutralSlope_and_const_flux SU2Group L₀ hK hτ0 hτc_all hρ hη hmul hslope_neut hflux_bad
+LEAN_RC=1

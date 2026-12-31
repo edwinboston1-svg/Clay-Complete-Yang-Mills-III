@@ -1,0 +1,7 @@
+'Aperanton.UVTwistedStapledTwoLoopIncrementProbe.kat1_su2_canonicalFineField_factor_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVTwistedStapledTwoLoopIncrementProbe.kat2_su2_caswellJones_pos_and_oneLoopShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

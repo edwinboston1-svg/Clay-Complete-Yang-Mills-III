@@ -1,0 +1,67 @@
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.extendOutside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.pinnedLinkAct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.pinnedWilsonBoltzmannAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.pinnedTwBoltzmannAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.pinnedCosetTwistRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.pinnedLinkAct_apply_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.pinnedWilsonBoltzmannAvg_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.pinnedTwBoltzmannAvg_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.pinnedCosetTwistRatio_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.continuous_pinnedCosetTwistRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.pinnedCosetTwistRatio_pinnedLinkAct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.ymExpect4D_pinnedCosetTwistRatio_mul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.ymExpect4D_pinnedCosetTwistRatio_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.ymCov4D_twRatio_eq_pinnedCosetTwistRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.abs_sub_one_eq_sub_one_add_two_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.ymExpect4D_abs_pinnedCosetTwistRatio_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.abs_ymCov4D_twRatio_le_of_oneSided_pinned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.sitePlaqLinks4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.sitePlaqSum_pinnedLinkAct_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.abs_sectorMean_zero_sub_ymExpect4D_le_sum_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.localShift_le_neutralShift_add_twistCovs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedCosetTwistCovarianceAndSectorSlope4D.unboundedCold_of_neutralShift_and_oneSided_pinnedCoset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

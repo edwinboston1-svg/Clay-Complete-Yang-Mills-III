@@ -1,0 +1,7 @@
+the set 1222kg, entered on the fast path: the build of the module of 2026-12-22 23:31:34 at HEAD 02f6398710
+CB_RC=0 (lake build Aperanton.FlatChainOfTheChartOfACleanRingGroupAtSharpnessOneAndItsResponseToAnOuterTerm4D)
+18069:✔ [9991/9991] Built Aperanton.FlatChainOfTheChartOfACleanRingGroupAtSharpnessOneAndItsResponseToAnOuterTerm4D (26s)
+18070:Build completed successfully (9991 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2133 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222kg.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of FlatChainOfTheChartOfACleanRingGroupAtSharpnessOneAndItsResponseToAnOuterTerm4D were not run (the user's order of 2026-12-22)

@@ -1,0 +1,8 @@
+the set 1220w07: the root build of 2026-12-20 04:51:10 at HEAD 03e91cc25d plus the module and its root line
+CB_RC=0
+37105:✔ [10963/10964] Built Aperanton (25s)
+37106:Build completed successfully (10964 jobs).
+error lines in the build: 0
+root 1671, PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D: 37104:✔ [10962/10964] Built Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 225 questions, 225 answers, 225 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

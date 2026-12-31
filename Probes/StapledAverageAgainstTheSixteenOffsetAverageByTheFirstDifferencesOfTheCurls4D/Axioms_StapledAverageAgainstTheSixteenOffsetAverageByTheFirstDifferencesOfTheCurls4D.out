@@ -1,0 +1,119 @@
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.ribbonTerm_false' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.ribbonTerm_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.pSite1' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.pSite2' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.pSite3' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.pSite1_eq_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.pSite2_eq_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.pSite3_eq_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.pSite1_shift2' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.pSite2_shift2' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.pSite3_shift2' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.pSite3_step_eq_blockSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.linFwdTrans_eq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.linStapledPath_sub_corner_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.sum_corner_ribbons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.cornerSum_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.face_avg_cornerSum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.ribDiff3' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.ribDiff' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.linStapledPath_sub_corner_eq_ribDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.stapAvg_sub_corner_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.allOffsetsAvg_sub_corner_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.stapAvg_sub_allOffsetsAvg_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.norm_add_sq_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.norm_add_three_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.norm_sum_sq_le_card_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.norm_sq_avg192_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.curlJump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.norm_sq_ribbonTerm_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.curlJump_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.curlJump_add_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.curlDiffSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.curlDiffSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.Sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.sparse_dbl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.sparse_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.sum_curlJump_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.sum_curlJump_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.sum_curlJump_three_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.sum_ribDiff3_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.sum_ribDiff_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.sum_site_stap_sub_allOffsets_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.gradCurlForm_eq_sum_curlDiffSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledAverageAgainstTheSixteenOffsetAverageByTheFirstDifferencesOfTheCurls4D.linkNormSq_stapAvg_sub_allOffsetsAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

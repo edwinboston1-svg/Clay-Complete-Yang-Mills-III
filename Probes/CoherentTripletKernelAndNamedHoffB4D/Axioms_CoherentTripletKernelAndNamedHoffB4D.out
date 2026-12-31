@@ -1,0 +1,25 @@
+'Aperanton.CoherentTripletKernelAndNamedHoffB4D.combBdryHolonomy4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoherentTripletKernelAndNamedHoffB4D.combBdryTripletPair4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoherentTripletKernelAndNamedHoffB4D.coldDomTripletPairCov4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoherentTripletKernelAndNamedHoffB4D.domCoherentTripletInduced4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoherentTripletKernelAndNamedHoffB4D.namedCoherentTripletInduced4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoherentTripletKernelAndNamedHoffB4D.combBdryTripletPair_and_namedInduced_gaugeInv_meas_props' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoherentTripletKernelAndNamedHoffB4D.hoffB_hlfFree_of_namedCoherentTripletInduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoherentTripletKernelAndNamedHoffB4D.ctkn_su2_su3_pureGauge_zero_and_supFoil_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

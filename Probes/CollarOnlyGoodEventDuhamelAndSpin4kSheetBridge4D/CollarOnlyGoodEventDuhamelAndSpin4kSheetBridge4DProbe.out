@@ -1,0 +1,34 @@
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DProbe.unbent_forged1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DProbe.unbent_forged2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DProbe.unbent_forged3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DProbe.unbent_forged4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DProbe.k1_spin8_semiSpin8_invariants_and_separatedShell_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DProbe.k2_su2_so3_schedule_var_centering_and_su3_duhamel_var_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DProbe.k3_forged1_countermodel_at_zero_beta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DProbe.k4_forged2_countermodel_spin8_semiSpin8_zero_alpha_not_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DProbe.k5_forged3_countermodel_zero_gamma_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DProbe.k6_forged4_countermodel_nontrivial_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4DProbe.k7_cogsRadii_and_e6Ad_master_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+WordTubeForged120.lean:14:28: error: Application type mismatch: The argument
+  hμ
+has type
+  0 ≤ μ
+but is expected to have type
+  0 < μ
+in the application
+  wordSys_tubeHyp hC₀ hlaws hμ
+LEAN_RC=1

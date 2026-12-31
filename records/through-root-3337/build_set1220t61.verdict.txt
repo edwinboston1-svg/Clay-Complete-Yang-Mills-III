@@ -1,0 +1,8 @@
+the set 1220t61: the root build of 2026-12-20 13:27:40 at HEAD 7a47a13dcd plus the module and its root line
+CB_RC=0
+37105:✔ [11038/11039] Built Aperanton (17s)
+37106:Build completed successfully (11039 jobs).
+error lines in the build: 0
+root 1746, InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions: 37104:✔ [11037/11039] Built Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions (16s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

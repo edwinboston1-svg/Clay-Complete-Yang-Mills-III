@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientSheetInvariantAndCurvedBridge4D/QuotientSheetInvariantAndCurvedBridge4DForged3.lean:30:12: error: Application type mismatch: The argument
+  hδ_bad
+has type
+  0 < δ_sc
+but is expected to have type
+  δ_sc ≤ 2
+in the application
+  hfn hδ_bad
+LEAN_RC=1

@@ -1,0 +1,8 @@
+ExclusionOfHalfBoxVarianceSpikesOnTheWilsonTestInterval4D. start 2026-12-26 03:11:30 at 3176e08df9
+CB_RC=0 (lake build Aperanton.ExclusionOfHalfBoxVarianceSpikesOnTheWilsonTestInterval4D)
+✔ [10552/10552] Built Aperanton.ExclusionOfHalfBoxVarianceSpikesOnTheWilsonTestInterval4D (25s)
+Build completed successfully (10552 jobs).
+2737 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs35.out)
+Axiom probe LEAN_RC=0. 5 answers. 5 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs35.fg.lean.
+SHA256 7da73d5f9d3774249d97d9c403eb122aaff6ec99ec0445b5f719ddbb6b69d3f8

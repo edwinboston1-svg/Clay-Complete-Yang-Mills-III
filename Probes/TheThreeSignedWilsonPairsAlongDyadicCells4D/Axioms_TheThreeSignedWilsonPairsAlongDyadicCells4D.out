@@ -1,0 +1,32 @@
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.signedPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.signedPair_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.sector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.angular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.floorSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.floorSize_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.shape_lip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.shape_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.shape_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheThreeSignedWilsonPairsAlongDyadicCells4D.shape_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

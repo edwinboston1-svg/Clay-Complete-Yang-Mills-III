@@ -1,0 +1,8 @@
+the set 1220t50: the root build of 2026-12-20 13:30:40 at HEAD 74401627e0 plus the module and its root line
+CB_RC=0
+37105:✔ [11039/11040] Built Aperanton (22s)
+37106:Build completed successfully (11040 jobs).
+error lines in the build: 0
+root 1747, HarmonicProjectionOfFourDimensionalLatticeCurls: 37104:✔ [11038/11040] Built Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 39 questions, 39 answers, 39 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

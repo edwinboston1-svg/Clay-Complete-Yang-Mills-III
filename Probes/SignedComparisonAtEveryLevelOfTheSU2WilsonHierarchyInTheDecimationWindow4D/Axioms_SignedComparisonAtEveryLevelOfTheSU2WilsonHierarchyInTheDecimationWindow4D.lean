@@ -1,0 +1,8 @@
+import Aperanton.SignedComparisonAtEveryLevelOfTheSU2WilsonHierarchyInTheDecimationWindow4D
+
+#print axioms Aperanton.WilsonInverseStep.log_haar_char_le
+#print axioms Aperanton.WilsonInverseStep.first_range
+#print axioms Aperanton.WilsonInverseStep.coarse_peak_visible
+#print axioms Aperanton.WilsonInverseStep.uniform_cold_at_all_levels
+#print axioms Aperanton.WilsonInverseStep.no_hot_level_in_window
+#print axioms Aperanton.WilsonInverseStep.coarse_cold_with_visible_peak

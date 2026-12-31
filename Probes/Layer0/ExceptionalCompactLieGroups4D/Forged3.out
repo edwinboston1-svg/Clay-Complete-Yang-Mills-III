@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/ExceptionalCompactLieGroups4D/Forged3.lean:23:2: error: Type mismatch
+  e6ScCompactGroup_center_card
+has type
+  Nat.card ↥(Subgroup.center E6ScCompactGroup) = 3
+but is expected to have type
+  Nat.card ↥(Subgroup.center E6ScCompactGroup) = 1
+LEAN_RC=1

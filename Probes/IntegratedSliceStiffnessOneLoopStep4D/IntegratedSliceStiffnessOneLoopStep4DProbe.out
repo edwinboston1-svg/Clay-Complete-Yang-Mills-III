@@ -1,0 +1,13 @@
+'Aperanton.IntegratedSliceStiffnessOneLoopStepProbe.probe_spin1_logDet_secondDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStepProbe.probe_su2_shell_and_summable_artifacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStepProbe.probe_compliance_telescope_and_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStepProbe.probe_su2_ymExpect4D_softening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

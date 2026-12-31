@@ -1,0 +1,58 @@
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.step_term_of_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.pairing_le_of_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.isMean_setMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.abs_kerStepMean_cov_le_of_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.wideCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.wideCut_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.wideCut_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.isCutoff_wideCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.le_wideCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.wideCut_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.ladCut_wideCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.CentreCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.centreCov_of_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.centreCov_of_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.RingsBelow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.RingsBelow.outsideUpTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.RingsBelow.centreCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.abs_ladMean_mul_le_of_centreCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheConstancyOfTheBlocksNearTheCentre4D.ymExpect4D_abs_pow_annulusCondCentred_le_of_centreCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

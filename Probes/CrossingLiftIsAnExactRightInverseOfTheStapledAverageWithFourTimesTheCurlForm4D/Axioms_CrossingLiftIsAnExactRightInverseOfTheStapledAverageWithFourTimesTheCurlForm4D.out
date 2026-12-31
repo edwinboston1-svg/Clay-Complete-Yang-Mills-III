@@ -1,0 +1,29 @@
+'Aperanton.CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D.crossLift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D.crossLift_blockSite4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D.crossLift_eq_extendTreeZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D.stapAvg_crossLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D.crossLift_latticeGrad4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D.linPlaqCurl_crossLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D.card_flags_both_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D.coarseCurlForm_crossLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D.scaleBox4D_one_apply' does not depend on any axioms
+'Aperanton.CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D.iterBlockSchurForm4D_succ_le_crossLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D.iterBlockSchurForm4D_le_four_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

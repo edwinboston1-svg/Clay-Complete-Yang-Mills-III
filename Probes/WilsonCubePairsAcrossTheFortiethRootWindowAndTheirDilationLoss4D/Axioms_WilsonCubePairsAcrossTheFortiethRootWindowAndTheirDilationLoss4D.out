@@ -1,0 +1,30 @@
+'Aperanton.WilsonCubePairsAcrossTheFortiethRootWindowAndTheirDilationLoss4D.inner_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubePairsAcrossTheFortiethRootWindowAndTheirDilationLoss4D.signed_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubePairsAcrossTheFortiethRootWindowAndTheirDilationLoss4D.dyadic_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubePairsAcrossTheFortiethRootWindowAndTheirDilationLoss4D.inner_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubePairsAcrossTheFortiethRootWindowAndTheirDilationLoss4D.transport_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubePairsAcrossTheFortiethRootWindowAndTheirDilationLoss4D.cut_moment_by_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubePairsAcrossTheFortiethRootWindowAndTheirDilationLoss4D.cut_fourth_by_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubePairsAcrossTheFortiethRootWindowAndTheirDilationLoss4D.convex_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubePairsAcrossTheFortiethRootWindowAndTheirDilationLoss4D.mirror_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubePairsAcrossTheFortiethRootWindowAndTheirDilationLoss4D.smear_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

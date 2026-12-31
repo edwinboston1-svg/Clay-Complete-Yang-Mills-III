@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TiltRungLadderCrossoverAndWeakStep4D/TiltRungLadderCrossoverAndWeakStep4DForged2.lean:20:38: error: Application type mismatch: The argument
+  h
+has type
+  TiltRung G C b' b
+but is expected to have type
+  TiltRung G C b b'
+in the application
+  coldCoupling_of_tiltRung G C hb hb' h
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdWindowMacroscopicTailElimination4D/ColdWindowMacroscopicTailElimination4DForged1.lean:55:10: error: Application type mismatch: The argument
+  hK_bad
+has type
+  ∀ᶠ (m : ℕ) in atTop, 0 ≤ K m
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop, m ≤ K m
+in the application
+  @h hK_bad
+LEAN_RC=1

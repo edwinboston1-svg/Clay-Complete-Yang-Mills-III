@@ -1,0 +1,70 @@
+'Aperanton.ExistenceOfLeastFramesOnABox4D.SameOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.linkSum_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.size_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.sameOn_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.leastFrame_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.linkSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.leastFrame_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.size_turn_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.continuous_linkSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.continuous_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.continuous_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.isCompact_unitFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.exists_leastFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.size_lt_of_leastFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.isClosed_params' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.leastFrame_along_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.continuous_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.arc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.arc_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.sq_norm_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.arc_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.norm_arc_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.sq_le_of_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.norm_gap_le_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.sq_gap_arc_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.le_up' depends on axioms: [propext]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.energy_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.unitFrame_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.carry_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.carry_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.turn_carry_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.turn_carry_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.norm_turn_carry_new' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.sum_links_up_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.sum_links_up_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.pow_four_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.sqrt_carry_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.size_carry_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.arcField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.arcField_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.arcField_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.energy_arcField_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.one_layer_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.sum_up_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.exists_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.exists_small_leastFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.leastFrame_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.exists_leastFrame_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExistenceOfLeastFramesOnABox4D.leastFrame_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

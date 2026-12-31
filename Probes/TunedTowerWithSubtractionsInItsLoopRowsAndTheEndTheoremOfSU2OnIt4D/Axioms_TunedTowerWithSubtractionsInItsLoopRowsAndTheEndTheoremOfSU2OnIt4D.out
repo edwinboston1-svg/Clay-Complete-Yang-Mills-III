@@ -1,0 +1,73 @@
+'Aperanton.TunedTowerWithLoopSubtractions4D.actCellClosedLoopPoly_mul_ls' depends on axioms: [propext, Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.actCellClosedLoopPoly_reflAxis0_ls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.actCellClosedLoopPoly_rad_ls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.pathHolonomy4D_refl0_ls' depends on axioms: [propext, Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.closedLoopMonomial_cellRefl0_ls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.card_signedPerm4_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.sum_map_const_eq_length_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.sum_filter_map_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.tunedLoopSubValid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.expandSignedPermLoopList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.mem_expandSignedPermLoopList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.sum_expandSignedPermLoop_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.sum_abs_expandSignedPermLoop_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.loopOrbitSum_cellRefl0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.genericLoopMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.closedLoopCombo_generic_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.genericLoopMix_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.loopSubTunedTower4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.loopSubTunedTower4D_loopPolyMix_of_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.tunedLoopSubValid_loopCenteredMix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.loopSubTunedTower4D_classLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.withAuxLoopFactors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.polyBounded_withAuxLoopFactors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.package_withAuxLoopFactors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.su2LoopSubTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.su2LoopSubTower_classLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TunedTowerWithLoopSubtractions4D.su2_complete_of_cold_schedule_frequent_steps_and_channel_floors_on_loop_subtracted_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

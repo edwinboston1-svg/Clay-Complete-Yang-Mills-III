@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HandEntry20261209/Forged7_ChartEventMeanWithoutItsWeight.lean:75:2: error: Type mismatch
+  htrue
+has type
+  (boxProbExpect (blockFibreDim L Nc Nf) (-r_sf) r_sf (stapledChartNegLogDensity L Nc Nf (a_ker * β) β W_bg V) fun x =>
+      F_H (blockFibreGroupField L Nc Nf (nonTreeBgToGroupField L W_bg) x)) =
+    condFluctExpect G L.carrier.wilsonPlaq (a_ker * β) β
+        ((nonTreeChartEvent4D L hNf W_bg r_sf).indicator fun U => F_H fun e => (carrierOnto L) (U e)) V /
+      condFluctExpect G L.carrier.wilsonPlaq (a_ker * β) β ((nonTreeChartEvent4D L hNf W_bg r_sf).indicator fun x => 1)
+        V
+but is expected to have type
+  (boxProbExpect (blockFibreDim L Nc Nf) (-r_sf) r_sf (stapledChartNegLogDensity L Nc Nf (a_ker * β) β W_bg V) fun x =>
+      F_H (blockFibreGroupField L Nc Nf (nonTreeBgToGroupField L W_bg) x)) =
+    condFluctExpect G L.carrier.wilsonPlaq (a_ker * β) β
+      ((nonTreeChartEvent4D L hNf W_bg r_sf).indicator fun U => F_H fun e => (carrierOnto L) (U e)) V
+LEAN_RC=1

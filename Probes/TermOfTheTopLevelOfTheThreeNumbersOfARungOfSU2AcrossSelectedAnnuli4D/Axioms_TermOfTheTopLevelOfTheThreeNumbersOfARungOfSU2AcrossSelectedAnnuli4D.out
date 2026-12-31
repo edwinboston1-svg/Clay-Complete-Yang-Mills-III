@@ -1,0 +1,81 @@
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.topReach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.TopDecayAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.exists_topDecayAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.eventually_topDecayAt_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.levelCov_top_weighted_sums_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.torusCoordDist_add_intCast_le_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.siteInfDist_le_one_of_siteNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.ReadsNearSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.readsTreeGaugeOn_of_readsNearSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.patch_eq_of_readsNearSite_of_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.patch_comp_castCfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.sum_univ_eq_sum_filter_ne_zero_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.sum_univ_abs_eq_sum_filter_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.smeared_comp_eq_filter_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.smeared_mul_smeared_comp_eq_product_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.sum_abs_mul_sum_abs_eq_product_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.levelCov_top_smeared_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.levelCov_top_smeared_mul_smeared_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.rescaledCube_readsNearSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.rescaledCube_gaugeInv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.abs_rescaledCube_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.scaledStress_readsNearSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.scaledStress_gaugeInv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.abs_scaledStress_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.rungPairing_topTerm_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.rungStressPairing_topTerm_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungOfSU2AcrossSelectedAnnuli4D.rungStressThird_topTerm_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,8 @@
+the set 1220sew: the root build of 2026-12-20 18:41:04 -05:00 at HEAD e9d16f512a plus the module and its root line
+CB_RC=0
+✔ [11132/11133] Built Aperanton (24s)
+Build completed successfully (11133 jobs).
+error lines in the build: 0
+root 1840, NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D: ✔ [10371/10371] Built Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D (29s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 49 questions, 49 answers, 49 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

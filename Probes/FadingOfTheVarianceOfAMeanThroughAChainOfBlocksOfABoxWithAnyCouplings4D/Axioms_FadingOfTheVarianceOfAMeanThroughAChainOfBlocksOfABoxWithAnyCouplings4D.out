@@ -1,0 +1,425 @@
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch_mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.continuous_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.continuous_patch_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.continuous_patch_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch_patch_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch_patch_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch_patch_of_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.sqDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.eDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.sqDist_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.eDist_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.eDist_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.sqDist_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.eDist_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.sqDist_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.sqDist_patch_left_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.sqDist_patch_right_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.eDist_patch_left_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.eDist_patch_right_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxDiam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxDiam_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.eDist_le_boxDiam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.ReadsOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.ReadsOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.ReadsOn.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.swapFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.swapFun_swapFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.swapEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxIterIntegral_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxVol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxVol_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxIterIntegral_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxIterIntegral_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.meanOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.weightOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.continuous_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.continuous_integralOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.continuous_weightOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.weightOver_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.meanOver_mul_weightOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.continuous_meanOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.readsOff_meanOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.meanOver_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxProbExpect_meanOver_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.meanOver_meanOver_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.meanOver_meanOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.abs_boxProbExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.covOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.covOf_eq_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_eq_covOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_le_mean_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.abs_covOf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.covOf_sub_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.covOf_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.covOf_meanOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOver_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.continuous_varOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOver_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.readsOff_varOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_eq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_meanOver_eq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.potOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.exp_neg_potOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.continuous_potOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.readsOff_potOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.potOver_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.well' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.continuous_well' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.well_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.well_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.wellVol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.wellVol_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxProbExpect_eq_of_readsOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.midConvexOn_potOver_add_well' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxProbExpect_potOver_add_well' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_le_of_local_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.condPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.continuous_condPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.midConvexOn_condPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch_patch_compl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxProbExpect_condPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_condPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOver_le_of_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.abs_response_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_sub_meanOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.abs_covOf_le_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.CouplingLE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.sqrt_sq_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.meanOver_local_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_meanOver_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.blockFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.blockFactor_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.blockFactor_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.shareAfter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.shareAfter_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.share_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_meanOver_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.varOf_le_of_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.abs_covOf_le_of_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.abs_covOf_le_of_gradients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.patch_compl_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.well_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.couplingLE_condPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.CouplingLE.slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.CouplingLE.slice_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.sqrt_varOf_mean_first_block_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.blockSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.blockSlope_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.BlockChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.FarChange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.meanOver_block_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.abs_sub_le_of_local_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.linePot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.linePot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.CouplingLE.line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.midConvexOn_linePot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.BlockChain.line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.abs_potOver_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.blockDiam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.blockDiam_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.eDist_patch_compl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxProbExpect_potOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.boxProbExpect_le_exp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.mean_of_block_two_exteriors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.SetChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.SetChain.line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.FallsOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.abs_linePot_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.FallsOn.line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.covAcross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.covAcross_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.abs_covOf_le_covAcross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.squarePot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.hasDerivAt_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.abs_mixed_difference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FadingAcrossBlocksOfABoxWithAnyCouplings4D.fourPoint_integrals_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

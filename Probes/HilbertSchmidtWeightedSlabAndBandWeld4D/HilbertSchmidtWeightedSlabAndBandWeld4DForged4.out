@@ -1,0 +1,41 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HilbertSchmidtWeightedSlabAndBandWeld4D/HilbertSchmidtWeightedSlabAndBandWeld4DForged4.lean:37:61: error: Type mismatch
+  hband
+has type
+  0 < ?m.569 →
+    ∃ J K,
+      (∀ k ∈ J, 0 < K k) ∧
+        (∀ k ∈ J,
+            ∀ [inst : NeZero (2 ^ k * M)] [inst_1 : NeZero (2 * (2 ^ k * M))] (β : ℝ),
+              lastColdOf G L₀ (2 ^ k * (2 * M)) ≤ β →
+                β ≤ ?m.569 →
+                  swapDefect4D G L₀.carrier.wilsonPlaq β (2 ^ k * (2 * M)) ≤ 1 / 75 →
+                    ∃ q α b c,
+                      ∑ i, α i = 1 ∧
+                        b + (q + 1) + c = 2 ^ k * M ∧
+                          pairE G L₀.carrier.rep β' (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) (shiftSlab q)
+                                (fun p => α p.1) (2 * b) (2 * c) -
+                              meanE G L₀.carrier.rep β' (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) (shiftSlab q)
+                                  (fun p => α p.1) (q + 1 + 2 * b + 2 * c) ^
+                                2 ≤
+                            37 / 8 * (β * K k / ↑(2 ^ k * M)) ^ 2) ∧
+          Tendsto (fun n => ∑ j ∈ Finset.range n, J.indicator (fun j => 1 / (1200 * K j)) j) atTop atTop
+but is expected to have type
+  0 < B✝ →
+    ∃ J K,
+      (∀ k ∈ J, 0 < K k) ∧
+        (∀ k ∈ J,
+            ∀ [inst : NeZero (2 ^ k * M)] [inst_1 : NeZero (2 * (2 ^ k * M))] (β : ℝ),
+              lastColdOf G L₀ (2 ^ k * (2 * M)) ≤ β →
+                β ≤ B✝ →
+                  swapDefect4D G L₀.carrier.wilsonPlaq β (2 ^ k * (2 * M)) ≤ 1 / 75 →
+                    ∃ q α b c,
+                      ∑ i, α i = 1 ∧
+                        b + (q + 1) + c = 2 ^ k * M ∧
+                          pairE G L₀.carrier.rep β (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) (shiftSlab q) (fun p => α p.1)
+                                (2 * b) (2 * c) -
+                              meanE G L₀.carrier.rep β (2 * (2 ^ k * M)) (slice4 (2 ^ k * M)) (shiftSlab q)
+                                  (fun p => α p.1) (q + 1 + 2 * b + 2 * c) ^
+                                2 ≤
+                            37 / 8 * (β * K k / ↑(2 ^ k * M)) ^ 2) ∧
+          Tendsto (fun n => ∑ j ∈ Finset.range n, J.indicator (fun j => 1 / (1200 * K j)) j) atTop atTop
+LEAN_RC=1

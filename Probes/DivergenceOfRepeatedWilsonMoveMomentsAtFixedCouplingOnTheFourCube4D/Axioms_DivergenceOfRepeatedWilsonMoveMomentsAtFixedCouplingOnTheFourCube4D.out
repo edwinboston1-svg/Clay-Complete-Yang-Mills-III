@@ -1,0 +1,9 @@
+'Aperanton.WilsonRepetition.staple_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRepetition.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRepetition.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRepetition.response_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRepetition.derivative_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRepetition.large_repetitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRepetition.failure_at_fixed_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRepetition.divergence_at_fixed_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

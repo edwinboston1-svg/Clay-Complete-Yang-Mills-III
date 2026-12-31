@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorAsymptoticFreedomTarget4D/CorrelatorAsymptoticFreedomTarget4DForged5.lean:21:2: error: Type mismatch
+  rfl
+has type
+  ?m.57 = ?m.57
+but is expected to have type
+  corrBeta4D G L c tp r = oneLoopBetaSlope4D G L * √(c / (r ^ 7 * tp r))
+LEAN_RC=1

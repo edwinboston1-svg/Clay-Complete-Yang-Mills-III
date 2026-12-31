@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MomentsOfTheHessianKernelAtTheOrderOfTheSharpnessUpToDoublyExponentialSides4D/Forged_MomentsOfTheHessianKernelAtTheOrderOfTheSharpnessUpToDoublyExponentialSides4D.lean:16:2: error: Type mismatch
+  ballMomentWeight_le_of_le p hx hR
+has type
+  ballMomentWeight p R ≤ 81 * 4 ^ p * x ^ (p + 4)
+but is expected to have type
+  ballMomentWeight p R ≤ 80 * 4 ^ p * x ^ (p + 4)
+LEAN_RC=1

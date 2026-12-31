@@ -1,0 +1,9 @@
+the changed texts of 2 module(s): the root build of 2026-12-14 12:41:29 at HEAD 496fb94d84 plus the changes, 1309 root lines
+modules: FreeLandingColdCrossoverAndBulkCoexistenceFoil4D FluxSurfaceGasStarTableAndColdWindowStatement4D
+CB_RC=0
+37033:✔ [10601/10602] Built Aperanton (16s)
+37034:Build completed successfully (10602 jobs).
+modules built in this build: 2
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_FreeLandingColdCrossoverAndBulkCoexistenceFoil4D: LEAN_RC=0, 21 asked, 21 on axioms, 0 on none; Axioms_FluxSurfaceGasStarTableAndColdWindowStatement4D: LEAN_RC=0, 17 asked, 17 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

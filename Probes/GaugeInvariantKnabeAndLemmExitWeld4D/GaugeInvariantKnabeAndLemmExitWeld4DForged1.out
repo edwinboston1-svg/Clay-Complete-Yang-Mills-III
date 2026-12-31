@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GaugeInvariantKnabeAndLemmExitWeld4D/GaugeInvariantKnabeAndLemmExitWeld4DForged1.lean:58:58: error: Application type mismatch: The argument
+  hf_bad
+has type
+  ∀ (c : G) (U : Link4D N → G), f (gaugeTransform4D (fun x ↦ c) U) = f U
+but is expected to have type
+  IsGaugeInvariantObs f
+in the application
+  knabe_gaugeInv_dressedCutMid_poincare_of_interiorGaugeInv_patch_gap hr₀ hrm hmN hs hs_conj hb β c_rect hΦ hΦ_gi hΦb τ
+    u hpatch_gi hγ₀_pos hf hf_bad
+LEAN_RC=1

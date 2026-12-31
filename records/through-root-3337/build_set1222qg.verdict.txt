@@ -1,0 +1,7 @@
+the set 1222qg, entered on the fast path: the build of the module of 2026-12-26 21:17:13 at HEAD 2e9b5851c2
+CB_RC=0 (lake build Aperanton.SecondOrderOfTheNextLevelIsItsTowerPlusTheErrorFormAlongTheLiftsUpToASquare4D)
+18182:✔ [10521/10521] Built Aperanton.SecondOrderOfTheNextLevelIsItsTowerPlusTheErrorFormAlongTheLiftsUpToASquare4D (125s)
+18183:Build completed successfully (10521 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2881 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222qg.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of SecondOrderOfTheNextLevelIsItsTowerPlusTheErrorFormAlongTheLiftsUpToASquare4D were not run (the user's order of 2026-12-22)

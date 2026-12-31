@@ -1,0 +1,8 @@
+'Aperanton.WilsonTiltEndpoint.odd_site' depends on axioms: [propext, Quot.sound]
+'Aperanton.WilsonTiltEndpoint.incident_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTiltEndpoint.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTiltEndpoint.moving_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTiltEndpoint.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTiltEndpoint.slope_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTiltEndpoint.mean_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

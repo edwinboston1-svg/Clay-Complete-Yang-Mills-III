@@ -1,0 +1,8 @@
+the set 1220t27: the root build of 2026-12-20 09:40:44 at HEAD cf15a35bab plus the module and its root line
+CB_RC=0
+37105:✔ [10994/10995] Built Aperanton (24s)
+37106:Build completed successfully (10995 jobs).
+error lines in the build: 0
+root 1702, OscillatingCorrectionsAndTheWilsonShellSum4D: 37104:✔ [10993/10995] Built Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D (32s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 36 questions, 36 answers, 36 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

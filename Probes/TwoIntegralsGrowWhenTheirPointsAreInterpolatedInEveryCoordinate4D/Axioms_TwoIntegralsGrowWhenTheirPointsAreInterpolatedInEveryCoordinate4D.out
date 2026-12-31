@@ -1,0 +1,57 @@
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.exists_quantile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.le_mul_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.four_functions_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.four_functions_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.mix_of_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.mix_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.mix_add_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.mix_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.mix_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.update_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.overList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.continuous_overList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.continuous_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.overList_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.overList_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.overList_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.overList_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.four_functions_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.lmarginal_eq_overList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.mean_le_mul_of_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.mean_le_add_of_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.overList_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.ae_mem_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.mean_le_add_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFunctionsOfInterpolatedPoints4D.mean_le_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

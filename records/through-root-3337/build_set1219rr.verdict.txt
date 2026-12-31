@@ -1,0 +1,8 @@
+the set 1219rr: the root build of 2026-12-19 23:22:25 at HEAD 403a1b90ec plus the module and its root line
+CB_RC=0
+37105:✔ [10880/10881] Built Aperanton (21s)
+37106:Build completed successfully (10881 jobs).
+error lines in the build: 0
+root 1588, AllRadiiUnderTheRestrictedWilsonLaw4D: 37104:✔ [10879/10881] Built Aperanton.AllRadiiUnderTheRestrictedWilsonLaw4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,8 @@
+the set 1214ge: the root build of 2026-12-17 09:33:02 at HEAD b056a02f9d plus the modules and their root lines
+CB_RC=0
+37105:✔ [10762/10763] Built Aperanton (24s)
+37106:Build completed successfully (10763 jobs).
+error lines in the build: 0
+root 1470, MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D: 37104:✔ [10761/10763] Built Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 45 questions, 45 answers, 45 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

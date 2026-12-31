@@ -1,0 +1,75 @@
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.continuous_trajCondVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.iterTrajExpect_add_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.iterTrajExpect_nonneg_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.trajVar_eq_sq_sub_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.trajCondVar_eq_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.trajCondVar_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.iterTrajExpect_trajCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.iterTrajExpect_mul_sub_trajCondExpect_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.iterTrajExpect_trajCondVar_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.trajVar_eq_add_trajCondVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.iterTrajExpect_trajCondVar_nested_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.martingaleLevelProj_zero_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.martingaleLevelProj_top_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.trajVar_eq_sum_levelAbove_trajCondVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.levelCondVarMean_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.continuous_trajFirstDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.neg_log_iterStapledBoltzmann4D_secondDifference_le_mean_sub_martingaleVarSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.neg_log_iterStapledBoltzmann4D_secondDifference_le_mean_sub_sharp_martingaleVarSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.sum_levelCondVarMean_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.neg_log_iterStapledBoltzmann4D_secondDifference_le_mean_sub_activeLevels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.sum_activeLevels_floors_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.multiOctave_additive_stiffness_descent_across_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.card_activeOctaves_mul_drop_le_two_fifths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiRungTrajectoryCoMovingLiftAndMartingaleVarianceSum4D.doubling_recursion_linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_su2_levelSum_const_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_doubling_three_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

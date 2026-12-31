@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HandEntry20261209/Forged5_MisalignmentFloor.lean:31:2: error: Type mismatch
+  htrue
+has type
+  ↑(KillingBasisForceIdentity4D.lieDim L) * ↑L.repDim / (↑(KillingBasisForceIdentity4D.lieDim L) + 2 * ↑L.repDim * a) ≤
+    ∫ (v : ↥(carrierRange L)),
+      stapledLinkKer (↥(carrierRange L)) (matrixPlaq L) a U ℓ₀ v *
+        stapledLinkDeficit L U ℓ₀ v ∂probHaar ↥(carrierRange L)
+but is expected to have type
+  ↑L.repDim ≤
+    ∫ (v : ↥(carrierRange L)),
+      stapledLinkKer (↥(carrierRange L)) (matrixPlaq L) a U ℓ₀ v *
+        stapledLinkDeficit L U ℓ₀ v ∂probHaar ↥(carrierRange L)
+LEAN_RC=1

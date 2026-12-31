@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CentralQuotientLocalEquiv4D/CentralQuotientLocalEquiv4DForged2.lean:35:80: error: Application type mismatch: The argument
+  hπ_inj
+has type
+  Function.Injective ⇑π
+but is expected to have type
+  Function.Surjective ⇑π
+in the application
+  cover_pullback_rescaledCubeField_and_schwinger_eq π hπ_cont hπ_inj
+LEAN_RC=1

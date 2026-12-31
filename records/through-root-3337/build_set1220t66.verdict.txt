@@ -1,0 +1,8 @@
+the set 1220t66: the root build of 2026-12-20 16:16:46 at HEAD be8c24369a plus the module and its root line
+CB_RC=0
+37105:✔ [11091/11092] Built Aperanton (19s)
+37106:Build completed successfully (11092 jobs).
+error lines in the build: 0
+root 1799, OscillationOfTheTwoDyadicLatticeAverages4D: 37104:✔ [11090/11092] Built Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

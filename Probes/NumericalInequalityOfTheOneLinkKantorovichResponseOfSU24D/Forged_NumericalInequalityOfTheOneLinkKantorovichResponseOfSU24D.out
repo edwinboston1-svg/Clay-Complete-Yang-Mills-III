@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D/Forged_NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.lean:19:2: error: Type mismatch
+  num_bound hκ0 hκ ha hb hab hv0 hvan
+has type
+  Tfun κ a b v ≤ 307 / 1000
+but is expected to have type
+  Tfun κ a b v ≤ 306 / 1000
+LEAN_RC=1

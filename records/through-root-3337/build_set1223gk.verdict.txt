@@ -1,0 +1,7 @@
+the set 1223gk: the build of the module of 2026-12-23 00:41:39 at HEAD 5608013331, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.FirstRungOfSU2FromTheSumOverThePairsOfLinksInTheCutLayer4D)
+18175:✔ [10273/10273] Built Aperanton.FirstRungOfSU2FromTheSumOverThePairsOfLinksInTheCutLayer4D (26s)
+18176:Build completed successfully (10273 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2148 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1223gk.out)
+FirstRungOfSU2FromTheSumOverThePairsOfLinksInTheCutLayer4D: no probe and no forged claim were run.

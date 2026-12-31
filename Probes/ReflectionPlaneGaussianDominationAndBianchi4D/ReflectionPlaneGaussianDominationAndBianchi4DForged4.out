@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReflectionPlaneGaussianDominationAndBianchi4D/ReflectionPlaneGaussianDominationAndBianchi4DForged4.lean:22:68: error: Application type mismatch: The argument
+  hNρ_weak
+has type
+  1 ≤ N ρ
+but is expected to have type
+  2 ≤ N ρ
+in the application
+  @su2_exp_plaquette_deficit_le_exp50_4D N ?m.103 p m₁ m₂ hN1 hm1 hN2 hm2 ρ hρ1 hρ2 hNρ_weak
+LEAN_RC=1

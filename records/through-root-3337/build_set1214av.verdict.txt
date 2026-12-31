@@ -1,0 +1,8 @@
+the set 1214av: the root build of 2026-12-15 03:02:21 at HEAD bf45ee29ac plus the modules and their root lines
+CB_RC=0
+37032:✔ [10623/10624] Built Aperanton (23s)
+37033:Build completed successfully (10624 jobs).
+error lines in the build: 0
+root 1331, ColdBoxesAtUnboundedCouplingsOrZerosAccumulatingAtTheFirstCouplingThatIsNotCold4D: 37031:✔ [10485/10624] Built Aperanton.ColdBoxesAtUnboundedCouplingsOrZerosAccumulatingAtTheFirstCouplingThatIsNotCold4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

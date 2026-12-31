@@ -1,0 +1,7 @@
+Probes/HandEntry20261209/Forged13_GibbsInequalityOfTheFibreReversed.lean:27:2: error: Type mismatch
+  htrue
+has type
+  (softFibreMean G s β κ fun U => -Real.log (κ U)) ≤ -Real.log (ymExpect4D G s β N κ)
+but is expected to have type
+  -Real.log (ymExpect4D G s β N κ) ≤ softFibreMean G s β κ fun U => -Real.log (κ U)
+LEAN_RC=1

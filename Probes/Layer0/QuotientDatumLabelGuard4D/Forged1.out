@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/QuotientDatumLabelGuard4D/Forged1.lean:32:38: error: Application type mismatch: The argument
+  h_bad
+has type
+  ∀ (G : Type) [inst : Group G] [inst_1 : TopologicalSpace G] [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G]
+    [inst_4 : T2Space G] [inst_5 : SecondCountableTopology G] [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G),
+    L.quotientDatum.pi1Order = 2 → UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq)
+but is expected to have type
+  ∀ (G : Type) [inst : Group G] [inst_1 : TopologicalSpace G] [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G]
+    [inst_4 : T2Space G] [inst_5 : SecondCountableTopology G] [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G),
+    L.quotientDatum.pi1Order = 1 → UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq)
+in the application
+  labelOnly_unboundedCold_reaches_so3 h_bad
+LEAN_RC=1

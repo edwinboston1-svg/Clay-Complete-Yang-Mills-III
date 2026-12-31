@@ -1,0 +1,26 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubExpMGFFourLayerMasterWeld4D/SubExpMGFFourLayerMasterWeld4DForgedR11b.lean:90:55: error: Application type mismatch: The argument
+  hgapE_bad
+has type
+  ∀ (x : MCPChain ι →₀ ℝ) (n : ℕ),
+    ∃ κ_m e_m,
+      Tendsto e_m atTop (𝓝 0) ∧
+        ∀ᶠ (m : ℕ) in atTop,
+          |((mcForm (S_seq m) θ_sign) x) ((mcShiftLin (↑n * δ_mesh)) x) -
+                (((mcForm (S_seq m) θ_sign) x) fun₀ | mcVac ι => 1) ^ 2| ≤
+            κ_m m * Real.exp (-Δ_full * (↑n * δ_mesh)) + e_m m
+but is expected to have type
+  ∀ (x : MCPChain ι →₀ ℝ) (n : ℕ),
+    ∃ κ_m e_m,
+      Tendsto e_m atTop (𝓝 0) ∧
+        (∀ᶠ (m : ℕ) in atTop,
+            κ_m m ≤
+              max (K_mesh x)
+                  (((mcForm (S_seq m) θ_sign) x) x - (((mcForm (S_seq m) θ_sign) x) fun₀ | mcVac ι => 1) ^ 2) +
+                e_m m) ∧
+          ∀ᶠ (m : ℕ) in atTop,
+            |((mcForm (S_seq m) θ_sign) x) ((mcShiftLin (↑n * δ_mesh)) x) -
+                  (((mcForm (S_seq m) θ_sign) x) fun₀ | mcVac ι => 1) ^ 2| ≤
+              κ_m m * Real.exp (-Δ_full * (↑n * δ_mesh)) + e_m m
+in the application
+  mcGapE_along_subsequence S_seq S_mix hν hconv K_mesh hgapE_bad
+LEAN_RC=1

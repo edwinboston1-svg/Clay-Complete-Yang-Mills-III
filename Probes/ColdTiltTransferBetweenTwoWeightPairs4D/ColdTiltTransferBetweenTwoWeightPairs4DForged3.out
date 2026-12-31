@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdTiltTransferBetweenTwoWeightPairs4D/ColdTiltTransferBetweenTwoWeightPairs4DForged3.lean:26:46: error: Application type mismatch: The argument
+  hδ
+has type
+  0 ≤ δ
+but is expected to have type
+  0 ≤ 2 * δ
+in the application
+  coldGain_of_blocked_pair_tilt_steps G C hβ₁ hδ
+LEAN_RC=1

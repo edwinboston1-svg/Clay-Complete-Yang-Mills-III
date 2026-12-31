@@ -1,0 +1,8 @@
+the set 1219cr: the root build of 2026-12-19 17:26:24 at HEAD f486ed76b5 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10836/10837] Built Aperanton (18s)
+37106:Build completed successfully (10837 jobs).
+error lines in the build: 0
+root 1544, CentredStapledReadingAtTheIdentityItsRowsAndTheFloorOfItsRung4D: 11284:✔ [9251/10837] Built Aperanton.CentredStapledReadingAtTheIdentityItsRowsAndTheFloorOfItsRung4D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 28 questions, 28 answers, 28 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

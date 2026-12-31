@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RelativeRateOfTheShiftOfTheMeanAlongTheTiltOfTwoEnergies4D/Forged_RelativeRateOfTheShiftOfTheMeanAlongTheTiltOfTwoEnergies4D.lean:59:46: error: Application type mismatch: The argument
+  hκ'
+has type
+  0 ≤ κ'
+but is expected to have type
+  0 ≤ κ
+in the application
+  comparison_step_rpow_law_of_relative_shift hs hy hy' N hKh hKhn hKf hKfn hQh hQhn hQh0 hQf hQfn hQf0 hEhc hEfc hup hlo
+    hw0 hw1 h0 ?m.507 hκ'
+LEAN_RC=1

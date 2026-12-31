@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IteratedDressedDescentAndPostBulkWindowUNB4D/IteratedDressedDescentAndPostBulkWindowUNB4DForged4.lean:23:80: error: Application type mismatch: The argument
+  h_bad
+has type
+  0 < β₀
+but is expected to have type
+  3 / 2 * c_5d < β₀
+in the application
+  af_linear_descent_invSq_sum_le_and_u1_5d_foils.right.right h_bad
+LEAN_RC=1

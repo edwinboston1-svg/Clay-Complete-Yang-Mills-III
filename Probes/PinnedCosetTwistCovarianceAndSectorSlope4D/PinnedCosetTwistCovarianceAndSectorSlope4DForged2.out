@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedCosetTwistCovarianceAndSectorSlope4D/PinnedCosetTwistCovarianceAndSectorSlope4DForged2.lean:39:75: error: Application type mismatch: The argument
+  h_lo_bad
+has type
+  ∀ (U : Link4D N → SU2Group), 0 ≤ pinnedCosetTwistRatio SU2Group C S s β (timeTwist 0 z) U
+but is expected to have type
+  ∀ (U : Link4D N → SU2Group), χ U * (1 - η) ≤ χ U * pinnedCosetTwistRatio SU2Group C S s β (timeTwist 0 z) U
+in the application
+  ymExpect4D_abs_pinnedCosetTwistRatio_sub_one_le SU2Group C hN0 hn S hs hs_conj hs_inv β z hz hχ_cont hχ0 hχ1 hη
+    h_lo_bad
+LEAN_RC=1

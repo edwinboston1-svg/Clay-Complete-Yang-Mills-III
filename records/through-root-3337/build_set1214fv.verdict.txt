@@ -1,0 +1,8 @@
+the set 1214fv: the root build of 2026-12-17 06:40:14 at HEAD 090062b490 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10751/10752] Built Aperanton (22s)
+37106:Build completed successfully (10752 jobs).
+error lines in the build: 0
+root 1459, SchurFormOfTheBlockStepAtThePeriodicImageOfAHalfBoxField4D: 36947:✔ [10075/10752] Built Aperanton.SchurFormOfTheBlockStepAtThePeriodicImageOfAHalfBoxField4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 15 questions, 15 answers, 15 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

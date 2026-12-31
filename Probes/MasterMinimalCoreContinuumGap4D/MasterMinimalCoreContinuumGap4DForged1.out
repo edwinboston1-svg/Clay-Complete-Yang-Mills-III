@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MasterMinimalCoreContinuumGap4D/MasterMinimalCoreContinuumGap4DForged1.lean:82:64: error: Application type mismatch: The argument
+  hU_bad
+has type
+  ∃ N, 0 < N ∧ swapDefect4D (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq 0 N ≤ 1 / 80
+but is expected to have type
+  UnboundedCold.UnboundedCold (swapDefect4D (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq)
+in the application
+  groundedYangMills4D_of_unboundedCold_selfNorm_minimal (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 (le_refl 2))
+    one_pos hU_bad
+LEAN_RC=1

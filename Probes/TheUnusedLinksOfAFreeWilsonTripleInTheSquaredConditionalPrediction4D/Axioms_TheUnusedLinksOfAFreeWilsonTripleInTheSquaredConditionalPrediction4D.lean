@@ -1,0 +1,6 @@
+import Aperanton.TheUnusedLinksOfAFreeWilsonTripleInTheSquaredConditionalPrediction4D
+#print axioms Aperanton.WilsonHaarContraction4D.SpareLinks.third
+#print axioms Aperanton.WilsonHaarContraction4D.SpareLinks.two_spare
+#print axioms Aperanton.WilsonHaarContraction4D.SpareLinks.first_cost
+#print axioms Aperanton.WilsonHaarContraction4D.SpareLinks.second_cost
+#print axioms Aperanton.WilsonHaarContraction4D.SpareLinks.walk_transfer

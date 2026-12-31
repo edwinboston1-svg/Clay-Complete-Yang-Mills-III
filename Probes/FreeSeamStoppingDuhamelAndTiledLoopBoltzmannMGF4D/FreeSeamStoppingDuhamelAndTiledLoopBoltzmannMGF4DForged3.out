@@ -1,0 +1,23 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4D/FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4DForged3.lean:98:75: error: Application type mismatch: The argument
+  hext_trivial
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      R₀ < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D G_sc F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R).indicator fun x ↦ 1) ≤
+            M_ext
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      R₀ < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D G_sc F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R).indicator fun W ↦
+                Real.exp ((F_sc.c_R * C_mgf)⁻¹ * (7500 * C_lin) * Φ_ext m R W)) ≤
+            M_ext
+in the application
+  hmgf_shell_of_freeSeam_bdryCov_and_extMGF F_sc hℓ hC_mgf hC_dip hC_lin hM_ext huv_pos hR₀ hK_top hβ_top Φ_ext
+    hΦ_ext_meas hΦ_ext_nn hΦ_ext_one hΦ_ext_bdd hseam_dom hseam_full hext_trivial
+LEAN_RC=1

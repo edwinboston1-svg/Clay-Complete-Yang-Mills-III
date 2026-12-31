@@ -1,0 +1,7 @@
+'Aperanton.WilsonHaarContraction4D.HingeTariff.two_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeTariff.planar_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeTariff.two_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeTariff.planar_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeTariff.cheaper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeTariff.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeTariff.strict_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

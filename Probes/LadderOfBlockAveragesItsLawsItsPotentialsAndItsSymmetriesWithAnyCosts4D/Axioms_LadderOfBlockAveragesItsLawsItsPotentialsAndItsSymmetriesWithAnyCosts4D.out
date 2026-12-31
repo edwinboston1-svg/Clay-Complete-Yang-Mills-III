@@ -1,0 +1,124 @@
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.avgFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.AverageLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.AverageLaws.linkAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.AverageLaws.avgFactor_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.AverageLaws.stepKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.kerOf_avgFactor_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.AverageLaws.kerStepWeight_eq_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.avgFactors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.ladderLaws_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.ladderLaws_average_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.ladWeight_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.ladWeight_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.dblCoord' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.dblCoord_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.dblCoord_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.dblCoord_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.dblCoord_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.fineBlock4D_flipLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.flipSite_ends' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.torusCoordDist_le_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.nearReads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.mem_nearReads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.fineBlock4D_flipLink_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.stapledMean_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.flipMean_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.flipMean_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.continuous_stapledMean_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.averageLaws_stapledMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.averageLaws_symMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.averageLaws_mixMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.mixFactors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.mixReads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.ladderLaws_mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.ladWeight_mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.ladWeight_mix_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.ladWeight_sym_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.ladderLaws_mix_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.ladWeight_sym_cost_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.su2MixFactors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.su2_ladderLaws_mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.su2_ladWeight_mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockAveragesItsLawsItsPotentialsAndItsSymmetriesWithAnyCosts4D.su2_ladWeight_sym_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

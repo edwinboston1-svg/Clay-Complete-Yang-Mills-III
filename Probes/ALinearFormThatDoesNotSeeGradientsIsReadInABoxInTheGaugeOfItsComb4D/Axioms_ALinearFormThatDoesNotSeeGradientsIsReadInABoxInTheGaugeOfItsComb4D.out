@@ -1,0 +1,100 @@
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.norm_line_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.norm_seg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.norm_comb_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.combPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.combed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.combPot_pt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.combed_pt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.norm_combPot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.norm_combed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.combed_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.NullOnGradients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.form_combed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.form_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.boxValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.form_sub_boxValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.sum_sq_form_sub_box_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.pt_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.lineHol_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.wire_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.seg_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.comb_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.combSum_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.placed' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.onSites_placed' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.shift_sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.moveField_placed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.combSum_placed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.moveField_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.sq_moveField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.movedLink_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.sum_sq_moveField_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.sum_moves_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.boxCoeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.inside_boxCoeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.rowForm_eq_boxValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinearFormThatDoesNotSeeGradientsIsReadInABoxInTheGaugeOfItsComb4D.sum_sq_rowForm_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

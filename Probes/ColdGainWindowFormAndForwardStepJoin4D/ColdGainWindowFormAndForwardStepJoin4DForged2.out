@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdGainWindowFormAndForwardStepJoin4D/ColdGainWindowFormAndForwardStepJoin4DForged2.lean:16:45: error: Application type mismatch: The argument
+  le_refl β₁
+has type
+  β₁ ≤ β₁
+but is expected to have type
+  ColdCoupling A β₁
+in the application
+  unboundedCold_of_coldGainOn h (le_refl β₁) (le_refl β₁)
+LEAN_RC=1

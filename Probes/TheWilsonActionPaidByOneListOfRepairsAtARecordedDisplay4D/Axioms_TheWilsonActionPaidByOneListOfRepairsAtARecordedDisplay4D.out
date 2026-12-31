@@ -1,0 +1,130 @@
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.chord_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.nearFaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.touching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.card_nearFaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.cost_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.covers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.triggers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.repair_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.drawn_action_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.padded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.padded_covers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.padded_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.cost_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.window_action_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.covers_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.price_at_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.recorded_action_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.display_action_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.mark_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.saturate_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.centre_after_saturation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.centre_match_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.frameChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.frameChart_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.frameChart_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.chart_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.upper_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.relative_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.recorded_exits_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.joint_exits_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.linksHaar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.translates_preserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.translates_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.translates_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.translates_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.early_repair_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.subtract_forced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.suffix_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CentralCoverClusterAndBridgeDischarge4D/CentralCoverClusterAndBridgeDischarge4DForged1.lean:63:27: error: Application type mismatch: The argument
+  hcold
+has type
+  ∀ (m : ℕ), swapDefect4D G_sc F_sc.wilsonPlaq (β_sc m) (dyadicConfBase M₁ m) ≤ 1 / 8
+but is expected to have type
+  ∀ (m : ℕ), swapDefect4D G_sc F_sc.wilsonPlaq (β_sc m) (dyadicConfBase M₁ m) ≤ 1 / 80
+in the application
+  layer3B_of_centralCover_clusterFree F_sc π_G L F_faith hℓ β_cross δβ β_sc K ν₀ hC₀ S hlaws ho4 hreal hK_top hKm hβ_ev
+    hcold
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1221t184: the root build of 2026-12-21 00:15:37 at HEAD 7b358bd0bf plus the module and its root line
+CB_RC=0
+37105:✔ [11218/11219] Built Aperanton (21s)
+37106:Build completed successfully (11219 jobs).
+error lines in the build: 0
+root 1926, TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D: 37104:✔ [11217/11219] Built Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 42 questions, 42 answers, 42 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

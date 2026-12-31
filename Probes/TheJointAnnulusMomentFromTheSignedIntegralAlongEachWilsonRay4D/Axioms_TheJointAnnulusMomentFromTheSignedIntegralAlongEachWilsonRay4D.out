@@ -1,0 +1,96 @@
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.signed_area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.rayLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.logRay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.rayLoss_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.annulus_from_capped_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.CappedRayHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.jointMomentClause_of_cappedRays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.idc_jointMomentClause_of_cappedRays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.ymExpect4D_exp_sum_condLogMoment_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.card_mul_annulusCondCentred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.eventually_uvAnnulusRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.two_mul_le_boxTilt_mul_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.ramp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.siteRay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.inner_ramp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.cap_le_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.InnerRayHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.capped_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.idc_jointMomentClause_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.ymExpect4D_mul_prod_regionCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionConditionalExpectation4D.ymExpect4D_mul_regionCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.pairCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.ramp_le_pairCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.logRay_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.abs_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.raw_pair_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonContactHead.raw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonContactHead.raw_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.raw_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.raw_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.terminalPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.electric_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.electric_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

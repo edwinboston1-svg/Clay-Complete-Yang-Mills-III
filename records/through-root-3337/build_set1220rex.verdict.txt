@@ -1,0 +1,8 @@
+the set 1220rex: the root build of 2026-12-20 14:15:13 -05:00 at HEAD 4250eeb518 plus the module and its root line
+CB_RC=0
+✔ [11048/11049] Built Aperanton (26s)
+Build completed successfully (11049 jobs).
+error lines in the build: 0
+root 1756, ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D: ✔ [10292/10292] Built Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D (36s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 64 questions, 64 answers, 63 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

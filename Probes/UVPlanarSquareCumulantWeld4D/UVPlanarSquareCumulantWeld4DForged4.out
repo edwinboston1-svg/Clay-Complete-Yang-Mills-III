@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVPlanarSquareCumulantWeld4D/UVPlanarSquareCumulantWeld4DForged4.lean:42:90: error: Application type mismatch: The argument
+  hε_bad
+has type
+  ∀ j < r, |ε j| ≤ C_Z / faithfulTwoLoopBetaSchedule F_sc β_sc δβ_sc (s₁ + j)
+but is expected to have type
+  ∀ j < r, |ε j| ≤ C_Z / faithfulTwoLoopBetaSchedule F_sc β_sc δβ_sc (s₁ + j) ^ 2
+in the application
+  faithful_uv_jacobian_prod_enclosure L_sc F_sc hβ_sc hδ_sc_lo hC_Z hs₁_pos hs₁_large r ε hε_bad
+LEAN_RC=1

@@ -1,0 +1,10 @@
+import Aperanton.WeightedAngularLawsForThreeSignedWilsonPairs4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WeightedAngularLawsForThreeSignedWilsonPairs4D.weighted_corner
+#print axioms Aperanton.WeightedAngularLawsForThreeSignedWilsonPairs4D.weighted_diff
+#print axioms Aperanton.WeightedAngularLawsForThreeSignedWilsonPairs4D.short_window
+#print axioms Aperanton.WeightedAngularLawsForThreeSignedWilsonPairs4D.pseudo_law
+#print axioms Aperanton.WeightedAngularLawsForThreeSignedWilsonPairs4D.stress_law
+#print axioms Aperanton.WeightedAngularLawsForThreeSignedWilsonPairs4D.difference_law

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverLayer3BBridgeDischarge4D/IdentityCoverLayer3BBridgeDischarge4DForged1.lean:482:35: error: Application type mismatch: The argument
+  hred_bad
+has type
+  Layer3BIdentityCoverReducedTagsOnlyHyp F_sc L F_faith ℓ_conf M₁ β_cross δβ β_sc K ν₀ hC₀ S hlaws ho4 hreal Δ
+but is expected to have type
+  Layer3BIdentityCoverReducedHyp F_sc L F_faith ℓ_conf M₁ β_cross δβ β_sc K ν₀ hC₀ S hlaws ho4 hreal Δ
+in the application
+  layer3B_bundle_of_identityCover_reduced L F_sc hplaq hcR hℓ F_faith β_cross δβ β_sc K ν₀ hC₀ S hlaws ho4 hreal Δ
+    hmatch hred_bad
+LEAN_RC=1

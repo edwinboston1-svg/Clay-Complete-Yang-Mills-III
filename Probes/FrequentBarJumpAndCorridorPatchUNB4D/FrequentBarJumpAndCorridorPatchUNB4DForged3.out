@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FrequentBarJumpAndCorridorPatchUNB4D/FrequentBarJumpAndCorridorPatchUNB4DForged3.lean:44:92: error: Application type mismatch: The argument
+  hbc_bad
+has type
+  T_bc.Φ_loc = singleSiteAdjointPatch4D (sunFaithfulGaugeCarrier 2 ⋯) 2 ⋯ (9 / 10)
+but is expected to have type
+  T_bc.Φ_loc = fun x ↦ 0
+in the application
+  bcStarOmittingCorridor4D_of_zeroPatch (SUNGroup 2) (sunFaithfulGaugeCarrier 2 (Nat.le_refl 2)) 2 (Nat.le_refl 2) 16
+    T_bc hbc_bad
+LEAN_RC=1

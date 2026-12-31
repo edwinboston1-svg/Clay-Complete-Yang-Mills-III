@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D/Forged_IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D.lean:20:2: error: Type mismatch
+  htrue
+has type
+  ∑ i, w i * fibreForceCoordLin dW M α y c t i x = ∑ i, w i * dW i x - blockKernelForce (linBlock M) α y c t x
+but is expected to have type
+  ∑ i, w i * fibreForceCoordLin dW M α y c t i x = ∑ i, w i * dW i x
+LEAN_RC=1

@@ -1,0 +1,19 @@
+'Aperanton.UVShortDistanceAFAndAnnulus4DProbe.k1_cAFCube_su2_so3_pins_and_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVShortDistanceAFAndAnnulus4DProbe.k2_su2_afAlignedRefBump4D_and_hv_floor_from_hLat_af' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVShortDistanceAFAndAnnulus4DProbe.k3_su2_collar_osc_and_subexp_mgf_to_hoffB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVShortDistanceAFAndAnnulus4DProbe.k4_su2_iterCoarse_schwinger_and_o4HaarIso_pushforward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVShortDistanceAFAndAnnulus4DProbe.k5_delta_lt_r_coincidence_and_bump_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVShortDistanceAFAndAnnulus4DProbe.k6_home_exports_rfl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

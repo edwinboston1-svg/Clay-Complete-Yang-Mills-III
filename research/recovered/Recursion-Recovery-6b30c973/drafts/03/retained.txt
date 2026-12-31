@@ -1,0 +1,47 @@
+## 7. Actual retained pins and the subsequent recursion
+
+I checked the later imports through [5a71b633](https://github.com/edwinboston1-svg/III/commit/5a71b6337304359cf8847c13491aab4b11eaa033). [Root 2912](https://github.com/edwinboston1-svg/III/blob/5a71b6337304359cf8847c13491aab4b11eaa033/LEAN/aperanton/Aperanton/AnEventWithRoughPlacesIsRareAsSoonAsTheSameEventWithoutOneIs4D.lean) makes the quantifier about held data explicit. Its `chanceOn` uses [root 2591](https://github.com/edwinboston1-svg/III/blob/5a71b6337304359cf8847c13491aab4b11eaa033/LEAN/aperanton/Aperanton/RegionalChartPotentialAndTheMeanOverASetOfLinksOfAStepAtAnyFineWeight4D.lean) and the tower rule of root 2604. For every tested place $p$ it needs a ball $B_p$ in the resampled set and a bound $q$ on its rough event **for every assignment off the ball**, at the specified coarse field and fine weight. A covering event $E_p$ must be unaffected by changing the ball links and contain the part of the target $F$ with $p$ rough. If the clean parts of $F$ and every $E_p$ cost $\phi$, the conclusion for $P_0$ places is
+$$
+ \Pr(F)\le\phi+P_0q(\phi+P_0q).
+$$
+The arithmetic recursion adds noise $\nu$ and $P_0^2q^2$. Under $P_0\ge1$, nonnegativity, $q\le2g$, $\nu+\phi\le g$, $10P_0^2g\le1$, the total is at most $2g$. [Root 2913](https://github.com/edwinboston1-svg/III/blob/5a71b6337304359cf8847c13491aab4b11eaa033/LEAN/aperanton/Aperanton/AFieldOfSU2IsCutOffRoundABoxAtTheSizeOfItsPlaquettesThere4D.lean) extends a field kept on an inner box to the identity outside, with a shell-dependent plaquette bound. It does not identify the cost of an arbitrary likelihood in this recursion.
+
+At sharpness zero and fine Wilson weight, (8) gives $q\le\exp(K_1\beta^{1-\alpha}-2(1-\epsilon)\beta\delta_0)$ for a specified $d_p>\delta_0$ in the centre, uniformly in held values if the ball fits. One can use a fixed ball for fixed threshold. In the proof of (8) first choose $J$ fixed so the coefficient of $\beta$ in the bound preceding $K_1$ is below $(1-\epsilon)\delta_0/2$, then take $\beta$ large. This gives $q\le e^{-(1-\epsilon)\beta\delta_0}$ eventually. A finite union of places costs the corresponding count. The geometry can vary subject to the stated free-box and support conditions. Where the weight is positive continuous this gives the local input used in 2912. A discontinuous cut can be handled by explicit conditional probability when exterior, without claiming the Lean continuity hypothesis. The clean-event price and the transition to lower weights do not follow from this local input.
+
+### A forced defect even for a liftable retained field
+
+Consider the first true reverse transition, with fine Wilson weight, even fine side $2M$, $M\ge2$, and $a=b\beta$, $1/2\le b\le2$. Fix the retained field $V$. By [root 469](https://github.com/edwinboston1-svg/III/blob/5a71b6337304359cf8847c13491aab4b11eaa033/LEAN/aperanton/Aperanton/CovariantStapledBlockGauge4D.lean) and [root 845](https://github.com/edwinboston1-svg/III/blob/5a71b6337304359cf8847c13491aab4b11eaa033/LEAN/aperanton/Aperanton/MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.lean), the conditional density on the fine variables is proportional to
+$$
+ e^{-\beta\sum_pD_p}\prod_\ell k_\ell(U,V_\ell),\qquad
+ k_\ell(U,v)=\frac{\exp(2a\langle A_\ell(U),v\rangle)}
+                   {\int\exp(2a\langle A_\ell(U),w\rangle)\,dw},
+ \quad A_\ell=\frac1{192}\sum_{\gamma}U_\gamma .               \tag{18}
+$$
+The proof needs only the four retained links around one square $P$ to be pinned. Other retained links may be fixed or integrated out by normalization. Write $d_*=\operatorname{dist}(V_P,\{1,-1\})$ in quaternion chord, and suppose $d_*>0$. Put $\tau=d_*/8$ and $s=\tau/2048$. There is a set $\mathcal D$ of at most 124 fine plaquettes near the square with
+$$
+ \Pr\{\max_{p\in\mathcal D}|1-U_p|\le s\mid V,\text{held fine links}\}
+         \le 24\exp(-\beta\tau^2/131072).                      \tag{19}
+$$
+One needs only four particular fine links free. Holding other fine links is allowed. In particular for fixed noncentral $V_P$ the expected **maximum** $d_p$ on this finite set has lower limit at least $s^2/2$. One cannot infer which individual face pays. The assertion concerns the actual first reverse step.
+
+**Geometry.** For the coarse link $\ell=(x,\mu)$ write $T_\ell=U_\mu(2x)U_\mu(2x+\hat\mu)$ for its straight transport. The second edge $e_\ell=(2x+\hat\mu,\mu)$ starts at an odd coordinate along its direction. No transverse segment can use it, even reversed, because every transverse step starts at the even value in that coordinate before taking the positive step. Among longitudinal terms the odd coordinate forces the second step and the even transverse coordinates force offset zero and the unique coarse base. Exactly 24 labels of that one average contain it. Varying it to replace $T$ by $T'$ therefore changes only $A_\ell$, by $(T'-T)/8$. The four $e_\ell$ of $P$ are distinct.
+
+Use the four fine faces filling the straight doubled square, the six incident faces for each selected edge, and all two-face strips for deletion to the straight path. For any one longitudinal direction the latter have three transverse choices, four possible prefixes as subsets of the other two axes and two longitudinal positions, at most 24 faces. This totals $4+4(6+24)=124$ before folding. On the event in (19), $|A_\ell-T_\ell|\le6s$ by at most three deletions, and the straight square product is within $4s$ of 1. For unit quaternions $T,v$ the distance from $T$ to $\{v,-v\}$ is at most $\sqrt2$ times the tangent projection length $|v-\langle v,T\rangle T|$. If every projection were below $\tau$, telescoping the four sides, including inversions, would give $d_*\le4s+4\sqrt2\tau<d_*$. Thus at some side the projection is at least $\tau$.
+
+**A fixed volume-preserving improvement.** In the orthonormal tangent frame $iT,jT,kT$ choose one of the six signed members $uT$ with $\langle V_\ell,uT\rangle\ge\tau/2$. Move $T$ to $T'=\cos(s)T+\sin(s)uT$. For a fixed side and signed axis this is a measure-preserving bijection in the selected fine edge with all others held, since the first straight edge conjugates the rotation. Use a union over the 24 fixed maps. A point-dependent rotation is never assumed to preserve Haar.
+
+Let $\Delta=T'-T$, so $|\Delta|\le s$ and $\langle T,\Delta\rangle=-|\Delta|^2/2$. The raw log numerator in (18) increases by at least $(a/4)(s\tau/4-s^2/2)$ using $\sin s\ge s/2$. For the denominator,
+$$
+ |A+\Delta/8|^2-|A|^2=-7|\Delta|^2/64+
+                     \langle A-T,\Delta\rangle/4\le3s^2/2.
+$$
+Since $|A|\ge1-6s\ge1/2$, the positive increase of its norm is at most $3s^2/2$. The log normalizer is radial, increasing and $2a$-Lipschitz in the radius by pairing antipodes and differentiation. Its increase is at most $3as^2$. For each incident face the squared distance can increase by at most $2s^2+s^2$. The six-face Wilson loss is at most $18\beta s^2$. Altogether the log density gain is at least
+$$
+ \beta s\big[\tau/32-(18+2(3+1/8))s\big]\ge\beta s\tau/64.
+$$
+For each of the 24 fixed maps integrate over the part where it attains this gain. Its image has probability at most one. Adding the bounds proves (19). All constants are independent of the rest of the fine volume.
+
+**Compatibility and limit of the obstruction.** Every retained assignment here has an exact lift. Set all fine edges starting even along their direction to 1. On each odd crossing put $V_\ell$ at all eight parallel offsets of the corresponding coarse edge. Transverse pieces then have transport 1 and every one of the 192 paths has product $V_\ell$. One can take one retained link a noncentral quaternion at an arbitrarily small fixed distance from 1, the rest identity. This is compatibility with the block map, not with a flat fine extension. For a probabilistic version require only $d_*\ge1$ at a specified coarse square. Conditional on the finer field and other outputs, one remaining coarse edge has density at least $e^{-4a}$ relative to Haar. The Haar probability of $\operatorname{dist}(V_P,\{1,-1\})\ge1$ is a positive absolute constant by invariance. Thus this obstruction under the genuine forward output law can cost as little as a constant times $e^{-4a}$ in probability lower bound, again larger than $e^{-\gamma R}$ on the physical schedule. This output experiment is separate from the fine-link noisy grid.
+
+The same comparison shows what a positive induction would need to exclude. For a fixed face threshold below $s^2/2$ an estimate forcing every face in this set clean with probability tending to one cannot be uniform over those retained fields. A cutoff that quantitatively relates the retained curvature to the fine threshold, or a price for the excluded configurations, can avoid this obstruction. No assertion is made about a cutoff already imposing that relation. In particular the hypotheses of 2912 concern a specified field, event and resampling set, and its theorem is unaffected.
+

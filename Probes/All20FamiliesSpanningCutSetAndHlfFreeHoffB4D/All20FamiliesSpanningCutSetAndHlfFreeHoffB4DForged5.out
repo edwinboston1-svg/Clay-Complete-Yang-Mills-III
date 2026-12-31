@@ -1,0 +1,30 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/All20FamiliesSpanningCutSetAndHlfFreeHoffB4D/All20FamiliesSpanningCutSetAndHlfFreeHoffB4DForged5.lean:90:30: error: Application type mismatch: The argument
+  hmgf
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D G_sc F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((spanningCutSetGoodEvent4D F_sc ε₀ (twoLoopTorusSide M₁ K m) R).indicator fun U ↦
+                Real.exp
+                  ((F_sc.c_R * C_ann₀)⁻¹ * ↑R ^ 4 *
+                    |annulusCondCentred G_sc F_sc.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) R
+                        (plaqCubeCellField F_sc.wilsonPlaq) 0 U|)) ≤
+            2 * M_mgf
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D G_sc F_sc.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((spanningCutSetGoodEvent4D F_sc ε₀ (twoLoopTorusSide M₁ K m) R).indicator fun U ↦
+                Real.exp
+                  ((F_sc.c_R * C_ann₀)⁻¹ * ↑R ^ 4 *
+                    |annulusCondCentred G_sc F_sc.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) R
+                        (plaqCubeCellField F_sc.wilsonPlaq) 0 U|)) ≤
+            M_mgf
+in the application
+  faithful_hann_uv_and_hoffB_hlfFree_of_spanningCutSet_subexp_mgf F_sc hℓ hC₀ hM_mgf huv_pos huv_le1 hε₀ hK_top hβ_top
+    hmgf
+LEAN_RC=1

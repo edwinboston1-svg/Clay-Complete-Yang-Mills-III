@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FourFineSquaresOfACoarseSquareUnderTheBlockFieldAndTheirConvolution4D/Forged_FourFineSquaresOfACoarseSquareUnderTheBlockFieldAndTheirConvolution4D.lean:41:67: error: Application type mismatch: The last
+  c₀₀
+argument has type
+  ∀ (g u : G), f₀₀ (g * u * g⁻¹) = f₀₀ u
+but is expected to have type
+  ∀ (g u : G), f₁₀ (g * u * g⁻¹) = f₁₀ u
+in the application
+  integral_four_hol_mul_comp_pathBlockConf hNf h₀₀ h₁₀ h₀₁ h₁₁ c₀₀ c₀₀
+LEAN_RC=1

@@ -1,0 +1,8 @@
+root 1282, TheOutsideLimitOnEveryFlatTestIsFixedByItsLatticeMoments4D: the root build of 2026-12-13 08:12:33 at HEAD e26f73db71 plus the module and its root line
+CB_RC=0
+36988:✔ [10573/10575] Built Aperanton.TheOutsideLimitOnEveryFlatTestIsFixedByItsLatticeMoments4D (17s)
+36989:✔ [10574/10575] Built Aperanton (16s)
+36990:Build completed successfully (10575 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 6 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

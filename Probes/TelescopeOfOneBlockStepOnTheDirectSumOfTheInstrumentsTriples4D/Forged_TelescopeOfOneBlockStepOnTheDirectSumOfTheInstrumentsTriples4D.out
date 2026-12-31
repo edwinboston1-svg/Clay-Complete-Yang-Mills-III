@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D/Forged_TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.lean:22:25: error: Application type mismatch: The argument
+  h
+has type
+  PosRe (M0 k₀)
+but is expected to have type
+  ∀ (k : o), PosRe (M0 k)
+in the application
+  posRe_blockDiagonal M0 h
+LEAN_RC=1

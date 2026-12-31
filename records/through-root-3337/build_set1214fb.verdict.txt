@@ -1,0 +1,17 @@
+the set 1214fb: the root build of 2026-12-16 19:46:24 at HEAD 44418c7421 plus the modules and their root lines
+CB_RC=0
+37104:✔ [10725/10726] Built Aperanton (34s)
+37105:Build completed successfully (10726 jobs).
+error lines in the build: 0
+root 1430, FinnerInequalityOnAProductOfProbabilitySpaces4D: 70:✔ [9081/10726] Built Aperanton.FinnerInequalityOnAProductOfProbabilitySpaces4D (88s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1431, MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D: 36979:✔ [10193/10726] Built Aperanton.MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1432, ClosedClustersOfLocalWeightsWithConditionalMeanOne4D: 37034:✔ [10209/10726] Built Aperanton.ClosedClustersOfLocalWeightsWithConditionalMeanOne4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1433, SwapDefectOfTheWilsonLatticeFromTheSixthPowerMeanOfTheNormalizedWeight4D: 37071:✔ [10222/10726] Built Aperanton.SwapDefectOfTheWilsonLatticeFromTheSixthPowerMeanOfTheNormalizedWeight4D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 21 questions, 21 answers, 21 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

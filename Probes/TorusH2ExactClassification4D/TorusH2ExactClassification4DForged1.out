@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TorusH2ExactClassification4D/TorusH2ExactClassification4DForged1.lean:29:52: error: Application type mismatch: The argument
+  hper01
+has type
+  (torusFluxPeriod N Z ⟨(0, 1), ⋯⟩) α = 0
+but is expected to have type
+  ∀ (pl : Plane4D), (torusFluxPeriod N Z pl) α = 0
+in the application
+  torus4D_exact_of_closed_of_fluxPeriods_zero α hcl hper01
+LEAN_RC=1

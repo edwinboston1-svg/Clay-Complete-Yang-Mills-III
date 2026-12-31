@@ -25,7 +25,7 @@
        squared field strength `E^2 + B^2`;
      - The pseudoscalar `0^{-+}` density (`plaqDualPseudoscalarField`), odd under reflections,
        measuring the topological alignment `E · B` between electric and magnetic components;
-     - The symmetric rank-2 `2^{++}` stress-energy density (`plaqStressTensorField μ ν`), measuring
+     - The symmetric rank-2 `2^{++}` stress-energy density (`plaqStressTensorFieldCov μ ν`), measuring
        directional energy density, momentum flux, and shear stress;
      - The full 21-component quadratic curvature tensor (`latticeCurvQuadRaw`), which decomposes into
        `0^{++} ⊕ 0^{-+} ⊕ 2^{++}` together with a 10-dimensional Weyl-like Hodge-odd sector;
@@ -84,6 +84,7 @@ import Aperanton.ClayCompleteJaffeWittenTarget4D
 import Aperanton.LatticeStressSliceAndWard4D
 import Aperanton.RescaledScheduleGroundedBridge4D
 import Aperanton.GroundedContinuumSynthesis4D
+import Aperanton.LatticeStressFieldWithTheSignOfItsDiagonalComponentsChanged4D
 
 set_option linter.style.header false
 set_option linter.style.setOption false
@@ -108,6 +109,7 @@ open Aperanton.ClaySpecEuclideanModel4D Aperanton.ClaySpecCellReflection4D
 open Aperanton.ClaySpecLatticeVariance4D Aperanton.ClaySpecFieldAlgebra4D
 open Aperanton.ClaySpecSmearedField4D
 open Aperanton.GaugeCurvatureDualAndStress4D Aperanton.LatticeStressSliceAndWard4D
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
 open Aperanton.OffDiagSchwingerCompactness4D Aperanton.OffDiagOSDatum
 open Aperanton.OSRealTime Aperanton.OSGlobalPoincareGroupLaw4D
 open Aperanton.LorentzForwardTube4D Aperanton.OSPoincareAndTube4D
@@ -331,7 +333,7 @@ def latticeChannelObs4D
       P.Z_0mp m * plaqDualPseudoscalarField C.wilsonPlaq x U
   | Sum.inl (.stress2pp μ ν), m, x, U =>
       (if μ = ν then P.Z_2pp_diag m else P.Z_2pp_off m) *
-        plaqStressTensorField C.wilsonPlaq μ ν x U +
+        plaqStressTensorFieldCov C.wilsonPlaq μ ν x U +
       (if μ = ν then (1 / 4 : ℝ) * (P.Z_trace_mix m * φ_0pp m x U - P.c_trace_sub m) else 0)
   | Sum.inl (.curvQuad i j k l), m, x, U =>
       P.Z_curvQuad i j k l m * latticeCurvQuadRaw C.rep i j k l x U +
@@ -375,7 +377,7 @@ theorem channelLocalityRadius4D_tendsto_zero
   exact mul_le_mul_of_nonneg_right hmax (ha_pos m).le
 
 /-- Exact Euclidean diagonal trace identity on the lattice:
-    because `∑_μ plaqStressTensorField s μ μ x U = 0` pointwise, when `c_trace_sub m = 0`
+    because `∑_μ plaqStressTensorFieldCov s μ μ x U = 0` pointwise, when `c_trace_sub m = 0`
     summing `latticeChannelObs4D` over the four diagonal `2^{++}` components reproduces
     `Z_trace_mix m * φ_0pp m x U` identically at every finite grid spacing. -/
 theorem lattice_stress_trace_eq_scalar
@@ -391,12 +393,12 @@ theorem lattice_stress_trace_eq_scalar
       P.Z_trace_mix m * φ_0pp m x U := by
   have hdiag : ∀ μ : Fin 4,
       latticeChannelObs4D C R_aux N_lat φ_0pp P (embedTag4D (.stress2pp μ μ)) m x U =
-        P.Z_2pp_diag m * plaqStressTensorField C.wilsonPlaq μ μ x U +
+        P.Z_2pp_diag m * plaqStressTensorFieldCov C.wilsonPlaq μ μ x U +
           (1 / 4 : ℝ) * (P.Z_trace_mix m * φ_0pp m x U) := fun μ ↦ by
     simp [latticeChannelObs4D, embedTag4D, hc0]
   simp_rw [hdiag]
   rw [Finset.sum_add_distrib, ← Finset.mul_sum,
-    sum_diag_plaqStressTensorField_eq_zero C.wilsonPlaq x U, mul_zero, zero_add,
+    sum_diag_plaqStressTensorFieldCov_eq_zero C.wilsonPlaq x U, mul_zero, zero_add,
     Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
   ring
 
@@ -771,13 +773,13 @@ theorem latticeChannelObs4D_laws
         have h1 : 1 ≤ channelLocalityRadius4D r_0pp P.r_mix (Sum.inl (.stress2pp μ ν)) m :=
           (le_max_left 1 _).trans (le_max_right _ _)
         refine ⟨fun x g U ↦ ?_, fun x v U ↦ ?_, fun x U V hUV ↦ ?_, fun x ↦ ?_⟩
-        · simp only [latticeChannelObs4D, plaqStressTensorField_gauge_inv C μ ν x g U, h0_gauge m x g U]
-        · simp only [latticeChannelObs4D, plaqStressTensorField_shift C.wilsonPlaq μ ν x v U, h0_shift m x v U]
+        · simp only [latticeChannelObs4D, plaqStressTensorFieldCov_gauge_inv C μ ν x g U, h0_gauge m x g U]
+        · simp only [latticeChannelObs4D, plaqStressTensorFieldCov_shift C.wilsonPlaq μ ν x v U, h0_shift m x v U]
         · simp only [latticeChannelObs4D]
-          rw [plaqStressTensorField_local C.wilsonPlaq μ ν x U V fun e he ↦
+          rw [plaqStressTensorFieldCov_local C.wilsonPlaq μ ν x U V fun e he ↦
               hUV e (siteNear4D_mono h1 he),
             h0_local m x U V fun e he ↦ hUV e (siteNear4D_mono (le_max_left _ _) he)]
-        · refine (continuous_const.mul (continuous_plaqStressTensorField C.continuous_wilsonPlaq μ ν x)).add ?_
+        · refine (continuous_const.mul (continuous_plaqStressTensorFieldCov C.continuous_wilsonPlaq μ ν x)).add ?_
           split_ifs
           · exact continuous_const.mul ((continuous_const.mul (h0_cont m x)).sub continuous_const)
           · exact continuous_const

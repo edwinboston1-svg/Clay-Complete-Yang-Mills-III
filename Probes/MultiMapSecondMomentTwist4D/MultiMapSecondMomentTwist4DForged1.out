@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiMapSecondMomentTwist4D/MultiMapSecondMomentTwist4DForged1.lean:19:66: error: Application type mismatch: The argument
+  hWd_bad
+has type
+  W_diag ≤ 22
+but is expected to have type
+  W_diag ≤ 21
+in the application
+  multiMap_beats_singleMap_jensen_benchmark hρ hWd_bad
+LEAN_RC=1

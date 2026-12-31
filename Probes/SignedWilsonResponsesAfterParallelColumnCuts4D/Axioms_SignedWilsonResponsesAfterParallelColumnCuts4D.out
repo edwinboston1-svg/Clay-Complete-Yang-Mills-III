@@ -1,0 +1,49 @@
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.likelihood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.response_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.trace_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.rotation_at_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.face_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.force_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.electric_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.head_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.siteBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.site_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.pinned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.combined_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.cut_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonResponsesAfterParallelColumnCuts4D.list_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

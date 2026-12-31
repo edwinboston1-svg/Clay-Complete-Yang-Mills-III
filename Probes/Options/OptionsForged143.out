@@ -1,0 +1,27 @@
+Probes/Options/OptionsForged143.lean:18:38: error: Application type mismatch: The argument
+  F
+has type
+  (Link4D (cons4 (2 * m + 1) Ms) → G) → ℝ
+but is expected to have type
+  (Link4D (cons4 (2 * (m + 1)) Ms) → G) → ℝ
+in the application
+  integral_wilson_blocks s β Ms m F
+Probes/Options/OptionsForged143.lean:17:83: error: unsolved goals
+G : Type u_1
+inst✝⁸ : Group G
+inst✝⁷ : TopologicalSpace G
+inst✝⁶ : IsTopologicalGroup G
+inst✝⁵ : CompactSpace G
+inst✝⁴ : T2Space G
+inst✝³ : SecondCountableTopology G
+inst✝² : MeasurableSpace G
+inst✝¹ : BorelSpace G
+s : G → ℝ
+β : ℝ
+Ms : Fin 3 → ℕ
+inst✝ : ∀ (a : Fin 3), NeZero (Ms a)
+m : ℕ
+F : (Link4D (cons4 (2 * m + 1) Ms) → G) → ℝ
+⊢ ∫ (U : Link4D (cons4 (2 * m + 1) Ms) → G), wilsonBoltzmann4D s β U * F U ∂linkHaar4D G (cons4 (2 * m + 1) Ms) =
+    ∫ (U : Link4D (cons4 (2 * m + 1) Ms) → G), wilsonBoltzmann4D s β U * F U ∂linkHaar4D G (cons4 (2 * m + 1) Ms)
+LEAN_RC=1

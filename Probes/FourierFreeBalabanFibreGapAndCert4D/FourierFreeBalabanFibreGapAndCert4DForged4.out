@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FourierFreeBalabanFibreGapAndCert4D/FourierFreeBalabanFibreGapAndCert4DForged4.lean:21:69: error: Application type mismatch: The argument
+  hG_weak
+has type
+  0 ≤ G_max
+but is expected to have type
+  0 < G_max
+in the application
+  quadForm_weighted_lower_of_rat_ldl M_Q L_Q d_Q γ_Q hγ hd hM G_diag hG_weak
+LEAN_RC=1

@@ -3,6 +3,7 @@ Copyright (c) 2026 Edwin Boston. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Edwin Boston
 -/
+import Aperanton.FurtherLawsOfTheLatticeStressFieldWithTheSignOfItsDiagonalChanged4D
 import Aperanton.MultiChannelGoodEventAndContinuumSynthesis4D
 import Aperanton.LatticeStressSliceAndWard4D
 
@@ -83,6 +84,8 @@ Section 27 (`MCTA1`–`MCTA4`).
 set_option autoImplicit false
 
 namespace Aperanton.MultiChannelTraceAnomalyAndScaleExclusion4D
+
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
 
 open Filter Set Topology MeasureTheory Matrix Finset
 open scoped InnerProductSpace ComplexConjugate
@@ -649,8 +652,9 @@ section LatticeStressAndNoetherReduction
     2. Exact torus-sum vanishing `∑_x latRenormSymDivStress ... x U = 0` at every rung `m`,
        spacing `a`, direction `ν`, and configuration `U`;
     3. Exact `SW2` anisotropic Wilson expectation covariance response on `cube4 (N_lat m)`,
-       linking `P_ctr.Z_2pp_diag m * ∂_ξ ⟨O⟩_{β+ξ, β-ξ}|_{ξ=0}` directly to the trace-subtracted
-       renormalized `T_{00}^{ren}` expectation covariance. -/
+       linking `P_ctr.Z_2pp_diag m * ∂_ξ ⟨O⟩_{β+ξ, β-ξ}|_{ξ=0}` directly to MINUS
+       `2 * C.wilsonPlaq 1` times the trace-subtracted renormalized `T_{00}^{ren}` expectation
+       covariance. -/
 theorem mcFullyCenteredRenormTower_stress_trace_div_and_aniso_response
     {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
     [CompactSpace G] [T2Space G] [SecondCountableTopology G]
@@ -674,14 +678,14 @@ theorem mcFullyCenteredRenormTower_stress_trace_div_and_aniso_response
     HasDerivAt
       (fun ξ : ℝ ↦ P_ctr.Z_2pp_diag m *
         anisoWilsonExpect4D G C.wilsonPlaq (β + ξ) (β - ξ) (cube4 (N_lat m)) O)
-      (2 * C.wilsonPlaq 1 *
+      (-(2 * C.wilsonPlaq 1 *
         (ymExpect4D G C.wilsonPlaq β (cube4 (N_lat m))
           (fun U ↦ (∑ x : Site4D (cube4 (N_lat m)),
             latticeChannelObs4D C R_aux N_lat φ_0pp P_ctr
               (embedTag4D (.stress2pp 0 0)) m x U) * O U) -
          (1 / 4 : ℝ) * P_ctr.Z_trace_mix m *
            ymExpect4D G C.wilsonPlaq β (cube4 (N_lat m))
-             (fun U ↦ (∑ x : Site4D (cube4 (N_lat m)), φ_0pp m x U) * O U)))
+             (fun U ↦ (∑ x : Site4D (cube4 (N_lat m)), φ_0pp m x U) * O U))))
       0 := by
   intro P_ctr
   have hc0 : P_ctr.c_trace_sub m = 0 := rfl
@@ -721,30 +725,30 @@ theorem mcFullyCenteredRenormTower_stress_trace_div_and_aniso_response
           (fun x _ ↦ sub_add_cancel x _) (fun y _ ↦ add_sub_cancel_right y _) (fun _ _ ↦ rfl)
       rw [hfwd, hbwd, sub_self]
     rw [Finset.sum_eq_zero fun μ _ ↦ hμ0 μ, mul_zero]
-  have hsw2 := ((hasDerivAt_anisoWilsonExpect4D_cube4_stress00 G C β (N_lat m) hO).2).const_mul
+  have hsw2 := ((hasDerivAt_anisoWilsonExpect4D_cube4_stressCov00 G C β (N_lat m) hO).2).const_mul
     (P_ctr.Z_2pp_diag m)
   have hsplit_fn : (fun U : Link4D (cube4 (N_lat m)) → G ↦
       (∑ x : Site4D (cube4 (N_lat m)),
         latticeChannelObs4D C R_aux N_lat φ_0pp P_ctr (embedTag4D (.stress2pp 0 0)) m x U) * O U) =
       fun U ↦ P_ctr.Z_2pp_diag m *
-          ((∑ x : Site4D (cube4 (N_lat m)), plaqStressTensorField C.wilsonPlaq 0 0 x U) * O U) +
+          ((∑ x : Site4D (cube4 (N_lat m)), plaqStressTensorFieldCov C.wilsonPlaq 0 0 x U) * O U) +
         ((1 / 4 : ℝ) * P_ctr.Z_trace_mix m) *
           ((∑ x : Site4D (cube4 (N_lat m)), φ_0pp m x U) * O U) := by
     funext U
     have hpt : ∀ x : Site4D (cube4 (N_lat m)),
         latticeChannelObs4D C R_aux N_lat φ_0pp P_ctr (embedTag4D (.stress2pp 0 0)) m x U =
-          P_ctr.Z_2pp_diag m * plaqStressTensorField C.wilsonPlaq 0 0 x U +
+          P_ctr.Z_2pp_diag m * plaqStressTensorFieldCov C.wilsonPlaq 0 0 x U +
           ((1 / 4 : ℝ) * P_ctr.Z_trace_mix m) * φ_0pp m x U := fun x ↦ by
-      change P_ctr.Z_2pp_diag m * plaqStressTensorField C.wilsonPlaq 0 0 x U +
+      change P_ctr.Z_2pp_diag m * plaqStressTensorFieldCov C.wilsonPlaq 0 0 x U +
           (1 / 4 : ℝ) * (P_ctr.Z_trace_mix m * φ_0pp m x U - P_ctr.c_trace_sub m) = _
       rw [hc0, sub_zero]; ring
     simp_rw [hpt, Finset.sum_add_distrib, ← Finset.mul_sum]
     ring
   have hc1 : Continuous (fun U : Link4D (cube4 (N_lat m)) → G ↦
       P_ctr.Z_2pp_diag m *
-        ((∑ x : Site4D (cube4 (N_lat m)), plaqStressTensorField C.wilsonPlaq 0 0 x U) * O U)) :=
+        ((∑ x : Site4D (cube4 (N_lat m)), plaqStressTensorFieldCov C.wilsonPlaq 0 0 x U) * O U)) :=
     continuous_const.mul ((continuous_finsetSum _ fun x _ ↦
-      continuous_plaqStressTensorField C.continuous_wilsonPlaq 0 0 x).mul hO)
+      continuous_plaqStressTensorFieldCov C.continuous_wilsonPlaq 0 0 x).mul hO)
   have hc2 : Continuous (fun U : Link4D (cube4 (N_lat m)) → G ↦
       ((1 / 4 : ℝ) * P_ctr.Z_trace_mix m) *
         ((∑ x : Site4D (cube4 (N_lat m)), φ_0pp m x U) * O U)) :=
@@ -755,7 +759,7 @@ theorem mcFullyCenteredRenormTower_stress_trace_div_and_aniso_response
             (embedTag4D (.stress2pp 0 0)) m x U) * O U) =
       P_ctr.Z_2pp_diag m * ymExpect4D G C.wilsonPlaq β (cube4 (N_lat m))
         (fun U ↦ (∑ x : Site4D (cube4 (N_lat m)),
-          plaqStressTensorField C.wilsonPlaq 0 0 x U) * O U) +
+          plaqStressTensorFieldCov C.wilsonPlaq 0 0 x U) * O U) +
       ((1 / 4 : ℝ) * P_ctr.Z_trace_mix m) * ymExpect4D G C.wilsonPlaq β (cube4 (N_lat m))
         (fun U ↦ (∑ x : Site4D (cube4 (N_lat m)), φ_0pp m x U) * O U) := by
     rw [hsplit_fn,
@@ -763,18 +767,18 @@ theorem mcFullyCenteredRenormTower_stress_trace_div_and_aniso_response
         (cube4 (N_lat m)) hc1 hc2,
       Aperanton.WilsonTimeSymmetries4D.ymExpect4D_const_mul,
       Aperanton.WilsonTimeSymmetries4D.ymExpect4D_const_mul]
-  have hderiv_eq : P_ctr.Z_2pp_diag m * (2 * C.wilsonPlaq 1 *
+  have hderiv_eq : P_ctr.Z_2pp_diag m * -(2 * C.wilsonPlaq 1 *
         ymExpect4D G C.wilsonPlaq β (cube4 (N_lat m))
           (fun U ↦ (∑ x : Site4D (cube4 (N_lat m)),
-            plaqStressTensorField C.wilsonPlaq 0 0 x U) * O U)) =
-      2 * C.wilsonPlaq 1 *
+            plaqStressTensorFieldCov C.wilsonPlaq 0 0 x U) * O U)) =
+      -(2 * C.wilsonPlaq 1 *
         (ymExpect4D G C.wilsonPlaq β (cube4 (N_lat m))
           (fun U ↦ (∑ x : Site4D (cube4 (N_lat m)),
             latticeChannelObs4D C R_aux N_lat φ_0pp P_ctr
               (embedTag4D (.stress2pp 0 0)) m x U) * O U) -
          (1 / 4 : ℝ) * P_ctr.Z_trace_mix m *
            ymExpect4D G C.wilsonPlaq β (cube4 (N_lat m))
-             (fun U ↦ (∑ x : Site4D (cube4 (N_lat m)), φ_0pp m x U) * O U)) := by
+             (fun U ↦ (∑ x : Site4D (cube4 (N_lat m)), φ_0pp m x U) * O U))) := by
     rw [hexp_eq]; ring
   rw [hderiv_eq] at hsw2
   exact ⟨htr, hdiv, hsw2⟩

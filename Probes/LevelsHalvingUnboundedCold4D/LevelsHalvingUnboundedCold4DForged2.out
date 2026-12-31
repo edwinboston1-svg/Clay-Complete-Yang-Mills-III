@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LevelsHalvingUnboundedCold4D/LevelsHalvingUnboundedCold4DForged2.lean:23:43: error: Application type mismatch: The argument
+  hβs
+has type
+  ∀ (j : ℕ), 0 ≤ βs j
+but is expected to have type
+  βs 0 = 0
+in the application
+  unboundedCold_of_levelsHalve_walk G C βs hβs
+LEAN_RC=1

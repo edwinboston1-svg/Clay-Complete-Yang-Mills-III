@@ -1,0 +1,8 @@
+the set 1214cm: the root build of 2026-12-15 12:06:19 at HEAD 9570254d0f plus the modules and their root lines
+CB_RC=0
+37037:✔ [10630/10631] Built Aperanton (29s)
+37038:Build completed successfully (10631 jobs).
+error lines in the build: 0
+root 1338, CurrentStateToMillennium4D: 37036:✔ [10629/10631] Built Aperanton.CurrentStateToMillennium4D (274s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 13 questions, 13 answers, 13 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

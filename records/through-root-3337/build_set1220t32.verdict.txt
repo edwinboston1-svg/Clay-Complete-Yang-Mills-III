@@ -1,0 +1,8 @@
+the set 1220t32: the root build of 2026-12-20 10:51:08 at HEAD 0fca88e3e2 plus the module and its root line
+CB_RC=0
+37105:✔ [11007/11008] Built Aperanton (20s)
+37106:Build completed successfully (11008 jobs).
+error lines in the build: 0
+root 1715, PauliCurrentsAndTheConditionalWilsonCubeEnergy4D: 37104:✔ [11006/11008] Built Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 46 questions, 46 answers, 46 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelOSReconstruction4D/MultiChannelOSReconstruction4DForged3.lean:39:86: error: Application type mismatch: The argument
+  h_bad
+has type
+  ∀ (a : Spacetime4) (ψ : H₀), (U { a := a, Λ := 1 }) (iotaCore ψ) = iotaCore ((U₀ { a := 2 • a, Λ := 1 }) ψ)
+but is expected to have type
+  ∀ (a : Spacetime4) (ψ : H₀), (U { a := a, Λ := 1 }) (iotaCore ψ) = iotaCore ((U₀ { a := a, Λ := 1 }) ψ)
+in the application
+  poincareTubeOp_intertwines_isometry U₀ hU₀_unit hU₀_cont U hU_unit hU_cont iotaCore h_bad
+LEAN_RC=1

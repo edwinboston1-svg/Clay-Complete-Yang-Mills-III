@@ -1,0 +1,8 @@
+root 1179, LongitudinalStiffnessOfTheIntegratedSliceFromTheGaugeNullLaw4D: the root build of 2026-12-11 02:47:05 at HEAD 5a3d696c43 plus the module and its root line
+CB_RC=0
+37140:✔ [10470/10472] Built Aperanton.LongitudinalStiffnessOfTheIntegratedSliceFromTheGaugeNullLaw4D (18s)
+37141:✔ [10471/10472] Built Aperanton (17s)
+37142:Build completed successfully (10472 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 8 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

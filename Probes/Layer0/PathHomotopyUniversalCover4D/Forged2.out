@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/PathHomotopyUniversalCover4D/Forged2.lean:27:36: error: Application type mismatch: The last
+  hbad
+argument has type
+  Continuous ⇑1
+but is expected to have type
+  Function.Surjective ⇑1
+in the application
+  cover_pullback_wilsonAction4D_and_ymExpect4D_local 1 hbad hbad
+LEAN_RC=1

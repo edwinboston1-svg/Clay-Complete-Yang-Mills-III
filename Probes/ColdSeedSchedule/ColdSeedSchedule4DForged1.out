@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdSeedSchedule/ColdSeedSchedule4DForged1.lean:51:70: error: Application type mismatch: The argument
+  hr3
+has type
+  ∀ (m : ℕ), m + ⌈(R + 2 * t₀) / ℓ⌉₊ + 3 ≤ r m
+but is expected to have type
+  ∀ (m : ℕ), m + ⌈(R + 2 * t₀) / ℓ⌉₊ + 4 ≤ r m
+in the application
+  cold_seed_schedule C β₀ hN₀ hcold₀ hℓ x hR ht₀ hbdd hpos hre htight hr3
+LEAN_RC=1

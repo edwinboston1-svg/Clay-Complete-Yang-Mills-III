@@ -1,0 +1,40 @@
+'Aperanton.HilbertSchmidtEnergySplit4D.div_le_of_le_mul_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.energy_shift_div_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.scale_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.scale_ratio_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.pow_ratio_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.energy_form_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.split_slope_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.trace_pow_even_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.trace_shift_add_smul_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.comb_trace_shift_energy_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.poly_hilbertSchmidt_energy_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.card_plaquette_time_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.exp_card_time_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.tendsto_gram_pow_trace_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.wilsonPartition4D_even_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.energy_ratio_le_exp_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.wilson_hilbertSchmidt_energy_shift_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.wilson_hilbertSchmidt_energy_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtEnergySplit4D.mul_defectSlope_le_energy_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

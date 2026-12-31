@@ -1,0 +1,7 @@
+the set 1222dm: the build of the module of 2026-12-22 09:33:37 at HEAD d1d5096a9c; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.ExponentOfTheSpinOneHalfTraceWithAFamilyOfClosedTrailsAtTheCoveredLengths4D)
+18175:✔ [10218/10218] Built Aperanton.ExponentOfTheSpinOneHalfTraceWithAFamilyOfClosedTrailsAtTheCoveredLengths4D (25s)
+18176:Build completed successfully (10218 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2044 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222dm.out)
+ExponentOfTheSpinOneHalfTraceWithAFamilyOfClosedTrailsAtTheCoveredLengths4D: probe LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

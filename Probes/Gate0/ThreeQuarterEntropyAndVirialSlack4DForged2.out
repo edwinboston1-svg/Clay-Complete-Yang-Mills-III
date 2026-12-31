@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Gate0/ThreeQuarterEntropyAndVirialSlack4DForged2.lean:16:36: error: Application type mismatch: The argument
+  hα1_forged
+has type
+  α ≤ 1
+but is expected to have type
+  α < 1
+in the application
+  entropy_le_rpow_finset t w hw hα0 hα1_forged
+LEAN_RC=1

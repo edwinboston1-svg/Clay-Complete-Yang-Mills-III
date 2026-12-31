@@ -1,0 +1,8 @@
+SignedWilsonComparisonBelowAnInverseBlockingThresholdOfSU24D. start 2026-12-26 16:26:46 79495d199a.
+CB_RC=0 (lake build Aperanton.SignedWilsonComparisonBelowAnInverseBlockingThresholdOfSU24D)
+✔ [10215/10215] Built Aperanton.SignedWilsonComparisonBelowAnInverseBlockingThresholdOfSU24D (41s)
+Build completed successfully (10215 jobs).
+2823 registered imports checked together at 9a105bf715 plus the new module. LEAN_RC=0. Import list SHA256 e4784baf7bb330e240fa2aabba553b263ef5c30dbe24df3c376c956ae53d4ed4
+Axiom probe LEAN_RC=0. 11 answers. 11 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when twice the coarse peak lower bound is requested.
+SHA256 1c7e01d7a1d014645ae83a009aaabd1a0428918c1acda4710ab6aeb24f272689

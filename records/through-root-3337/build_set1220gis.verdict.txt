@@ -1,0 +1,8 @@
+the set 1220gis: the root build of 2026-12-20 15:21:17 -05:00 at HEAD 946039a460 plus the module and its root line
+CB_RC=0
+✔ [11070/11071] Built Aperanton (27s)
+Build completed successfully (11071 jobs).
+error lines in the build: 0
+root 1778, GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D: ✔ [10305/10305] Built Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D (32s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 19 questions, 19 answers, 19 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

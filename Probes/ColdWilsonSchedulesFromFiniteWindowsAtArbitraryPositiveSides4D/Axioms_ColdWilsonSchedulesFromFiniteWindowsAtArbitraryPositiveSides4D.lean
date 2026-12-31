@@ -1,0 +1,24 @@
+import Aperanton.ColdWilsonSchedulesFromFiniteWindowsAtArbitraryPositiveSides4D
+#print axioms Aperanton.ColdWilsonWindows4D.decay_factor
+#print axioms Aperanton.ColdWilsonWindows4D.power_budget
+#print axioms Aperanton.ColdWilsonWindows4D.all_larger
+#print axioms Aperanton.ColdWilsonWindows4D.hit
+#print axioms Aperanton.ColdWilsonWindows4D.windows
+#print axioms Aperanton.ColdWilsonWindows4D.center_lipschitz
+#print axioms Aperanton.ColdWilsonWindows4D.move_hit
+#print axioms Aperanton.ColdWilsonWindows4D.phase_of_windows
+#print axioms Aperanton.ColdWilsonWindows4D.select_widths
+#print axioms Aperanton.ColdWilsonWindows4D.schedule_of_windows
+#print axioms Aperanton.ColdWilsonWindows4D.windows_of_cold
+#print axioms Aperanton.ColdWilsonWindows4D.cold_iff_windows
+#print axioms Aperanton.ColdWilsonWindows4D.obstruction
+#print axioms Aperanton.WindowAndSurface4D.annulus_of_inner
+#print axioms Aperanton.WindowAndSurface4D.su2_from_windows_and_inner
+#print axioms Aperanton.BarThirtyOneTwoHundredths4D.kept_squares_mirrors
+#print axioms Aperanton.SwapDefectEnlargement.enlargementLaws_swapDefect4D_char
+#print axioms Aperanton.EachZoom4D.reached_wilson
+#print axioms Aperanton.EachZoom4D.defect_setting
+#print axioms Aperanton.SignedWilsonIntervals4D.ColdSchedule
+#print axioms Aperanton.TheJointAnnulusMomentFromTheSignedIntegralAlongEachWilsonRay4D.idc_jointMomentClause_of_inner
+#print axioms Aperanton.EndTheoremOfSU2OnTheTargetWithTiedRows4D.rowsTied_of_rowsOfTheTower
+#print axioms Aperanton.EndTheoremOfSU2OnTheTargetWithTiedRows4D.reducedTowerBoundsOfTower_of_furtherMixing

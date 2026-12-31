@@ -1,0 +1,2 @@
+'Aperanton.WilsonHaarContraction4D.Rooted.centered_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Rooted.varying_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

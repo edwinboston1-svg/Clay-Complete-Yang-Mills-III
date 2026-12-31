@@ -1,0 +1,171 @@
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.integrable_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.abs_ind_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.ind_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.integral_mul_of_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.integral_disjoint_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.excess_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.norm_quat_sub_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.norm_quat_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.charPlaq_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.continuous_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.smallBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.smallBall_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.smallBall_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.smallBall_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.exists_noise_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.norm_stepMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.continuous_noise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.noise_chance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.framed_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.cornerEnergy_le_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.abs_cornerEnergy_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.continuous_cornerEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.frame_mass_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.frame_chance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.integral_le_of_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.integral_le_of_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.ind_preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.integral_three_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.integral_patch_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.integral_patch_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.linkLaw_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.coarseWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.continuous_mul_frameKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.continuous_coarseWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.coarseWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.continuous_frameDensity_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.continuous_stepMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.frameDensity_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.sideOf' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.cornerOf' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.HoldsCorners' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.side_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.exists_large_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.noise_or_energy_of_rough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.ind_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.side_chance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.corner_chance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.rough_integral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.su2_rough_coarse_chance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.integral_cover_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.card_innerPlaqs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.cubeBase' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.cubeLinks_subset_innerLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.card_cubeLinks_le_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.exists_frames_of_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.cubePlaqs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.card_cubePlaqs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D.su2_rough_coarse_chance_of_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

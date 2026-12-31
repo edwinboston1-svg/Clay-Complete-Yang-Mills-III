@@ -1,0 +1,19 @@
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.condExpectGood4D_and_cumulant4_boxAxialGauge_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.maurey_box_fourth_moment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.perturbedProb_cumulant4_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.faithfulTwoLoop_rg_telescope_to_octave_and_superlog_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.spanningCutSetCondPlanarSquareBox_of_smallFieldGaussianTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldGaussianPlanarSquareDischarge4D.hUrs_faithfulTwoLoop_twoLoop_and_lastCold_of_smallFieldGaussianTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

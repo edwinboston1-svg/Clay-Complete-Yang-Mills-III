@@ -1,0 +1,25 @@
+'Aperanton.MandatoryCoverTwoPointAndPyramidTransfer4D.iterCoarseSiteCorr_twoPoint_eq_jointTraj_pyrCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MandatoryCoverTwoPointAndPyramidTransfer4D.abs_pair_diff_le_L4_good_and_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MandatoryCoverTwoPointAndPyramidTransfer4D.jointTrajExpect_pair_L4_goodEvent_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MandatoryCoverTwoPointAndPyramidTransfer4D.coupledCoarseDensity_twoPoint_transfer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MandatoryCoverTwoPointAndPyramidTransfer4D.fixed_octave_twoLoop_linear_cancel_and_g_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MandatoryCoverTwoPointAndPyramidTransfer4D.canonicalCubeScale_dyadic_step_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MandatoryCoverTwoPointAndPyramidTransfer4D.continuum_vs_lattice_selfDual_hofstadter_zeeman_instability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MandatoryCoverTwoPointAndPyramidTransfer4D.iterCoarseSiteCorr_mandatoryCover_twoPoint_transfer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

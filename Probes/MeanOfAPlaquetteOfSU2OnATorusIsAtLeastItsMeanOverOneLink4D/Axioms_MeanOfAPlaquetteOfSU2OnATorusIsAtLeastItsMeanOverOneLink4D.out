@@ -1,0 +1,102 @@
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.SpinSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.unitCoef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.spinSeries_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.wB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.continuous_wB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.wB_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.wB_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.wB_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.spinSeries_wB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.spinSeries_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.PosForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.integral_swap_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.posForm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.form_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.apply_pathK_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.posForm_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.iterate_stepBefore_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.integral_cycle_special' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.exists_pow_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.abs_integral_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.pair_nonneg_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.idxCoef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.integral_prod_series_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.exists_gram_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.pair_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.posForm_stepKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.chain_special_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.plaqPartition_slice_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.liveW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.continuous_liveW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.liveW_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.liveW_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.liveZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.liveZ_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.permAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.mem_permAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.liveW_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.liveW_perm_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.liveZ_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.timeW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.spaceW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.liveW_inl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.liveW_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.continuous_spaceW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.spaceW_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.timeW_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.timeW_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.exists_spinSeries_timeW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.specialW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.specialW_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.specialW_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.exists_spinSeries_specialW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.special_slice_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.special_time_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.special_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.tiltZ_add_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.wB_add_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.exp_step_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.mean_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.prod_update_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteMeanOfSU2AtLeastOneLink4D.plaquette_mean_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

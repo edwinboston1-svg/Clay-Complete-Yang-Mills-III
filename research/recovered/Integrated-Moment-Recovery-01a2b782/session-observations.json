@@ -1,0 +1,32 @@
+{
+  "title": "Integrated Moment Proofs",
+  "source": "ChatGPT history list, 2026-12-27 EST",
+  "first": {
+    "archived": false,
+    "id": "6b30c985-8174-83e9-95df-a049852b926e",
+    "isWork": true,
+    "kind": "chatgpt",
+    "projectId": null,
+    "status": "active",
+    "isUnread": false,
+    "createdAt": 1798359430.709,
+    "updatedAt": 1798365318.282,
+    "title": "Integrated Moment Proofs",
+    "summary": null
+  },
+  "later": {
+    "archived": true,
+    "id": "6b30c985-8174-83e9-95df-a049852b926e",
+    "isWork": true,
+    "kind": "chatgpt",
+    "projectId": null,
+    "status": "idle",
+    "createdAt": 1798359430.709,
+    "updatedAt": 1798365318.282,
+    "title": "Integrated Moment Proofs",
+    "summary": null
+  },
+  "messageIdFromHistorySearch": "f5335376-ca92-55a8-a3ef-5290eac95038",
+  "readResult": "ChatGPT conversation history was rate limited",
+  "control": "No supported Stop exposed for this thread. I did not change its archive or execution state."
+}

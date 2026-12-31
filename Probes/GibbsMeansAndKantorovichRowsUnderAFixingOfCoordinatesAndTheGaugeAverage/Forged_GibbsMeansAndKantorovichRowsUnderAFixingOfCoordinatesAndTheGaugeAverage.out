@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage/Forged_GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.lean:49:87: error: Application type mismatch: The argument
+  hrow
+has type
+  ∀ s ∉ A, (∑ t, if t ∈ A then 0 else C s t) ≤ 1
+but is expected to have type
+  ∀ s ∉ A, (∑ t, if t ∈ A then 0 else C s t) ≤ α
+in the application
+  cov_le_kantorovich_fixOn src tgt own rank A hown hord hρ hW hWinv C hC hCW α hα0 hα1 hrow
+LEAN_RC=1

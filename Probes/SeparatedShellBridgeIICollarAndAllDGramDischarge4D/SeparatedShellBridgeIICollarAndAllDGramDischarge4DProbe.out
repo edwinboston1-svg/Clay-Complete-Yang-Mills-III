@@ -1,0 +1,4 @@
+'Aperanton.SeparatedShellBridgeIICollarProbe.probe_d3_gram_zeroMeanShift_and_spin8_so5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,13 @@
+'Aperanton.RealReadingsAreBlindToTorsionAndAPlaceSeesIt.real_blind_to_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealReadingsAreBlindToTorsionAndAPlaceSeesIt.real_blind_to_torsion_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealReadingsAreBlindToTorsionAndAPlaceSeesIt.place_sees_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RealReadingsAreBlindToTorsionAndAPlaceSeesIt.nsmul_real_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

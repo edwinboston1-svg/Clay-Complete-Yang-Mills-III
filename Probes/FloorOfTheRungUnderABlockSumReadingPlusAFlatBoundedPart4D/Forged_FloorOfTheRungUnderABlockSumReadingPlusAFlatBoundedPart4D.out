@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FloorOfTheRungUnderABlockSumReadingPlusAFlatBoundedPart4D/Forged_FloorOfTheRungUnderABlockSumReadingPlusAFlatBoundedPart4D.lean:19:2: error: Type mismatch
+  frobNormSqC_le_two_add u v
+has type
+  frobNormSqC u ≤ 2 * frobNormSqC (u + v) + 2 * frobNormSqC v
+but is expected to have type
+  frobNormSqC u ≤ 2 * frobNormSqC (u + v)
+LEAN_RC=1

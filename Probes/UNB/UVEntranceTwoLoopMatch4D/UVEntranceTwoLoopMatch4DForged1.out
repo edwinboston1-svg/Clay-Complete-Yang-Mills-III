@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/UVEntranceTwoLoopMatch4D/UVEntranceTwoLoopMatch4DForged1.lean:31:2: error: Type mismatch
+  not_coldAt_uvTargetDressedBall L hβt M₀ M
+has type
+  ¬GradedBridgeReduction4D.ColdAt G (UVTargetDressedBall G L β_target M₀) M
+but is expected to have type
+  GradedBridgeReduction4D.ColdAt G (UVTargetDressedBall G L β_target M₀) M
+LEAN_RC=1

@@ -60,8 +60,7 @@ torus `cube4 L`.
 
 Root 383 proves the laws of the field under the 384 signed permutations of the axes; these carry
 a diagonal component to a diagonal component, so they hold for either sign of the diagonal. Root
-2577 defines the field with the sign of the diagonal changed and says in its header that no
-statement of the kernel says that either field is a tensor. The count by hand and the two
+2577 defines the field with the sign of the diagonal changed. The count by hand and the two
 programs on that sign are `hand_20261210b/proofplan_1219/hb/tower_1224/CLAUSES.md`, section 24,
 and `hand_20261210b/proofplan_1219/tb/stress_1225/`. Here the second order is a statement of
 the kernel on the constant fields of one colour.

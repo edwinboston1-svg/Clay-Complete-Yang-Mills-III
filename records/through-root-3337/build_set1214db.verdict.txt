@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-15 15:28:09 at HEAD d28d27932f plus the changes, 1346 root lines
+modules: CurrentStateToMillennium4D
+CB_RC=0
+37037:✔ [10638/10639] Built Aperanton (17s)
+37038:Build completed successfully (10639 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_CurrentStateToMillennium4D: LEAN_RC=0, 17 asked, 17 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

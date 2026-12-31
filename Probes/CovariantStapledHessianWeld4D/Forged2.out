@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovariantStapledHessianWeld4D/Forged2.lean:31:2: error: Type mismatch
+  (torus_bloch_walsh_plancherel su2IsCompactConnectedSimpleLieGroup (fun x ↦ rfl) hX).right
+has type
+  ∑ p, frobNorm (linPlaqCurl X p) ^ 2 =
+    ∑ a,
+      ∑ k,
+        (ClaimZ.walshCurlEnergy 4 (coarseBlochMomentum (cube4 L_c) k)
+            (lieWalshModeRe su2IsCompactConnectedSimpleLieGroup X a k) +
+          ClaimZ.walshCurlEnergy 4 (coarseBlochMomentum (cube4 L_c) k)
+            (lieWalshModeIm su2IsCompactConnectedSimpleLieGroup X a k))
+but is expected to have type
+  2 * totalLieWalshNormSq su2IsCompactConnectedSimpleLieGroup X ≤ ∑ p, frobNorm (linPlaqCurl X p) ^ 2
+LEAN_RC=1

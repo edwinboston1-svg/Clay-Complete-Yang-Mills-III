@@ -1,0 +1,199 @@
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.close_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.close_symm' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.close_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.close_shift_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.onSites_origin' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.close_moved' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.update_lt' does not depend on any axioms
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.moved_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.close_around' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.around_of_within' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.card_close_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.nearSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.mem_nearSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.self_mem_nearSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.nearSquares_of_around' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.card_nearSquares_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.gapSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.sq_gapSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.gap_le_gapSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.partWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.PartsData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.data_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.data_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.data_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.abs_weight_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.weight_le_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.weight_le_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.partWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.data_loops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.near_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.near_rim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.norm_boxRow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.norm_moved_row_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.rowGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.rowGap_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.rowMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.rowMass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.inner_number' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.rim_number' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.data_clean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.word_size_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.inner_move_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.rim_move_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.off_move_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.onSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.onSet_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.onSet_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.onSet_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.sum_onSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.sum_moves_onSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.moveSum_exchanged_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.plaqGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.plaqGap_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.plaqGap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.sum_plaqs_onSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.deep_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.onSet_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.onSet_weight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.rim_gap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.sum_gapSize_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.sq_gapSize_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.sum_sites_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.gain_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.exchanged_clean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.cellCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.thirdNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.one_le_cellCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.rest_exchanged_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnActionNearItsSquaresFallsWhenTwoFieldsExchangeTheirParts4D.exchanged_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

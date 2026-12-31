@@ -1,0 +1,23 @@
+import Aperanton.TheTrueOscillationOfBothSignedElectricHeadsAtEveryWilsonWall4D
+#print axioms Aperanton.WilsonAlternatingHeads4D.color
+#print axioms Aperanton.WilsonAlternatingHeads4D.color_shift
+#print axioms Aperanton.WilsonAlternatingHeads4D.spin
+#print axioms Aperanton.WilsonAlternatingHeads4D.wave
+#print axioms Aperanton.WilsonAlternatingHeads4D.simultaneous
+#print axioms Aperanton.WilsonAlternatingHeads4D.insertWave
+#print axioms Aperanton.WilsonAlternatingHeads4D.pair_value
+#print axioms Aperanton.WilsonAlternatingHeads4D.unchanged
+#print axioms Aperanton.WilsonAlternatingHeads4D.pinned
+#print axioms Aperanton.WilsonAlternatingHeads4D.charge
+#print axioms Aperanton.WilsonAlternatingHeads4D.weighted_radius
+#print axioms Aperanton.WilsonAlternatingHeads4D.fifth
+#print axioms Aperanton.WilsonAlternatingHeads4D.physical
+#print axioms Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.head_local
+#print axioms Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.source
+#print axioms Aperanton.PinnedHeadTest4D.face_sum
+#print axioms Aperanton.PinnedHeadTest4D.face_dist
+#print axioms Aperanton.PinnedHeadTest4D.oscillation
+#print axioms Aperanton.HeldOriginWilson4D.selected
+#print axioms Aperanton.WilsonContactHead.raw_eq
+#print axioms Aperanton.SignedOrderWilson4D.five_pressure
+#print axioms Aperanton.SignedOrderWilson4D.orders

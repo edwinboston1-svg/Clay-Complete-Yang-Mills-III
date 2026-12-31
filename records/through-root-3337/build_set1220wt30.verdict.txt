@@ -1,0 +1,8 @@
+the set 1220wt30: the root build of 2026-12-20 01:33:51 at HEAD d60913b84f plus the module and its root line
+CB_RC=0
+37105:✔ [10915/10916] Built Aperanton (18s)
+37106:Build completed successfully (10916 jobs).
+error lines in the build: 0
+root 1623, OperatorBoundsFromTheUnnormalisedWilsonPlaneWaves4D: 37104:✔ [10914/10916] Built Aperanton.OperatorBoundsFromTheUnnormalisedWilsonPlaneWaves4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-16 10:38:05 at HEAD df87ebc731 plus the changes, 1401 root lines
+modules: GaussianWeightAlongALineOfFormsAndTheFirstPeelingStep4D
+CB_RC=0
+37058:✔ [10693/10694] Built Aperanton (23s)
+37059:Build completed successfully (10694 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_GaussianWeightAlongALineOfFormsAndTheFirstPeelingStep4D: LEAN_RC=0, 32 asked, 32 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Gate0/ThreeQuarterEntropyAndVirialSlack4DForged1.lean:30:51: error: Application type mismatch: The argument
+  hA_forged
+has type
+  swapDefect4D G (charPlaq G R) β' (4 * m) ≤ 1 / 75
+but is expected to have type
+  swapDefect4D G (charPlaq G R) β (4 * m) ≤ 1 / 75
+in the application
+  @gram_entropy_threeQuarter_eventually_le G inst✝⁸ inst✝⁷ ?m.268 ?m.269 ?m.270 ?m.271 ?m.272 ?m.273 d R β hβ m ?m.276
+    hA_forged
+LEAN_RC=1

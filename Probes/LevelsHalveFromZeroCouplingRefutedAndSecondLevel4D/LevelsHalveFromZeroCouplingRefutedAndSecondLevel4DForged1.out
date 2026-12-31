@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D/LevelsHalveFromZeroCouplingRefutedAndSecondLevel4DForged1.lean:19:32: error: Application type mismatch: The argument
+  le_refl 0
+has type
+  0 ≤ 0
+but is expected to have type
+  0 < 0
+in the application
+  @not_levelsHalve_from_zero G inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³ inst✝² inst✝¹ inst✝ d C 0 (le_refl 0)
+LEAN_RC=1

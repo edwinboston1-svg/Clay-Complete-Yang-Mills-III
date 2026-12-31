@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D/Forged_ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D.lean:23:2: error: Type mismatch
+  depthW_parent
+has type
+  ∀ (s : Fin 16) (μ : Fin 4) (b : Bool), ptab s = some (μ, b) → depthW (Aperanton.flip s μ) + 1 = depthW s
+but is expected to have type
+  ∀ (s : Fin 16) (μ : Fin 4) (b : Bool), ptab s = some (μ, b) → depthW (Aperanton.flip s μ) + 2 = depthW s
+LEAN_RC=1

@@ -1,0 +1,29 @@
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.carriedTurn_inv' depends on axioms: [propext, Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.frobNorm_rho_carriedTurn_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.coarsePlaqTurnDist_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.abs_charPlaq_transMove_secondDifference_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.transPlaqTerm_le_transPlaqTurnTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.wilsonAction4D_transMove_secondDifference_le_turnTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.continuous_transPlaqTurnTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.stapled_integratedSlice_secondDifference_le_turnTerms_add_carrierTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.wilsonAction4D_transMove_secondDifference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.stapled_integratedSlice_secondDifference_le_plaquetteClasses_add_carrierTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

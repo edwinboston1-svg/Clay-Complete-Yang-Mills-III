@@ -1,0 +1,7 @@
+import Aperanton.TheTwoAlternatingTriplesOfTheSkewWilsonHexagonsAtEveryTranslatedCut4D
+#print axioms Aperanton.WilsonHaarContraction4D.SkewFrame.bit
+#print axioms Aperanton.WilsonHaarContraction4D.SkewFrame.picked
+#print axioms Aperanton.WilsonHaarContraction4D.SkewFrame.shifted
+#print axioms Aperanton.WilsonHaarContraction4D.SkewFrame.available
+#print axioms Aperanton.WilsonHaarContraction4D.SkewFrame.separated
+#print axioms Aperanton.WilsonHaarContraction4D.SkewFrame.realization

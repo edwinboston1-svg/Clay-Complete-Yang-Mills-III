@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BanachTubeTwoLoopScheduleFormB4D/BanachTubeTwoLoopScheduleFormB4DForged2.lean:34:4: error: Application type mismatch: The argument
+  hδ_weak
+has type
+  0 ≤ δ_win
+but is expected to have type
+  0 < δ_win
+in the application
+  banachTube_schedule_matched_formB_crossing InTube step β_of hinv hδ_weak
+LEAN_RC=1

@@ -1,0 +1,7 @@
+'Aperanton.Probes.GeneratorRealPart.inner_transl_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.GeneratorRealPart.re_deriv_diag_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.GeneratorRealPart.re_deriv_diag_eq_zero'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.GeneratorRealPart.deriv_diag_eq_zero_of_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

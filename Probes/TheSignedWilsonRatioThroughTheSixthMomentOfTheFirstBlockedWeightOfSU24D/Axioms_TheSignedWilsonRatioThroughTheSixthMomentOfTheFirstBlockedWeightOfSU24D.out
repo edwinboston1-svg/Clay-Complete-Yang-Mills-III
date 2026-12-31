@@ -1,0 +1,7 @@
+'Aperanton.WilsonInverseStep.spin_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.spin_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.first_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.first_side_64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.signed_window_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.no_hot_level_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

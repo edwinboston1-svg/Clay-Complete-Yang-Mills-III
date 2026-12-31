@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdClassHotWilsonGuard4D/Forged2.lean:19:42: error: Application type mismatch: The argument
+  hsmall
+has type
+  ∀ (β : ℝ), 0 ≤ β → β ≤ 1 → wilsonTheory G ⋯ β ∈ 𝒜
+but is expected to have type
+  ∀ (β : ℝ), 0 ≤ β → wilsonTheory G ⋯ β ∈ 𝒜
+in the application
+  not_coldAt_of_forall_wilsonTheory_mem L hsmall
+LEAN_RC=1

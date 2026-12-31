@@ -1,0 +1,7 @@
+the set 1220dl: the build of the module of 2026-12-20 17:48:01 at HEAD 43ed7e96f4; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.TheDistributionLawOfTheNearestSurvivingZerosAtAFirstFailure4D)
+18096:✔ [9965/9965] Built Aperanton.TheDistributionLawOfTheNearestSurvivingZerosAtAFirstFailure4D (28s)
+18097:Build completed successfully (9965 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 1826 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1220dl.out)
+TheDistributionLawOfTheNearestSurvivingZerosAtAFirstFailure4D: probe LEAN_RC=0, 26 questions, 26 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

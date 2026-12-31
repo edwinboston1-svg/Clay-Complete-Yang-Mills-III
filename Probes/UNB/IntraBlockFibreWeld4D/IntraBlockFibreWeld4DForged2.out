@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/IntraBlockFibreWeld4D/IntraBlockFibreWeld4DForged2.lean:22:2: error: Type mismatch
+  card_cellNonTreeIdx.left
+has type
+  Fintype.card CellNonTreeIdx = 49
+but is expected to have type
+  Fintype.card CellNonTreeIdx = 50
+LEAN_RC=1

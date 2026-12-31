@@ -1,0 +1,82 @@
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.IsNext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.isNext_of_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.not_isNext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.stop_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.Inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.IsNext.low_seen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.IsNext.ball_seen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.IsNext.nothing_finer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.IsNext.above_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.IsNext.free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.Inv.stays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.Inv.same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.Inv.fail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.mul_le_of_div_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.mem_of_mass_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.ballMean_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.ballMean_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.RoughRare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.Forgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.near_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.plan_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.Pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.Pair.symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.Pair.stop_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.not_mem_zone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.rough_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D.exchange_both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

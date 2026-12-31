@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TouchSplitPocketWeightByRemovalInequality4D/Forged_TouchSplitPocketWeightByRemovalInequality4D.lean:25:2: error: Type mismatch
+  blockStepDensity_eq_touch_mul_rest G R hNf a β Λ Vc U
+has type
+  stapledBlockKer G (charPlaq G R) a U Vc * wilsonBoltzmann4D (charPlaq G R) β U =
+    Real.exp (β * (↑d * ↑(plaqTouchesRegion hNf Λ).card)) *
+      (touchFactor G R hNf a β Λ Vc U * restFactor G R hNf a β Λ Vc U)
+but is expected to have type
+  stapledBlockKer G (charPlaq G R) a U Vc * wilsonBoltzmann4D (charPlaq G R) β U =
+    touchFactor G R hNf a β Λ Vc U * restFactor G R hNf a β Λ Vc U
+LEAN_RC=1

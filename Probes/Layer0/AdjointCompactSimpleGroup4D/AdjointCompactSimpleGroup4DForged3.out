@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/AdjointCompactSimpleGroup4D/AdjointCompactSimpleGroup4DForged3.lean:32:94: error: Application type mismatch: The argument
+  hQ2
+has type
+  Q.centerOrder = 2
+but is expected to have type
+  Q.centerOrder = 1
+in the application
+  adjointIsCompactConnectedSimpleLieGroup b ?m.58 ?m.59 had_skew hsimple hnonab Q hQ2
+LEAN_RC=1

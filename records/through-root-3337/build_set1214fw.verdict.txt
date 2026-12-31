@@ -1,0 +1,8 @@
+the set 1214fw: the root build of 2026-12-17 07:19:34 at HEAD 5488486907 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10753/10754] Built Aperanton (19s)
+37106:Build completed successfully (10754 jobs).
+error lines in the build: 0
+root 1461, LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D: 37072:✔ [10309/10754] Built Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 26 questions, 26 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

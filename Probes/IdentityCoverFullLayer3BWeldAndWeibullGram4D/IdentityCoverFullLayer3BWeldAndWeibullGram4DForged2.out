@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverFullLayer3BWeldAndWeibullGram4D/IdentityCoverFullLayer3BWeldAndWeibullGram4DForged2.lean:54:29: error: Application type mismatch: The argument
+  hsep_le
+has type
+  ↑(2 - 1) * 1 ≤ 1
+but is expected to have type
+  ↑(2 - 1) * 1 < 1
+in the application
+  strictly_diag_dominant_gram_of_diag_floor_and_offDiag_bound v hdiag hoff hsep_le
+LEAN_RC=1

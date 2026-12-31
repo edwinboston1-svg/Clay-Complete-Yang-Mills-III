@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MassGapChainContinuumInterfaces4D/MassGapChainContinuumInterfaces4DForged1.lean:26:59: error: Application type mismatch: The argument
+  hU_bad
+has type
+  datumUrsell4 𝔇 a₁ a₂ a₃ a₄ = 0
+but is expected to have type
+  datumUrsell4 𝔇 a₁ a₂ a₃ a₄ ≠ 0
+in the application
+  notGeneralizedFree_of_datumUrsell4_ne_zero 𝔇 h1 h2 h3 h4 hU_bad
+LEAN_RC=1

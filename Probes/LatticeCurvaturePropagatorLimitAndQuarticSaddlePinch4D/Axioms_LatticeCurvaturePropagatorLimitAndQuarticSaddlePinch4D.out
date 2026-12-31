@@ -1,0 +1,76 @@
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.centeredBrillouinCoord' does not depend on any axioms
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.torusWavevec4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.curvSymDiffVec4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.curvPlanePolAmp4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.contCurvModeMat4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.latticeCurvModeMat4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.latticeTransverseCurvCovMat4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.lcpqCellDisp4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.torusWavevec_brillouin_and_transverse_mode_identities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.latticeTransverseCurvCovMat4D_symm_even_and_psd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.lcpqCellDisp4D_lattice_halfPeriod_and_invEighth_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.discrete_to_continuum_curvCovMat_convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.ymExpect4D_smallField_condExpect_pinch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.even_cosh_tilt_and_prob_ratio_perturb_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.lcpqSymBoltzmannHaarWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.lcpqSymTwoPointCellProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.smallField_ball_even_boltzmann_haar_pinch_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.quarticSaddlePinch_of_invPowBeta_and_sqrtBeta_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.paddedOctaveSide' depends on axioms: [propext]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.instNeZeroPaddedOctaveSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.paddedIrOctaveSteps' does not depend on any axioms
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.lcpqIrVolumeOctaveCorr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.lcpqRgStepOctaveCorr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.paddedOctave_dyadic_factorization_and_truncation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.lcpq_paddedOctave_master_hLat_af_sc_and_hv_floor_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.lcpq_su2_propagator_and_saddle_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D.lcpq_forged_countermodels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

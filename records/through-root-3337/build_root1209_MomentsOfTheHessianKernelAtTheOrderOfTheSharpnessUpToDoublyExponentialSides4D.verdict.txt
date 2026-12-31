@@ -1,0 +1,8 @@
+root 1209, MomentsOfTheHessianKernelAtTheOrderOfTheSharpnessUpToDoublyExponentialSides4D: the root build of 2026-12-11 13:02:33 at HEAD 1cec9b4ed4 plus the module and its root line
+CB_RC=0
+37140:✔ [10500/10502] Built Aperanton.MomentsOfTheHessianKernelAtTheOrderOfTheSharpnessUpToDoublyExponentialSides4D (29s)
+37141:✔ [10501/10502] Built Aperanton (23s)
+37142:Build completed successfully (10502 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 8 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,155 @@
+'Aperanton.PhysicalWilsonCubeNormalization4D.fixedWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PhysicalWilsonCubeNormalization4D.dominates_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PhysicalWilsonCubeNormalization4D.pair_zero_of_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalWilsonCubeNormalization4D.diverges_of_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalWilsonCubeNormalization4D.diverges_of_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalWilsonCubeNormalization4D.pair_of_axis_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalWilsonCubeNormalization4D.schedule_diverges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalWilsonCubeNormalization4D.axis_excludes_fixed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalWilsonCubeExteriorVariance4D.root_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PhysicalWilsonCubeExteriorVariance4D.beyond_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PhysicalWilsonCubeExteriorVariance4D.root_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PhysicalWilsonCubeExteriorVariance4D.late_variances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalWilsonCubeExteriorVariance4D.physical_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PhysicalWilsonCubeExteriorVariance4D.physical_variances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.collar_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.loss_cts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.loss_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.fixed_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.mean_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.loss_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.shift_drive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.liftTwice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.lift_cts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.compression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.lift_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.bill_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.view' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.view_cts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.view_at_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.view_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.cross_view' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.passive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.active_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.passive_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.active_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.passive_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.residue_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.exact_bill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.cumulative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.exact_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.cumulative_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.compressed_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.source_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.count_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.counted_source_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.exterior_shell_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.next_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.cycle_cts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.cycle_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.cycle_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.first_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.history_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.lag_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.lag_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.signed_history' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.signed_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.history_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.charged_lag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.second_lag_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.chordSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.chord_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompressedWilsonHeatOnTheMovingCollar4D.cap_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

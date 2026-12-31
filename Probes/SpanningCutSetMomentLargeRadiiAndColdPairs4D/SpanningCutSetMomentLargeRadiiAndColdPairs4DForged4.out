@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetMomentLargeRadiiAndColdPairs4D/SpanningCutSetMomentLargeRadiiAndColdPairs4DForged4.lean:50:87: error: Application type mismatch: The argument
+  hR_bad
+has type
+  F.c_R * C_ann₀ * Real.log M_mgf ≤ 2 * ↑R ^ 4
+but is expected to have type
+  2 * ↑R ^ 4 ≤ F.c_R * C_ann₀ * Real.log M_mgf
+in the application
+  spanningCutSet_mgf_small_radii F ε₀ hC₀ hM β N R hR_bad
+LEAN_RC=1

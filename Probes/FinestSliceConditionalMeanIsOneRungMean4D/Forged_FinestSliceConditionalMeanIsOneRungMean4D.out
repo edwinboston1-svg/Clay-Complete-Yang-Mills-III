@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FinestSliceConditionalMeanIsOneRungMean4D/Forged_FinestSliceConditionalMeanIsOneRungMean4D.lean:26:2: error: Type mismatch
+  trajCondExpect_finestLevel_eq_stepSetCondExpect G hs aSeq β₀ Nc r P hP F V ω
+has type
+  trajCondExpect G s aSeq β₀ Nc (r + 1) P (fun ω' => F (trajTopConfig V ω')) V ω =
+    stepSetCondExpect G s (aSeq r) β₀ (finestLinkSet P) F (trajLevelConfig V ω r ⋯) (trajTopConfig V ω)
+but is expected to have type
+  trajCondExpect G s aSeq β₀ Nc (r + 1) P (fun ω' => F (trajTopConfig V ω')) V ω =
+    2 * stepSetCondExpect G s (aSeq r) β₀ (finestLinkSet P) F (trajLevelConfig V ω r ⋯) (trajTopConfig V ω)
+LEAN_RC=1

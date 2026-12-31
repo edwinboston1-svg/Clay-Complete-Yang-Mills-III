@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedShellAffineLSISubGamma4D/CurvedShellAffineLSISubGamma4DForged1.lean:36:67: error: Application type mismatch: The argument
+  hmean_bad
+has type
+  ∫ (x : Ω_f), X x ∂μ_f = -1
+but is expected to have type
+  ∫ (x : Ω_f), X x ∂μ_f = 0
+in the application
+  mgf_tilt_cov_mul_nonneg μ_f hX_m hX_b hmean_bad
+LEAN_RC=1

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GaugeInvariantKnabeAndLemmExitWeld4D/GaugeInvariantKnabeAndLemmExitWeld4DForged2.lean:58:18: error: Application type mismatch: The argument
+  hγ₀_bad
+has type
+  0 ≤ Γ_m - 4 * ↑r₀ * (4 * ↑(r₀ + 1) ^ 8) / ↑m
+but is expected to have type
+  0 < Γ_m - 4 * ↑r₀ * (4 * ↑(r₀ + 1) ^ 8) / ↑m
+in the application
+  @knabe_gaugeInv_dressedCutMid_poincare_of_interiorGaugeInv_patch_gap G inst1 inst2 inst3 inst4 inst5 inst6 inst7 N
+    instN L r₀ m hr₀ hrm hmN s hs hs_conj b hb β c_rect Φ hΦ hΦ_gi B_Φ hΦb τ u Γ_m hpatch_gi hγ₀_bad
+LEAN_RC=1

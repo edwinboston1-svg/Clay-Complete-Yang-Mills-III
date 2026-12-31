@@ -1,0 +1,5 @@
+import Aperanton.BothOrdersOfEverySkewAndStripRowAtTheWilsonEndpoint4D
+#print axioms Aperanton.WilsonHaarContraction4D.SkewStripBound.covered
+#print axioms Aperanton.WilsonHaarContraction4D.SkewStripBound.both
+#print axioms Aperanton.WilsonHaarContraction4D.SkewStripBound.exact_price
+#print axioms Aperanton.WilsonHaarContraction4D.SkewStripBound.endpoint_of_balance

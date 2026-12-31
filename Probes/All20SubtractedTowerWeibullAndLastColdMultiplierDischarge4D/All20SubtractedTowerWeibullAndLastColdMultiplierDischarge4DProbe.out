@@ -1,0 +1,216 @@
+@faithfulCarrier_shifted_plaqDeficit_mgf_and_moments_evenBox : ∀ {G : Type u_1} [inst : Group G]
+  [inst_1 : TopologicalSpace G] [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G] [T2Space G]
+  [SecondCountableTopology G] [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G] {d : ℕ}
+  (F : FaithfulGaugeCarrier G d),
+  ∃ A_F,
+    1 ≤ A_F ∧
+      ∀ {N : Fin 4 → ℕ} [inst_8 : ∀ (μ : Fin 4), NeZero (N μ)] (n : Fin 4 → ℕ),
+        (∀ (μ : Fin 4), N μ = 2 * n μ) →
+          ∀ {β : ℝ},
+            1 ≤ β →
+              ∀ (p : Plaquette4D N),
+                have D_p := fun U => ↑d - F.wilsonPlaq (plaquetteHolonomy4D U p);
+                (ymExpect4D G F.wilsonPlaq β N fun U => Real.exp (β * max 0 (D_p U - A_F * (1 + Real.log β) / β))) ≤ 2 ∧
+                  (ymExpect4D G F.wilsonPlaq β N fun U => Real.exp (β / (4 * A_F * (1 + Real.log β)) * D_p U)) ≤
+                      2 * Real.exp (1 / 4) ∧
+                    ∀ (q : ℕ),
+                      (ymExpect4D G F.wilsonPlaq β N fun U => D_p U ^ q) ≤
+                        3 * (2 * A_F * (1 + Real.log β) / β) ^ q * ↑q.factorial
+@all20_faithfulCarrier_subtractedPlaqCombo_subWeibull_mgf_evenBox : ∀ {G : Type u_1} [inst : Group G]
+  [inst_1 : TopologicalSpace G] [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G] [inst_4 : T2Space G]
+  [inst_5 : SecondCountableTopology G] [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G] {d : ℕ}
+  (F : FaithfulGaugeCarrier G d),
+  ∃ A_F,
+    1 ≤ A_F ∧
+      ∀ {n_side : ℕ} (x : 1 ≤ n_side) {β : ℝ},
+        1 ≤ β →
+          ∀ {w : ClayCompleteJaffeWittenTarget4D.DisplacedPlaqMonomial4D},
+            1 ≤ List.length w →
+              ∀ (a_lat β_G z_diag z_off z_tr : ℕ → ℝ) (ha_pos : ∀ (m : ℕ), 0 < a_lat m) (hβ_pos : ∀ (m : ℕ), 0 < β_G m)
+                (hzd_pos : ∀ (m : ℕ), 0 < z_diag m) (hzo_pos : ∀ (m : ℕ), 0 < z_off m) (M_lat : ℕ → ℕ)
+                [inst_8 : ∀ (m : ℕ), NeZero (M_lat m)] (m : ℕ),
+                β_G m = β →
+                  M_lat m = 2 * n_side →
+                    have this := ⋯;
+                    have T :=
+                      meanSubtractedTunedTower4D F.wilsonPlaq M_lat a_lat β_G z_diag z_off z_tr ha_pos hβ_pos hzd_pos
+                        hzo_pos;
+                    have k := List.length w;
+                    have θ_β := (4 * A_F * (1 + Real.log β))⁻¹;
+                    have C_exp := 2 * Real.exp (1 / 4);
+                    have μ₀ := plaqItemMean4D F.wilsonPlaq β (2 * n_side);
+                    (∀ (z : Site4D (cube4 (2 * n_side))) {q : ℕ},
+                        1 ≤ q →
+                          (ymExpect4D G F.wilsonPlaq β (cube4 (2 * n_side)) fun U =>
+                                |∑ g, (List.map (fun it => F.wilsonPlaq ⋯ - μ₀ it) w).prod| ^ q) ≤
+                              2 * C_exp * (384 * ↑k ^ k / (θ_β * β) ^ k) ^ q * ↑q.factorial ^ k ∧
+                            ∀ {R : ℕ},
+                              1 ≤ R →
+                                (ymExpect4D G F.wilsonPlaq β (cube4 (2 * n_side)) fun U =>
+                                    |UVCompositeOperatorLocalization4D.annulusCondCentred G F.wilsonPlaq β (2 * n_side)
+                                          R
+                                          (ClayCompleteJaffeWittenTarget4D.displacedPlaqCombo F.wilsonPlaq w
+                                            (T.polyMix w m))
+                                          z U| ^
+                                      q) ≤
+                                  2 * C_exp * (768 * ↑k ^ k / (θ_β * β) ^ k) ^ q * ↑q.factorial ^ k) ∧
+                      ∀ {R n : ℕ},
+                        1 ≤ R →
+                          1 ≤ n →
+                            ∀ {c_w : ℝ},
+                              0 < c_w →
+                                ↑(2 * n) ^ k * (768 * ↑k ^ k) * ↑R ^ (4 * k) ≤ c_w * (θ_β * β) ^ k →
+                                  ∀ (σ : Fin n → Site4D (cube4 (2 * n_side))),
+                                    ∃ G_joint Y,
+                                      MeasurableSet G_joint ∧
+                                        (∀ (i : Fin n), ∀ U ∈ G_joint, 0 ≤ Y i U) ∧
+                                          (∀ (i : Fin n) (U : Link4D (cube4 (2 * n_side)) → G), ⋯ → ⋯) ∧
+                                            Integrable (fun U => ⋯) (linkHaar4D G (cube4 (2 * n_side))) ∧ ⋯ ≤ ⋯ ∧ ⋯ ≤ 0
+@all20_faithfulCarrier_dual_and_stress_moment_dichotomy_evenBox : ∀ {G : Type u_1} [inst : Group G]
+  [inst_1 : TopologicalSpace G] [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G] [T2Space G]
+  [SecondCountableTopology G] [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G] {d : ℕ}
+  (F : FaithfulGaugeCarrier G d),
+  ∃ A_F,
+    1 ≤ A_F ∧
+      ∀ {N : Fin 4 → ℕ} [inst_8 : ∀ (μ : Fin 4), NeZero (N μ)] (n : Fin 4 → ℕ),
+        (∀ (μ : Fin 4), N μ = 2 * n μ) →
+          ∀ {β : ℝ},
+            1 ≤ β →
+              ∀ (x : Site4D N) {q : ℕ},
+                1 ≤ q →
+                  (ymExpect4D G F.wilsonPlaq β N fun U =>
+                        |GaugeCurvatureDualAndStress4D.plaqDualPseudoscalarField F.wilsonPlaq x U| ^ q) ≤
+                      3 * (4 * A_F * (1 + Real.log β) / (↑d * β)) ^ q * ↑q.factorial ∧
+                    (∀ (μ ν : Fin 4),
+                        (ymExpect4D G F.wilsonPlaq β N fun U =>
+                            |GaugeCurvatureDualAndStress4D.plaqStressTensorField F.wilsonPlaq μ ν x U| ^ q) ≤
+                          3 * (6 * A_F * (1 + Real.log β) / (↑d * β)) ^ q * ↑q.factorial) ∧
+                      ∀ (z_s : ℝ) (μ ν : Fin 4),
+                        (ymExpect4D G F.wilsonPlaq β N fun U =>
+                            |z_s * β / (1 + Real.log β) *
+                                  GaugeCurvatureDualAndStress4D.plaqStressTensorField F.wilsonPlaq μ ν x U| ^
+                              q) ≤
+                          3 * (6 * |z_s| * A_F / ↑d) ^ q * ↑q.factorial
+@one_add_log_div_antitone_on_Ici_one : ∀ {M y : ℝ}, 1 ≤ M → M ≤ y → (1 + Real.log y) / y ≤ (1 + Real.log M) / M
+@abs_connSiteCumulant4_le_four_fourth_moment : ∀ {G : Type u_1} [inst : Group G] [inst_1 : TopologicalSpace G]
+  [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G] [inst_4 : T2Space G] [inst_5 : SecondCountableTopology G]
+  [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G] {s : G → ℝ},
+  Continuous s →
+    ∀ (β : ℝ) {M : ℕ} [inst_8 : NeZero M] {φ : Site4D (cube4 M) → (Link4D (cube4 M) → G) → ℝ},
+      (∀ (x : Site4D (cube4 M)), Continuous (φ x)) →
+        (∀ (x v : Site4D (cube4 M)) (U : Link4D (cube4 M) → G), φ (x + v) ((shiftConfig v) U) = φ x U) →
+          ∀ (σ : Fin 4 → Site4D (cube4 M)),
+            |LatticePlanarSquareCumulant4D.connSiteCumulant4 G s β (cube4 M) φ σ| ≤
+              4 * ymExpect4D G s β (cube4 M) fun U => ClaySpecLatticeVariance4D.centred s β (cube4 M) φ 0 U ^ 4
+@schedule_quintic_invSpacing_ceiling_of_condPlanarSquare : ∀ {G : Type} [inst : Group G] [inst_1 : TopologicalSpace G]
+  [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G] [inst_4 : T2Space G] [inst_5 : SecondCountableTopology G]
+  [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G] (L : IsCompactConnectedSimpleLieGroup G)
+  (hfaith : Function.Injective L.carrier.rep.ρ) {ℓ_conf : ℝ} (hℓ : 0 < ℓ_conf) {M₀ : ℕ} [inst_8 : NeZero M₀] (K : ℕ → ℕ)
+  {β_sc : ℕ → ℝ},
+  Tendsto β_sc atTop atTop →
+    UVPlanarSquareGoodEventUrsellFloor4D.SpanningCutSetCondPlanarSquareBoxHyp L
+        (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) hℓ M₀ K β_sc →
+      ∃ C_β, 0 < C_β ∧ ∀ (m : ℕ), |β_sc m| ≤ C_β * (twoLoopSpacing ℓ_conf M₀ m)⁻¹ ^ 5
+@dyadicLastColdSchedule_quintic_bound_and_meanSubtractedTower_laws : ∀ {G : Type} [inst : Group G]
+  [inst_1 : TopologicalSpace G] [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G] [inst_4 : T2Space G]
+  [inst_5 : SecondCountableTopology G] [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G]
+  (L : IsCompactConnectedSimpleLieGroup G) (hfaith : Function.Injective L.carrier.rep.ρ) {d_F : ℕ}
+  (F_faith : FaithfulGaugeCarrier G d_F) {ℓ_conf z_tr₀ : ℝ} (hℓ : 0 < ℓ_conf) {M₀ : ℕ} [inst_8 : NeZero M₀] {M : ℕ},
+  0 < M →
+    (∀ {B : ℝ},
+        0 < B →
+          ∃ δ,
+            0 < δ ∧
+              ∃ᶠ (k : ℕ) in atTop,
+                B ≤ lastColdOf G L (2 ^ k * M) ∨
+                  swapDefect4D G L.carrier.wilsonPlaq (lastColdOf G L (2 ^ k * M) + δ) (2 ^ k * M) ≤ 1 / 75) →
+      ∀ (K : ℕ → ℕ),
+        UVPlanarSquareGoodEventUrsellFloor4D.SpanningCutSetCondPlanarSquareBoxHyp L
+            (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) hℓ M₀ K
+            (SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.dyadicLastColdSchedule G L M₀) →
+          ∀ (z_diag z_off z_tr : ℕ → ℝ) (hzd_pos : ∀ (m : ℕ), 0 < z_diag m) (hzo_pos : ∀ (m : ℕ), 0 < z_off m),
+            Tendsto z_tr atTop (𝓝 z_tr₀) →
+              (∃ C_d q_d, 0 ≤ C_d ∧ ∀ (m : ℕ), |z_diag m| ≤ C_d * (twoLoopSpacing ℓ_conf M₀ m)⁻¹ ^ q_d) →
+                (∃ C_o q_o, 0 ≤ C_o ∧ ∀ (m : ℕ), |z_off m| ≤ C_o * (twoLoopSpacing ℓ_conf M₀ m)⁻¹ ^ q_o) →
+                  have this := ⋯;
+                  let β_clamp := fun m =>
+                    max 1 (SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.dyadicLastColdSchedule G L M₀ m);
+                  have hβc_pos := ⋯;
+                  (∀ᶠ (m : ℕ) in atTop,
+                      β_clamp m =
+                        SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.dyadicLastColdSchedule G L M₀ m) ∧
+                    (∃ C_β,
+                        0 < C_β ∧
+                          ∀ (m : ℕ),
+                            |SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.dyadicLastColdSchedule G L M₀ m| ≤
+                              C_β * (twoLoopSpacing ℓ_conf M₀ m)⁻¹ ^ 5) ∧
+                      IdentityCoverFullLayer3BWeldAndWeibullGram4D.HasPolyBoundedRenormMultipliers4D
+                          (L.carrier.wilsonPlaq 1) L.repDim d_F (twoLoopSpacing ℓ_conf M₀)
+                          (meanSubtractedTunedTower4D L.carrier.wilsonPlaq (twoLoopTorusSide M₀ K)
+                            (twoLoopSpacing ℓ_conf M₀) β_clamp z_diag z_off z_tr ⋯ hβc_pos hzd_pos hzo_pos) ∧
+                        IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.IsReflWiredRenormPackage4D L.carrier
+                            F_faith.rep M₀ K (twoLoopSpacing ℓ_conf M₀)
+                            (meanSubtractedTunedTower4D L.carrier.wilsonPlaq (twoLoopTorusSide M₀ K)
+                              (twoLoopSpacing ℓ_conf M₀) β_clamp z_diag z_off z_tr ⋯ hβc_pos hzd_pos hzo_pos)
+                            IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.canonicalReflWiredPUV
+                            OutrightZeroPremiseKinds12356AndHypercubicSectorTower4D.nonTagBijectiveEmbed ∧
+                          Tendsto
+                              (meanSubtractedTunedTower4D L.carrier.wilsonPlaq (twoLoopTorusSide M₀ K)
+                                  (twoLoopSpacing ℓ_conf M₀) β_clamp z_diag z_off z_tr ⋯ hβc_pos hzd_pos
+                                  hzo_pos).Z_trace_mix
+                              atTop (𝓝 z_tr₀) ∧
+                            ∀ (w : ClayCompleteJaffeWittenTarget4D.DisplacedPlaqMonomial4D) (m : ℕ)
+                              (x : Site4D (cube4 (twoLoopTorusSide M₀ K m)))
+                              (U : Link4D (cube4 (twoLoopTorusSide M₀ K m)) → G),
+                              ClayCompleteJaffeWittenTarget4D.displacedPlaqCombo L.carrier.wilsonPlaq w
+                                  ((meanSubtractedTunedTower4D L.carrier.wilsonPlaq (twoLoopTorusSide M₀ K)
+                                        (twoLoopSpacing ℓ_conf M₀) β_clamp z_diag z_off z_tr ⋯ hβc_pos hzd_pos
+                                        hzo_pos).polyMix
+                                    w m)
+                                  (ClaySpecCellReflection4D.cellRefl0 x) (ContinuumRungBridge4D.reflLinkConfig0 U) =
+                                ClayCompleteJaffeWittenTarget4D.displacedPlaqCombo L.carrier.wilsonPlaq w
+                                  ((meanSubtractedTunedTower4D L.carrier.wilsonPlaq (twoLoopTorusSide M₀ K)
+                                        (twoLoopSpacing ℓ_conf M₀) β_clamp z_diag z_off z_tr ⋯ hβc_pos hzd_pos
+                                        hzo_pos).polyMix
+                                    w m)
+                                  x U
+@zero_beta_pseudoscalar_disjoint_twoPoint_eq_zero : ∀ {G : Type u_1} [inst : Group G] [inst_1 : TopologicalSpace G]
+  [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G] [T2Space G] [SecondCountableTopology G]
+  [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G] {s : G → ℝ},
+  Continuous s →
+    (∀ (g u : G), s (g * u * g⁻¹) = s u) →
+      (∀ (u : G), s u⁻¹ = s u) →
+        ∀ (Z : ℝ) {M : ℕ} [inst_8 : NeZero M] (x y : Site4D (cube4 M)),
+          (∀ (z : Site4D (cube4 M)), SiteNear4D (cube4 M) 1 x z → ¬SiteNear4D (cube4 M) 1 y z) →
+            (ymExpect4D G s 0 (cube4 M) fun U =>
+                RescaledOffDiagShellBound4D.centredShiftScale s Z 0 (cube4 M)
+                    (GaugeCurvatureDualAndStress4D.plaqDualPseudoscalarField s) x U *
+                  RescaledOffDiagShellBound4D.centredShiftScale s Z 0 (cube4 M)
+                    (GaugeCurvatureDualAndStress4D.plaqDualPseudoscalarField s) y U) =
+              0
+@zero_beta_pseudoscalar_reflPair_eventually_zero : ∀ {G : Type} [inst : Group G] [inst_1 : TopologicalSpace G]
+  [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G] [inst_4 : T2Space G] [inst_5 : SecondCountableTopology G]
+  [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G] {s : G → ℝ},
+  Continuous s →
+    (∀ (g u : G), s (g * u * g⁻¹) = s u) →
+      (∀ (u : G), s u⁻¹ = s u) →
+        ∀ {ℓ_conf : ℝ},
+          0 < ℓ_conf →
+            ∀ (M₁ : ℕ) [inst_8 : NeZero M₁] {K : ℕ → ℕ},
+              Tendsto K atTop atTop →
+                ∀ (Z_seq : ℕ → ℝ) {R_0mp t_0mp : ℝ} (hR : 0 < R_0mp) (ht : 0 < t_0mp) (f_0mp : SchwartzMap Spacetime4 ℂ)
+                  (hf_bdd : ∀ (v : Spacetime4), f_0mp v ≠ 0 → euclidNormSq4 v ≤ R_0mp ^ 2)
+                  (hf_pos : ∀ (v : Spacetime4), f_0mp v ≠ 0 → t_0mp ≤ v 0),
+                  ∀ᶠ (m : ℕ) in atTop,
+                    have this := ⋯;
+                    (ClayCompleteJaffeWittenTarget4D.latticeMixedSchwinger s 0 (cube4 (twoLoopTorusSide M₁ K m))
+                          (twoLoopSpacing ℓ_conf M₁ m) 2
+                          ![RescaledOffDiagShellBound4D.centredShiftScale s (Z_seq m) 0
+                              (cube4 (twoLoopTorusSide M₁ K m))
+                              (GaugeCurvatureDualAndStress4D.plaqDualPseudoscalarField s),
+                            RescaledOffDiagShellBound4D.centredShiftScale s (Z_seq m) 0
+                              (cube4 (twoLoopTorusSide M₁ K m))
+                              (GaugeCurvatureDualAndStress4D.plaqDualPseudoscalarField s)])
+                        ↑(reflPairOffDiag R_0mp hR t_0mp ht f_0mp hf_bdd hf_pos) =
+                      0
+LEAN_RC=0

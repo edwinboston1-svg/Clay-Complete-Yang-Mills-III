@@ -1,0 +1,9 @@
+2026-12-28 01:42 EST. Manual Wilson recursion continuation. Shared leanslot rec973c-entry.
+Root base 6c1223a502e664003c98beddcd4c1b3177e5af42, 3082 imports.
+CB_RC=0 (lake build Aperanton.OneJointCapForAllLaterWilsonBallAndAnnulusPredictions4D)
+✔ [10874/10874] Built Aperanton.OneJointCapForAllLaterWilsonBallAndAnnulusPredictions4D (22s)
+Build completed successfully (10874 jobs).
+Build errors 0. Warnings naming the new modules 0. Dependencies have older warnings.
+Joined.lean exact base import list followed by 1 new imports (3083 imports), LEAN_RC=0, no diagnostics.
+OneJointCapForAllLaterWilsonBallAndAnnulusPredictions4D: probe LEAN_RC=0, 16 questions, 16 answers inside [propext, Classical.choice, Quot.sound].
+Forged.lean on the built imports LEAN_RC=1, two errors. Changing the input exponent cap 2T to T or reversing the supporting line constraint a ≤ T failed.

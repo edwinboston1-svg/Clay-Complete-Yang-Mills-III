@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/JointAnnulusMomentFromConditionalOrdersUpToAnExplicitCutoff4D/Forged_JointAnnulusMomentFromConditionalOrdersUpToAnExplicitCutoff4D.lean:28:2: error: Type mismatch
+  stretched_le_cutoff hB hc p L R ha0 hab
+has type
+  2 / expRate B * (c⁻¹ * ↑R ^ p * a) ^ (1 / ↑L) ≤ 2 * ↑(orderCutoff B c p L R b)
+but is expected to have type
+  2 / expRate B * (c⁻¹ * ↑R ^ p * a) ^ (1 / ↑L) ≤ ↑(orderCutoff B c p L R b)
+LEAN_RC=1

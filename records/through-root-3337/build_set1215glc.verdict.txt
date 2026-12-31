@@ -1,0 +1,8 @@
+the set 1215glc: the root build of 2026-12-15 20:40:33 at HEAD f2307175e3 plus the modules and their root lines
+CB_RC=0
+37051:✔ [10669/10670] Built Aperanton (33s)
+37052:Build completed successfully (10670 jobs).
+error lines in the build: 0
+root 1377, AffineNodeDeletionAndRankFourBuildingHecke: 30165:✔ [9513/10670] Built Aperanton.AffineNodeDeletionAndRankFourBuildingHecke (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 54 questions, 54 answers, 54 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

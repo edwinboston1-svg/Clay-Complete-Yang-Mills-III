@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovariantKatoDiamagneticAndGaugeInvFriedrichs4D/CovariantKatoDiamagneticAndGaugeInvFriedrichs4DForged2.lean:37:54: error: Application type mismatch: The argument
+  rfl
+has type
+  1 = 1
+but is expected to have type
+  IsInteriorPatchGaugeInvariant 2 0 W_B
+in the application
+  condExpSub_preserves_isInteriorPatchGaugeInvariant 2 0 rfl
+LEAN_RC=1

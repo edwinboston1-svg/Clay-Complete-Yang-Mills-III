@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PatchCombAxialGaugeAndLogSlopeWindowUNB4D/PatchCombAxialGaugeAndLogSlopeWindowUNB4DForged1.lean:61:18: error: Application type mismatch: The argument
+  hseed_forged
+has type
+  swapDefect4D (SUNGroup 3) su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β₀ L₀ ≤ 1 / 40
+but is expected to have type
+  swapDefect4D (SUNGroup 3) su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β₀ L₀ ≤ 1 / 80
+in the application
+  @unboundedCold_of_threshold_seed_and_weakCoupling_logSlope (SUNGroup 3) i1 i2 i3 i4 i5 i6 i7 i8
+    su3IsCompactConnectedSimpleLieGroup β₀ hβ₀ L₀ hL₀ hseed_forged
+LEAN_RC=1

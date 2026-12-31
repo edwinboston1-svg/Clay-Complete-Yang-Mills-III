@@ -1,0 +1,10 @@
+Probes/Options/OptionsForged152.lean:29:39: error: Application type mismatch: The argument
+  hone
+has type
+  ∀ (μ : Fin 4), μ ≠ 0 → 1 ≤ N μ
+but is expected to have type
+  ∀ (μ : Fin 4), μ ≠ 0 → 2 ≤ N μ
+in the application
+  @layer_refl_plaq_cov_sq_le_char ?m.232 ?m.233 ?m.234 ?m.235 ?m.236 ?m.237 ?m.238 ?m.239 ?m.240 N ?m.242 Ms m hN hm
+    hone
+LEAN_RC=1

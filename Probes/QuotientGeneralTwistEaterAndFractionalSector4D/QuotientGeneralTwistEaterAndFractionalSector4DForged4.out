@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientGeneralTwistEaterAndFractionalSector4D/QuotientGeneralTwistEaterAndFractionalSector4DForged4.lean:29:12: error: Application type mismatch: The argument
+  hz_bad
+has type
+  z = 1
+but is expected to have type
+  z ≠ 1
+in the application
+  hfn hz_bad
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/DressedBlockedTheory4D/DressedBlockedTheory4DForged4.lean:28:2: error: Type mismatch
+  (betaUVFloor_ge_four_and_pos G L).left
+has type
+  4 ≤ betaUVFloor G L
+but is expected to have type
+  5 ≤ betaUVFloor G L
+LEAN_RC=1

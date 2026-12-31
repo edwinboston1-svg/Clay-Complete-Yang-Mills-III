@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D/IdentityCoverPolyTowerWitnessAndCollarVacuumSD4DForged3.lean:41:33: error: Application type mismatch: The argument
+  hvac_bad
+has type
+  0 ≤ c_vac * r_pow
+but is expected to have type
+  |annulusCondCentred (SUNGroup 2) s β M R ψ z 1| ≤ c_vac * r_pow
+in the application
+  (annulusCondCentred_eq_collarDiff_add_coldVacuum (SUNGroup 2) s β ψ z).right.right.right W L_w hc_col hc_vac hr_pow hY
+    hcol hvac_bad
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelTraceAnomalyAndScaleExclusion4D/MultiChannelTraceAnomalyAndScaleExclusion4DForged4.lean:31:84: error: Application type mismatch: The argument
+  hA_bad
+has type
+  0 ≤ A
+but is expected to have type
+  A ≠ 0
+in the application
+  (af_log_twoPoint_refutes_all_powerLaws_and_cft_scaling F hc_AF hAF).left Δ_φ A hA_bad
+LEAN_RC=1

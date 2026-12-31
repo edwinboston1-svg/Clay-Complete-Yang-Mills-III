@@ -1,0 +1,3 @@
+root 2883  FormOfTheNextLevelAtTheUnitFieldFromTheFormOfTheLevelBelowWithASquaredError4D
+tag 1222qh; entered on the fast path 2026-12-26 21:39; the module is built in the library (lake build, verdict build_set1222qh.verdict.txt) and the root file with its line elaborates
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms of every declaration) and the forged claim were not run

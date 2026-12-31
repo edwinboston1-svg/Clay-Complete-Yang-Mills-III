@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TorusH2ExactClassification4D/TorusH2ExactClassification4DForged3.lean:30:48: error: Application type mismatch: The argument
+  hcl_bad
+has type
+  (torusD2 N Z) α = (torusD2 N Z) α
+but is expected to have type
+  (torusD2 N Z) α = 0
+in the application
+  torus4D_exact_of_closed_of_fluxPeriods_zero α hcl_bad
+LEAN_RC=1

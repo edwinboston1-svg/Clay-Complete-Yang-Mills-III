@@ -1,0 +1,31 @@
+'Aperanton.AnInteriorCorrectionAlongTheJointWilsonTilt4D.action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnInteriorCorrectionAlongTheJointWilsonTilt4D.corrected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnInteriorCorrectionAlongTheJointWilsonTilt4D.mean_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnInteriorCorrectionAlongTheJointWilsonTilt4D.mean_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnInteriorCorrectionAlongTheJointWilsonTilt4D.cov_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnInteriorCorrectionAlongTheJointWilsonTilt4D.cov_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnInteriorCorrectionAlongTheJointWilsonTilt4D.transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnInteriorCorrectionAlongTheJointWilsonTilt4D.cov_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnInteriorCorrectionAlongTheJointWilsonTilt4D.joint_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnInteriorCorrectionAlongTheJointWilsonTilt4D.pinned_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

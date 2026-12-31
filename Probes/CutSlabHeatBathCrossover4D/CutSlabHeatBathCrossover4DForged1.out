@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CutSlabHeatBathCrossover4D/CutSlabHeatBathCrossover4DForged1.lean:32:8: error: Application type mismatch: The argument
+  hα1_bad
+has type
+  α ≤ 2
+but is expected to have type
+  α ≤ 1
+in the application
+  heatBathDirichlet_ge_of_interdep (probHaar G) hW C hC0 hCW hα0 hα1_bad
+LEAN_RC=1

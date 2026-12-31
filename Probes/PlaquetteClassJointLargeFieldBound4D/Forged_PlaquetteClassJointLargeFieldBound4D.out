@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PlaquetteClassJointLargeFieldBound4D/Forged_PlaquetteClassJointLargeFieldBound4D.lean:29:22: error: Application type mismatch: The argument
+  hY2
+has type
+  ∀ y ∈ Y, (y (σ 2)).val % 2 = e₂
+but is expected to have type
+  ∀ y ∈ Y, (y (σ 2)).val % 2 = e₂ ∧ (y (σ 3)).val % 2 = e₃
+in the application
+  @wilsonProb4D_le_of_planeClass_rough G inst✝⁹ inst✝⁸ ?m.231 ?m.232 ?m.233 ?m.234 ?m.235 ?m.236 N ?m.238 n hN ?m.239 n'
+    hn' s hs hs_conj hs_inv hmax W hW h1W δ hm β hβ a b hab σ hσ1 hσ0 e₂ e₃ he₂ he₃ Y hY2
+LEAN_RC=1

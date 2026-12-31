@@ -1,0 +1,8 @@
+root 1183, PlaneMaxwellRelationOfTheIntegratedSliceInClosedForm4D: the root build of 2026-12-11 04:06:16 at HEAD 6126409d63 plus the module and its root line
+CB_RC=0
+37140:✔ [10474/10476] Built Aperanton.PlaneMaxwellRelationOfTheIntegratedSliceInClosedForm4D (17s)
+37141:✔ [10475/10476] Built Aperanton (20s)
+37142:Build completed successfully (10476 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 4 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

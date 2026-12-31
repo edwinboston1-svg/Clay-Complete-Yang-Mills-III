@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D/Forged_DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.lean:27:2: error: Type mismatch
+  chord_refl g
+has type
+  su2ChordDist g (reflNeg g) = 2 * |χ g / 2|
+but is expected to have type
+  su2ChordDist g (reflNeg g) = 3 * |χ g / 2|
+LEAN_RC=1

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedBoundaryHolonomyReflectionPositivity4D/PinnedBoundaryHolonomyReflectionPositivity4DForged1.lean:35:20: error: Application type mismatch: The argument
+  hN1_bad
+has type
+  1 ≤ N 1
+but is expected to have type
+  2 ≤ N 1
+in the application
+  @twoPinPartition4D_eq_pinnedHolonomyZ4D_mul_inv SU2Group inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance N inferInstance hN1_bad
+LEAN_RC=1

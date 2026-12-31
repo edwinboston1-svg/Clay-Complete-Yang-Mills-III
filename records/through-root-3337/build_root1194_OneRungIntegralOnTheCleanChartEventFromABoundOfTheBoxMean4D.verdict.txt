@@ -1,0 +1,8 @@
+root 1194, OneRungIntegralOnTheCleanChartEventFromABoundOfTheBoxMean4D: the root build of 2026-12-11 08:50:57 at HEAD be740bc3bb plus the module and its root line
+CB_RC=0
+37140:✔ [10485/10487] Built Aperanton.OneRungIntegralOnTheCleanChartEventFromABoundOfTheBoxMean4D (19s)
+37141:✔ [10486/10487] Built Aperanton (16s)
+37142:Build completed successfully (10487 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 2 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

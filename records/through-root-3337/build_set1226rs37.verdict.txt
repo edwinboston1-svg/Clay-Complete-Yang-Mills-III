@@ -1,0 +1,8 @@
+TheSignedWilsonCovarianceFromTheDefectOnASusceptibilityInterval4D. start 2026-12-26 03:30:23 at 3eebfd683a
+CB_RC=0 (lake build Aperanton.TheSignedWilsonCovarianceFromTheDefectOnASusceptibilityInterval4D)
+✔ [10554/10554] Built Aperanton.TheSignedWilsonCovarianceFromTheDefectOnASusceptibilityInterval4D (24s)
+Build completed successfully (10554 jobs).
+2740 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs37.out)
+Axiom probe LEAN_RC=0. 4 answers. 4 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs37.fg.lean.
+SHA256 f05005e9ae3313442f15a2db16798d31ff54404428a146bbb2ec94d51238d7db

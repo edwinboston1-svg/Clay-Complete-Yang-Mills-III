@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D/CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4DForged3.lean:116:29: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (M_x : ℕ) [inst : NeZero M_x],
+    3 * r₀ + 1 ≤ M_x → StepSP G F r₀ (Bfun β_target) β_floor (β_target + 1) c_lo Bfun Cfun M_x
+but is expected to have type
+  ∀ (M_x : ℕ) [inst : NeZero M_x], 3 * r₀ + 1 ≤ M_x → StepSP G F r₀ (Bfun β_target) β_floor β_target c_lo Bfun Cfun M_x
+in the application
+  h F_faith hℓ F hplaq r₀ hr₀ hBmono hCmono hBwin hCwin hfloor_nn hc_lo hfl_t hρ0 hρ1 hγ₀ hγ₀_1 hsmall hbad
+LEAN_RC=1

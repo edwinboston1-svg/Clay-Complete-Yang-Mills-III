@@ -1,0 +1,37 @@
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.regionCondExpect_zero_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.regionCondExpect_zero_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.abs_regionCondExpect_zero_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.continuous_weightCondFluctExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.weightCondFluctExpect_gaugeTransform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.abs_weightCondFluctExpect_sub_le_of_inside_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.abs_weightCondFluctExpect_sub_le_of_far_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.abs_insideMean_weightCondFluctExpect_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.abs_farMean_weightCondFluctExpect_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.regionCondExpect_patchLinks_of_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.regionCondExpect_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldOnEitherSideAndItsHaarMean4D.regionCondExpect_readsTreeGaugeOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

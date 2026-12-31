@@ -1,0 +1,9 @@
+the set 1221t207: the root build of 2026-12-21 02:47:33 EST at HEAD 78922159c0 plus the module and its root line
+CB_RC=0
+37105:✔ [11248/11249] Built Aperanton (22s)
+37106:Build completed successfully (11249 jobs).
+error lines in the build: 0
+root 2669, RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D: 37104:✔ [11247/11249] Built Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D (28s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 44 questions, 44 answers, 44 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+2026-12-25: source matches the build input byte for byte. The registration follows 8a4bd695f1. The job count above belongs to the build of 2026-12-21.

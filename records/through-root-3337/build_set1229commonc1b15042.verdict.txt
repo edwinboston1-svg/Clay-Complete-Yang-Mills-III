@@ -1,0 +1,140 @@
+Set 1229commonc1b15042. 2026-12-29T09:22:44-05:00. Root 3250. SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D
+Base at build fb186c03c813ed81a392b04f88ce01c95b0049e4. Base at joined check fb186c03c813ed81a392b04f88ce01c95b0049e4.
+Registry base fb186c03c813ed81a392b04f88ce01c95b0049e4.
+FIFO leanslot codex-common-c1b15042-work1. Acquired 2026-12-29T09:12:05-05:00. LEAN_NUM_THREADS=1.
+Inputs 3241 at 59cef422a298ef9e942e1b64473b71aba8e15c25 and 3243 at 8d426223412b8159f61aa2fd91af6982df598458.
+Imports 3247 at 6fea7c22328cd22919107f2fc775511d35e046d6 and 3248 at f8bd97780125cda70900a44fae823969df945453.
+SHA256 relative to LEAN/aperanton
+90b93f1c48c4610eb0c5c700675038797e1df6e584f669acea512c548cc6f811 *Aperanton/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.lean
+a450579b4b6f977c687b6186e7663829dcff39ac80dd0ba002dc29186846c5f5 *.lake/build/lib/lean/Aperanton/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.olean
+267583b78769b0b7c12aeb9557c78e2b03436667eb4654e87dbd56b3f49a3d44 *Aperanton/TheCovariancePreservedAcrossAllFiveSignedWilsonWalls4D.lean
+b9a67bc8987904234adae2cada0b4336d3dc6b634fb0e1cb2190d21f63a54ec4 *.lake/build/lib/lean/Aperanton/TheCovariancePreservedAcrossAllFiveSignedWilsonWalls4D.olean
+29eb9470b2d91cc25f11d90bec67943ee6a20c0c35aa5c2635b65e84b68733e2 *Aperanton/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.lean
+351a71b5425d1c22d37ed2ac0f2c2f06f749838e3f6fcfb2cc61ba7eb1424b9e *.lake/build/lib/lean/Aperanton/TheFirstFourWilsonPassesAwayFromPersistentShellPredictions4D.olean
+1b9a13a1fb79d78e9edf08ddf6b4a9538a76e6f78266c1a0c9b4afebbae5d5c8 *Aperanton/TheSignedTimeDifferencesOnTheInitialFifthWilsonWall4D.lean
+9f066161c1b67e6e08bd955261571c12dd068f32ea62c3c40a7d388843f59068 *.lake/build/lib/lean/Aperanton/TheSignedTimeDifferencesOnTheInitialFifthWilsonWall4D.olean
+107e133fbba40dbcbb605536ead0df28caaea2ab25c98bfff76a1eea318dd55d *Aperanton/SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D.lean
+c87312ef2b67342373baf859b60511e26143587342750dd7829fa8dadee56af1 *.lake/build/lib/lean/Aperanton/SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D.olean
+463f177faf2c456a4d52b5a3f5a41c4cfdbe698c009c5ec842ab4615d24b671a */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/build.out
+6fe5c62ff723a55083fe196f773f3767116f525b1972e4b8c40ec0ec37ab53ca */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/source
+1f3bbccf0ca1f0afebdb78143908486a61e03abd343045f35e89766397847a23 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/parents
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/fix3.out
+Isolated source fix3. LEAN_RC=0. Target CB_RC=0.
+✔ [10735/10735] Built Aperanton.SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D (33s)
+Build completed successfully (10735 jobs).
+LAKE_RC=0
+All 3250 imports together. LEAN_RC=0.
+4e4d9a906ebd28848cd6c224c42e21b17c1e377924ba624b312afc4e73b78cfb */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/base.lean
+f351d6d0689119ab881aa08586aa598c5b83a58ee42115ae017a015b9be390b5 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/joined.out
+46 theorems, 25 definitions and 94 inherited names. All 165 axiom replies limited to propext, Classical.choice, Quot.sound or none. LEAN_RC=0.
+Eight examples. Four literal head and sign choices with the maximum, arbitrary joint and mixed applications, positive original and fastened denominators, generic jump control with arbitrarily small mean square loss. LEAN_RC=0.
+Exact replay inputs and altered controls in STDLIB/build/aperanton/common_1229_c1b15042. Non-Wilson jumps do not refute the Wilson statement.
+Corrections during development. Corrected the measurable failure union, explicit pointwise products in the normalized integrals, arithmetic of the increasing lengths and the residual namespace. Rechecked after spacing fixes in source and applications.
+39 signature applications accepted by standalone lake env lean with reducible transparency. LEAN_RC=0. Altered types rejected on their corresponding lines. LEAN_RC=1.
+1. joint_history    4 * R < torusInfDist   =>   3 * R < torusInfDist
+2. joint_history    joined x R   =>   joined x (R+1)
+3. held_history    u (rim x R)   =>   v (rim x R)
+4. held_history    4 * R / 5) v   =>   3 * R / 5) v
+5. history_test    ∀ j ≤ i   =>   ∀ j < i
+6. history_test    covPath β Y u Set.univ f t   =>   covPath β Y u Set.univ f 0
+7. running_bound    f (X (i+1))   =>   f (X k)
+8. running_bound    4 * average   =>   3 * average
+9. common_implies    2 * |F   =>   3 * |F
+10. charge_entire_run    j ≤ k   =>   j ≤ k+1
+11. pay_exception    32 * (W   =>   31 * (W
+12. exceptional_maximum    80 * (wallEnergy   =>   79 * (wallEnergy
+13. exceptional_maximum    a + k ≤ e   =>   a + k ≤ e + 1
+14. integrated_exception    113 * I a   =>   114 * I a
+15. tail_discount    (R : ℝ)^6   =>   (R : ℝ)^7
+16. pay_five    5 * H ≤   =>   4 * H ≤
+17. pay_five    paid β q R Y u T D J ≤   =>   paid β q R Y u T D (J+1) ≤
+18. current_mono    A ⊆ C   =>   C ⊆ A
+19. joint_excess    jointAbs β a w R r   =>   jointAbs β 0 w R r
+20. held_excess    mixedAbs β a w R d c b σ x u v   =>   mixedAbs β a w R d c b σ x v u
+21. shifted_fraction    fractionKept β t Z u T B   =>   fractionKept β t Z u B T
+22. selected_budget    mixed β (source β R c b σ x) u v   =>   mixed β (source β R c b σ x) v u
+23. selected_budget    paid β q R Z u T D J   =>   paid β q R Z v T D J
+24. physical_runs    db m ≤ A   =>   A ≤ db m
+25. physical_runs    53899 / 2500   =>   53896 / 2500
+26. physical_runs    R / 32 - 4 * D   =>   R / 32 - 3 * D
+27. physical_runs    q^4 * jointAbs   =>   q^3 * jointAbs
+28. physical_runs    q^4 * mixedAbs   =>   q^5 * mixedAbs
+29. physical_runs    Z j) (u j) (rim   =>   Z j) (v j) (rim
+30. physical_runs    (b j) (σ j)   =>   (σ j) (σ j)
+31. physical_runs    G₁ + G₂ + 2 * ε   =>   G₁ + G₂ + 1 * ε
+32. physical_runs    nearPair (x j) R D i   =>   nearPair (x j) R D (i+1)
+33. physical_runs    cleanPrice β q (mixed β Y (u j) (v j))   =>   cleanPrice β q (mixed β Y (v j) (u j))
+34. tall_support    3 * L₀ <   =>   4 * L₀ <
+35. floor_sum    2 * z   =>   1 * z
+36. kept_high    10 * z   =>   9 * z
+37. physical_runs    22 * ε * n   =>   21 * ε * n
+38. short_excess    2*ε   =>   1*ε
+39. exterior_window    20736^2   =>   20735^2
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:50:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:56:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:62:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:68:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:76:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:84:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:93:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:102:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:106:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:111:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:120:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:129:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:138:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:146:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:149:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:158:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:167:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:174:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:183:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:192:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:197:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:212:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:227:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:290:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:353:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:416:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:479:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:542:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:605:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:668:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:731:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:794:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:857:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:862:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:865:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:871:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:934:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:947:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean:956:20: error: Type mismatch
+Six explicit unfolding controls. Correct declarations LEAN_RC=0.
+Reject unfastened joint denominator, v instead of u at the held center, tilt zero for the mixed redraw, fifth cutoff at index 3, common start instead of pass-specific starts, and subtraction of the held edge magnitude. LEAN_RC=1.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/changedLaw.lean:64:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/changedLaw.lean:83:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/changedLaw.lean:102:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/changedLaw.lean:118:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/changedLaw.lean:134:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/changedLaw.lean:143:17: error: Type mismatch
+bfb4c476dd0e6337f2fc7a4d9b0e8c390a5a265482a28bd889a447bd37f30188 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/controls.plan
+8d7bf7b41a85d8f01f59039ece900ea5f1d0d6d8617658c9924b9d16155d0204 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/good.out
+4b953542f50aca90158bc310ae1a00498208277e96baa9b17b7706c85e4e2fdb */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.lean
+add2cf72fbe897de2d21e981750d59017867b87293faff7e2d4a5b619348876f */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/forged.out
+9dda72eaa6b96a584b134cc84b5ff91207188f4f3538c960b66d3c60a0718482 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/correctLaw.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/correctLaw.out
+d2a55b64c0d9b08aea6de39079b40997c315bec6b0f86a2dfef0136232c6d947 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/changedLaw.lean
+1007faa0d2eb85a8153c1a52d9d2fbd897754493622e4c0924ad21ff0ddcbde8 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/changedLaw.out
+636bfa66f7302a64c5ea3e3ea1de1779e927e7e0ffb0b68c3a3ebff30beabda4 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/specialization.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/specialization.out
+d3e4e3901b9a8a839580bd0f1a8c8f6219d2ceeacf46e16cacbbb940d772dced */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/probe.lean
+c504cad1d24794bb76571413268c9ea9a1ded00279ad61e55bfda9623cd7d0f4 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/common_1229_c1b15042/probe.out
+physical_runs uses physical_currents witnesses with eventually bounded schedule remainder. All assignments and intervals as in the statement.
+No logarithmic maximal factor. The number of blocks grows logarithmically and each length tends to infinity. Thresholds include interval length, pass weight and the geometric block factor.
+This pays the exceptional contribution by the same-law energy increase. No absolute uniform bound on the common high contribution, no signed O(n) conclusion or mass gap.
+d3e4e3901b9a8a839580bd0f1a8c8f6219d2ceeacf46e16cacbbb940d772dced *LEAN/aperanton/Probes/SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D/Axioms_SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D.lean
+c504cad1d24794bb76571413268c9ea9a1ded00279ad61e55bfda9623cd7d0f4 *LEAN/aperanton/Probes/SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D/Axioms_SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D.out
+636bfa66f7302a64c5ea3e3ea1de1779e927e7e0ffb0b68c3a3ebff30beabda4 *LEAN/aperanton/Probes/SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D/Specialization_SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c *LEAN/aperanton/Probes/SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D/Specialization_SignedWilsonIntervalsAndTheEnergyOfCommonPredictionsOnSeparatedWalls4D.out

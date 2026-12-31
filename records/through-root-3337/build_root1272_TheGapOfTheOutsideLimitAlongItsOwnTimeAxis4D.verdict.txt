@@ -1,0 +1,8 @@
+root 1272, TheGapOfTheOutsideLimitAlongItsOwnTimeAxis4D: the root build of 2026-12-13 04:25:12 at HEAD 47eabd85a5 plus the module and its root line
+CB_RC=0
+36988:✔ [10563/10565] Built Aperanton.TheGapOfTheOutsideLimitAlongItsOwnTimeAxis4D (16s)
+36989:✔ [10564/10565] Built Aperanton (16s)
+36990:Build completed successfully (10565 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 21 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

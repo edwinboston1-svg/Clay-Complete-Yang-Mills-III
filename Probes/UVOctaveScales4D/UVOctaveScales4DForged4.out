@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVOctaveScales4D/UVOctaveScales4DForged4.lean:25:2: error: Type mismatch
+  rfl
+has type
+  ?m.3 = ?m.3
+but is expected to have type
+  UVOctaveScales4D.uvCoarseSide M₀ K s₁ m = twoLoopTorusSide M₀ K s₁
+LEAN_RC=1

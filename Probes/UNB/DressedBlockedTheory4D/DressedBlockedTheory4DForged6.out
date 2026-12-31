@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/DressedBlockedTheory4D/DressedBlockedTheory4DForged6.lean:33:2: error: Type mismatch
+  nonTreeFlatHessian4D_eq_nonTreeHessMat hNf d_lie β_orth a_blk w₁ w₂ α α'
+has type
+  nonTreeFlatHessian4D d_lie β_orth a_blk (w₁, α) (w₂, α') =
+    if α = α' then β_orth * nonTreeHessMat Nc a_blk ((nonTreeCellEquiv hNf).symm w₁) ((nonTreeCellEquiv hNf).symm w₂)
+    else 0
+but is expected to have type
+  nonTreeFlatHessian4D d_lie β_orth a_blk (w₁, α) (w₂, α') =
+    if α = α' then nonTreeHessMat Nc a_blk ((nonTreeCellEquiv hNf).symm w₁) ((nonTreeCellEquiv hNf).symm w₂) else 0
+LEAN_RC=1

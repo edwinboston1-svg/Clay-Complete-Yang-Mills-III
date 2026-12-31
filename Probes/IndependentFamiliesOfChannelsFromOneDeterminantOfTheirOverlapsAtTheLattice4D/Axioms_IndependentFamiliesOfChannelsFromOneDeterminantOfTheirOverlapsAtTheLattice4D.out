@@ -1,0 +1,124 @@
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.inner_osEvolve_eq_zero_of_real_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.sum_smul_eq_zero_of_inner_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.timeAxisEta_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.kernel_differentiableOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.kernel_poly_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.semigroup_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.inner_kernel_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.boundaryState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.realTime_boundaryState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.inner_boundaryState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.integrable_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.shift_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.semigroup_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.tendsto_semigroup_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.semigroup_boundaryState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.sum_inner_kernel_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.hasCompactSupport_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.inner_kernel_eq_zero_of_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.TimePositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.reflPairOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.reflPairOf_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.reflPairOf_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.stateWickDiff_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.euclideanVector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.integrable_euclideanVector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.seamJoin_reflected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.inner_integral_eq_integral_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.reflPairOf_ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.reflPairOf_mul_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.phases_mul_reflPairOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.inner_euclideanVector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.compactlySupported' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.euclideanVector_mem_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.sum_euclideanVector_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.exists_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.channels_independent_of_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.identityCover_channels_independent_of_overlap_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.ChannelOverlapFloorOfTheTowerAtScheduleHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.ChannelOfAFamilyWithOverlapFloorHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.ChannelFamiliesOfTheTowerAtTheLatticeHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.ChargeRelationOfTheTowerAtScheduleLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.reducedEveryLimitConjuncts_of_lattice_overlaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelFamiliesFromLatticeOverlaps4D.su2_complete_of_cold_schedule_frequent_steps_and_lattice_overlaps_on_loop_subtracted_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WeibullJointMGFAndCrossoverLipschitz4D/WeibullJointMGFAndCrossoverLipschitz4DForged3.lean:21:39: error: Application type mismatch: The argument
+  hQ_weak
+has type
+  0 ≤ E_Q
+but is expected to have type
+  0 < E_Q
+in the application
+  stein_bel_cauchySchwarz_stiffness_upper hbel hQ_weak
+LEAN_RC=1

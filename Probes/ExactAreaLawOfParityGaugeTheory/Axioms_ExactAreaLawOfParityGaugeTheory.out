@@ -1,0 +1,14 @@
+'Aperanton.ExactAreaLawOfParityGaugeTheory.sum_prod_bool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExactAreaLawOfParityGaugeTheory.sgn_true' does not depend on any axioms
+'Aperanton.ExactAreaLawOfParityGaugeTheory.sgn_false' does not depend on any axioms
+'Aperanton.ExactAreaLawOfParityGaugeTheory.sum_parity_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAreaLawOfParityGaugeTheory.prod_inside_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAreaLawOfParityGaugeTheory.prod_outside_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAreaLawOfParityGaugeTheory.area_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

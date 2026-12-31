@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PocketRemovalInequalityByFreeMeanOfGluingCost4D/Forged_PocketRemovalInequalityByFreeMeanOfGluingCost4D.lean:22:2: error: Type mismatch
+  removal_inequality_prod μ ν hφ_m hψ_m hw_m hφ_nn hψ_nn hφ_b hψ_b hw_b hE hgain hN hfill hcost
+has type
+  μ.real N * ∫ (z : X × Y), E.indicator (fun z => φ z * ψ z.2) z ∂μ.prod ν ≤
+    Real.exp (-m + b + c) * ∫ (z : X × Y), φ z * ψ z.2 ∂μ.prod ν
+but is expected to have type
+  μ.real N * ∫ (z : X × Y), E.indicator (fun z => φ z * ψ z.2) z ∂μ.prod ν ≤
+    Real.exp (-m) * ∫ (z : X × Y), φ z * ψ z.2 ∂μ.prod ν
+LEAN_RC=1

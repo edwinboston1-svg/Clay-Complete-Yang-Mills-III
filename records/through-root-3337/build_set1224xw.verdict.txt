@@ -1,0 +1,7 @@
+the set 1224xw: the build of the module of 2026-12-25 10:10:21 at HEAD 4013aa9964, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D)
+18059:✔ [9952/9952] Built Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D (232s)
+18060:Build completed successfully (9952 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2587 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224xw.out)
+PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D: no probe and no forged claim were run.

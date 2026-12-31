@@ -1,0 +1,86 @@
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.abs_cross_sq_row_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.NearLoop' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.FourNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.weights_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.firstOf_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.secondOf_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.cross_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.sizesNear_of_fourNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.density_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.moved_around' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.abs_cross_sq_moved_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.Changed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.cross_sq_moved_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.squaresNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.abs_crossOf_squares_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.restNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.fourDensity_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.abs_crossOf_action_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.CrossData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.CrossAtClean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.nearLoop_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.fourNear_movedBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.crossData_movedBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.fieldOf_movedBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.changed_movedBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.crossOf_movedBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.crossAtClean_of_heightBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.abs_crossOf_level_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSecondDifferenceOfTheActionOfALevelIsReadOffItsPlaquettesAtTwoRadii4D.crossAtClean_of_levelAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

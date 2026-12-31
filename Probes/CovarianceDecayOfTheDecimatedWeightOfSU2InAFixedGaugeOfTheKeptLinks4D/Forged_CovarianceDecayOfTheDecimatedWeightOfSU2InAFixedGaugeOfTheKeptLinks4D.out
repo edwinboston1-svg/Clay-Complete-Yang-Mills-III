@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovarianceDecayOfTheDecimatedWeightOfSU2InAFixedGaugeOfTheKeptLinks4D/Forged_CovarianceDecayOfTheDecimatedWeightOfSU2InAFixedGaugeOfTheKeptLinks4D.lean:54:47: error: Application type mismatch: The argument
+  hα1
+has type
+  α ≤ 1
+but is expected to have type
+  α < 1
+in the application
+  su2ColdWindowUpTo_of_krInterdep_fixed hβ hα0 hα1
+LEAN_RC=1

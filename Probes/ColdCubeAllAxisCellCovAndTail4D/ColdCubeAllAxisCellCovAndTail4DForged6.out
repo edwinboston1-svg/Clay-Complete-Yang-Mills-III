@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdCubeAllAxisCellCovAndTail4D/ColdCubeAllAxisCellCovAndTail4DForged6.lean:30:14: error: Application type mismatch: The argument
+  hβle_bent
+has type
+  β ≤ 1 / (43 * ↑2)
+but is expected to have type
+  β ≤ 1 / (430 * ↑2)
+in the application
+  unconditional_dyadic_allAxis_cubeCubeCov_decay SU2Group C hβ0 hβle_bent
+LEAN_RC=1

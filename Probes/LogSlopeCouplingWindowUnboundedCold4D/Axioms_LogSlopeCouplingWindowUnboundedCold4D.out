@@ -1,0 +1,7 @@
+'Aperanton.LogSlopeCouplingWindowUnboundedCold4D.unboundedCold_of_log_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSlopeCouplingWindowUnboundedCold4D.unboundedCold_of_compact_bounded_log_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

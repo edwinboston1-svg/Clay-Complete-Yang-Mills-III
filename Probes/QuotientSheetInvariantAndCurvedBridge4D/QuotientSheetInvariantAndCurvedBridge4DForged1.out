@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientSheetInvariantAndCurvedBridge4D/QuotientSheetInvariantAndCurvedBridge4DForged1.lean:43:12: error: Application type mismatch: The argument
+  z₀
+has type
+  Site4D (cube4 M)
+but is expected to have type
+  Site4D (cube4 (2 * M))
+in the application
+  hfn z₀
+LEAN_RC=1

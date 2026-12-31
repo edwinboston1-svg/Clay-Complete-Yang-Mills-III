@@ -1,0 +1,3 @@
+import Aperanton.TheDistanceOfASixLinkWilsonSkewRowFromATouchingStrip4D
+#print axioms Aperanton.WilsonHaarContraction4D.TouchingSix.apart
+#print axioms Aperanton.WilsonHaarContraction4D.TouchingSix.distance

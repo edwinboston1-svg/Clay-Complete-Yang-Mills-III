@@ -1,0 +1,18 @@
+Probes/Target/MeanClusterProbe.lean:28:84: error: unsolved goals
+case e_a
+G : Type u_1
+inst✝⁷ : Group G
+inst✝⁶ : TopologicalSpace G
+inst✝⁵ : IsTopologicalGroup G
+inst✝⁴ : CompactSpace G
+inst✝³ : T2Space G
+inst✝² : SecondCountableTopology G
+inst✝¹ : MeasurableSpace G
+inst✝ : BorelSpace G
+L : IsCompactConnectedSimpleLieGroup G
+f : SchwartzMap Spacetime4 ℂ
+hf : ∀ p ∈ PositiveMassShell4D (trivialCore L).Δ, minkowskiFourier f p = 0
+h : ∫ (x : Spacetime4), f x * ⟪2, 2⟫_ℂ = (∫ (x : Spacetime4), f x) * (⟪2, 1⟫_ℂ * ⟪1, 2⟫_ℂ)
+⊢ (starRingEnd ℂ) 2 * 2 = 4
+'Aperanton.Probes.MeanCluster.k62_trivial' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+LEAN_RC=1

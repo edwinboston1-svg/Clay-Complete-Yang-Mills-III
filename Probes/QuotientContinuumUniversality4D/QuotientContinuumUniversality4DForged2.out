@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientContinuumUniversality4D/QuotientContinuumUniversality4DForged2.lean:39:38: error: Application type mismatch: The argument
+  hρ_bad
+has type
+  0 ≤ ρ
+but is expected to have type
+  0 < ρ
+in the application
+  cover_uv_bounds_of_rescaled_Z_sc F_sc N_lat a_lat β_sc Z_sc K hρ_bad
+LEAN_RC=1

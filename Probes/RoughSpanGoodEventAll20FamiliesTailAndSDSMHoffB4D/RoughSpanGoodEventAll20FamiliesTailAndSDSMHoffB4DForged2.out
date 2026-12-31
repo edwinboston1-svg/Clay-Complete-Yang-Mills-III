@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D/RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4DForged2.lean:42:39: error: Application type mismatch: The argument
+  hβ_bent
+has type
+  Tendsto β_sc atTop (𝓝 1)
+but is expected to have type
+  Tendsto β_sc atTop atTop
+in the application
+  cubeSpanGoodEvent4D_hlf_discharge_of_tendsto_atTop su2FaithfulCarrierRSGT hδ₀ hβ_bent
+LEAN_RC=1

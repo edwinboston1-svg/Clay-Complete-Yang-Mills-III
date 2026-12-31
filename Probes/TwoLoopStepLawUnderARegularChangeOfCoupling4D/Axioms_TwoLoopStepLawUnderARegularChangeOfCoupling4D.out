@@ -1,0 +1,10 @@
+'Aperanton.TwoLoopStepLawUnderARegularChangeOfCoupling4D.abs_regular_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopStepLawUnderARegularChangeOfCoupling4D.regular_change_twoLoop_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopStepLawUnderARegularChangeOfCoupling4D.exists_unique_lambda_and_hasymp_of_regular_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

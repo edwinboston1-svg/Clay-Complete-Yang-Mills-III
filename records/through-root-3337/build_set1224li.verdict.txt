@@ -1,0 +1,7 @@
+the set 1224li: the build of the module of 2026-12-25 12:06:45 at HEAD 3cefb36262; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.LatticeProjectionOfAPeriodicLatticeAgainstTheProjectionOfZ4InsideABox4D)
+18182:✔ [10318/10318] Built Aperanton.LatticeProjectionOfAPeriodicLatticeAgainstTheProjectionOfZ4InsideABox4D (25s)
+18183:Build completed successfully (10318 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2595 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224li.out)
+LatticeProjectionOfAPeriodicLatticeAgainstTheProjectionOfZ4InsideABox4D: probe LEAN_RC=0, 14 questions, 14 answers, 14 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

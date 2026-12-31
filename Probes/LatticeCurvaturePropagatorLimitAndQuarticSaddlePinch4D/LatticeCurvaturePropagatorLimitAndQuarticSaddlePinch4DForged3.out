@@ -1,0 +1,78 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4D/LatticeCurvaturePropagatorLimitAndQuarticSaddlePinch4DForged3.lean:143:13: error: Application type mismatch: The argument
+  hsaddle_no_sqrt
+has type
+  ∀ (q_uv : ℕ) {r : ℝ},
+    0 < r →
+      r ≤ movingOctaveRadiusCap 1 2 →
+        1 ≤ faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0) (movingOctaveSel 1 2 q_uv r) →
+          ∀ {δ : ℝ},
+            0 < δ →
+              4 * δ ≤ r →
+                ∀ (x : SpacetimeN 2),
+                  euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                    euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                      r ^ 8 *
+                            faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0)
+                                (movingOctaveSel 1 2 q_uv r) ^
+                              2 *
+                          |smallFieldCondSiteCorr (SUNGroup 2) su2F
+                                (1 /
+                                  √(faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0)
+                                      (movingOctaveSel 1 2 q_uv r)))
+                                (faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0)
+                                  (movingOctaveSel 1 2 q_uv r))
+                                (paddedOctaveSide 2 q_uv) (twoLoopSpacing 1 2 (movingOctaveSel 1 2 q_uv r))
+                                (faithfulRescaledCubeField su2F
+                                  (canonicalCubeScale su2F.c_R (twoLoopSpacing 1 2) (movingOctaveSel 1 2 q_uv r))
+                                  (faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0)
+                                    (movingOctaveSel 1 2 q_uv r))
+                                  (cube4 (paddedOctaveSide 2 q_uv)))
+                                2 x -
+                              gaussianCurvWickSiteCorr4D 2 su2F.c_R (simpleLieDim su2L)
+                                (faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0)
+                                  (movingOctaveSel 1 2 q_uv r))
+                                (latticeTransverseCurvCovMat4D (paddedOctaveSide 2 q_uv)
+                                  (twoLoopSpacing 1 2 (movingOctaveSel 1 2 q_uv r))
+                                  (lcpqCellDisp4D (twoLoopSpacing 1 2 (movingOctaveSel 1 2 q_uv r)) x))| ≤
+                        1 + 0
+but is expected to have type
+  ∀ (q_uv : ℕ) {r : ℝ},
+    0 < r →
+      r ≤ movingOctaveRadiusCap 1 2 →
+        1 ≤ faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0) (movingOctaveSel 1 2 q_uv r) →
+          ∀ {δ : ℝ},
+            0 < δ →
+              4 * δ ≤ r →
+                ∀ (x : SpacetimeN 2),
+                  euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                    euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                      r ^ 8 *
+                            faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0)
+                                (movingOctaveSel 1 2 q_uv r) ^
+                              2 *
+                          |smallFieldCondSiteCorr (SUNGroup 2) su2F
+                                (1 /
+                                  √(faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0)
+                                      (movingOctaveSel 1 2 q_uv r)))
+                                (faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0)
+                                  (movingOctaveSel 1 2 q_uv r))
+                                (paddedOctaveSide 2 q_uv) (twoLoopSpacing 1 2 (movingOctaveSel 1 2 q_uv r))
+                                (faithfulRescaledCubeField su2F
+                                  (canonicalCubeScale su2F.c_R (twoLoopSpacing 1 2) (movingOctaveSel 1 2 q_uv r))
+                                  (faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0)
+                                    (movingOctaveSel 1 2 q_uv r))
+                                  (cube4 (paddedOctaveSide 2 q_uv)))
+                                2 x -
+                              gaussianCurvWickSiteCorr4D 2 su2F.c_R (simpleLieDim su2L)
+                                (faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0)
+                                  (movingOctaveSel 1 2 q_uv r))
+                                (latticeTransverseCurvCovMat4D (paddedOctaveSide 2 q_uv)
+                                  (twoLoopSpacing 1 2 (movingOctaveSel 1 2 q_uv r))
+                                  (lcpqCellDisp4D (twoLoopSpacing 1 2 (movingOctaveSel 1 2 q_uv r)) x))| ≤
+                        1 /
+                            √(faithfulTwoLoopBetaSchedule su2F (2 * faithfulOneLoopSlope su2F) (fun x ↦ 0)
+                                (movingOctaveSel 1 2 q_uv r)) +
+                          0
+in the application
+  @hw0 hsaddle_no_sqrt
+LEAN_RC=1

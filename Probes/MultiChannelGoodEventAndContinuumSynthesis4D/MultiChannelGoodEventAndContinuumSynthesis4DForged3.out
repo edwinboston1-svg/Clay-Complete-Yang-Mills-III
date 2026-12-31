@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelGoodEventAndContinuumSynthesis4D/MultiChannelGoodEventAndContinuumSynthesis4DForged3.lean:350:4: error: Application type mismatch: The argument
+  hSub_bad
+has type
+  ∀ (i j k l : Fin 4) (k_idx : ℕ),
+    renorm.c_curvQuad_sub j i k l k_idx = renorm.c_curvQuad_sub i j k l k_idx ∧
+      renorm.c_curvQuad_sub i j l k k_idx = -renorm.c_curvQuad_sub i j k l k_idx ∧
+        renorm.c_curvQuad_sub k l i j k_idx = renorm.c_curvQuad_sub i j k l k_idx
+but is expected to have type
+  ∀ (i j k l : Fin 4) (k_idx : ℕ),
+    renorm.c_curvQuad_sub j i k l k_idx = -renorm.c_curvQuad_sub i j k l k_idx ∧
+      renorm.c_curvQuad_sub i j l k k_idx = -renorm.c_curvQuad_sub i j k l k_idx ∧
+        renorm.c_curvQuad_sub k l i j k_idx = renorm.c_curvQuad_sub i j k l k_idx
+in the application
+  layer3B_clayComplete_of_subSymm_tensor_system_and_ward_ope su2IsCompactConnectedSimpleLieGroup F2 one_pos le_rfl hδ_lo
+    tendsto_const_nhds id tendsto_id strictMono_id hC₀ S hlaws hconv_G ho4 hEuclid hgap hUrs hc_AF hLat_af renorm
+    hc_sub_zero hz_tr_ne hZ_tr_lim hZ_curv_symm hMix_symm hTr_zero hSub_bad
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1220hrp: the root build of 2026-12-20 10:37:39 -05:00 at HEAD c7cd0f16ef plus the module and its root line
+CB_RC=0
+✔ [11004/11005] Built Aperanton (22s)
+Build completed successfully (11005 jobs).
+error lines in the build: 0
+root 1712, ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D: ✔ [10266/10266] Built Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 44 questions, 44 answers, 43 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

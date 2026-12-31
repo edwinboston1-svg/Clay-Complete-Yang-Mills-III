@@ -1,0 +1,26 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PatchCombAxialGaugeAndLogSlopeWindowUNB4D/PatchCombAxialGaugeAndLogSlopeWindowUNB4DForged4.lean:66:2: error: Type mismatch
+  patchCombGauge_haar_jacobian_one_gibbsVar hm hm_lt L hs hs_conj hb β τ₀ u₀ x₀ ω hg
+has type
+  GaugeInvariantKnabeAndLemmExitWeld4D.IsInteriorPatchGaugeInvariant m x₀ g →
+    (Measure.gibbs (probHaar SU2Group) (fun τ ↦ cutMidSlabBoltzmann4D L s0 β τ₀ u₀ (patchUpdate ω τ)) g =
+        Measure.gibbs (probHaar SU2Group)
+          (fun σ ↦ cutMidSlabBoltzmann4D L s0 β τ₀ u₀ (patchUpdate ω (extendPatchNonTree m x₀ σ))) fun σ ↦
+          g (extendPatchNonTree m x₀ σ)) ∧
+      gibbsVar (probHaar SU2Group) (fun τ ↦ cutMidSlabBoltzmann4D L s0 β τ₀ u₀ (patchUpdate ω τ)) g =
+        gibbsVar (probHaar SU2Group)
+          (fun σ ↦ cutMidSlabBoltzmann4D L s0 β τ₀ u₀ (patchUpdate ω (extendPatchNonTree m x₀ σ))) fun σ ↦
+          g (extendPatchNonTree m x₀ σ)
+but is expected to have type
+  (Measure.gibbs (probHaar SU2Group)
+        (fun τ ↦ cutMidSlabBoltzmann4D L (charPlaq SU2Group su2FundRep) β τ₀ u₀ (patchUpdate ω τ)) g =
+      Measure.gibbs (probHaar SU2Group)
+        (fun σ ↦
+          cutMidSlabBoltzmann4D L (charPlaq SU2Group su2FundRep) β τ₀ u₀ (patchUpdate ω (extendPatchNonTree m x₀ σ)))
+        fun σ ↦ g (extendPatchNonTree m x₀ σ)) ∧
+    gibbsVar (probHaar SU2Group)
+        (fun τ ↦ cutMidSlabBoltzmann4D L (charPlaq SU2Group su2FundRep) β τ₀ u₀ (patchUpdate ω τ)) g =
+      gibbsVar (probHaar SU2Group)
+        (fun σ ↦
+          cutMidSlabBoltzmann4D L (charPlaq SU2Group su2FundRep) β τ₀ u₀ (patchUpdate ω (extendPatchNonTree m x₀ σ)))
+        fun σ ↦ g (extendPatchNonTree m x₀ σ)
+LEAN_RC=1

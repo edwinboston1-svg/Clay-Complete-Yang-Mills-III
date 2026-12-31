@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneRungTwoExteriorsClosedFormAtFlatRing4D/Forged_OneRungTwoExteriorsClosedFormAtFlatRing4D.lean:14:2: error: Type mismatch
+  roughGroupWeight_nonneg hd hg ha hβ hθ hτ hε hε' hT δ_f δ_w hM nA nP nL
+has type
+  0 ≤ roughGroupWeight d g a β θ τ ε ε' T δ_f δ_w M nA nP nL
+but is expected to have type
+  roughGroupWeight d g a β θ τ ε ε' T δ_f δ_w M nA nP nL ≤ -1
+LEAN_RC=1

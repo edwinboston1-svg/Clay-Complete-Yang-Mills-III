@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D/IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4DForged3.lean:315:21: error: Type mismatch
+  hmix_bent
+has type
+  ∀ (i j k l : Fin 4) (m : ℕ), base_renorm.curvQuadMix i j k l m i j k l = base_renorm.curvQuadMix i j k l m i j k l
+but is expected to have type
+  ∀ (i j k l : Fin 4) (m : ℕ) (a b c d' : Fin 4),
+    tagThetaSign4D (CurvatureChannelTag4D.curvQuad a b c d') ≠ tagThetaSign4D (CurvatureChannelTag4D.curvQuad i j k l) →
+      base_renorm.curvQuadMix i j k l m a b c d' = 0
+LEAN_RC=1

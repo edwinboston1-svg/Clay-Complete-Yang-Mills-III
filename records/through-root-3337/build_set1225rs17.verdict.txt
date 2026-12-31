@@ -1,0 +1,8 @@
+TheNonlinearHeatContributionToBothSignedWilsonExcessBounds4D. start 2026-12-25 23:53:22 at be0f2a29e5
+CB_RC=0 (lake build Aperanton.TheNonlinearHeatContributionToBothSignedWilsonExcessBounds4D)
+✔ [10532/10532] Built Aperanton.TheNonlinearHeatContributionToBothSignedWilsonExcessBounds4D (20s)
+Build completed successfully (10532 jobs).
+2700 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs17.out)
+Axiom probe LEAN_RC=0. 12 answers. 12 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs17.fg.lean.
+SHA256 1d0b8359e5e6f3fd80f2217a2ecbf8fdb48e26d6551590d3673ecf8e3075ea0f

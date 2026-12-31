@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NestedBallIncrementOrthogonality4D/NestedBallIncrementOrthogonality4DForged2.lean:39:7: error: Application type mismatch: The argument
+  h12_bad
+has type
+  r₂ ≤ R₁
+but is expected to have type
+  R₁ ≤ r₂
+in the application
+  ymExpect4D_increment_orthogonal G hs β h1 h12_bad
+LEAN_RC=1

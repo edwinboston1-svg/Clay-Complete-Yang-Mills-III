@@ -1,0 +1,10 @@
+'Aperanton.LinkNormalisationSecondDerivativeFromWordJets4D.hasDerivAt_re_trace_mul_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkNormalisationSecondDerivativeFromWordJets4D.hasDerivAt_charPlaq_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkNormalisationSecondDerivativeFromWordJets4D.card_mul_deriv_deriv_log_linkNorm_of_word_jets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

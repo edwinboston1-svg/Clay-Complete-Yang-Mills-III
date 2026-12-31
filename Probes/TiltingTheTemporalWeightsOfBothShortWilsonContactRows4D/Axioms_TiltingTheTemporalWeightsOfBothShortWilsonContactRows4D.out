@@ -1,0 +1,5 @@
+'Aperanton.WilsonHaarContraction4D.Rooted.comparison_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Rooted.compare_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Rooted.comparison_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Rooted.kernel_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Rooted.short_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+import Aperanton.ColdBoundaryOfTheWilsonHierarchyFromBothTransverseDirectionsOfSU24D
+
+#print axioms Aperanton.WilsonTransverseBoundary.transverse_mass
+#print axioms Aperanton.WilsonTransverseBoundary.halfLog
+#print axioms Aperanton.WilsonTransverseBoundary.halfStep
+#print axioms Aperanton.WilsonTransverseBoundary.half_stiff
+#print axioms Aperanton.WilsonTransverseBoundary.nextBound
+#print axioms Aperanton.WilsonTransverseBoundary.zoom_stiff
+#print axioms Aperanton.WilsonTransverseBoundary.depth
+#print axioms Aperanton.WilsonTransverseBoundary.paid_after_depth
+#print axioms Aperanton.WilsonTransverseBoundary.all_sides_after_depth
+#print axioms Aperanton.WilsonTransverseBoundary.cold_boundary_after_depth

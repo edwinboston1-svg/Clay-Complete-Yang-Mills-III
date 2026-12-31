@@ -1,0 +1,12 @@
+'Aperanton.WilsonSquareWindow.pairedValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSquareWindow.trialCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSquareWindow.samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSquareWindow.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSquareWindow.overlap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSquareWindow.last_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSquareWindow.second_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSquareWindow.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSquareWindow.cooled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSquareWindow.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSquareWindow.physical_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

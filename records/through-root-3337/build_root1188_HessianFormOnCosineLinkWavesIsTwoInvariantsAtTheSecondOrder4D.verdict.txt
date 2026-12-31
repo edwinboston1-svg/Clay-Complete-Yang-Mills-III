@@ -1,0 +1,8 @@
+root 1188, HessianFormOnCosineLinkWavesIsTwoInvariantsAtTheSecondOrder4D: the root build of 2026-12-11 05:46:36 at HEAD fa2f62a307 plus the module and its root line
+CB_RC=0
+37140:✔ [10479/10481] Built Aperanton.HessianFormOnCosineLinkWavesIsTwoInvariantsAtTheSecondOrder4D (24s)
+37141:✔ [10480/10481] Built Aperanton (19s)
+37142:Build completed successfully (10481 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 8 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

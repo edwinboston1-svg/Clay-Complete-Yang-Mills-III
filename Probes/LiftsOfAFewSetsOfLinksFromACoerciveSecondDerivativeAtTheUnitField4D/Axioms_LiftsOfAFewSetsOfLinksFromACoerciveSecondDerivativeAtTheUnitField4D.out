@@ -1,0 +1,122 @@
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.unitBil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.unitBil_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.valAt' does not depend on any axioms
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.InAlg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.atom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.LinkFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitForm.dist_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitForm.row_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.inAlg_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.inAlg_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.inAlg_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.inAlg_atom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.valAt_atom_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.norm_valAt_atom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitForm.symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitForm.abs_atom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitForm.abs_atom_atom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.sum_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.sum_on_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.sum_smul_atom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.exists_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitForm.row_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitForm.conv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitForm.exists_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.IsLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.IsLift.unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.IsLift.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.turnDir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitTurn.single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitTurn.atom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.IsLift.turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.liftNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.sum_exp_atom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.LiftTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitForm.exists_setLifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.inAlg_of_dirOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.sum_abs_co_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.cutNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsOfAFewSetsOfLinksFromACoerciveSecondDerivativeAtTheUnitField4D.UnitForm.exists_nearMoves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AxisSwapSymmetryGapAndKlineGradedKPDischarge4D/AxisSwapSymmetryGapAndKlineGradedKPDischarge4DForged2.lean:24:80: error: Application type mismatch: The argument
+  hN₀_bad
+has type
+  0 ≤ N₀
+but is expected to have type
+  1 ≤ N₀
+in the application
+  electricToronSeamCov_tZero_refutes_L7_and_integral_recovers_L7.right.left 1 1 3 N₀ 1 hN₀_bad
+LEAN_RC=1

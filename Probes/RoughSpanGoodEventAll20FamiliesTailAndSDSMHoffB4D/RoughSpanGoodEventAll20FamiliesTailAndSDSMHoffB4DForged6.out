@@ -1,0 +1,30 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D/RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4DForged6.lean:65:55: error: Application type mismatch: The argument
+  hmgf_bent
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R).indicator fun U ↦
+                Real.exp
+                  ((su2FaithfulCarrierRSGT.c_R * C_mgf)⁻¹ * ↑R ^ 3 *
+                    |stopCondCentred SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) δ₀ (twoLoopTorusSide M₁ K m) 0
+                        R (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq) U|)) ≤
+            M_mgf
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ymExpect4D SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+              ((roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R).indicator fun U ↦
+                Real.exp
+                  ((su2FaithfulCarrierRSGT.c_R * C_mgf)⁻¹ * ↑R ^ 4 *
+                    |stopCondCentred SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) δ₀ (twoLoopTorusSide M₁ K m) 0
+                        R (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq) U|)) ≤
+            M_mgf
+in the application
+  faithful_hoffB_hlfFree_of_stoppingDom_subexp_mgf su2FaithfulCarrierRSGT hℓ hC_mgf hM_mgf hδ₀ huv_pos huv_le1 hK_top
+    hβ_top hmgf_bent
+LEAN_RC=1

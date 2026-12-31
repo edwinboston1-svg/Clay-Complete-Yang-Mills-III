@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CollarSurfaceDQDZZeroBlowup4D/CollarSurfaceDQDZZeroBlowup4DForged3.lean:63:41: error: Application type mismatch: The argument
+  hℓ
+has type
+  0 ≤ ℓ_conf
+but is expected to have type
+  0 < ℓ_conf
+in the application
+  uvCollarRadius_tendsto_and_rate_zero L hℓ
+LEAN_RC=1

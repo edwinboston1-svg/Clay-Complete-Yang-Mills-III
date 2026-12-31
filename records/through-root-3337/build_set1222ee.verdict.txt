@@ -1,0 +1,7 @@
+the set 1222ee: the build of the module of 2026-12-22 07:29:39 at HEAD 62450b1def; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D)
+18175:✔ [10210/10210] Built Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D (21s)
+18176:Build completed successfully (10210 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2027 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222ee.out)
+CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D: probe LEAN_RC=0, 23 questions, 23 answers, 23 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

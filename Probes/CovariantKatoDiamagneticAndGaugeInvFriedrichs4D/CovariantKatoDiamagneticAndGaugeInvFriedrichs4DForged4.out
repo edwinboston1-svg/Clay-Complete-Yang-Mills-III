@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovariantKatoDiamagneticAndGaugeInvFriedrichs4D/CovariantKatoDiamagneticAndGaugeInvFriedrichs4DForged4.lean:33:49: error: Application type mismatch: The argument
+  hη_sum_weak
+has type
+  ∀ (k : ℕ), ∑ j ∈ Finset.range (k + 1), η j ≤ 1
+but is expected to have type
+  ∀ (k : ℕ), ∑ j ∈ Finset.range (k + 1), η j ≤ 1 / 2
+in the application
+  weierstrass_dyadic_gap_lower_bound hΓ₀ hbase hη_nn hη_sum_weak
+LEAN_RC=1

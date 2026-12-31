@@ -1,0 +1,10 @@
+'Aperanton.ThirdStatementAlongColdTwoLoopSchedules4D.annulusMoment_congr_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdStatementAlongColdTwoLoopSchedules4D.annulusMoment_lastCold_of_coldTwoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdStatementAlongColdTwoLoopSchedules4D.clayComplete4D_of_uvSandwich_and_named_statements_with_S3_along_cold_twoLoop_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

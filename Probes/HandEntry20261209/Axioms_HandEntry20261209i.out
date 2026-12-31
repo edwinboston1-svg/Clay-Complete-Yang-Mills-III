@@ -1,0 +1,28 @@
+'Aperanton.MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D.linkKerRatio_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D.continuous_linkKerRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D.softFibreMean_pos_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D.stapledBlockKer_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D.stapledBlockKer_update_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D.ymExpect4D_stapledBlockKer_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D.stapled_integratedSlice_link_firstDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D.stapled_integratedSlice_mixedSecondDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D.stapled_integratedSlice_mixedSecondDifference_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

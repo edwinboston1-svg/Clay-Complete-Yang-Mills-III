@@ -1,0 +1,26 @@
+import Aperanton.TheAngularPartRemovedAtEveryTiltOfAGaugePairInTheFiveWilsonPasses4D
+#print axioms Aperanton.WilsonPairedTurns4D.endpointOdd
+#print axioms Aperanton.WilsonPairedTurns4D.balance
+#print axioms Aperanton.WilsonPairedTurns4D.middle
+#print axioms Aperanton.WilsonPairedTurns4D.agrees
+#print axioms Aperanton.WilsonPairedTurns4D.filling
+#print axioms Aperanton.WilsonPairedTurns4D.opposite
+#print axioms Aperanton.WilsonPairedTurns4D.removed
+#print axioms Aperanton.WilsonPairedTurns4D.opposite_cont
+#print axioms Aperanton.WilsonPairedTurns4D.masked_diff
+#print axioms Aperanton.WilsonPairedTurns4D.same_star
+#print axioms Aperanton.WilsonPairedTurns4D.wall_order
+#print axioms Aperanton.WilsonPairedTurns4D.agrees.more
+#print axioms Aperanton.WilsonPairedTurns4D.phase_swap
+#print axioms Aperanton.WilsonPairedTurns4D.phase_deep
+#print axioms Aperanton.WilsonPairedTurns4D.reduce_mask
+#print axioms Aperanton.WilsonPairedTurns4D.turn_readings
+#print axioms Aperanton.WilsonStartingVariance4D.twist
+#print axioms Aperanton.WilsonStartingVariance4D.cut_geometry
+#print axioms Aperanton.PinnedHeadTest4D.flag_preserved
+#print axioms Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.source_cont
+#print axioms Aperanton.PinnedHeadTest4D.screened.flag
+#print axioms Aperanton.PinnedHeadTest4D.child_average
+#print axioms Aperanton.PinnedHeadTest4D.filled_read
+#print axioms Aperanton.PinnedHeadTest4D.full_source_invariant
+#print axioms Aperanton.WilsonStartingVariance4D.single_origin_lower

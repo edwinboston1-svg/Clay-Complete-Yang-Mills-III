@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D/DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4DProbe.lean:78:8: warning: Variable name `hNf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hNf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Aperanton.DyadicRadixFourStructuresPyramidWeldProbe.kat1_dyadicRadix_70_16_nonDivisible_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldProbe.kat2_su2_fixedEta_linearBudget_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldProbe.kat3_su2_vacuum_domino_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

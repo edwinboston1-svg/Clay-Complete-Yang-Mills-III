@@ -1,0 +1,4 @@
+'Aperanton.WilsonLimit.curvature_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLimit.polyLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLimit.su2_log_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,36 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TangentialCollarSmoothedEventAndZeroCutExclusion4D/TangentialCollarSmoothedEventAndZeroCutExclusion4DForged5.lean:44:26: error: Application type mismatch: The argument
+  hshell_bent
+has type
+  ∀ (r : ℕ),
+    R ≤ r →
+      r < M →
+        ∀ {t : ℝ},
+          |t| * C_sh ≤ ↑r ^ 4 →
+            ∀ W ∈ piecewiseCollarShellEvent4D (charPlaq SU2Group su2FundRep) δ_col M r,
+              ballCondExpect SU2Group (charPlaq SU2Group su2FundRep) β M (2 * r) 0
+                  (fun V ↦
+                    Real.exp
+                      (t *
+                        ballIncrement SU2Group (charPlaq SU2Group su2FundRep) β M r (2 * r) 0
+                          (plaqCubeCellField (charPlaq SU2Group su2FundRep) 0) V))
+                  W ≤
+                Real.exp (1 * (C_sh / ↑r ^ 4) ^ 2 * t ^ 2)
+but is expected to have type
+  ∀ (r : ℕ),
+    R ≤ r →
+      r < M →
+        ∀ {t : ℝ},
+          |t| * C_sh ≤ ↑r ^ 4 →
+            ∀ W ∈ piecewiseCollarShellEvent4D (charPlaq SU2Group su2FundRep) δ_col M r,
+              ballCondExpect SU2Group (charPlaq SU2Group su2FundRep) β M (2 * r) 0
+                  (fun V ↦
+                    Real.exp
+                      (t *
+                        ballIncrement SU2Group (charPlaq SU2Group su2FundRep) β M r (2 * r) 0
+                          (plaqCubeCellField (charPlaq SU2Group su2FundRep) 0) V))
+                  W ≤
+                Real.exp (1 / 2 * (C_sh / ↑r ^ 4) ^ 2 * t ^ 2)
+in the application
+  dyadicShellGoodEventMGF4D_of_tangentialCollar SU2Group (continuous_charPlaq SU2Group su2FundRep)
+    (charPlaq_conj SU2Group su2FundRep) β δ_col hR C_sh M_bad hshell_bent
+LEAN_RC=1

@@ -1,0 +1,33 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneLinkIntegralOfACoverLinkInTheCanonicalFormOfSU24D/Forged_OneLinkIntegralOfACoverLinkInTheCanonicalFormOfSU24D.lean:43:2: error: Type mismatch
+  factor_pair h3 hax hay hxy hap hxp Ω h₁ ht
+has type
+  ∃ Nm Nm',
+    QShape Nm ∧
+      QShape Nm' ∧
+        √(qn Nm) ≤ 5 * t ∧
+          √(qn Nm') ≤ 5 * t ∧
+            (∀ (g : SU2Group),
+                ∫ (h : SU2Group), Real.exp (t * stapleEnergy χ (Function.update Ω x g) a h) ∂probHaar SU2Group =
+                  ∫ (h : SU2Group), Real.exp (pr (↑t • su2FundRep.ρ g + Nm) h) ∂probHaar SU2Group) ∧
+              (∀ (g : SU2Group),
+                  ∫ (h : SU2Group),
+                      Real.exp
+                        (t * stapleEnergy χ (Function.update (Function.update Ω y h₁) x g) a h) ∂probHaar SU2Group =
+                    ∫ (h : SU2Group), Real.exp (pr (↑t • su2FundRep.ρ g + Nm') h) ∂probHaar SU2Group) ∧
+                √(qn (Nm' - Nm)) ≤ t * (su2ChordDist (Ω y) h₁ * (5 * ↑(triPlaq a x y) + ↑(medPlaq a x y)))
+but is expected to have type
+  ∃ Nm Nm',
+    QShape Nm ∧
+      QShape Nm' ∧
+        √(qn Nm) ≤ 4 * t ∧
+          √(qn Nm') ≤ 5 * t ∧
+            (∀ (g : SU2Group),
+                ∫ (h : SU2Group), Real.exp (t * stapleEnergy χ (Function.update Ω x g) a h) ∂probHaar SU2Group =
+                  ∫ (h : SU2Group), Real.exp (pr (↑t • su2FundRep.ρ g + Nm) h) ∂probHaar SU2Group) ∧
+              (∀ (g : SU2Group),
+                  ∫ (h : SU2Group),
+                      Real.exp
+                        (t * stapleEnergy χ (Function.update (Function.update Ω y h₁) x g) a h) ∂probHaar SU2Group =
+                    ∫ (h : SU2Group), Real.exp (pr (↑t • su2FundRep.ρ g + Nm') h) ∂probHaar SU2Group) ∧
+                √(qn (Nm' - Nm)) ≤ t * (su2ChordDist (Ω y) h₁ * (5 * ↑(triPlaq a x y) + ↑(medPlaq a x y)))
+LEAN_RC=1

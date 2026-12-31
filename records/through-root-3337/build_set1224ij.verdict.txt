@@ -1,0 +1,7 @@
+the set 1224ij: the build of the module of 2026-12-26 13:55:56 at HEAD 1b13f5159c; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D)
+18083:✔ [10015/10015] Built Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D (26s)
+18084:Build completed successfully (10015 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2803 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224ij.out)
+AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D: probe LEAN_RC=0, 37 questions, 37 answers, 37 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

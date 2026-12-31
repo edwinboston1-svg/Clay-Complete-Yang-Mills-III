@@ -1,0 +1,7 @@
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionProbe.kat1_su2_covTreeRef_zero_tree_deficit_and_read_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionProbe.kat2_su2_coreBad_empty_outside_and_punctured_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

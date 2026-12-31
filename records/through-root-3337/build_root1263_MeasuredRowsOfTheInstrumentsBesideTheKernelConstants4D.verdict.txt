@@ -1,0 +1,8 @@
+root 1263, MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D: the root build of 2026-12-12 12:20:55 at HEAD f9afce8b51 plus the module and its root line
+CB_RC=0
+37140:✔ [10554/10556] Built Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D (31s)
+37141:✔ [10555/10556] Built Aperanton (23s)
+37142:Build completed successfully (10556 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 102 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

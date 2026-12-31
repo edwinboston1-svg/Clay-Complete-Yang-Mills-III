@@ -1,0 +1,129 @@
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.diagSite' does not depend on any axioms
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.diagSite_injective' depends on axioms: [propext]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.normSq_diagSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.pim_diagSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.forall_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.fr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.dv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.lam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.lam_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.fr_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sum_dv_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sum_sg_dv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.rotEntry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sum_dv_sg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.tendsto_entry_diagSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.tendsto_rotEntry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.lineNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.lineNum_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.lineNum_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.lineNum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.lineNum_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.exists_line_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.diagNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.cycleSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sum_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.threeCycles_diagNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sum_four_diagNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sum_pair_diagNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.abs_four_clusters_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.abs_two_clusters_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.diagHeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.diagHeight_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.abs_diagHeight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.cycleSum_lineNum_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sum_rows_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sum_rows_four_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sum_rows_abs_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.exists_diagonal_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.twoWeights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sum_two_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.sum_twoWeights_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeCyclesOfFourCubesOnTheMainDiagonalArePositiveForEveryWeightOfThePlanes4D.exists_diagonal_floor_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

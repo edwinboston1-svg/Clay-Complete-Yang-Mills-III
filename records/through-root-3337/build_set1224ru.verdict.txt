@@ -1,0 +1,8 @@
+the set 1224ru: built with 6 other module(s) by one lake build of 2026-12-27, landed at HEAD e06049d4fb (build_1227b.out)
+CB_RC=0 (lake build of 7 targets)
+18197:✔ [10555/10562] Built Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D (35s)
+18203:Build completed successfully (10568 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (joined run): s22a OK errors=1 type mismatches=1 in the forged theorem=true warnings=0 notes=0, LEAN_RC=1
+a root file with the lines of all 7 built modules (2925 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.1227b.out); roots of HEAD left out because they have no compiled file here: 0 
+FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D: probe LEAN_RC=0, 28 questions, 28 answers, 27 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

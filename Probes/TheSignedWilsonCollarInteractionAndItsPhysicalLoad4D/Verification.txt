@@ -1,0 +1,10 @@
+Aperanton.TheSignedWilsonCollarInteractionAndItsPhysicalLoad4D
+Checked 2026-12-27T08:48:58-05:00 using LEAN_NUM_THREADS=1
+Built both modules with lake build. No warning naming either new module.
+Elaborated the committed root with both imports and the declaration probes appended.
+Checked 92 declarations, 1 free of axioms and 91 limited to propext, Classical.choice, Quot.sound.
+Negative control. Reversing the interaction sign of record_31b gave a type mismatch.
+The scalar ceiling holds for all trial weights. A uniform floor on actual damping has not been shown.
+Module blob c5af9164011bf2def7159a10b2b045e99d304e8d
+Base root blob 242c01ef10934a4021f5b10284bcb079874e5777
+Checked root blob a5a309afe1c99c6df3b10625ed2dbd9b525669f4

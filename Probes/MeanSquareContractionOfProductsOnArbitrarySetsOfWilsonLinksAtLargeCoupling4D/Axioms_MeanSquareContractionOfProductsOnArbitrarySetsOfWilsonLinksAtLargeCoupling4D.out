@@ -1,0 +1,3 @@
+'Aperanton.WilsonConditionalResponse.arbitrary_link_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonConditionalResponse.arbitrary_link_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

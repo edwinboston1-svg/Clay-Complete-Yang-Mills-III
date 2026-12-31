@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelGlaserBoostAndOPE4D/MultiChannelGlaserBoostAndOPE4DForged1.lean:75:4: error: Application type mismatch: The argument
+  hN_bad
+has type
+  ∀ (_m : ℕ), 0 < 3
+but is expected to have type
+  ∀ (m : ℕ), Even 3
+in the application
+  mcOffDiagOSHyp_of_asymptotic_cellRefl0 (fun x => 3) hN_bad
+LEAN_RC=1

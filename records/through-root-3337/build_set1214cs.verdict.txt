@@ -1,0 +1,8 @@
+the set 1214cs: the root build of 2026-12-15 13:26:24 at HEAD 852a9fb036 plus the modules and their root lines
+CB_RC=0
+37037:✔ [10634/10635] Built Aperanton (23s)
+37038:Build completed successfully (10635 jobs).
+error lines in the build: 0
+root 1342, CurvedBlockHessianCubicControlAndLocalBoxStability4D: 36946:✔ [10139/10635] Built Aperanton.CurvedBlockHessianCubicControlAndLocalBoxStability4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

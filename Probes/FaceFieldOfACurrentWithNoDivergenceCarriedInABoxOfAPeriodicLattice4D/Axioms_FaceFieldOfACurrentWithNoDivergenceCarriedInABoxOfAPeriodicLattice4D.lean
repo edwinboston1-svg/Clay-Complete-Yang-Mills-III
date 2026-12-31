@@ -1,0 +1,25 @@
+import Aperanton.FaceFieldOfACurrentWithNoDivergenceCarriedInABoxOfAPeriodicLattice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.readAt
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.cutAt
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.Carried
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.cutAt_supported
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.fieldStrength_readAt
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.red_add_inj
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.cutAt_eq
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.div_cutAt
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.sum_box_eq
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.sum_cutAt_mul_readAt
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.sum_cutAt_sq
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.sq_pair_le_curl
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.inner_real
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.le_of_sq_le_mul
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.pairLink
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.boxCurl
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.boxCurl_apply
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.sum_boxFaces
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.sum_inner_pairLink
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.sum_inner_boxCurl
+#print axioms Aperanton.FaceFieldOfACurrentCarriedInABox4D.exists_face_field

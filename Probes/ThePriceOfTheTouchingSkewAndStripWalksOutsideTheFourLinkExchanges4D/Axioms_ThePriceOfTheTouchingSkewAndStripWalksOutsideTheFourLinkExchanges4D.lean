@@ -1,0 +1,5 @@
+import Aperanton.ThePriceOfTheTouchingSkewAndStripWalksOutsideTheFourLinkExchanges4D
+#print axioms Aperanton.WilsonHaarContraction4D.TouchingPrice.table
+#print axioms Aperanton.WilsonHaarContraction4D.TouchingPrice.paid
+#print axioms Aperanton.WilsonHaarContraction4D.TouchingPrice.row
+#print axioms Aperanton.WilsonHaarContraction4D.TouchingPrice.forward

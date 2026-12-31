@@ -1,0 +1,7 @@
+the set 1222xa: the build of the module of 2026-12-22 11:02:12 at HEAD fd5f185494; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D)
+18059:✔ [9868/9868] Built Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D (23s)
+18060:Build completed successfully (9868 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2054 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222xa.out)
+DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D: probe LEAN_RC=0, 14 questions, 14 answers, 14 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

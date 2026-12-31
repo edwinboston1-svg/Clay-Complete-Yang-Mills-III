@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D/IdentityCoverCloverCommutatorAndEvenMidpointTaylor4DForged3.lean:42:22: error: Application type mismatch: The argument
+  hpq_nn
+has type
+  0 ≤ euclidNormSq4 (p - q)
+but is expected to have type
+  euclidNormSq4 (p - q) ≤ ρ ^ 2
+in the application
+  (gball_cellLip_of_torusL1Dist_physGrad G hs β).left ha hρ hpq_nn
+LEAN_RC=1

@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D/SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4DForged3.lean:42:90: error: Application type mismatch: The argument
+  hU_bad
+has type
+  ∀ (B : ℝ),
+    ∃ β,
+      B ≤ β ∧
+        ∃ L_side,
+          0 < L_side ∧
+            swapDefect4D (SUNGroup N) (sunIsCompactConnectedSimpleLieGroup N hN).carrier.wilsonPlaq β L_side ≤ 1 / 40
+but is expected to have type
+  UnboundedCold.UnboundedCold (swapDefect4D (SUNGroup N) (sunIsCompactConnectedSimpleLieGroup N hN).carrier.wilsonPlaq)
+in the application
+  groundedYangMills4D_of_unboundedCold_and_spanningCutSet_layer2A (sunIsCompactConnectedSimpleLieGroup N hN)
+    (sunFaithfulGaugeCarrier N hN).faithful hℓ hU_bad
+LEAN_RC=1

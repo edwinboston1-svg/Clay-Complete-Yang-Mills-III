@@ -1,0 +1,8 @@
+ConnectedSignedPairEstimateInTheWilsonHessian4D. start 2026-12-26 03:50:54 at 0022a15fa1
+CB_RC=0 (lake build Aperanton.ConnectedSignedPairEstimateInTheWilsonHessian4D)
+✔ [10396/10396] Built Aperanton.ConnectedSignedPairEstimateInTheWilsonHessian4D (18s)
+Build completed successfully (10396 jobs).
+2744 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs41.out)
+Axiom probe LEAN_RC=0. 4 answers. 4 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs41.fg.lean.
+SHA256 0fc7caeb9a6e440cf7b2af52e42d1b69c30a2240e5153887be5064fc9ffef72e

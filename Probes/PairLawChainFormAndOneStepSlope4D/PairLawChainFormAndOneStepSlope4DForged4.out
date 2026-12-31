@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/exothen2/unify/pcf/probes/PairLawChainFormAndOneStepSlope4DForged4.lean:13:2: error: Type mismatch
+  chain_rate_add_le hκ ha ?m.58 ?m.59
+has type
+  ?m.57 ≤ κ * (?m.55 - 1) → ?m.56 + ?m.57 ≤ κ * (a * ?m.55 - 1)
+but is expected to have type
+  ρ₁ + ρ₂ ≤ κ * (a * b - 1)
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/exothen2/unify/pcf/probes/PairLawChainFormAndOneStepSlope4DForged4.lean:13:29: error: Application type mismatch: The argument
+  h₂
+has type
+  ρ₂ ≤ κ * (b - 1)
+but is expected to have type
+  ?m.56 ≤ κ * (a - 1)
+in the application
+  chain_rate_add_le hκ ha ?m.58 h₂
+LEAN_RC=1

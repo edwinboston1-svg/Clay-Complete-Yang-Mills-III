@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IteratedSchurClusterAndCutoffComparison4D/IteratedSchurClusterAndCutoffComparison4DForged4.lean:42:67: error: Application type mismatch: The argument
+  hsl_bad
+has type
+  faithfulOneLoopSlope F * δ ≤ 4
+but is expected to have type
+  faithfulOneLoopSlope F * δ < 4
+in the application
+  twoLoop_global_union_diverges_of_slope_mul_lt_four.left F N₀ hβc hδ_nn hsl_bad
+LEAN_RC=1

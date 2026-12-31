@@ -1,0 +1,7 @@
+'Aperanton.WeightedContractionOfTheCentredReading4D.sum_block_centredAdjR_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedContractionOfTheCentredReading4D.sum_weight_centredReadR_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

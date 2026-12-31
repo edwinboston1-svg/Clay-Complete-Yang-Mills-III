@@ -1,0 +1,8 @@
+the set 1220t129: the root build of 2026-12-20 19:09:16 at HEAD 43c8ec0ab0 plus the module and its root line
+CB_RC=0
+37105:✔ [11141/11142] Built Aperanton (17s)
+37106:Build completed successfully (11142 jobs).
+error lines in the build: 0
+root 1849, AbsorptionOfTheCubicWilsonErrorOnTheHarmonicAverage4D: 37104:✔ [11140/11142] Built Aperanton.AbsorptionOfTheCubicWilsonErrorOnTheHarmonicAverage4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

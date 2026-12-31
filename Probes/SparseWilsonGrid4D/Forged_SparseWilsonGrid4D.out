@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SparseWilsonGrid4D/Forged_SparseWilsonGrid4D.lean:33:35: error: Application type mismatch: The argument
+  hlim
+has type
+  Tendsto (minimumCost F M b ε q) atTop (𝓝 1)
+but is expected to have type
+  Tendsto (minimumCost F M b ε q) atTop (𝓝 0)
+in the application
+  schedule_of_minimum F M hb hε hq hlim
+LEAN_RC=1

@@ -1,0 +1,22 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AxisSwapSymmetryGapAndKlineGradedKPDischarge4D/AxisSwapSymmetryGapAndKlineGradedKPDischarge4DForged5.lean:40:86: error: Application type mismatch: The argument
+  hslope_bent
+has type
+  ∀ (k : ℕ) (β : ℝ),
+    β_floor ≤ β →
+      lastColdOf (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) (2 ^ k * (32 * M₀)) ≤ β →
+        swapDefect4D (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq β (2 ^ k * (32 * M₀)) ≤
+            1 / 80 →
+          defectSlope (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq β (2 ^ k * (32 * M₀)) ≤
+            C β * (↑k + 1)
+but is expected to have type
+  ∀ (k : ℕ) (β : ℝ),
+    β_floor ≤ β →
+      lastColdOf (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯) (2 ^ k * (32 * M₀)) ≤ β →
+        swapDefect4D (SUNGroup 2) (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq β (2 ^ k * (32 * M₀)) ≤
+            1 / 75 →
+          defectSlope (sunIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.wilsonPlaq β (2 ^ k * (32 * M₀)) ≤
+            C β * (↑k + 1)
+in the application
+  unboundedCold_of_linear_slopes_above_coldPair_and_su2_logConcave.left (SUNGroup 2)
+    (sunIsCompactConnectedSimpleLieGroup 2 (Nat.le_refl 2)) hM₀ hβ_fl hcold_fl hC_bdd hslope_bent
+LEAN_RC=1

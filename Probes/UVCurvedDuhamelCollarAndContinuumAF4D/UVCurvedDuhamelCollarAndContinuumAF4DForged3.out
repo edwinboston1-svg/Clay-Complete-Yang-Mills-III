@@ -1,0 +1,59 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedDuhamelCollarAndContinuumAF4D/UVCurvedDuhamelCollarAndContinuumAF4DForged3.lean:52:12: error: Application type mismatch: The argument
+  hcoarse_bad
+has type
+  ∀ (ε : ℝ),
+    0 < ε →
+      ∃ r₀,
+        0 < r₀ ∧
+          ∀ (r : ℝ),
+            0 < r →
+              r ≤ r₀ →
+                ∀ {δ : ℝ},
+                  0 < δ →
+                    8 * δ ≤ r →
+                      ∀ᶠ (m : ℕ) in atTop,
+                        0 ≤ m →
+                          ∀ (x : SpacetimeN 2),
+                            euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                              euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                                let Nc_m := cube4 (uvCoarseSide 1 id 0 m);
+                                let φ_coarse :=
+                                  faithfulRescaledCubeField F_sc (canonicalCubeScale F_sc.c_R (twoLoopSpacing 1 1) m) 1
+                                    (scaleBox4D (m - 0) Nc_m);
+                                r ^ 8 * Real.log (1 / r) ^ 2 *
+                                    |iterCoarseSiteCorr SU2Group F_sc.wilsonPlaq (fun x ↦ 8) 1 Nc_m (m - 0)
+                                          (twoLoopSpacing 1 1 m) φ_coarse 2 x -
+                                        twoPointRadialAF
+                                          (cAFCube 2 F_sc.c_R (simpleLieDim su2IsCompactConnectedSimpleLieGroup))
+                                          (euclidNorm4 (x 0 - x 1))| ≤
+                                  ε
+but is expected to have type
+  ∀ (ε : ℝ),
+    0 < ε →
+      ∃ r₀,
+        0 < r₀ ∧
+          ∀ (r : ℝ),
+            0 < r →
+              r ≤ r₀ →
+                ∀ {δ : ℝ},
+                  0 < δ →
+                    4 * δ ≤ r →
+                      ∀ᶠ (m : ℕ) in atTop,
+                        0 ≤ m →
+                          ∀ (x : SpacetimeN 2),
+                            euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                              euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                                let Nc_m := cube4 (uvCoarseSide 1 id 0 m);
+                                have φ_coarse :=
+                                  faithfulRescaledCubeField F_sc (canonicalCubeScale F_sc.c_R (twoLoopSpacing 1 1) m) 1
+                                    (scaleBox4D (m - 0) Nc_m);
+                                r ^ 8 * Real.log (1 / r) ^ 2 *
+                                    |iterCoarseSiteCorr SU2Group F_sc.wilsonPlaq (fun x ↦ 8) 1 Nc_m (m - 0)
+                                          (twoLoopSpacing 1 1 m) φ_coarse 2 x -
+                                        twoPointRadialAF
+                                          (cAFCube 2 F_sc.c_R (simpleLieDim su2IsCompactConnectedSimpleLieGroup))
+                                          (euclidNorm4 (x 0 - x 1))| ≤
+                                  ε
+in the application
+  hf1 hcoarse_bad
+LEAN_RC=1

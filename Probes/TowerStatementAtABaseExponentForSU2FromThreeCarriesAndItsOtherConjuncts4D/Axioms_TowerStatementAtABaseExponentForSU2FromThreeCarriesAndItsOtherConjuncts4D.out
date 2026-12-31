@@ -1,0 +1,9 @@
+'Aperanton.TowerStatementOfSU2FromThreeCarries4D.fourKindTunedTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerStatementOfSU2FromThreeCarries4D.RemainingConjunctsOfTheTowerStatementAtScheduleLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerStatementOfSU2FromThreeCarries4D.su2_towerStatementAtBase_of_three_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

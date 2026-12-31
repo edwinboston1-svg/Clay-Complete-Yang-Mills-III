@@ -1,0 +1,36 @@
+import Aperanton.UniformWeightedContractionWithGrowingVisitCountsUnderTheTiltedSU2WilsonLaw4D
+
+#print axioms Aperanton.WilsonTiltedResponse.weighted_pole
+#print axioms Aperanton.WilsonTiltedResponse.tilted_pole
+#print axioms Aperanton.WilsonTiltedResponse.weight_floor
+#print axioms Aperanton.WilsonTiltedResponse.price_nonneg
+#print axioms Aperanton.WilsonTiltedResponse.linkCost_nonneg
+#print axioms Aperanton.WilsonTiltedResponse.price_cont
+#print axioms Aperanton.WilsonTiltedResponse.linkCost_cont
+#print axioms Aperanton.WilsonTiltedResponse.tilted_density
+#print axioms Aperanton.WilsonTiltedResponse.half_tilt
+#print axioms Aperanton.WilsonTiltedResponse.tilt_response
+#print axioms Aperanton.WilsonTiltedResponse.tilt_impact
+#print axioms Aperanton.WilsonTiltedResponse.weightedDerivative_cont
+#print axioms Aperanton.WilsonTiltedResponse.weightedDerivative_bound
+#print axioms Aperanton.WilsonTiltedResponse.tilt_star_point
+#print axioms Aperanton.WilsonTiltedResponse.block_cont
+#print axioms Aperanton.WilsonTiltedResponse.total_cont
+#print axioms Aperanton.WilsonTiltedResponse.block_nonneg
+#print axioms Aperanton.WilsonTiltedResponse.price_sum
+#print axioms Aperanton.WilsonTiltedResponse.mass_pos
+#print axioms Aperanton.WilsonTiltedResponse.price_per_site
+#print axioms Aperanton.WilsonTiltedResponse.avg_mono
+#print axioms Aperanton.WilsonTiltedResponse.avg_mul
+#print axioms Aperanton.WilsonTiltedResponse.avg_one
+#print axioms Aperanton.WilsonTiltedResponse.avg_gibbs
+#print axioms Aperanton.WilsonTiltedResponse.tile_exponential
+#print axioms Aperanton.WilsonTiltedResponse.exp_stars
+#print axioms Aperanton.WilsonTiltedResponse.avg_sum
+#print axioms Aperanton.WilsonTiltedResponse.avg_add_const
+#print axioms Aperanton.WilsonTiltedResponse.allowance_tendsto
+#print axioms Aperanton.WilsonTiltedResponse.weighted_product_rate
+#print axioms Aperanton.WilsonTiltedResponse.gibbs_product_rate
+#print axioms Aperanton.WilsonTiltedResponse.weighted_product
+#print axioms Aperanton.WilsonTiltedResponse.tilt_path_bound
+#print axioms Aperanton.WilsonTiltedResponse.tilt_path_summable

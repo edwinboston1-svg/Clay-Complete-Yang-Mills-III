@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedCosetTwistCovarianceAndSectorSlope4D/PinnedCosetTwistCovarianceAndSectorSlope4DForged4.lean:37:59: error: Application type mismatch: The argument
+  hτ0_bad
+has type
+  τ 0 = τ 0
+but is expected to have type
+  τ 0 = 1
+in the application
+  @abs_sectorMean_zero_sub_ymExpect4D_le_sum_cov SU2Group inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance A inferInstance inferInstance N inferInstance s hs β τ
+    hτ0_bad
+LEAN_RC=1

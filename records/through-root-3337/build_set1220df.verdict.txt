@@ -1,0 +1,7 @@
+the set 1220df: the build of the module of 2026-12-20 21:35:45 at HEAD 770259c090; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.DriftFieldOfTheStepWitnessAtTheMatchedOneLoopCouplingOfSU2AlongTheDoublingSchedule4D)
+18120:✔ [10185/10185] Built Aperanton.DriftFieldOfTheStepWitnessAtTheMatchedOneLoopCouplingOfSU2AlongTheDoublingSchedule4D (117s)
+18121:Build completed successfully (10185 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 1882 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1220df.out)
+DriftFieldOfTheStepWitnessAtTheMatchedOneLoopCouplingOfSU2AlongTheDoublingSchedule4D: probe LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

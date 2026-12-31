@@ -1,0 +1,10 @@
+import Aperanton.TheSignedDifferenceOfTheThreeNewSidesFromTheHeldWilsonBond4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.HeldDifference.shifted_pairing
+#print axioms Aperanton.WilsonHaarContraction4D.HeldDifference.shorter
+#print axioms Aperanton.WilsonHaarContraction4D.HeldDifference.shifted_exp
+#print axioms Aperanton.WilsonHaarContraction4D.HeldDifference.shifted_polynomial
+#print axioms Aperanton.WilsonHaarContraction4D.HeldDifference.remainder
+#print axioms Aperanton.WilsonHaarContraction4D.HeldDifference.residual_energy
+#print axioms Aperanton.WilsonHaarContraction4D.HeldDifference.covariance_difference
+#print axioms Aperanton.WilsonHaarContraction4D.HeldDifference.deviation

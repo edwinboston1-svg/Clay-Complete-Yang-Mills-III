@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FarGeometryCorrelatorClayWeld4D/FarGeometryCorrelatorClayWeld4DForged5.lean:91:24: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      FreeScheduleLayer3BAtLatticeLimitHyp E_ope L F_faith (twoLoopTorusSide M₀ K) (twoLoopSpacing ℓ_conf M₀)
+        (dyadicLastColdSchedule G L M₀) (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀))
+        (Real.log (20 / 19) / ℓ_conf)
+but is expected to have type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      FreeScheduleLayer3BAtLatticeLimitHyp (?m.203 F_faith hℓ x✝ hU hfg hbad) L F_faith (twoLoopTorusSide M₀ K)
+        (twoLoopSpacing ℓ_conf M₀) (dyadicLastColdSchedule G L M₀)
+        (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀)) (Real.log (20 / 17) / ℓ_conf)
+in the application
+  h F_faith hℓ hU hfg hbad
+LEAN_RC=1

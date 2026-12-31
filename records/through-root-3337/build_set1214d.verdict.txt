@@ -1,0 +1,11 @@
+the set 1214d: the root build of 2026-12-14 03:24:57 at HEAD 883603d223 plus the modules and their root lines
+CB_RC=0
+37033:✔ [10599/10600] Built Aperanton (19s)
+37034:Build completed successfully (10600 jobs).
+error lines in the build: 0
+root 1306, SingleStepCurvedSaddleAndClusterPushforward4D: 36941:✔ [10116/10600] Built Aperanton.SingleStepCurvedSaddleAndClusterPushforward4D (37s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1307, DyadicWrappingMonotonicityAndPolymerReblockStep4D: 37032:✔ [10178/10600] Built Aperanton.DyadicWrappingMonotonicityAndPolymerReblockStep4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

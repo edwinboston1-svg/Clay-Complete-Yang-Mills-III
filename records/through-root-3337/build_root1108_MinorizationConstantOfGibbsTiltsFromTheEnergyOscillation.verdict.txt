@@ -1,0 +1,8 @@
+root 1108, MinorizationConstantOfGibbsTiltsFromTheEnergyOscillation: the root build of 2026-12-10 17:27:13 at HEAD b4825f19de plus the module and its root line
+CB_RC=0
+37140:✔ [10399/10401] Built Aperanton.MinorizationConstantOfGibbsTiltsFromTheEnergyOscillation (18s)
+37141:✔ [10400/10401] Built Aperanton (20s)
+37142:Build completed successfully (10401 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 4 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

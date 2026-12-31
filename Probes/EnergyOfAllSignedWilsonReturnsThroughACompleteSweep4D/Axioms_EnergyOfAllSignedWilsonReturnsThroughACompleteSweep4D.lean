@@ -1,0 +1,6 @@
+import Aperanton.EnergyOfAllSignedWilsonReturnsThroughACompleteSweep4D
+
+#print axioms Aperanton.WilsonReturnEnergy.once
+#print axioms Aperanton.WilsonReturnEnergy.all_returns
+#print axioms Aperanton.WilsonReturnEnergy.energy
+#print axioms Aperanton.WilsonReturnEnergy.uniform_in_rounds

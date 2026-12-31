@@ -1,0 +1,8 @@
+the set 1221t189: the root build of 2026-12-21 00:37:35 at HEAD 5ec47f23f8 plus the module and its root line
+CB_RC=0
+37105:✔ [11224/11225] Built Aperanton (18s)
+37106:Build completed successfully (11225 jobs).
+error lines in the build: 0
+root 1932, AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D: 37104:✔ [11223/11225] Built Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 57 questions, 57 answers, 57 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

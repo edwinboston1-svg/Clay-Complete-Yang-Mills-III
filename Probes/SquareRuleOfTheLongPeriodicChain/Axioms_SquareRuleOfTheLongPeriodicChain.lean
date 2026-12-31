@@ -1,0 +1,17 @@
+import Aperanton.SquareRuleOfTheLongPeriodicChain
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.pow_apply_eq_sum
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.pow_apply_nonneg
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.pow_diag_pos
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.trace_pow_pos
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.slice_share_sum
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.ratio_sum_tendsto
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.perron_basis_eq
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.perron_basis_sq
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.perron_basis_dot_sq
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.pow_diag_div_trace_tendsto
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.slice_expectation_tendsto
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.dot_pow_mulVec_eq_sum
+#print axioms Aperanton.SquareRuleOfTheLongPeriodicChain.quadratic_pow_div_tendsto

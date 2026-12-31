@@ -1,0 +1,8 @@
+the set 1221wtrial: the root build of 2026-12-21 02:23:21 -05:00 at HEAD 51f18fc473 plus the module and its root line
+CB_RC=0
+✔ [11243/11244] Built Aperanton (27s)
+Build completed successfully (11244 jobs).
+error lines in the build: 0
+root 1951, OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D: ✔ [10505/10505] Built Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D (28s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 51 questions, 51 answers, 51 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

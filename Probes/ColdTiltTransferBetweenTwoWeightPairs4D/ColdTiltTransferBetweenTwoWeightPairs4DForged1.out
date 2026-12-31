@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdTiltTransferBetweenTwoWeightPairs4D/ColdTiltTransferBetweenTwoWeightPairs4DForged1.lean:24:61: error: Application type mismatch: The argument
+  hgap
+has type
+  logPairDefect G Sh Sf + ε ≤ bar
+but is expected to have type
+  logPairDefect G Sh Sf + ε < bar
+in the application
+  logPairDefect_le_of_tiltSlope_at_cold G hSh hRh hSf hRf hε hgap
+LEAN_RC=1

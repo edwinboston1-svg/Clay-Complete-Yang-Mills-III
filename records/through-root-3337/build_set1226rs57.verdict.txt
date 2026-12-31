@@ -1,0 +1,8 @@
+TheCubicUpperBoundOnColdCouplingsAndTheWilsonActionJump4D. start 2026-12-26 07:21:37 at a62826fd00
+CB_RC=0 (lake build Aperanton.TheCubicUpperBoundOnColdCouplingsAndTheWilsonActionJump4D)
+✔ [10590/10590] Built Aperanton.TheCubicUpperBoundOnColdCouplingsAndTheWilsonActionJump4D (30s)
+Build completed successfully (10590 jobs).
+2779 registered imports within combined check of 2779. LEAN_RC=0 (rootcheck.set1226rs57.out)
+Axiom probe LEAN_RC=0. 11 answers. 11 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs57.fg.lean in combined control file.
+SHA256 b23a6901874c6761e3b2e32b961d780db84b5fb3dd111ee4e75bb991b1fd6439

@@ -1,0 +1,23 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientMonopoleAndTwistDecoupling4D/QuotientMonopoleAndTwistDecoupling4DForged2.lean:65:66: error: Application type mismatch: The argument
+  hoffB_bad
+has type
+  ∀ (k : ℕ) {δ : ℝ},
+    0 < δ →
+      ∀ᶠ (m : ℕ) in atTop,
+        ∀ y ∈ offDiagShell4D k δ,
+          y ∈ ballN k (↑(N_lat m) * a_lat m / 4) →
+            |siteCorr.{u_2} L.carrier.wilsonPlaq (β_G m) (cube4 (N_lat m)) (a_lat m)
+                  (rescaledCubeField L.carrier (Z_G m) (β_G m) (cube4 (N_lat m))) k y| ≤
+              C₀_sc ^ k * ↑k.factorial ^ 2 * (1 + δ ^ (-(4 * ↑k + 3)))
+but is expected to have type
+  ∀ (k : ℕ) {δ : ℝ},
+    0 < δ →
+      ∀ᶠ (m : ℕ) in atTop,
+        ∀ y ∈ offDiagShell4D k δ,
+          y ∈ ballN k (↑(N_lat m) * a_lat m / 4) →
+            |siteCorr.{u_1} F_sc.wilsonPlaq (β_sc m) (cube4 (N_lat m)) (a_lat m)
+                  (faithfulRescaledCubeField F_sc (Z_sc m) (β_sc m) (cube4 (N_lat m))) k y| ≤
+              C₀_sc ^ k * ↑k.factorial ^ 2 * (1 + δ ^ (-(4 * ↑k + 3)))
+in the application
+  quotient_hoffB_and_schwinger_of_cover_and_siteCorr_diff F_sc L N_lat a_lat hIR β_G Z_G β_sc Z_sc hC₀_sc hoffB_bad
+LEAN_RC=1

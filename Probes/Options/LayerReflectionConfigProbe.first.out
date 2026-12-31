@@ -1,0 +1,7 @@
+Probes/Options/LayerReflectionConfigProbe.lean:72:6: warning: Unused tactic linter: `change
+  s (plaquetteHolonomy4D (gaugeTransform4D g U) p) = s (plaquetteHolonomy4D U p)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Aperanton.Probes.LayerReflectionConfig.k71a' depends on axioms: [propext, Quot.sound]
+'Aperanton.Probes.LayerReflectionConfig.k71b' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

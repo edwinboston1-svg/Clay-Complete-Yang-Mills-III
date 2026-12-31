@@ -1,0 +1,8 @@
+the set 1221whd: the root build of 2026-12-21 01:28:47 -05:00 at HEAD 7542f4e156 plus the module and its root line
+CB_RC=0
+✔ [11233/11234] Built Aperanton (23s)
+Build completed successfully (11234 jobs).
+error lines in the build: 0
+root 1941, SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D: ✔ [10501/10501] Built Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D (31s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 50 questions, 50 answers, 50 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

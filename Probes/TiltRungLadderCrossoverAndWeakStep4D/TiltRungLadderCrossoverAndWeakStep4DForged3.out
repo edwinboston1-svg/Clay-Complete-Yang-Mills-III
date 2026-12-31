@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TiltRungLadderCrossoverAndWeakStep4D/TiltRungLadderCrossoverAndWeakStep4DForged3.lean:25:4: error: Application type mismatch: The argument
+  le_refl 0
+has type
+  0 ≤ 0
+but is expected to have type
+  0 < 0
+in the application
+  unboundedCold_of_tiltLadder_and_weak_rungs G C b hb hcold J hX (le_refl 0)
+LEAN_RC=1

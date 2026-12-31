@@ -1,0 +1,16 @@
+'Aperanton.ThirdStatementAlongFlooredReadSchedules4D.eventually_linear_floor_of_twoLoop_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdStatementAlongFlooredReadSchedules4D.coldReadSchedule_tendsto_and_linear_floor_of_uvSandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdStatementAlongFlooredReadSchedules4D.along_read_schedules_of_along_floored_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdStatementAlongFlooredReadSchedules4D.clayComplete4D_of_uvSandwich_and_named_statements_along_floored_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdStatementAlongFlooredReadSchedules4D.trajCondExpect_eq_self_of_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

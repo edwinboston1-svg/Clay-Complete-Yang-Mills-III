@@ -1,0 +1,11 @@
+the set 1214fk: the root build of 2026-12-17 02:22:41 at HEAD bb0b42d27a plus the modules and their root lines
+CB_RC=0
+37106:✔ [10742/10743] Built Aperanton (27s)
+37107:Build completed successfully (10743 jobs).
+error lines in the build: 0
+root 1449, ComparisonStepAtPulledBackConfigurations4D: 37105:✔ [10741/10743] Built Aperanton.ComparisonStepAtPulledBackConfigurations4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1450, ComparisonStepFromTheMeansOfTheLogarithmOfTheRatio4D: 37104:✔ [10737/10743] Built Aperanton.ComparisonStepFromTheMeansOfTheLogarithmOfTheRatio4D (33s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,7 @@
+the set 1224gd: the build of the module of 2026-12-25 15:02:44 at HEAD 4033b039f2; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungForSymbolsAtPositiveTimes4D)
+18175:✔ [10415/10415] Built Aperanton.TermOfTheTopLevelOfTheThreeNumbersOfARungForSymbolsAtPositiveTimes4D (23s)
+18176:Build completed successfully (10415 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2625 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224gd.out)
+TermOfTheTopLevelOfTheThreeNumbersOfARungForSymbolsAtPositiveTimes4D: probe LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

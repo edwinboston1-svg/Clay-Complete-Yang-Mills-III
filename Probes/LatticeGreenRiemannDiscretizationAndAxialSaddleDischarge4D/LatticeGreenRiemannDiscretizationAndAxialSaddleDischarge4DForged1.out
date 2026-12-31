@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D/LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4DForged1.lean:42:46: error: Application type mismatch: The argument
+  hglobal
+has type
+  ∀ (g₀ : SUNGroup 2) (U : Link4D (cube4 4) → SUNGroup 2),
+    su2F.wilsonPlaq (gaugeTransform4D (fun x ↦ g₀) U (0, 3)) = su2F.wilsonPlaq (U (0, 3))
+but is expected to have type
+  ∀ (g : Site4D (cube4 4) → SUNGroup 2) (U : Link4D (cube4 4) → SUNGroup 2),
+    su2F.wilsonPlaq (gaugeTransform4D g U (0, 3)) = su2F.wilsonPlaq (U (0, 3))
+in the application
+  (ymExpect4D_and_smallField_axialGauge_ball_enclosure su2F 0).left 1 2 hglobal
+LEAN_RC=1

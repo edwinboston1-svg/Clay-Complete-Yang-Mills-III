@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D/SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4DForged1.lean:45:2: error: Type mismatch
+  (direct_bar45_to_sixteen_cold80_of_base700_and_error su3IsCompactConnectedSimpleLieGroup.carrier 13 r₀ M₀ β b_stop m
+      hbase hdesc hm).right
+has type
+  swapDefect4D SU3Group su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (16 * (13 ^ r₀ * M₀)) ≤ 1 / 80
+but is expected to have type
+  swapDefect4D SU3Group su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (13 ^ r₀ * M₀) ≤ 1 / 80
+LEAN_RC=1

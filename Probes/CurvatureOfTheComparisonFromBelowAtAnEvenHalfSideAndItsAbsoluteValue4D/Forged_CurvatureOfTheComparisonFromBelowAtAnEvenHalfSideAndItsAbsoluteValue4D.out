@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvatureOfTheComparisonFromBelowAtAnEvenHalfSideAndItsAbsoluteValue4D/Forged_CurvatureOfTheComparisonFromBelowAtAnEvenHalfSideAndItsAbsoluteValue4D.lean:29:43: error: Application type mismatch: The last
+  hN
+argument has type
+  4 ≤ N
+but is expected to have type
+  Even N
+in the application
+  @abs_defectCurvature_le_of_le G inst✝¹⁰ inst✝⁹ ?m.170 ?m.171 ?m.172 ?m.173 ?m.174 ?m.175 d R β hβ N ?m.178 ?m.179
+    ?m.180 hN hN
+LEAN_RC=1

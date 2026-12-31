@@ -1,0 +1,35 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BallConditionalJensenAndAllOrderMoments4D/BallConditionalJensenAndAllOrderMoments4DForged4.lean:59:62: error: Application type mismatch: The argument
+  hκ_bad
+has type
+  ∀ (k : ℕ),
+    2 ≤ k →
+      ∃ C_span,
+        ∀ᶠ (m : ℕ) in atTop,
+          ∀ (R : ℕ),
+            2 ≤ R →
+              ↑R * twoLoopSpacing ℓ_conf M₀ m ≤ δ_uv / 16 →
+                (ymExpect4D G F.wilsonPlaq (β_lat m) (cube4 (twoLoopTorusSide M₀ K m)) fun U ↦
+                    |ballCondExpect G F.wilsonPlaq (β_lat m) (twoLoopTorusSide M₀ K m) R 0
+                            (plaqCubeCellField F.wilsonPlaq 0) U -
+                          fieldMean F.wilsonPlaq (β_lat m) (cube4 (twoLoopTorusSide M₀ K m))
+                            (plaqCubeCellField F.wilsonPlaq)| ^
+                      k) ≤
+                  (F.c_R * C_ann) ^ k * ↑k.factorial * (↑R)⁻¹ ^ (4 * k) + C_span * Real.exp (-(kappaBanachUV * ↑R))
+but is expected to have type
+  ∀ (k : ℕ),
+    2 ≤ k →
+      ∃ C_span,
+        ∀ᶠ (m : ℕ) in atTop,
+          ∀ (R : ℕ),
+            1 ≤ R →
+              ↑R * twoLoopSpacing ℓ_conf M₀ m ≤ δ_uv / 16 →
+                (ymExpect4D G F.wilsonPlaq (β_lat m) (cube4 (twoLoopTorusSide M₀ K m)) fun U ↦
+                    |ballCondExpect G F.wilsonPlaq (β_lat m) (twoLoopTorusSide M₀ K m) R 0
+                            (plaqCubeCellField F.wilsonPlaq 0) U -
+                          fieldMean F.wilsonPlaq (β_lat m) (cube4 (twoLoopTorusSide M₀ K m))
+                            (plaqCubeCellField F.wilsonPlaq)| ^
+                      k) ≤
+                  (F.c_R * C_ann) ^ k * ↑k.factorial * (↑R)⁻¹ ^ (4 * k) + C_span * Real.exp (-(kappaBanachUV * ↑R))
+in the application
+  faithful_annulusMoments_of_ballCondExpect_moments F K β_lat hκ_bad
+LEAN_RC=1

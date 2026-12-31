@@ -1,0 +1,8 @@
+root 1070, StapledKernelIsCovariantUnderTheAxisPermutations4D: the root build of 2026-12-10 10:52:11 at HEAD b6dcc4c809 plus the module and its root line
+CB_RC=0
+37140:✔ [10361/10363] Built Aperanton.StapledKernelIsCovariantUnderTheAxisPermutations4D (24s)
+37141:✔ [10362/10363] Built Aperanton (27s)
+37142:Build completed successfully (10363 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 7 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

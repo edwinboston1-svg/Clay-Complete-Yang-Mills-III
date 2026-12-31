@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GlobalAllArityTubePolyBound4D/GlobalAllArityTubePolyBound4DForged1.lean:22:39: error: Application type mismatch: The argument
+  hlam
+has type
+  0 ≤ lam
+but is expected to have type
+  0 < lam
+in the application
+  dilateWordSystem_coneDecay S V hcone hlam
+LEAN_RC=1

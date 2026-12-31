@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulTwoLoopScheduleAndStaggeredSchur4D/FaithfulTwoLoopScheduleAndStaggeredSchur4DForged2.lean:25:75: error: Application type mismatch: The argument
+  hβc_bad
+has type
+  faithfulOneLoopSlope (sunFaithfulGaugeCarrier 2 ⋯) ≤ β_cross
+but is expected to have type
+  2 * faithfulOneLoopSlope (sunFaithfulGaugeCarrier 2 ⋯) ≤ β_cross
+in the application
+  faithfulTwoLoop_step_drift_telescope (sunFaithfulGaugeCarrier 2 le_rfl) hβc_bad
+LEAN_RC=1

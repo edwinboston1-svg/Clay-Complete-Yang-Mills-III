@@ -1,0 +1,3 @@
+import Aperanton.OnlyTwoFaceStripsRemainInTheSixBySixWilsonContactWindow4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindBand.strip_only
+#print axioms Aperanton.WilsonHaarContraction4D.WindBand.exact_six

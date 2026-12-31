@@ -1,0 +1,55 @@
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.chain_rise_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.pow_rise_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.oneParam_rise_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.abs_stapledLinkAct_pair_right_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.stapled_integratedSlice_secondDifference_le_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.exists_isMin_stapled_integratedSlice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.exists_isMin_stapled_integratedSlice_pow_rise_le_of_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.exists_isMin_stapled_integratedSlice_pow_rise_le_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.exists_isMin_stapled_integratedSlice_oneParam_rise_le_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.ymExpect4D_stapledBlockKer_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.continuous_ymExpect4D_stapledBlockKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.integral_ymExpect4D_stapledBlockKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.stapled_integratedSlice_isMin_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.exists_isMin_stapled_integratedSlice_oneParam_density_ge_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.exists_isMin_stapled_integratedSlice_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.stapled_integratedSlice_link_secondDifference_le_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.exists_isMin_stapled_integratedSlice_link_oneParam_rise_le_of_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.exists_isMin_stapled_integratedSlice_link_oneParam_rise_le_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

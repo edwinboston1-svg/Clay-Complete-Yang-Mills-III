@@ -1,0 +1,8 @@
+the set 1221t154: the root build of 2026-12-20 21:41:40 at HEAD 5cfa54a7bf plus the module and its root line
+CB_RC=0
+37105:✔ [11176/11177] Built Aperanton (18s)
+37106:Build completed successfully (11177 jobs).
+error lines in the build: 0
+root 1884, TheLocalPlaquetteCostOfACollapsingWilsonStar4D: 37104:✔ [11175/11177] Built Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 29 questions, 29 answers, 29 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

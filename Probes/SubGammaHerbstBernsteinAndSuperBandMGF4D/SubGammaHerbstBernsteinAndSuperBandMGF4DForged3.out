@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubGammaHerbstBernsteinAndSuperBandMGF4D/SubGammaHerbstBernsteinAndSuperBandMGF4DForged3.lean:31:86: error: Application type mismatch: The argument
+  hr_bad
+has type
+  M / 4 ≤ r
+but is expected to have type
+  M / 2 ≤ r
+in the application
+  ballCondExpect_eq_ymExpect4D_of_div_two_le SU2Group hs β hr_bad
+LEAN_RC=1

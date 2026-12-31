@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IntegratedTwoCutoffAndExponent4D/IntegratedTwoCutoffAndExponent4DForged4.lean:23:2: error: Type mismatch
+  integratedTwoCutoff_exponent_and_signedCover_foils.left
+has type
+  ¬∃ ρ, 0 ≤ ρ ∧ 3 / 2 < 1 + ρ ∧ 4 * ρ < 2
+but is expected to have type
+  ∃ ρ, 0 ≤ ρ ∧ 3 / 2 < 1 + ρ ∧ 4 * ρ < 2
+LEAN_RC=1

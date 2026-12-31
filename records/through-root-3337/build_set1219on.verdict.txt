@@ -1,0 +1,8 @@
+the set 1219on: the root build of 2026-12-19 22:59:02 at HEAD 314642c709 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10877/10878] Built Aperanton (21s)
+37106:Build completed successfully (10878 jobs).
+error lines in the build: 0
+root 1585, OperatorNormOfMatricesIsALevelNormOfTheGaussianTower4D: 37072:✔ [10412/10878] Built Aperanton.OperatorNormOfMatricesIsALevelNormOfTheGaussianTower4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

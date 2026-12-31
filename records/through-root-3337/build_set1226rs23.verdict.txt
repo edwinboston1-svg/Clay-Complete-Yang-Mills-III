@@ -1,0 +1,8 @@
+ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D. start 2026-12-26 01:00:51 at b7bbc9abbf
+CB_RC=0 (lake build Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D)
+✔ [10536/10536] Built Aperanton.ConcentrationOfThePositiveNonlinearWilsonHeatResponseAtEveryFiniteStall4D (20s)
+Build completed successfully (10536 jobs).
+2713 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs23.out)
+Axiom probe LEAN_RC=0. 11 answers. 11 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs23.fg.lean.
+SHA256 3b54a01871b475399123cea3c38da1e2eb896ba245284cb86df131c01f103501

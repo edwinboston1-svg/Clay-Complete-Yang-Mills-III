@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/QuotientDatumLabelGuard4D/Forged3.lean:25:2: error: Type mismatch
+  root_not_determined_by_group.left
+has type
+  so3Relabelled.quotientDatum.root = CompactSimpleRootType.typeG2
+but is expected to have type
+  so3Relabelled.quotientDatum.root = CompactSimpleRootType.typeA 1
+LEAN_RC=1

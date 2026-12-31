@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged9.lean:15:2: error: Type mismatch
+  covarLorentz_mat_vs_invMat_refutation.right.right.right.right
+has type
+  covarGradModel4D 1 ((boost01 1).invMat.mulVec (basisVec4 0)) ≠
+    ∑ α, (boost01 1).invMat α 1 * covarGradModel4D α (basisVec4 0)
+but is expected to have type
+  covarGradModel4D 1 ((boost01 1).invMat.mulVec (basisVec4 0)) =
+    ∑ α, (boost01 1).invMat α 1 * covarGradModel4D α (basisVec4 0)
+LEAN_RC=1

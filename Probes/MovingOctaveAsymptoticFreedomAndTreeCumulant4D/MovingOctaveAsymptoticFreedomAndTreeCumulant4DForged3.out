@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MovingOctaveAsymptoticFreedomAndTreeCumulant4D/MovingOctaveAsymptoticFreedomAndTreeCumulant4DForged3.lean:45:32: error: Application type mismatch: The argument
+  hk₂_bad
+has type
+  k₂ < ↑n
+but is expected to have type
+  ↑n + 1 ≤ k₂
+in the application
+  su2_zero_coupling_posNeg_cube_cumulant4_eq_zero hn3 hk₀_lo hk₀_hi hk₁_lo hk₁_hi hk₂_bad
+LEAN_RC=1

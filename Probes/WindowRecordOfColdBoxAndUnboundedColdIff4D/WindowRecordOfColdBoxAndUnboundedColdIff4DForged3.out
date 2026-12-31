@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WindowRecordOfColdBoxAndUnboundedColdIff4D/WindowRecordOfColdBoxAndUnboundedColdIff4DForged3.lean:39:83: error: Application type mismatch: The argument
+  hbad
+has type
+  gradedKPDobrushinAlpha (↑d) (β_target - 1) C_rect (B_Φ / ρ ^ r₀) ρ ≤ 1 - γ₀
+but is expected to have type
+  gradedKPDobrushinAlpha (↑d) β_target C_rect (B_Φ / ρ ^ r₀) ρ ≤ 1 - γ₀
+in the application
+  unboundedCold_iff_windowRecords G F r₀ hr₀ hBΦ hC_rect htarget hρ0 hρ1 hγ₀ hγ₀_1 hbad
+LEAN_RC=1

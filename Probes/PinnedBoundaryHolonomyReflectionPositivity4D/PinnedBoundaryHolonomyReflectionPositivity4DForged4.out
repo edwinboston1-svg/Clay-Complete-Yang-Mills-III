@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedBoundaryHolonomyReflectionPositivity4D/PinnedBoundaryHolonomyReflectionPositivity4DForged4.lean:36:60: error: Application type mismatch: The argument
+  h_bad
+has type
+  ∀ (u : SU2Group), charPlaq SU2Group su2FundRep (su2NegOne⁻¹ * u) ≤ charPlaq SU2Group su2FundRep u + 4
+but is expected to have type
+  ∀ (u : SU2Group), charPlaq SU2Group su2FundRep (su2NegOne⁻¹ * u) = charPlaq SU2Group su2FundRep u
+in the application
+  pinnedHolonomyZ4D_eq_of_blind SU2Group (charPlaq SU2Group su2FundRep) β β_pin h_bad
+LEAN_RC=1

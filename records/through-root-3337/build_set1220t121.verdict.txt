@@ -1,0 +1,8 @@
+the set 1220t121: the root build of 2026-12-20 17:59:19 at HEAD 42aa2e5415 plus the module and its root line
+CB_RC=0
+37105:✔ [11121/11122] Built Aperanton (24s)
+37106:Build completed successfully (11122 jobs).
+error lines in the build: 0
+root 1829, TheTotalSizeOfACompactPrimitiveForALatticeCurl: 37104:✔ [11120/11122] Built Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 28 questions, 28 answers, 28 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

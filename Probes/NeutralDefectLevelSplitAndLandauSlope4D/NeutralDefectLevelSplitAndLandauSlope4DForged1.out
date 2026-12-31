@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NeutralDefectLevelSplitAndLandauSlope4D/NeutralDefectLevelSplitAndLandauSlope4DForged1.lean:38:81: error: Application type mismatch: The argument
+  hbar_bad
+has type
+  0 ≤ swapDefect4D SU2Group (charPlaq SU2Group R) β L
+but is expected to have type
+  swapDefect4D SU2Group (charPlaq SU2Group R) β L ≤ Real.log 2
+in the application
+  neutralDefect_le_swapDefect4D_of_le_log_two SU2Group R hβ L hτ0 hτc hρ hη hmul hbar_bad
+LEAN_RC=1

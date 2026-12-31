@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IteratedMandatoryCoverAndTwoLoopShooting4D/IteratedMandatoryCoverAndTwoLoopShooting4DForged4.lean:56:4: error: Application type mismatch: The argument
+  hκ0_bad
+has type
+  0 ≤ κ_0
+but is expected to have type
+  0 < κ_0
+in the application
+  exists_logExitRadius_and_side_for_mandatoryCover hκ0_bad
+LEAN_RC=1

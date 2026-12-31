@@ -1,0 +1,54 @@
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.loss_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.row_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.arc_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.centred_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.cubeSum_away' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.cube_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.linear_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.schedule_ready' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.arc_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.cubeSum_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.cube_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.loss_after_scaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.capture_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.slab_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.slab_at_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.full_slab_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.physical_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCubeLossAgainstASeamLoopWithOneLongPrivateArc4D.replica_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

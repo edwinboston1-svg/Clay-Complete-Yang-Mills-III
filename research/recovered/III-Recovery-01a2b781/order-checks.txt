@@ -1,0 +1,4 @@
+Haar shells (['1', '2', '1/2'], '5/4') (['1', '1/2', '2'], '4/3')
+Tangential link support checked for R=3..32
+All 4 signed integrals are 1 on 32 paths each. Look-ahead fails all 4.
+Averaged prediction variance identity checked through 8 radii, both signs per site.

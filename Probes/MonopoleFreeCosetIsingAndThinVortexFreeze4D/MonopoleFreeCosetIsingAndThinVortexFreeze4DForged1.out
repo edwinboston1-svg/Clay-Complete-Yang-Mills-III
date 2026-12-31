@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MonopoleFreeCosetIsingAndThinVortexFreeze4D/MonopoleFreeCosetIsingAndThinVortexFreeze4DForged1.lean:34:2: error: Type mismatch
+  isingGaugePartition4D_thick_vortex_match K ζ γ
+has type
+  (∀ (p : Plaquette4D N), realNegBit (K p) = ζ p + isingD1 γ p) →
+    isingGaugePartition4D K ζ = isingGaugePartition4D (fun p ↦ |K p|) 0
+but is expected to have type
+  isingGaugePartition4D K ζ = isingGaugePartition4D (fun p ↦ |K p|) 0
+LEAN_RC=1

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PrimitiveLayer3BCorrelatorRoutes4D/PrimitiveLayer3BCorrelatorRoutes4DForged2.lean:76:68: error: Application type mismatch: The argument
+  hbad
+has type
+  Tendsto K atTop (𝓝 0)
+but is expected to have type
+  Tendsto K atTop atTop
+in the application
+  @primitiveAtLatticeLimit_of_kernelAtLatticeLimit G inst✝⁹ inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³ inst✝² inst✝¹ L
+    F_sc d_F F_faith ℓ_conf hℓ M₁ inst✝ K hbad
+LEAN_RC=1

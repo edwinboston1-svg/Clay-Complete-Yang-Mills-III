@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/IntraBlockHessianDecay4D/IntraBlockHessianDecay4DForged3.lean:38:73: error: Application type mismatch: The argument
+  hconv_bad
+has type
+  ∀ (x : ℝ), 0 ≤ u'' x
+but is expected to have type
+  ∀ (x : ℝ), c_bl ≤ u'' x
+in the application
+  brascampLieb_interval_var_le hab hc_bl hu hu' hu'' hf hf' hdu hdu' hdf hconv_bad
+LEAN_RC=1

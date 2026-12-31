@@ -1,0 +1,47 @@
+Set 1229low9200. 2026-12-29T05:41:21-05:00, master 6214e4bd9881b362f58f6bc45ea85bd1cc35d28b at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10724 jobs).
+LAKE_RC=0
+All 3226 imports together. LEAN_RC=0. Root base 6214e4bd9881b362f58f6bc45ea85bd1cc35d28b.
+e8b8434580a899691e18f6f4767837fdca938dd8e023dff1b08ef310f7bb04f8 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7600/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7600/joined.out
+4c1d15b135f214a1a21fd5d32ac4423162595e19327b2eb752d6376741b0d025 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7600/build.out
+Root 3226. TheSlowReturnsAndTheExactNullSpaceOfBothWilsonWallClocks4D
+A cover of the free wall gives a positive fixed-cutoff decay constant from the exact touching faces. The centered return has no permanent mass. The constant can deteriorate with the wall. Both clocks and all five passes have an explicit uniform linear part plus finite signed differences above the fifth-power allowance. Bounding this excess at the physical rate is open.
+✔ [10724/10724] Built Aperanton.TheSlowReturnsAndTheExactNullSpaceOfBothWilsonWallClocks4D (24s)
+Built import. 49 public names and 74 inputs, 123 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Explicit printing and reducible transparency for signature tests.
+Controls. 24 original signatures accepted and 24 altered conclusions rejected with type mismatches, LEAN_RC=1.
+Altered redraws, exterior costs, powers, signs, normalization, spectral cut and final residual.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:42:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:47:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:55:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:65:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:69:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:77:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:85:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:92:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:98:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:104:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:110:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:116:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:123:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:130:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:137:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:141:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:146:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:151:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:156:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:160:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:170:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:177:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:187:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean:230:20: error: Type mismatch
+7215b2a7c333f85a2476f78f27388c95f7fa040c437b05f02823bae678f9d5a1 *LEAN/aperanton/Aperanton/TheSlowReturnsAndTheExactNullSpaceOfBothWilsonWallClocks4D.lean
+e3903574eefc9084abb0b12b3e777f8ff3372b0396ebab8bf5a7e56484ec2fd9 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/good.out
+657b96368707543c6df56a64b75113237decc5bd403b588fbfd68c92cb0eaa08 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.lean
+efd711cc1578c789223d0796b292b9c6662b885b1759c5a9d6a9acd076e67ebd */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7600/forged.out
+70655ee22fcef51cb9c89b66f48473bcac14840e6637b2cd015e05a814647d34 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheSlowReturnsAndTheExactNullSpaceOfBothWilsonWallClocks4D.olean
+1b8391f0ab79c6553fb4a08a9e57953bce2326806ee5a805b441f6884f719d98 *LEAN/aperanton/Probes/TheSlowReturnsAndTheExactNullSpaceOfBothWilsonWallClocks4D/Axioms_TheSlowReturnsAndTheExactNullSpaceOfBothWilsonWallClocks4D.lean
+45c410710048a5a103826c12210715bafdfeac3911f4707d414085a35861a119 *LEAN/aperanton/Probes/TheSlowReturnsAndTheExactNullSpaceOfBothWilsonWallClocks4D/Axioms_TheSlowReturnsAndTheExactNullSpaceOfBothWilsonWallClocks4D.out

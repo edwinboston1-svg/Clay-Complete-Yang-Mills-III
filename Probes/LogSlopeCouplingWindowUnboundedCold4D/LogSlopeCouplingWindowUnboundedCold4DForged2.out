@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LogSlopeCouplingWindowUnboundedCold4D/LogSlopeCouplingWindowUnboundedCold4DForged2.lean:40:76: error: Application type mismatch: The argument
+  haa_bad
+has type
+  a' ≤ a
+but is expected to have type
+  a < a'
+in the application
+  unboundedCold_of_compact_bounded_log_slopes G L hM ha haa_bad
+LEAN_RC=1

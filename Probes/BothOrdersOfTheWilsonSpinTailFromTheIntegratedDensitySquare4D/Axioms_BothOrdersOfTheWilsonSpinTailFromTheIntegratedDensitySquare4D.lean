@@ -1,0 +1,12 @@
+import Aperanton.BothOrdersOfTheWilsonSpinTailFromTheIntegratedDensitySquare4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.ThreeSheets.energy_sum
+#print axioms Aperanton.WilsonHaarContraction4D.ThreeSheets.weighted
+#print axioms Aperanton.WilsonHaarContraction4D.ThreeSheets.summed
+#print axioms Aperanton.WilsonHaarContraction4D.ThreeSheets.high_degree
+#print axioms Aperanton.WilsonHaarContraction4D.ThreeSheets.rectangle
+#print axioms Aperanton.WilsonHaarContraction4D.ThreeSheets.ordered
+#print axioms Aperanton.WilsonHaarContraction4D.ThreeSheets.degree_window
+#print axioms Aperanton.WilsonHaarContraction4D.ThreeSheets.shortRows_contact
+#print axioms Aperanton.WilsonHaarContraction4D.ThreeSheets.full_charge
+#print axioms Aperanton.WilsonHaarContraction4D.ThreeSheets.endpoint_of_remainder

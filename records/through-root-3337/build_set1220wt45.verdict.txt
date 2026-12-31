@@ -1,0 +1,8 @@
+the set 1220wt45: the root build of 2026-12-20 03:14:55 at HEAD 9a6a40b2ab plus the module and its root line
+CB_RC=0
+37105:✔ [10952/10953] Built Aperanton (25s)
+37106:Build completed successfully (10953 jobs).
+error lines in the build: 0
+root 1660, LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D: 37104:✔ [10951/10953] Built Aperanton.LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D (29s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

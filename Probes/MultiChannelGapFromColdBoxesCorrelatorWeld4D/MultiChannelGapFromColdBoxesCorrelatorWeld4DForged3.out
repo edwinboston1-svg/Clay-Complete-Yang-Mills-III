@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelGapFromColdBoxesCorrelatorWeld4D/MultiChannelGapFromColdBoxesCorrelatorWeld4DForged3.lean:95:77: error: Application type mismatch: The argument
+  hbad
+has type
+  FreeScheduleLayer3BColdGapAtLatticeLimitHyp E_ope L F_faith ℓ_conf M₀ K fun m ↦ β_lat m + 1
+but is expected to have type
+  FreeScheduleLayer3BColdGapAtLatticeLimitHyp E_ope L F_faith ℓ_conf M₀ K β_lat
+in the application
+  @noAFAtLatticeLimit_of_coldGap E_ope G inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³ inst✝² inst✝¹ L d_F F_faith ℓ_conf hℓ
+    M₀ inst✝ K hK_top hKm β_lat hβ_pos hcold hbad
+LEAN_RC=1

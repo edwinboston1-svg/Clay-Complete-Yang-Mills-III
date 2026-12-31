@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Stride5OneLoopResetAndLocalCubePeierlsDischarge4D/Stride5OneLoopResetAndLocalCubePeierlsDischarge4DForged3.lean:77:50: error: Application type mismatch: The argument
+  halpha
+has type
+  18 * ↑2 * β_hi + 90 * ↑2 * C_rect ≤ 1
+but is expected to have type
+  18 * ↑2 * β_hi + 90 * ↑2 * C_rect ≤ 1 / 4
+in the application
+  (unboundedCold_of_smallFieldCubeCumulant_sideAfter (sunFaithfulGaugeCarrier 2 le_rfl)).left hβ_hi hCr hCsym hC0 hε₀ hK
+    halpha
+LEAN_RC=1

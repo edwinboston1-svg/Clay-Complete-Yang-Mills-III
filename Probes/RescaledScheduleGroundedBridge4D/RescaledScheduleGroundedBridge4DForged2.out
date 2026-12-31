@@ -1,0 +1,18 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/w2_stepd_rescaled/RescaledScheduleGroundedBridge4DForged2.lean:48:8: error: Application type mismatch: The argument
+  hv_forged
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    -1 ≤
+      Z_lat m ^ 2 *
+        latVar C.wilsonPlaq (β_lat m) (cube4 (N_lat m)) (a_lat m) (plaqCubeCellField C.wilsonPlaq) R hR t₀ ht₀ f hf_bdd
+          hf_pos
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    v₀ ≤
+      Z_lat m ^ 2 *
+        latVar C.wilsonPlaq (β_lat m) (cube4 (N_lat m)) (a_lat m) (plaqCubeCellField C.wilsonPlaq) R hR t₀ ht₀ f hf_bdd
+          hf_pos
+in the application
+  @rescaled_limit_variance_floor G inst✝⁸ inst✝⁷ ?m.183 ?m.184 ?m.185 ?m.186 ?m.187 ?m.188 d C N_lat ?m.190 a_lat β_lat
+    Z_lat R hR t₀ ht₀ f hf_bdd hf_pos v₀ hv₀ hv_forged
+LEAN_RC=1

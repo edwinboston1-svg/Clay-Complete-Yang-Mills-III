@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/QuotientDatumLabelGuard4D/Forged2.lean:25:2: error: Type mismatch
+  so3Relabelled_pi1Order
+has type
+  so3Relabelled.quotientDatum.pi1Order = 1
+but is expected to have type
+  so3IsCompactConnectedSimpleLieGroup.quotientDatum.pi1Order = 1
+LEAN_RC=1

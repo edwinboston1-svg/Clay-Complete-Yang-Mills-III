@@ -1,0 +1,4 @@
+import Aperanton.TheCenteredWilsonEnergyAgainstANonnegativeSumOfPhysicalSpinKernels4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.Rooted.centered_total
+#print axioms Aperanton.WilsonHaarContraction4D.Rooted.varying_rows

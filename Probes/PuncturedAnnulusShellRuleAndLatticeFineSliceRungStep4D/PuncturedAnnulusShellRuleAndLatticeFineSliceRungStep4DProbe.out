@@ -1,0 +1,7 @@
+'Aperanton.PuncturedAnnulusShellRuleProbe.su2_puncturedShellDim_univ_and_empty_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleProbe.fiveShellWindow_zeroCoupling_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

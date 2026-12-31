@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SwapDefectSlopeThroughThePinnedBlock4D/Forged_SwapDefectSlopeThroughThePinnedBlock4D.lean:62:2: error: Type mismatch
+  htrue
+has type
+  |defectSlope s β (2 ^ r * M_b)| ≤ 16 * ↑M_b ^ 4 * K₀ + ρ
+but is expected to have type
+  |defectSlope s β (2 ^ r * M_b)| ≤ 16 * ↑M_b ^ 4 * K₀
+LEAN_RC=1

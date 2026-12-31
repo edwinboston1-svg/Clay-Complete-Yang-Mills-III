@@ -1,0 +1,47 @@
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.twoDraws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.twoDraws_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.space' does not depend on any axioms
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.box' depends on axioms: [propext]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.Config' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.Slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.away' depends on axioms: [propext, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.same_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.cuts_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.off_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.straight_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.observe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.observe_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.bridge_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.bridge_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.shortZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.longZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.likelihood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.likelihood_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.density_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.likelihood_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.cutReading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.reading_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.WireLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.conditional_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.wireMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.forgotten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.forgotten_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.after_folding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.three_against_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.onCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonEdgeOnTwoConditionedCuts4D.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]

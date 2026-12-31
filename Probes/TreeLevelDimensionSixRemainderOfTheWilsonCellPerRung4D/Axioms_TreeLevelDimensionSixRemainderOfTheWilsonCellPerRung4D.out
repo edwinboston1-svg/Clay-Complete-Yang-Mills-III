@@ -1,0 +1,7 @@
+'Aperanton.TreeLevelDimensionSixRemainderOfTheWilsonCellPerRung4D.sixteen_pow_mul_spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TreeLevelDimensionSixRemainderOfTheWilsonCellPerRung4D.cellDeficit_const_after_rungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CompactWindowColdGainFromOneColdBoxAboveTheWindow4D/CompactWindowColdGainFromOneColdBoxAboveTheWindow4DProbe.lean:40:47: error: unsolved goals
+G : Type u_1
+inst✝⁷ : Group G
+inst✝⁶ : TopologicalSpace G
+inst✝⁵ : IsTopologicalGroup G
+inst✝⁴ : CompactSpace G
+inst✝³ : T2Space G
+inst✝² : SecondCountableTopology G
+inst✝¹ : MeasurableSpace G
+inst✝ : BorelSpace G
+L : IsCompactConnectedSimpleLieGroup G
+⊢ -(1 / 2) < ?m.71
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MandatoryCoverTwoPointAndPyramidTransfer4D/MandatoryCoverTwoPointAndPyramidTransfer4DForged3.lean:19:86: error: Application type mismatch: The argument
+  hms
+has type
+  m ≤ s₁
+but is expected to have type
+  s₁ ≤ m
+in the application
+  canonicalCubeScale_dyadic_step_eq c_R hℓ M₁ hms
+LEAN_RC=1

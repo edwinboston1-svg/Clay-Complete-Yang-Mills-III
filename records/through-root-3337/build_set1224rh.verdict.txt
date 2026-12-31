@@ -1,0 +1,7 @@
+the set 1224rh: the build of the module of 2026-12-24 15:45:08 at HEAD 44c1d23f02, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.LimitsOfTheCorrelatorsHaveTwoMirrorsAndTheSymmetriesOfTheLattice4D)
+18113:✔ [10074/10074] Built Aperanton.LimitsOfTheCorrelatorsHaveTwoMirrorsAndTheSymmetriesOfTheLattice4D (27s)
+18114:Build completed successfully (10074 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2539 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224rh.out)
+LimitsOfTheCorrelatorsHaveTwoMirrorsAndTheSymmetriesOfTheLattice4D: no probe and no forged claim were run.

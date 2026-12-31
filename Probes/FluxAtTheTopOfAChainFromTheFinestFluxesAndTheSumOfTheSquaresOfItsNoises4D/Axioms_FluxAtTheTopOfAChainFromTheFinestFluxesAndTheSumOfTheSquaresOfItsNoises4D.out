@@ -1,0 +1,81 @@
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.boxAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.linPlaqCurl_boxAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.norm_sq_boxAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.Reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.reads_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.sum_block_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.sum_norm_sq_boxAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.sum_curl_allOffsetsAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.linPlaqCurl_add_fields' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.curl_allOffsetsAvg_of_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.norm_add_sq_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.exists_parts_of_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.norm_linPlaqCurl_le_four_mul_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.norm_curl_top_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.boolStep_le' does not depend on any axioms
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.heightSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.heightSign_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.stripField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.norm_stripField_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.val_blockSite4D_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.boxAvg_stripField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.curl_allOffsetsAvg_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.allOffsetsAvg_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.coherentChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.coherentChain_noise_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.curl_coherentChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.curl_stripField_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxAtTheTopOfAChainFromTheFinestFluxesAndTheSumOfTheSquaresOfItsNoises4D.coherent_noise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

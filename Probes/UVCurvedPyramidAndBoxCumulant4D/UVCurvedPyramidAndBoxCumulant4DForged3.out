@@ -1,0 +1,19 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedPyramidAndBoxCumulant4D/UVCurvedPyramidAndBoxCumulant4DForged3.lean:37:2: error: Type mismatch
+  multidim_gauss_color_multiChan_quad_four_conn_eq N_g Q hQ hc hcoerc ℓ
+has type
+  have Q_blk := blockDiagColorMat N_g Q;
+  have M := interChanCovMat Q ℓ;
+  have Φ := fun r v ↦ gaussColorMultiChanQuad Q N_g (ℓ r) v;
+  gaussFullCumulant4 Q_blk Φ =
+    16 * ↑N_g *
+      ((M 0 1 * M 1 2 * M 2 3 * M 3 0).trace + (M 0 1 * M 1 3 * M 3 2 * M 2 0).trace +
+        (M 0 2 * M 2 1 * M 1 3 * M 3 0).trace)
+but is expected to have type
+  let Q_blk := blockDiagColorMat N_g Q;
+  let M := interChanCovMat Q ℓ;
+  let Φ := fun r v ↦ gaussColorMultiChanQuad Q N_g (ℓ r) v;
+  gaussFullCumulant4 Q_blk Φ =
+    8 * ↑N_g *
+      ((M 0 1 * M 1 2 * M 2 3 * M 3 0).trace + (M 0 1 * M 1 3 * M 3 2 * M 2 0).trace +
+        (M 0 2 * M 2 1 * M 1 3 * M 3 0).trace)
+LEAN_RC=1

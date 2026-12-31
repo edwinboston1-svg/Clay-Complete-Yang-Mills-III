@@ -1,0 +1,6 @@
+'Aperanton.DefectThroughFreePropagatorsProbe.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectThroughFreePropagatorsProbe.ka2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectThroughFreePropagatorsProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectThroughFreePropagatorsProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectThroughFreePropagatorsProbe.ka5' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

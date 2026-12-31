@@ -1,0 +1,19 @@
+'Aperanton.UVCompositeOperatorLocalization4DProbe.k1_su2_thick_annulus_markov_and_origin_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCompositeOperatorLocalization4DProbe.k2_diag2_hanson_wright_centred_moment_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCompositeOperatorLocalization4DProbe.k3_su2_composite_op_dim4_pushforward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCompositeOperatorLocalization4DProbe.k4_su2_e8_and_univCover_hoffB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCompositeOperatorLocalization4DProbe.k5_foils_and_mod4_diagonal_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCompositeOperatorLocalization4DProbe.k6_home_exports_rfl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

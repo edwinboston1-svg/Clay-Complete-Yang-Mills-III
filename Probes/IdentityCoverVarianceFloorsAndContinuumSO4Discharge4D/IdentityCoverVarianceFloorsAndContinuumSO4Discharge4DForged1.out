@@ -1,0 +1,42 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D/IdentityCoverVarianceFloorsAndContinuumSO4Discharge4DForged1.lean:110:16: error: Application type mismatch: The argument
+  hsf_bent
+has type
+  ∀ (j : Fin 3),
+    ∀ᶠ (m : ℕ) in atTop,
+      ∀ (x : SpacetimeN 2),
+        ↑(reflPairOffDiag B.R ⋯ B.t₀ ⋯ B.f ⋯ ⋯) x ≠ 0 →
+          1 * c_fl j ≤
+            (twoLoopSpacing ℓ_conf M₁ m)⁻¹ ^ 8 *
+              -ymExpect4D SU3Group (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                  ((globalPlaqSmallFieldEvent (sunFaithfulGaugeCarrier 3 ⋯) (ε_sf m)
+                        (twoLoopTorusSide M₁ K m)).indicator
+                    fun U ↦
+                    ivfsBareFloorObs su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+                        su3IsCompactConnectedSimpleLieGroup.carrier.rep j
+                        (idxSite (cube4 (twoLoopTorusSide M₁ K m)) (cellIdx (twoLoopSpacing ℓ_conf M₁ m) 2 x 0)) U *
+                      ivfsBareFloorObs su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+                        su3IsCompactConnectedSimpleLieGroup.carrier.rep j
+                        (idxSite (cube4 (twoLoopTorusSide M₁ K m)) (cellIdx (twoLoopSpacing ℓ_conf M₁ m) 2 x 1)) U)
+but is expected to have type
+  ∀ (j : Fin 3),
+    ∀ᶠ (m : ℕ) in atTop,
+      ∀ (x : SpacetimeN 2),
+        ↑(reflPairOffDiag B.R ⋯ B.t₀ ⋯ B.f ⋯ ⋯) x ≠ 0 →
+          2 * c_fl j ≤
+            (twoLoopSpacing ℓ_conf M₁ m)⁻¹ ^ 8 *
+              -ymExpect4D (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq (β_sc m)
+                  (cube4 (twoLoopTorusSide M₁ K m))
+                  ((globalPlaqSmallFieldEvent (sunFaithfulGaugeCarrier 3 ⋯) (ε_sf m)
+                        (twoLoopTorusSide M₁ K m)).indicator
+                    fun U ↦
+                    ivfsBareFloorObs su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+                        su3IsCompactConnectedSimpleLieGroup.carrier.rep j
+                        (idxSite (cube4 (twoLoopTorusSide M₁ K m)) (cellIdx (twoLoopSpacing ℓ_conf M₁ m) 2 x 0)) U *
+                      ivfsBareFloorObs su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+                        su3IsCompactConnectedSimpleLieGroup.carrier.rep j
+                        (idxSite (cube4 (twoLoopTorusSide M₁ K m)) (cellIdx (twoLoopSpacing ℓ_conf M₁ m) 2 x 1)) U)
+in the application
+  reflPair_floor_of_smallField_plaq_twoPoint_floor (sunFaithfulGaugeCarrier 3 (Nat.le_succ 2))
+    su3IsCompactConnectedSimpleLieGroup (sunFaithfulGaugeCarrier 3 (Nat.le_succ 2)) rfl hℓ M₁ β_cross δβ β_sc K B ε_sf
+    hε_pos c_fl hc_pos hsf_bent
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1220t131: the root build of 2026-12-20 19:07:17 at HEAD 805ac73266 plus the module and its root line
+CB_RC=0
+37105:✔ [11140/11141] Built Aperanton (19s)
+37106:Build completed successfully (11141 jobs).
+error lines in the build: 0
+root 1848, TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D: 37104:✔ [11139/11141] Built Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 29 questions, 29 answers, 29 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

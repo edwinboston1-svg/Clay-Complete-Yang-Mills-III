@@ -1,0 +1,19 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D/IdentityCoverVarianceFloorsAndContinuumSO4Discharge4DForged3.lean:119:43: error: Application type mismatch: The argument
+  haniso_bent
+has type
+  ∀ (n : ℕ) (us : Fin n → (sec : KroneckerSectorIdx Higher) × Fin (kroneckerSecDim higherRank sec)) {δ : ℝ},
+    0 < δ →
+      ∀ᶠ (m : ℕ) in atTop,
+        ∀ x ∈ offDiagShell4D n δ,
+          x ∈ ballN n (↑(N_lat m) * a_lat m / 4) → |K_lat_tree m n us x - K_tree n us x| ≤ C_aniso n us δ * a_lat m ^ 0
+but is expected to have type
+  ∀ (n : ℕ) (us : Fin n → (sec : KroneckerSectorIdx Higher) × Fin (kroneckerSecDim higherRank sec)) {δ : ℝ},
+    0 < δ →
+      ∀ᶠ (m : ℕ) in atTop,
+        ∀ x ∈ offDiagShell4D n δ,
+          x ∈ ballN n (↑(N_lat m) * a_lat m / 4) → |K_lat_tree m n us x - K_tree n us x| ≤ C_aniso n us δ * a_lat m ^ 2
+in the application
+  hrot_sc_mc_of_so4_tree_kernel_symanzik_o_a_sq_and_loop_rem N_lat a_lat β_lat ha_pos ha_zero hIR
+    (sunFaithfulGaugeCarrier 3 (Nat.le_succ 2)).wilsonPlaq higherRank φ_basis K_tree hK_meas hK_bdd hK_so4 K_lat_tree
+    C_aniso hC_nn haniso_bent
+LEAN_RC=1

@@ -1,0 +1,32 @@
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.infNormZ4_le_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.infNormZ4_le_add_of_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.add_shiftZ4_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.shiftZ4_add_right' depends on axioms: [propext, Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.card_boxZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.size_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.sum_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.step_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.abs_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.exists_dd_green_bound_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.exists_dd_green_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.lapZ4_green_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.lapZ4_dd_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.exists_dd_green_step_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdDifferencesOfTheGreenFunction4D.exists_entry_step_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

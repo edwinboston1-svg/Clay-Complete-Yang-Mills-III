@@ -1,0 +1,7 @@
+Probes/HandEntry20261209/Forged17_ChainRuleWithNoCorrection.lean:28:2: error: Type mismatch
+  htrue
+has type
+  W ω₀ ≤ (∏ s, Measure.cond μ W s ω₀ (ω₀ s) * ∏ t ∈ Finset.univ.erase s, ρ s t) * ∫ (ω : S → G), W ω ∂Measure.conf μ
+but is expected to have type
+  W ω₀ ≤ (∏ s, Measure.cond μ W s ω₀ (ω₀ s)) * ∫ (ω : S → G), W ω ∂Measure.conf μ
+LEAN_RC=1

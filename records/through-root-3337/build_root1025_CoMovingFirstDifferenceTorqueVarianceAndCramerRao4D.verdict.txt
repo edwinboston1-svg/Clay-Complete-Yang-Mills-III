@@ -1,0 +1,6 @@
+root 1025, CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D: the root build of 2026-12-10 01:15:52 at HEAD 705ec99ce7 plus the module and its root line
+CB_RC=0
+37140:✔ [10316/10318] Built Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D (23s)
+37141:✔ [10317/10318] Built Aperanton (26s)
+37142:Build completed successfully (10318 jobs).
+warning or error lines naming the module: 0

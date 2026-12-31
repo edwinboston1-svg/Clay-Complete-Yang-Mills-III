@@ -1,0 +1,7 @@
+'Aperanton.CurvedIntegratedSliceWeightProbe.kat1_topStep_const_and_su2_tiltRadius_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightProbe.kat2_chartBox_plus_offChart_and_zero_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

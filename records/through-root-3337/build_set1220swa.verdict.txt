@@ -1,0 +1,8 @@
+the set 1220swa: the root build of 2026-12-20 05:54:32 -05:00 at HEAD c4403f7d77 plus the module and its root line
+CB_RC=0
+✔ [10970/10971] Built Aperanton (29s)
+Build completed successfully (10971 jobs).
+error lines in the build: 0
+root 1678, SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D: ✔ [10195/10195] Built Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D (30s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 25 questions, 25 answers, 24 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

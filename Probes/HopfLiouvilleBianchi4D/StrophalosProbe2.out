@@ -1,0 +1,25 @@
+'Aperanton.StrophalosProbe2.kst3_antipode_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StrophalosProbe2.kst3_forged_statement_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StrophalosProbe2.kst4_hopf_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StrophalosProbe2.kst1_value_and_forged_value_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HopfLiouvilleBianchi4D.ricci_be_antipode_sign_flip_and_peak_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HopfLiouvilleBianchi4D.liouville_csc_sq_cancellation_and_ground_state_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HopfLiouvilleBianchi4D.hopf_jacobi_identity_and_integral_spectral_gap_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HopfLiouvilleBianchi4D.pure_gauge_zero_curl_and_bianchi_3cube_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HopfLiouvilleBianchi4D.hodge_lorenz_4d_cross_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HopfLiouvilleBianchi4D.gershgorin_staple_vs_conditioned_hodge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

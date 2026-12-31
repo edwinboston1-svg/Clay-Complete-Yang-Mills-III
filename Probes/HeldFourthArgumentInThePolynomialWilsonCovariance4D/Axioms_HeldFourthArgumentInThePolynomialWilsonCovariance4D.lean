@@ -1,0 +1,12 @@
+import Aperanton.HeldFourthArgumentInThePolynomialWilsonCovariance4D
+#print axioms Aperanton.WilsonHaarContraction4D.EndpointCycles.completion
+#print axioms Aperanton.WilsonHaarContraction4D.EndpointCycles.heldAt
+#print axioms Aperanton.WilsonHaarContraction4D.EndpointCycles.fixed_exterior_completion
+#print axioms Aperanton.WilsonHaarContraction4D.EndpointCycles.completion_transfer
+#print axioms Aperanton.WilsonHaarContraction4D.EndpointCycles.completion_bound
+#print axioms Aperanton.WilsonHaarContraction4D.EndpointCycles.held_covariance
+#print axioms Aperanton.WilsonHaarContraction4D.EndpointCycles.completion_covariance
+#print axioms Aperanton.WilsonHaarContraction4D.EndpointCycles.joint_normalizer
+#print axioms Aperanton.WilsonHaarContraction4D.EndpointCycles.fixed_test
+#print axioms Aperanton.WilsonHaarContraction4D.EndpointCycles.readsOnce
+#print axioms Aperanton.WilsonHaarContraction4D.EndpointCycles.middle_covariance

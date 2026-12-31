@@ -1,0 +1,8 @@
+the set 1220wt61: the root build of 2026-12-20 02:40:57 at HEAD 881a93cdf5 plus the module and its root line
+CB_RC=0
+37105:✔ [10937/10938] Built Aperanton (23s)
+37106:Build completed successfully (10938 jobs).
+error lines in the build: 0
+root 1645, TheProjectedAnnulusTestIsExteriorToEveryInteriorWilsonSlice4D: 37104:✔ [10936/10938] Built Aperanton.TheProjectedAnnulusTestIsExteriorToEveryInteriorWilsonSlice4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

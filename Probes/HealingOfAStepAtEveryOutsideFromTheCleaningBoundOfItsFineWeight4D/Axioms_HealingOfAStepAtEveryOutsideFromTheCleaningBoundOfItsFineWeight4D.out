@@ -1,0 +1,95 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HealingOfAStepAtEveryOutsideFromTheCleaningBoundOfItsFineWeight4D/Axioms_HealingOfAStepAtEveryOutsideFromTheCleaningBoundOfItsFineWeight4D.lean:3:0: warning: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `set_option autoImplicit false`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.siteDistTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.siteDistTo_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.exists_siteDistTo_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.plaqDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.plaqDef_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.CleanedWeightLe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.sum_plaqFourLinks_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.mem_plaqFourLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.siteInfDist_of_mem_plaqFourLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.wilson_cleanedWeightLe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.cellEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.coarseSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.cellEnergy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.coarseSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.cellEnergy_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.measurable_cellEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.linkDeficit_le_cellEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.stapledBlockKer_le_of_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.sum_links_comp_fineBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.sum_active_reads_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.sum_cells_eq_sum_biUnion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.stapledPathDeficit_le_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.blockSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.mem_blockSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.card_blockSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.mem_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.le_siteDistTo_blockSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.stapledBlockKer_mul_weight_le_of_cleaned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HealingOfAStepAtEveryOutsideFromTheCleaningBoundOfItsFineWeight4D/Axioms_HealingOfAStepAtEveryOutsideFromTheCleaningBoundOfItsFineWeight4D.lean:32:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.eq_of_siteInfDist_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.card_nonTree_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.exists_healing_of_cleanedWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HealingOfAStepFromTheCleaningBound4D.exists_healing_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/L3KLineWickSunsetSplitAndPolymerBanachClosure4D/L3KLineWickSunsetSplitAndPolymerBanachClosure4DForged4.lean:31:28: error: Application type mismatch: The argument
+  rfl
+has type
+  0 = 0
+but is expected to have type
+  ∀ (k : ℕ), |F (k + 1) - F k| ≤ C_diff * (1 / 9) ^ k
+in the application
+  l3_multiscale_polymer_contraction_and_cauchy_cutoff_4D e_loc e_poly hA₀ hClp hCpl hρ hinit hnn hstep_loc hstep_poly
+    hball_loc hball_poly F hC rfl
+LEAN_RC=1

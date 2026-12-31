@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdSublevelSuperExpSlopeAndFeynmanHellmann4D/ColdSublevelSuperExpSlopeAndFeynmanHellmann4DForged2.lean:28:84: error: Application type mismatch: The argument
+  hx_bad
+has type
+  ∀ i ∈ Finset.univ, x i ≤ 4
+but is expected to have type
+  ∀ i ∈ Finset.univ, x i ≤ 1
+in the application
+  @excited_sum_le_exp_sub_one_of_spectralDefect (Fin 1) Finset.univ x hx0 hx_bad
+LEAN_RC=1

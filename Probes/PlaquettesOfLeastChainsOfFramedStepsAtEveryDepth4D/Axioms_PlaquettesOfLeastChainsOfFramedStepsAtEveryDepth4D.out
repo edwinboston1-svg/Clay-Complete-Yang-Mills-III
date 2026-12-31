@@ -1,0 +1,190 @@
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.side' does not depend on any axioms
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.neZero_side' depends on axioms: [propext]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.Fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.Frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.under' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.Chained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.LeastChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.noises_le_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.coarse_le_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.total_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.continuous_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.continuous_noises' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.continuous_under' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.continuous_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.isCompact_chains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.exists_framed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.exists_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.exists_leastChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.rest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.total_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.rest_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.below_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.LeastChain.step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.pushed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.hasForce_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.re_pushed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.most' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.norm2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.le_most' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.most_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.most_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.norm2_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.sq_norm2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.norm2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.sum_sq_le_norm2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.le_norm2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.norm2_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.norm2_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.norm2_lay_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.strength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.strength_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.strength_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.strength_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.norm_pull_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.noise_le_sq_pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.sq_pull_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.norm_avg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.gain_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.strength_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.noise_le_strength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.noises_le_norm2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.gain_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.norm_slope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.norm2_strength_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.nextLayers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.born' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.born_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.exists_force_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.pow_le_side' depends on axioms: [propext]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.top_le_of_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.ladder_of_leastChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfLeastChainsOfFramedStepsAtEveryDepth4D.plaquettes_of_leastChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

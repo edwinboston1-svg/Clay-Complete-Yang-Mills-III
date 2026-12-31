@@ -1,0 +1,5 @@
+'Aperanton.WilsonInterior.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInterior.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInterior.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInterior.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

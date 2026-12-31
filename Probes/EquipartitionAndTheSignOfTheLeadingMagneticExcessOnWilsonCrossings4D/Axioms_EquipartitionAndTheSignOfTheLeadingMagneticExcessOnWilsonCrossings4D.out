@@ -1,0 +1,31 @@
+'Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D.signed_equipartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D.size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D.size_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D.signed_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D.test_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D.gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D.work_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D.leading_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D.both_nonpositive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D.coupling_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

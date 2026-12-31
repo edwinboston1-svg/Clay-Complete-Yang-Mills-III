@@ -1,0 +1,34 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SignedBoundaryActionDuhamelAndGaussCancelHoffB4D/SignedBoundaryActionDuhamelAndGaussCancelHoffB4DForged1.lean:104:53: error: Application type mismatch: The argument
+  hsigned_gf
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      max R₀ 1 < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ∀ W ∈ roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R,
+            ∀ t ∈ Set.Icc 0 1,
+              |duhamelDomCov SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                    (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W) 1
+                    (gaugeTransform4D (γ_fix m R W) W) t (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq 0)
+                    (domBdryActionDiff4D su2FaithfulCarrierRSGT.wilsonPlaq (twoLoopTorusSide M₁ K m)
+                      (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W) 1
+                      (gaugeTransform4D (γ_fix m R W) W))| ≤
+                C_dip / (β_sc m ^ 2 * ↑R ^ 3) + C_lin / (β_sc m * ↑R ^ 4) * Φ_ext m R W
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      max R₀ 1 < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ∀ W ∈ roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R,
+            ∀ t ∈ Set.Icc 0 1,
+              |duhamelDomCov SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                    (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W) 1
+                    (gaugeTransform4D (γ_fix m R W) W) t (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq 0)
+                    (domBdryActionDiff4D su2FaithfulCarrierRSGT.wilsonPlaq (twoLoopTorusSide M₁ K m)
+                      (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W) 1
+                      (gaugeTransform4D (γ_fix m R W) W))| ≤
+                C_dip / (β_sc m ^ 2 * ↑R ^ 4) + C_lin / (β_sc m * ↑R ^ 4) * Φ_ext m R W
+in the application
+  hoffB_hlfFree_of_gaugeFixed_signedBdryAction_cov_and_coldWallShift su2FaithfulCarrierRSGT R₀ hℓ hC_mgf hC_lin hM_ext
+    hδ₀ huv_pos huv_le1 hK_top hβ_top γ_fix Φ_ext hΦ_ext_meas hΦ_ext_bdd hsigned_gf
+LEAN_RC=1

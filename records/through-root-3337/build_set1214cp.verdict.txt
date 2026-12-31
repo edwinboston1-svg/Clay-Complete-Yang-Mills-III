@@ -1,0 +1,8 @@
+the set 1214cp: the root build of 2026-12-15 12:26:05 at HEAD 2e4c3cee59 plus the modules and their root lines
+CB_RC=0
+37037:✔ [10631/10632] Built Aperanton (27s)
+37038:Build completed successfully (10632 jobs).
+error lines in the build: 0
+root 1339, VarianceOfTheActionKeepsTheZerosOfTheBoxTotalsOffTheRealAxisAndTheDensityReadings4D: 37036:✔ [10629/10632] Built Aperanton.VarianceOfTheActionKeepsTheZerosOfTheBoxTotalsOffTheRealAxisAndTheDensityReadings4D (298s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 23 questions, 23 answers, 22 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

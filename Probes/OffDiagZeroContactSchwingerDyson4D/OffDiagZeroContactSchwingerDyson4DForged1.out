@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OffDiagZeroContactSchwingerDyson4D/OffDiagZeroContactSchwingerDyson4DForged1.lean:55:57: error: Application type mismatch: The argument
+  hF_inv
+has type
+  ∀ (U : Link4D N → G), F (linkMul e₀ 1 U) = F U
+but is expected to have type
+  ∀ (g : G) (U : Link4D N → G), F (linkMul e₀ g U) = F U
+in the application
+  ymExpect4D_linkDisjoint_schwingerDyson_zero hs β e₀ hF hF_inv
+LEAN_RC=1

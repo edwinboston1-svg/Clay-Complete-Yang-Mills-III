@@ -1,0 +1,8 @@
+ConditionalCorrelationContractionOnWholeLayersOfTheSU2WilsonStrip4D. start 2026-12-26 18:36:10 963fa2f488.
+CB_RC=0 (lake build Aperanton.ConditionalCorrelationContractionOnWholeLayersOfTheSU2WilsonStrip4D)
+✔ [10307/10307] Built Aperanton.ConditionalCorrelationContractionOnWholeLayersOfTheSU2WilsonStrip4D (29s)
+Build completed successfully (10307 jobs).
+2839 registered imports checked together at 6233b14df7 plus the new module. LEAN_RC=0. Import list SHA256 189ef7a363d7f3c90e9d363f075f31fa25882900629cda7af89cfdbcb9c19cbd
+Axiom probe LEAN_RC=0. 7 answers. 7 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the squared conditional correlation coefficient is halved.
+SHA256 6be7f5129cdcde2f01f17ea8c9ddaffe21411b391eedd50c7fae3a4005891740

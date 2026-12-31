@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ExteriorBandChessboardCutoff4D/ExteriorBandChessboardCutoff4DForged2.lean:25:76: error: Application type mismatch: The argument
+  hM_bad
+has type
+  r_in + 2 + R ≤ M
+but is expected to have type
+  2 * (r_in + 2 + R) ≤ M
+in the application
+  six_mul_pow_four_le_card_extBandPlaqs hR hM_bad
+LEAN_RC=1

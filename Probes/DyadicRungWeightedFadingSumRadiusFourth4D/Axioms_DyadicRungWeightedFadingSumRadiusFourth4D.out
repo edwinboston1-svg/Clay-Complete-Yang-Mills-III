@@ -1,0 +1,19 @@
+'Aperanton.DyadicRungWeightedFadingSumRadiusFourth4D.sum_two_pow_below_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRungWeightedFadingSumRadiusFourth4D.sum_dyadic_above_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRungWeightedFadingSumRadiusFourth4D.sum_dyadic_above_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRungWeightedFadingSumRadiusFourth4D.sum_sixteenth_pow_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRungWeightedFadingSumRadiusFourth4D.natCast_pow_mul_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRungWeightedFadingSumRadiusFourth4D.sum_sixteenth_pow_mul_fading_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

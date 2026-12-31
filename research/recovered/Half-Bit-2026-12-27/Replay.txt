@@ -1,0 +1,55 @@
+Half-Bit review | 27 December 2026
+Source folder  C:/Users/Edwin Boston/Downloads/III-Claude-Handoff
+SHA256SUMS  38 entries checked in the extracted folder, 0 mismatches.
+Fresh execution in a private temporary directory with Python -I -B -X utf8 and assertions enabled.
+The shell stopped on first failure. All seven scripts finished. Exit code 0.
+These results check finite computations in the papers. They do not certify the analytical arguments.
+
+C:\Users\Edwin Boston\AppData\Local\Temp\hb-review-00126b98234942bf91ebd237c802c6a6
+cont/verify.py
+counts p, q [1065, 194326, 204864] [1134225, 413914380, 38198954596, 79620803328, 41969258496]
+suffix cost [2.775733269646, 2.775733269647]
+m H(q) [609620.109277999915, 609620.109277999916]
+t log 3 [9615.967491875254, 9615.967491875255]
+certified deficit (upper endpoint only rounds the certificate) [0.306747310449, 0.306747336046]
+PASS
+three-letter ratio [0.499950730775, 0.499950730776]
+PASS   three-letter sign
+PASS   scalar integer test, bit lengths 4381423 4381409
+PASS   positive scalar deficits for seven members of the analytic family
+cont/identities.py
+PASS   permutations, graph involutions, orthogonality and mixed spectra
+PASS   96 exact prefix couplings, including both marginals and every depth
+pressure/check.py
+Tuple tests and conditional copy identity verified for all 1693 rows.
+Earlier endpoint 0 value 4722180213922814545558924219/16666666666700000000000000000 difference 0
+Earlier endpoint 1 value 118855695332475652975600398560100500591/333333333334000000000000000000000000000 difference 0
+0 intercept floor / 10^12 343736534264 penalty ceiling / 10^6 64672468 nonzero weights 1178
+1 intercept floor / 10^12 355859401152 penalty ceiling / 10^6 110027586 nonzero weights 1393
+2 intercept floor / 10^12 356545892963 penalty ceiling / 10^6 145019711 nonzero weights 1431
+3 intercept floor / 10^12 356586732497 penalty ceiling / 10^6 172127716 nonzero weights 1431
+4 intercept floor / 10^12 356589163934 penalty ceiling / 10^6 193036735 nonzero weights 1431
+5 intercept floor / 10^12 356589308704 penalty ceiling / 10^6 209298941 nonzero weights 1431
+6 intercept floor / 10^12 356589317325 penalty ceiling / 10^6 221689163 nonzero weights 1431
+Verified target 3565893173/10000000000 222
+pressure/upper.py
+Integer example quotients in units of 10^-54 499950569676797126305759799449014395586007627302565260 499950569676797126305759799449014395586007627302565261
+shrink/certify.py
+word length, even rank, ternary rows, score 4923056250 4920000000 74806539 7498565511
+h, a, b times 10^12, enclosing integers (999379231492, 999379231493) (24083754811, 24083754812) (1523103363410, 1523103363411)
+variance below .300352, natural tail exponent above 19.789
+primary bound on (n+1) B below .905
+all even ranks n >= 4920000000 pass with (n+1) B below .994
+input and dimension rate intervals in units 10^-21 (5807423280050, 5807423280051) (5807423280050, 5807423280051) (5811030738375, 5811030738376) (5811030738375, 5811030738376)
+support, continuity, variance and collision margins passed
+family Shannon excess in (.49995079, .49995080), old power rate above 1080000/l^2
+shrink/overlap.py
+second argument passed at 4920000000 with (n+1) B below .964
+audit/check_scalar.py
+fourth-power sum 1 components 3 3 57 MSE 63
+fourth-power sum 1/4 components 15/4 15/4 225/4 MSE 255/4
+fourth-power sum 289/625 components 2211/625 2211/625 35289/625 MSE 39711/625
+fourth-power sum 11/27 components 97/27 97/27 1523/27 MSE 1717/27
+48 two-link cases checked for the gauge coefficient
+Haar result at product 1 and counts (1,1) 127/2
+The dependent-coordinate comparison law gives 63 for every tested inverse pair

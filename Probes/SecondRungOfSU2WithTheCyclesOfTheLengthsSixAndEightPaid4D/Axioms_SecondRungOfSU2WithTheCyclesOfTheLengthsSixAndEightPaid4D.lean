@@ -1,0 +1,32 @@
+import Aperanton.SecondRungOfSU2WithTheCyclesOfTheLengthsSixAndEightPaid4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LengthsSixAndEightPaid4D.map_stepSrc_walkOf_add
+#print axioms Aperanton.LengthsSixAndEightPaid4D.nodup_sites_walkOf
+#print axioms Aperanton.LengthsSixAndEightPaid4D.repsO_sites
+#print axioms Aperanton.LengthsSixAndEightPaid4D.descsO_sites
+#print axioms Aperanton.LengthsSixAndEightPaid4D.alongN
+#print axioms Aperanton.LengthsSixAndEightPaid4D.shapesK
+#print axioms Aperanton.LengthsSixAndEightPaid4D.descsK
+#print axioms Aperanton.LengthsSixAndEightPaid4D.length_descsK
+#print axioms Aperanton.LengthsSixAndEightPaid4D.descsK_good
+#print axioms Aperanton.LengthsSixAndEightPaid4D.descsK_shape
+#print axioms Aperanton.LengthsSixAndEightPaid4D.descsK_sites
+#print axioms Aperanton.LengthsSixAndEightPaid4D.descsK_masks_nodup
+#print axioms Aperanton.LengthsSixAndEightPaid4D.descChoice_le_of_good
+#print axioms Aperanton.LengthsSixAndEightPaid4D.octThree
+#print axioms Aperanton.LengthsSixAndEightPaid4D.octFour
+#print axioms Aperanton.LengthsSixAndEightPaid4D.octFive
+#print axioms Aperanton.LengthsSixAndEightPaid4D.octFam
+#print axioms Aperanton.LengthsSixAndEightPaid4D.sum_desc_list_le
+#print axioms Aperanton.LengthsSixAndEightPaid4D.spec_of_mem_filter
+#print axioms Aperanton.LengthsSixAndEightPaid4D.spec_of_mem_descsK
+#print axioms Aperanton.LengthsSixAndEightPaid4D.sum_octThree_le
+#print axioms Aperanton.LengthsSixAndEightPaid4D.sum_octFour_le
+#print axioms Aperanton.LengthsSixAndEightPaid4D.sum_octFive_le
+#print axioms Aperanton.LengthsSixAndEightPaid4D.parts_of_eight_link_walks_le
+#print axioms Aperanton.LengthsSixAndEightPaid4D.sum_union_le
+#print axioms Aperanton.LengthsSixAndEightPaid4D.sum_octFam_le
+#print axioms Aperanton.LengthsSixAndEightPaid4D.sum_compl_six_le
+#print axioms Aperanton.LengthsSixAndEightPaid4D.su2_second_rung_with_the_lengths_six_and_eight_paid

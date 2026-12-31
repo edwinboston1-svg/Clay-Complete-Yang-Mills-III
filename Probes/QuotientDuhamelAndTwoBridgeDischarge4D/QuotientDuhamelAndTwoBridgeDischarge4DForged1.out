@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientDuhamelAndTwoBridgeDischarge4D/QuotientDuhamelAndTwoBridgeDischarge4DForged1.lean:42:47: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  0 ≤ β_G
+but is expected to have type
+  0 < β_G
+in the application
+  feynmanPlaquette_quarticTadpole_cancels_hasenfratzShift F_sc L π hπ_cont hπ_surj hker_fin hβ_bad
+LEAN_RC=1

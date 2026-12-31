@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FourierFreeBalabanFibreGapAndCert4D/FourierFreeBalabanFibreGapAndCert4DForged1.lean:38:49: error: Application type mismatch: The argument
+  hm_weak
+has type
+  0 ≤ m_cov
+but is expected to have type
+  0 < m_cov
+in the application
+  allTorus_fibre_coercivity_of_patch_bound emb hm_weak
+LEAN_RC=1

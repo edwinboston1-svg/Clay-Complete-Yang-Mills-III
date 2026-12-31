@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientUrsell4AndMovingOctaveAFWeld4D/QuotientUrsell4AndMovingOctaveAFWeld4DForged1.lean:74:33: error: Application type mismatch: The argument
+  hδ4_bad
+has type
+  0 ≤ δ4_F
+but is expected to have type
+  0 < δ4_F
+in the application
+  quotient_hUrsell4_lb_of_faithfulCover_and_siteDiff24 (sunFaithfulGaugeCarrier 2 le_rfl)
+    su2IsCompactConnectedSimpleLieGroup one_pos id tendsto_id β_sc β_G (fun {δ} ↦ hoffB_sc_2) T₀ hδ4_bad
+LEAN_RC=1

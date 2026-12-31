@@ -1,0 +1,16 @@
+'Aperanton.FourKindTowerAtABaseExponent4D.withCurvExponent' depends on axioms: [propext]
+'Aperanton.FourKindTowerAtABaseExponent4D.withCurvExponent_curvQuad' depends on axioms: [propext]
+'Aperanton.FourKindTowerAtABaseExponent4D.withCurvExponent_inr' depends on axioms: [propext]
+'Aperanton.FourKindTowerAtABaseExponent4D.withCurvExponent_loopPoly' depends on axioms: [propext]
+'Aperanton.FourKindTowerAtABaseExponent4D.withCurvExponent_scalar' depends on axioms: [propext]
+'Aperanton.FourKindTowerAtABaseExponent4D.withCurvExponent_pseudoscalar' depends on axioms: [propext]
+'Aperanton.FourKindTowerAtABaseExponent4D.withCurvExponent_stress' depends on axioms: [propext]
+'Aperanton.FourKindTowerAtABaseExponent4D.atBase_withCurvExponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourKindTowerAtABaseExponent4D.classLaws_withFourKindRows_atBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourKindTowerAtABaseExponent4D.tunedTower_withFourKindRows_classLaws_atBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

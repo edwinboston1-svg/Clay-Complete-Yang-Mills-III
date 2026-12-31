@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AnnulusMeanSecondMomentBound4D/AnnulusMeanSecondMomentBound4DForged4.lean:37:71: error: Application type mismatch: The argument
+  hΦ_bad
+has type
+  Continuous[Pi.topologicalSpace, _] Ψ
+but is expected to have type
+  Continuous[Pi.topologicalSpace, _] Φ
+in the application
+  ymExpect4D_sq_ballCondExpect_sub_const_le G hs β z hΦ_bad
+LEAN_RC=1

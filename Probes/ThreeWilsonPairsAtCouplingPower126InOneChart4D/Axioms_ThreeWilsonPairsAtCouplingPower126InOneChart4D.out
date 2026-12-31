@@ -1,0 +1,98 @@
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.outer' depends on axioms: [propext]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.reach' depends on axioms: [propext]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.coupling_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.outer_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.width_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.len_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.flux_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.flux_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.div_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.cycle_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.product_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.second_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.reciprocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.smooth_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.free_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.change_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.fluxOver_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.invSq_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.inv_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.frame_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.local_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.tripleRow_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.crossRow_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.tripleLap_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.crossLap_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.tripleContact_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.crossContact_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.corner_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.bil_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.bil_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.chart_sizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.short_pseudo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.short_stress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeWilsonPairsAtCouplingPower126InOneChart4D.short_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

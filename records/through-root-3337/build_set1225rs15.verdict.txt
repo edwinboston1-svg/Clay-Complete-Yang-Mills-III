@@ -1,0 +1,8 @@
+ThresholdCrossingAndExactAdvancesFromTheSignedWilsonMagneticIntegral4D. start 2026-12-25 23:34:59 at fe7cb86eee
+CB_RC=0 (lake build Aperanton.ThresholdCrossingAndExactAdvancesFromTheSignedWilsonMagneticIntegral4D)
+✔ [10530/10530] Built Aperanton.ThresholdCrossingAndExactAdvancesFromTheSignedWilsonMagneticIntegral4D (19s)
+Build completed successfully (10530 jobs).
+2695 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs15.out)
+Axiom probe LEAN_RC=0. 16 answers. 16 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs15.fg.lean.
+SHA256 96eff09c396af97200b26a662c413e07163efbb985bf709bd89e3394b3351082

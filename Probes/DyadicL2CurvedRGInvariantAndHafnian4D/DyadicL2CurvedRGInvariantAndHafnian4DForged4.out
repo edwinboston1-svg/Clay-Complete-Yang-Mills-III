@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DyadicL2CurvedRGInvariantAndHafnian4D/DyadicL2CurvedRGInvariantAndHafnian4DForged4.lean:20:78: error: Application type mismatch: The argument
+  hdrop
+has type
+  True
+but is expected to have type
+  -(3 / 8) * β_F < β_A
+in the application
+  s3MonotoneCone_separates_wilson_kline_from_bcStar_and_so3.right.left β_F β_A hF hA hdrop
+LEAN_RC=1

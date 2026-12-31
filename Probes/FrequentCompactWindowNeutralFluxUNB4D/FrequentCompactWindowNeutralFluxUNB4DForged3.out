@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FrequentCompactWindowNeutralFluxUNB4D/FrequentCompactWindowNeutralFluxUNB4DForged3.lean:41:72: error: Application type mismatch: The argument
+  hflux_bad
+has type
+  fluxSum SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+      (lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup 2 + δ) (boxHalf4D 2) su2Twist ≤
+    8
+but is expected to have type
+  fluxSum SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+      (lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup 2 + δ) (boxHalf4D 2) su2Twist ≤
+    1 / 3000
+in the application
+  lastColdOf_step_of_target_neutral_and_flux SU2Group su2IsCompactConnectedSimpleLieGroup su2Twist su2Twist_zero
+    su2Twist_add su2Twist_mem_center hb_nn hneut hflux_bad
+LEAN_RC=1

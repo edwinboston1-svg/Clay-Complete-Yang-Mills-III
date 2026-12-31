@@ -1,0 +1,8 @@
+the set 1220fo: the root build of 2026-12-20 04:39:52 at HEAD c0b65b4231 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10962/10963] Built Aperanton (20s)
+37106:Build completed successfully (10963 jobs).
+error lines in the build: 0
+root 1670, JointAnnulusMomentFromFiniteConditionalOrdersOnTheSparseEvent4D: 37104:✔ [10914/10963] Built Aperanton.JointAnnulusMomentFromFiniteConditionalOrdersOnTheSparseEvent4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

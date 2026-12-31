@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D/RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4DForged4.lean:49:27: error: Application type mismatch: The argument
+  hthresh_bent
+has type
+  C_rate * β ^ (8 * Module.finrank ℝ ↥F.lieAlg) * Real.exp (-(β * (δ₀ * ↑d))) ≤
+    (200 * Real.exp kappaBanachUV)⁻¹ ^ k_pigeon
+but is expected to have type
+  C_rate * β ^ (8 * Module.finrank ℝ ↥F.lieAlg) * Real.exp (-(β * (δ₀ * ↑d))) ≤ (200 * Real.exp kappaBanachUV)⁻¹ ^ 96
+in the application
+  hbound hM hR1 z hβ hthresh_bent
+LEAN_RC=1

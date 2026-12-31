@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KantorovichInterdependenceOfTheDecimatedWeightOfSU2FromTheOneLinkStatement4D/Forged_KantorovichInterdependenceOfTheDecimatedWeightOfSU2FromTheOneLinkStatement4D.lean:35:2: error: Type mismatch
+  rowC_row_le h2 hE h6 x
+has type
+  ∑ y, rowC k t x y ≤ 150 * (2 * k * t) ^ 2 / (1 - 6 * (2 * k * t) ^ 2)
+but is expected to have type
+  ∑ y, rowC k t x y ≤ 149 * (2 * k * t) ^ 2 / (1 - 6 * (2 * k * t) ^ 2)
+LEAN_RC=1

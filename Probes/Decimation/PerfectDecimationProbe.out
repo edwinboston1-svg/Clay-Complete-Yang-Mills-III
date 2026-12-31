@@ -1,0 +1,7 @@
+'k1_turan_equalities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k2_alphaD_two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k3_window_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k4_constants_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PerfectCoverDecimation4D.su2_decimated_interdep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PerfectCoverDecimation4D.su2_cold_window_le_241' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,19 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged16.lean:64:10: error: Application type mismatch: The argument
+  hslope
+has type
+  ∀ (k : ℕ) (β : ℝ),
+    SimpleLieMatrixReduction4D.lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * M) ≤ β →
+      swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 76 →
+        Klitys.defectSlope su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤
+          C_slope * Real.log (2 * ↑(2 ^ k * M))
+but is expected to have type
+  ∀ (k : ℕ) (β : ℝ),
+    SimpleLieMatrixReduction4D.lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * M) ≤ β →
+      swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 75 →
+        Klitys.defectSlope su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤
+          C_slope * Real.log (2 * ↑(2 ^ k * M))
+in the application
+  (blueprint_2026_11_18_master_synthesis su2IsCompactConnectedSimpleLieGroup.quotientDatum one_pos ccjw_one_lt_two
+                      ccjw_two_lt_four one_pos).right.right.left.right.right.right.right.right
+    hM hC hslope
+LEAN_RC=1

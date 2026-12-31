@@ -1,0 +1,13 @@
+'Aperanton.HotMarginBeyondEveryWindowAndTheFirstClauseOfTheSandwich4D.one_div_seventy_five_lt_of_lastColdOf_double_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HotMarginBeyondEveryWindowAndTheFirstClauseOfTheSandwich4D.exists_hot_margin_beyond_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HotMarginBeyondEveryWindowAndTheFirstClauseOfTheSandwich4D.sandwich_lower_coupling_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HotMarginBeyondEveryWindowAndTheFirstClauseOfTheSandwich4D.uvColdTiltSandwich_of_tilt_and_reverse_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

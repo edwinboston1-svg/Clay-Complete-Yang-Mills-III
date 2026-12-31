@@ -1,0 +1,31 @@
+import Aperanton.SignedMoveOfALevelUnderTheMirrorsAndTheOneBoxCriterion4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.sub_weightedMove
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.level_nonneg
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.level_dies
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.level_dies_two_mul
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.signedMove_le
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.level_cold_iff_one_box
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.signedMove_gap
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.level_cold_of_signedMoves
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.levelLoses_of_signedMoves
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.integral_taylor
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.signedMove_ge_of_layer
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.level_cold_of_layer
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.chainMove
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.chainMove_eq
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.fall_le_integral
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.signedMove_ge_of_returns
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.level_cold_of_returns
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.wilson_level_tends
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.wilson_reached
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.tendsto_two_pow_mul
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.wilson_cold_iff_chainMove
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.wilson_chainMove_gap
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.wilson_cold_levels_of_signedMoves
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.unboundedCold_of_signedMoves
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.wilson_cold_of_returns
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.one_signedMove_stays_below
+#print axioms Aperanton.SignedMoveUnderTheMirrors4D.returns_stay_large

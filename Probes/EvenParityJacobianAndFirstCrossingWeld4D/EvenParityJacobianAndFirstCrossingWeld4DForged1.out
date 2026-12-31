@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/EvenParityJacobianAndFirstCrossingWeld4D/EvenParityJacobianAndFirstCrossingWeld4DForged1.lean:95:62: error: Application type mismatch: The argument
+  hElf_h_bad
+has type
+  ∫ (U : Link4D (boxHalf4D M₀) → SUNGroup 3), |T.E_lf_h U| ∂linkHaar4D (SUNGroup 3) (boxHalf4D M₀) ≤
+    1 / 1280 *
+      (T.z_half *
+        dressedPartition4D (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq T.β_eff T.c_rect (boxHalf4D M₀)
+          fun U' ↦ localPatchAction4D T.Φ_loc U' + T.R_wrap_h U')
+but is expected to have type
+  ∫ (U : Link4D (boxHalf4D M₀) → SUNGroup 3), |T.E_lf_h U| ∂linkHaar4D (SUNGroup 3) (boxHalf4D M₀) ≤
+    1 / 5120 *
+      (T.z_half *
+        dressedPartition4D (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq T.β_eff T.c_rect (boxHalf4D M₀)
+          fun U' ↦ localPatchAction4D T.Φ_loc U' + T.R_wrap_h U')
+in the application
+  InGeneralRangeCoupledExitTube.mk hr₀ hBΦ_nn hβ_lo hβ_hi hrect_bd hΦ_bd hRw_h_bd hRw_f_bd hElf_h_bad
+LEAN_RC=1

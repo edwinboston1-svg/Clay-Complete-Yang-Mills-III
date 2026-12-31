@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-16 00:03:00 at HEAD 00c946bf29 plus the changes, 1390 root lines
+modules: CoercivityOfTheBlockHessianAtBackgroundsNearOneInsideTheBlocks4D
+CB_RC=0
+37058:✔ [10682/10683] Built Aperanton (21s)
+37059:Build completed successfully (10683 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_CoercivityOfTheBlockHessianAtBackgroundsNearOneInsideTheBlocks4D: LEAN_RC=0, 8 asked, 8 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

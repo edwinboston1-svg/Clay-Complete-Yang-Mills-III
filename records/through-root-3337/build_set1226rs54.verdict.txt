@@ -1,0 +1,8 @@
+SignedEnergyNearSpectralTies4D. start 2026-12-26 06:16:14 at 1a78ec9b09
+CB_RC=0 (lake build Aperanton.SignedEnergyNearSpectralTies4D)
+✔ [10571/10571] Built Aperanton.SignedEnergyNearSpectralTies4D (36s)
+Build completed successfully (10571 jobs).
+2770 registered imports within combined check of 2770. LEAN_RC=0 (rootcheck.set1226rs54.out)
+Axiom probe LEAN_RC=0. 12 answers. 12 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs54.fg.lean in combined control file.
+SHA256 3ef2ec6b036dd0441966576a7b1ab20bb20f5a3492a622a0bb32e375ec1ea7ca

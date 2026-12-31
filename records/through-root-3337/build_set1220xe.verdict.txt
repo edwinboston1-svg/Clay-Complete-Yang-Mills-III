@@ -1,0 +1,8 @@
+the set 1220xe: the root build of 2026-12-20 10:07:55 at HEAD 04899c13ce plus the modules and their root lines
+CB_RC=0
+37105:✔ [10998/10999] Built Aperanton (28s)
+37106:Build completed successfully (10999 jobs).
+error lines in the build: 0
+root 1706, ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D: 37104:✔ [10959/10999] Built Aperanton.ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D (33s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

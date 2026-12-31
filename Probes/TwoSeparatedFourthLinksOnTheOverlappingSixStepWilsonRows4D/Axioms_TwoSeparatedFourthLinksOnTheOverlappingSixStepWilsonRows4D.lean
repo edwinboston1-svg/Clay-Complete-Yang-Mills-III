@@ -1,0 +1,23 @@
+import Aperanton.TwoSeparatedFourthLinksOnTheOverlappingSixStepWilsonRows4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.predicted
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.predicted_variance
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.Pack
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.index
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.links
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.avoids
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.observable
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.realize
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.short_identity
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.crossing_covariance
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.exact_cell
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.admits
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.selected
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.reversed
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.included
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.entry_price
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.tailEntries
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.tailAmount
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.split
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.selected_price
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.signed_price

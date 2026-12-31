@@ -1,0 +1,91 @@
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.liftRule_block_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.liftRule_block_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.liftRule_block_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.NearMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.nearMoment_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.nearMoment_of_nearTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_paramCov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_paramCumThree_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_paramCumFour_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_block_one_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_block_two_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_block_three_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.flatSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.slopeSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.stepBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.FarWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.StepMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.NearSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.nearSlope_of_nearLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.farWeight_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.nearTo_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.stepMoment_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.stepMoment_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_stepBlock_sub_value_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_stepBlock_sub_value_le_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_first_block_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_second_block_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_third_block_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_first_block_nearLift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativesOfTheMeanOfAFunctionUpToTheThirdOrderAtANearlyCriticalPoint4D.abs_second_block_nearLift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,37 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubGammaHerbstBernsteinAndSuperBandMGF4D/SubGammaHerbstBernsteinAndSuperBandMGF4DForged6.lean:67:68: error: Application type mismatch: The argument
+  hcond_bent
+has type
+  ∀ k < R,
+    ∀ (w : ℝ),
+      |w| = (F.c_R * C_ann₀)⁻¹ * ↑R ^ 4 * annShellWeight R k →
+        ∀ (W : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → SU2Group),
+          superBandCutoff F ε_sf η₀ (twoLoopTorusSide M₁ K m) R k W *
+              ballCondExpect SU2Group F.wilsonPlaq β (twoLoopTorusSide M₁ K m) (R + k + 1) 0
+                (fun U ↦
+                  Real.exp
+                    (w *
+                      (ballCondExpect SU2Group F.wilsonPlaq β (twoLoopTorusSide M₁ K m) (R + k) 0
+                          (plaqCubeCellField F.wilsonPlaq 0) U -
+                        ballCondExpect SU2Group F.wilsonPlaq β (twoLoopTorusSide M₁ K m) (R + k + 1) 0
+                          (plaqCubeCellField F.wilsonPlaq 0) U)))
+                W ≤
+            superBandCutoff F ε_sf η₀ (twoLoopTorusSide M₁ K m) R k W * Real.exp (c_sh k * w ^ 2 / (1 - θ_sh k * |w|))
+but is expected to have type
+  ∀ k < R + n_cut,
+    ∀ (w : ℝ),
+      |w| = (F.c_R * C_ann₀)⁻¹ * ↑R ^ 4 * annShellWeight R k →
+        ∀ (W : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → SU2Group),
+          superBandCutoff F ε_sf η₀ (twoLoopTorusSide M₁ K m) R k W *
+              ballCondExpect SU2Group F.wilsonPlaq β (twoLoopTorusSide M₁ K m) (R + k + 1) 0
+                (fun U ↦
+                  Real.exp
+                    (w *
+                      (ballCondExpect SU2Group F.wilsonPlaq β (twoLoopTorusSide M₁ K m) (R + k) 0
+                          (plaqCubeCellField F.wilsonPlaq 0) U -
+                        ballCondExpect SU2Group F.wilsonPlaq β (twoLoopTorusSide M₁ K m) (R + k + 1) 0
+                          (plaqCubeCellField F.wilsonPlaq 0) U)))
+                W ≤
+            superBandCutoff F ε_sf η₀ (twoLoopTorusSide M₁ K m) R k W * Real.exp (c_sh k * w ^ 2 / (1 - θ_sh k * |w|))
+in the application
+  h M₁ K m hβ_ge hcold hR1 hM_big c_sh θ_sh hc_nn hθ_half hsum_sh hcond_bent
+LEAN_RC=1

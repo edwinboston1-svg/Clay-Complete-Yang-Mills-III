@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D/Forged_TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D.lean:18:25: error: Application type mismatch: The argument
+  hma
+has type
+  m ≤ a
+but is expected to have type
+  m ≤ a * (1 - p)
+in the application
+  le_floor_step hm ha hp hma
+LEAN_RC=1

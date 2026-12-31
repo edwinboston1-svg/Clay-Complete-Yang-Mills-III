@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4D/RoughSpanGoodEventAll20FamiliesTailAndSDSMHoffB4DForged3.lean:32:27: error: Application type mismatch: The argument
+  hR_bent
+has type
+  R = 0
+but is expected to have type
+  1 ≤ R
+in the application
+  roughSpanGoodEvent_compl_subset_cubeSpanGoodEvent4D_compl s δ₀ hR_bent
+LEAN_RC=1

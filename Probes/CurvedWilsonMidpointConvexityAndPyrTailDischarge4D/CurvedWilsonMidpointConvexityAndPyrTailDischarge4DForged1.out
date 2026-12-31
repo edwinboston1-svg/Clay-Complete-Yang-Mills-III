@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedWilsonMidpointConvexityAndPyrTailDischarge4D/CurvedWilsonMidpointConvexityAndPyrTailDischarge4DForged1.lean:46:18: error: Application type mismatch: The argument
+  hx
+has type
+  ‖x‖ ≤ 7
+but is expected to have type
+  ‖x‖ ≤ r_jac
+in the application
+  hconv x y hx
+LEAN_RC=1

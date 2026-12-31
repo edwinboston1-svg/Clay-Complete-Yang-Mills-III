@@ -1,0 +1,7 @@
+the set 1222vs: the build of the module of 2026-12-22 04:33:25 at HEAD d3bf2f027b; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.SecondDifferenceInACoarseLinkOfTheMeanOfAnOuterPickupOnTheCleanBall4D)
+18069:✔ [9959/9959] Built Aperanton.SecondDifferenceInACoarseLinkOfTheMeanOfAnOuterPickupOnTheCleanBall4D (24s)
+18070:Build completed successfully (9959 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2001 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222vs.out)
+SecondDifferenceInACoarseLinkOfTheMeanOfAnOuterPickupOnTheCleanBall4D: probe LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

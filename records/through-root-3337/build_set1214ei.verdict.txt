@@ -1,0 +1,8 @@
+the set 1214ei: the root build of 2026-12-16 00:58:39 at HEAD 127992523f plus the modules and their root lines
+CB_RC=0
+37058:✔ [10685/10686] Built Aperanton (21s)
+37059:Build completed successfully (10686 jobs).
+error lines in the build: 0
+root 1393, TraceTermsOfTheBlockHessianAtBackgroundsWithEveryLinkNearOne4D: 37057:✔ [10326/10686] Built Aperanton.TraceTermsOfTheBlockHessianAtBackgroundsWithEveryLinkNearOne4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

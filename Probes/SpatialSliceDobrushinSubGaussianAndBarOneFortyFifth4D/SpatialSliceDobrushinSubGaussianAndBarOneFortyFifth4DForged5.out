@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D/SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4DForged5.lean:35:28: error: Application type mismatch: The argument
+  hbase_bent
+has type
+  ∀ b_stop ∈ Set.Icc β_floor β_UV,
+    swapDefect4D SU3Group su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq b_stop M₀ ≤ 1 / 80
+but is expected to have type
+  ∀ b_stop ∈ Set.Icc β_floor β_UV,
+    swapDefect4D SU3Group su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq b_stop M₀ ≤ 1 / 700
+in the application
+  ratio_bar45_descent_to_sixteen_cold80 S hM₀ hbase_bent
+LEAN_RC=1

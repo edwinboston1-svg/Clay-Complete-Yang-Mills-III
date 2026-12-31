@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSourceCarryingRGAndWeylO4Weld4D/UVSourceCarryingRGAndWeylO4Weld4DForged1.lean:38:11: error: Application type mismatch: The argument
+  hgood_bad
+has type
+  ∀ U ∈ Set.univ, |X U| ≤ |Y U| + 1
+but is expected to have type
+  ∀ ω ∈ Set.univ, |X ω| ≤ |Y ω|
+in the application
+  hf hgood_bad
+LEAN_RC=1

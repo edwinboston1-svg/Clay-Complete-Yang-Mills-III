@@ -1,0 +1,133 @@
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.ratio_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.ratio_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.damping_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.eliminate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.weight_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.weight_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.last_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.radial_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.fraction_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.fraction_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.fraction_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.fraction_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.fraction_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.slope_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.slope_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.fraction_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.weight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.derivWeight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.radial_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.probe_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.flux_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.radial_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.radial_trace_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.radial_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.radial_direction_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.radial_ward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.axis_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.shear_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.shear_trace_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.contact_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.contact_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.seed_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.axis_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.flux_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.trace_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.direction_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.point_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.scalar_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.exterior_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.scalar_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.terminal_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.terminal_sum_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.angular_sum_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialCancellationAtTheWilsonPlaquetteWithEveryExteriorTest4D.exterior_angular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

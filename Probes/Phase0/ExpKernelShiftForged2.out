@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Phase0/ExpKernelShiftForged2.lean:15:29: error: Application type mismatch: The argument
+  hc
+has type
+  ∀ (n : ℕ), c n ≤ X
+but is expected to have type
+  ∀ (n : ℕ), c n ≤ b ^ (2 * n) * X
+in the application
+  shift_seq hβ hX N a c p ha hc
+LEAN_RC=1

@@ -1,0 +1,38 @@
+the set 1219ky: the root build of 2026-12-19 22:24:59 at HEAD 75c7667d77 plus the modules and their root lines
+CB_RC=0
+37115:✔ [10868/10869] Built Aperanton (16s)
+37116:Build completed successfully (10869 jobs).
+error lines in the build: 0
+root 1566, TiltedMeansUnderAVarianceBoundOfTheTiltingFunction: 8490:✔ [9199/10869] Built Aperanton.TiltedMeansUnderAVarianceBoundOfTheTiltingFunction (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 2 questions, 2 answers, 2 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1567, LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D: 37073:✔ [10774/10869] Built Aperanton.LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1568, TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D: 37074:✔ [10776/10869] Built Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 13 questions, 13 answers, 13 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1569, ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D: 37075:✔ [10794/10869] Built Aperanton.ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1570, OneLinkCovarianceBoundOfSU2WithTheClassWeightsComparedByTheirVariance4D: 37076:✔ [10802/10869] Built Aperanton.OneLinkCovarianceBoundOfSU2WithTheClassWeightsComparedByTheirVariance4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 1 questions, 1 answers, 1 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1571, NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D: 37109:✔ [10808/10869] Built Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1572, TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFirstPart4D: 37110:✔ [10814/10869] Built Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFirstPart4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1573, TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsSecondPart4D: 37111:✔ [10819/10869] Built Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsSecondPart4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1574, TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D: 37112:✔ [10821/10869] Built Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1575, TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFourthPart4D: 37113:✔ [10824/10869] Built Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFourthPart4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1576, ColdWindowOfSU2UpTo157ThousandthsByTheVarianceOfTheClassWeights4D: 37114:✔ [10842/10869] Built Aperanton.ColdWindowOfSU2UpTo157ThousandthsByTheVarianceOfTheClassWeights4D (17s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

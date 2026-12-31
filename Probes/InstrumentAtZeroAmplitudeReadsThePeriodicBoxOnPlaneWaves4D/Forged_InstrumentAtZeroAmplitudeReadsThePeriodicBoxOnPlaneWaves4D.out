@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D/Forged_InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.lean:24:2: error: Type mismatch
+  sum_normSq_centredP_c0_le M c n2 n3 n4 w
+has type
+  ∑ i, Complex.normSq (∑ jk, (centredP M c n2 n3 n4 i jk).c0 * w jk) ≤ 8 * (17 / 36) * ∑ jk, Complex.normSq (w jk)
+but is expected to have type
+  ∑ i, Complex.normSq (∑ jk, (centredP M c n2 n3 n4 i jk).c0 * w jk) ≤ 8 * (16 / 36) * ∑ jk, Complex.normSq (w jk)
+LEAN_RC=1

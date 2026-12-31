@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCappedDyadicCollarSubGaussianMGF4D/UVCappedDyadicCollarSubGaussianMGF4DForged3.lean:23:61: error: Application type mismatch: The argument
+  hr
+has type
+  0 ≤ r_UV
+but is expected to have type
+  0 < r_UV
+in the application
+  min_uv_cap_inv_pow_le_shell_target hr
+LEAN_RC=1

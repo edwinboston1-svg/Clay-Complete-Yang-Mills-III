@@ -1,0 +1,52 @@
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.cornerDecimatedElectricEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.cornerDecimatedElectricLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.cornerDecimatedElectricRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.hasDerivAt_cornerDecimatedElectricEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.hasDerivAt_cornerDecimatedElectricLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.cornerDecimated_slice_rate_and_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.cornerDecimated_preserves_normalForm_zero_AB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.softBlockedElectricWeight1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.softBlockedElectricWeight2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.softBlockedElectricWeight3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.softBlockedElectric_selfSquare_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.no_coarse_nearestNeighbor_transfer_of_softBlockedElectric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.softBlockedElectric_endpoint_transfer_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.fineElectricPropMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.softObsMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.hiddenFineSlice_jointTransfer_trace_and_marginal_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBed4D.coarseBoltzmann4D_zeroSharpness_const_and_su2_positiveSlope_bed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

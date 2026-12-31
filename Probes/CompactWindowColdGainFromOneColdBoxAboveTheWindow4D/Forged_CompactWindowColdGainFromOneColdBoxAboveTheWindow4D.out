@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CompactWindowColdGainFromOneColdBoxAboveTheWindow4D/Forged_CompactWindowColdGainFromOneColdBoxAboveTheWindow4D.lean:28:2: error: Type mismatch
+  LT.lt.le (dobrushinColdCeiling_lt_uvTwoLoopEntranceThreshold F_sc d_rep C_rem)
+has type
+  dobrushinColdCeiling d_rep ≤ uvTwoLoopEntranceThreshold F_sc d_rep C_rem
+but is expected to have type
+  uvTwoLoopEntranceThreshold F_sc d_rep C_rem ≤ dobrushinColdCeiling d_rep
+LEAN_RC=1

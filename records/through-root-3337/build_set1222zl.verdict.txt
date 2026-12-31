@@ -1,0 +1,7 @@
+the set 1222zl: the build of the module of 2026-12-23 00:23:44 at HEAD 2f7f3b4853, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.SecondDifferenceOfTheMeanOfASumOverARegionHoldsNoSizeOfTheBallAtSharpnessOne4D)
+18069:✔ [10004/10004] Built Aperanton.SecondDifferenceOfTheMeanOfASumOverARegionHoldsNoSizeOfTheBallAtSharpnessOne4D (25s)
+18070:Build completed successfully (10004 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2142 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222zl.out)
+SecondDifferenceOfTheMeanOfASumOverARegionHoldsNoSizeOfTheBallAtSharpnessOne4D: no probe and no forged claim were run.

@@ -1,0 +1,8 @@
+the set 1220tcc: the root build of 2026-12-20 16:51:42 -05:00 at HEAD 15aee81ee7 plus the module and its root line
+CB_RC=0
+✔ [11102/11103] Built Aperanton (21s)
+Build completed successfully (11103 jobs).
+error lines in the build: 0
+root 1810, TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D: ✔ [10320/10320] Built Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 51 questions, 51 answers, 51 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

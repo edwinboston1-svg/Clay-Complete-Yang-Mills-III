@@ -1,0 +1,44 @@
+Set 1229flux9200. 2026-12-29T04:51:59-05:00, master 016db4b98321efb3ba9dfe95c93f7dede6056e71 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10722 jobs).
+LAKE_RC=0
+All 3222 imports together. LEAN_RC=0. Root base 016db4b98321efb3ba9dfe95c93f7dede6056e71.
+eeb27d8f6a640d18b75e99ef3d3c02e58860a78999c7f837d4ceb5d4beb6f0af */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7310/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7310/joined.out
+fd8e821b5f7a23d9f18eae940baf121a94c7f32ed84fcf7a9ed464b07ddfd84b */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7310/build.out
+Root 3222. TheFirstWilsonWallWithArbitrarilyColdTwoLoopRemainders4D
+Test the proposed uniform upper bound under just the lower bound on the remainder in root 3219. For each fixed normalization, base and growing box schedule, construct one diverging remainder with n=1 and allEnds > m eventually. The same two prescribed exteriors at each cutoff work for both heads, both signs and all nonnegative weights. Transfer to the clean price for the comparison witnesses and all prescribed orders. A single spike also rules out uniform onset across all convergent remainders. The estimate for a fixed remainder tending to zero and any averaged exterior estimate remain open.
+✔ [10722/10722] Built Aperanton.TheFirstWilsonWallWithArbitrarilyColdTwoLoopRemainders4D (22s)
+Built import. 75 public names and 42 inputs, 117 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Explicit printing and reducible transparency for signature tests.
+Controls. 21 original signatures accepted and 21 altered conclusions rejected with type mismatches, LEAN_RC=1.
+Altered area, powers, action signs, wall mask, pins, tilt times, constants, growth, schedule limit and clean comparison.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:40:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:46:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:52:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:58:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:62:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:67:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:76:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:84:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:95:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:106:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:113:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:118:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:127:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:142:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:157:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:165:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:172:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:183:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:200:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:217:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean:233:20: error: Type mismatch
+e7cdba05e9d6fc4b93ad4eb419bd18d563475a6bf9f124ac7e5ff7b70db6d580 *LEAN/aperanton/Aperanton/TheFirstWilsonWallWithArbitrarilyColdTwoLoopRemainders4D.lean
+7f5e1df8a01900139291ac5492c0806b802c0cb80e61fa0f5708a77e5fe1180d */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/good.out
+e0ad6a1fb3e54cafb6d07124734b13859acf5547b115def6f149fddd149facce */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.lean
+0f71260bdd382ac1aed9014190d94e865f9839536c8526c9f9b7c9d4761155b1 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7310/forged.out
+93f53347b5ad725b067ca33f3c9a62580ba5af729b50c4e0b77545dd289a3a88 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheFirstWilsonWallWithArbitrarilyColdTwoLoopRemainders4D.olean
+f640978e6841a3c7b1dbf8cd6db566f0c2d2c2cd4ab453ed964028df1f1a8994 *LEAN/aperanton/Probes/TheFirstWilsonWallWithArbitrarilyColdTwoLoopRemainders4D/Axioms_TheFirstWilsonWallWithArbitrarilyColdTwoLoopRemainders4D.lean
+3f061171e4c961cd87cea2552d3343dccdf3e28f0a2bbe69db5aafe892a29423 *LEAN/aperanton/Probes/TheFirstWilsonWallWithArbitrarilyColdTwoLoopRemainders4D/Axioms_TheFirstWilsonWallWithArbitrarilyColdTwoLoopRemainders4D.out

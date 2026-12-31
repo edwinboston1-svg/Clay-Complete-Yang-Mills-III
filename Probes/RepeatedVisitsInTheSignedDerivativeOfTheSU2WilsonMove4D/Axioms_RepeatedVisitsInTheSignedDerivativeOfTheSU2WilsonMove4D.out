@@ -1,0 +1,6 @@
+'Aperanton.WilsonRepeatedResponse.star_product_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRepeatedResponse.star_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRepeatedResponse.move_derivative_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRepeatedResponse.move_path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonRepeatedResponse.move_path_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

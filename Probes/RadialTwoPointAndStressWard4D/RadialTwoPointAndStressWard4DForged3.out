@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RadialTwoPointAndStressWard4D/RadialTwoPointAndStressWard4DForged3.lean:34:2: error: Type mismatch
+  stressBorchersOp_vacuum jw1 0 1 h
+has type
+  (stressBorchersOp jw1 0 1 h) ⟨jw1.Ω_full, ⋯⟩ =
+    (jw1.channelState (jw1.embedTag (CurvatureChannelTag4D.stress2pp 0 1))) h
+but is expected to have type
+  (stressBorchersOp jw1 0 1 h) ⟨jw1.Ω_full, ⋯⟩ =
+    (jw1.channelState (jw1.embedTag (CurvatureChannelTag4D.stress2pp 0 2))) h
+LEAN_RC=1

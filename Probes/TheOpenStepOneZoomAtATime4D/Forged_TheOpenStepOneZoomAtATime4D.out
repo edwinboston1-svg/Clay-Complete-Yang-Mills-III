@@ -1,0 +1,8 @@
+Probes/TheOpenStepOneZoomAtATime4D/Forged_TheOpenStepOneZoomAtATime4D.lean:21:2: error: Type mismatch
+  unboundedCold_of_each_zoom L
+has type
+  (∀ (B : ℝ), ∃ β, B ≤ β ∧ 0 ≤ β ∧ ∀ (k : ℕ), LevelLosesLessThanATenth L.carrier.wilsonPlaq β k) →
+    UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq)
+but is expected to have type
+  UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq)
+LEAN_RC=1

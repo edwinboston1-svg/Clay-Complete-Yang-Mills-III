@@ -3,6 +3,7 @@ Copyright (c) 2026 Edwin Boston. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Edwin Boston
 -/
+import Aperanton.FurtherLawsOfTheLatticeStressFieldWithTheSignOfItsDiagonalChanged4D
 import Aperanton.MultiChannelOSReconstruction4D
 import Aperanton.MultiChannelWightmanAndEMT4D
 import Aperanton.MultiChannelOffDiagExtraction4D
@@ -81,7 +82,8 @@ Sections 5, 11, and 18 (`MCG1`–`MCG4`).
      `shortDistanceAFClause_of_twoPointRadialAF`, and
      `shortDistanceAF_of_offDiag_lattice_siteCorr_radialAF` from their single library home
      `Aperanton.UVShortDistanceAFAndAnnulus4D`, plus `diagonal_touch_refutes_delta_lt_r`.
-   - `ymExpect4D_latSymDivStress_torus_and_shiftInv`, `forwardTube_stress_div_zero_of_euclid_ward`,
+   - `ymExpect4D_latSymDivStressCov_torus_and_shiftInv`,
+     `forwardTube_stress_div_zero_of_euclid_ward`,
      and `wightman_stress_div_zero_of_euclid_ward`.
    - All three mandated `JW-3` results: `requardt_banach_steinhaus_canonical_obstruction`,
      `borchers_canonical_plateau_momentum_gen`, and
@@ -113,6 +115,8 @@ Sections 5, 11, and 18 (`MCG1`–`MCG4`).
 set_option autoImplicit false
 
 namespace Aperanton.MultiChannelGlaserBoostAndOPE4D
+
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
 
 export Aperanton.UVShortDistanceAFAndAnnulus4D
   (cAFCube twoPointRadialAF cAFCube_and_twoPointRadialAF_laws
@@ -19433,11 +19437,11 @@ end CurvQuadAndFiltration
 
 section WardAndMomentum
 
-/-- Bridge from `LatticeStressSliceAndWard4D.ymExpect4D_latSymDivStress_mul` and
-    `sum_latSymDivStress_eq_zero` to centered/trace-mixed lattice stress observables:
+/-- Bridge from `ymExpect4D_latSymDivStressCov_mul` and `sum_latSymDivStressCov_eq_zero`
+    (`LatticeStressFieldDiagonalSignChanged4D`) to centered/trace-mixed lattice stress observables:
     for any shift-invariant continuous observable `O` on `cube4 M`, both torus-summed and
-    expectation-paired `latSymDivStress` vanish identically. -/
-theorem ymExpect4D_latSymDivStress_torus_and_shiftInv
+    expectation-paired `latSymDivStressCov` vanish identically. -/
+theorem ymExpect4D_latSymDivStressCov_torus_and_shiftInv
     {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
     [CompactSpace G] [T2Space G] [SecondCountableTopology G]
     [MeasurableSpace G] [BorelSpace G]
@@ -19447,11 +19451,11 @@ theorem ymExpect4D_latSymDivStress_torus_and_shiftInv
     (hO_inv : ∀ (v : Site4D (cube4 M)) (U : Link4D (cube4 M) → G),
       O (shiftConfig v U) = O U) :
     (∀ U : Link4D (cube4 M) → G,
-      (∑ y : Site4D (cube4 M), latSymDivStress C.wilsonPlaq μ y U) = 0) ∧
+      (∑ y : Site4D (cube4 M), latSymDivStressCov C.wilsonPlaq μ y U) = 0) ∧
     ymExpect4D G C.wilsonPlaq β (cube4 M)
-      (fun U ↦ latSymDivStress C.wilsonPlaq μ x U * O U) = 0 :=
-  ⟨fun U ↦ sum_latSymDivStress_eq_zero C.wilsonPlaq μ U,
-   (ymExpect4D_latDivStress_mul_shiftInv_eq_zero G C.continuous_wilsonPlaq β μ x hO hO_inv).2⟩
+      (fun U ↦ latSymDivStressCov C.wilsonPlaq μ x U * O U) = 0 :=
+  ⟨fun U ↦ sum_latSymDivStressCov_eq_zero C.wilsonPlaq μ U,
+   ymExpect4D_latSymDivStressCov_mul_shiftInv_eq_zero G C.continuous_wilsonPlaq β μ x hO hO_inv⟩
 
 /-- Coordinate displacement `Function.update 0 i₀ u` acting solely at slot `i₀ : Fin n`. -/
 def slotBasisVec (n : ℕ) (i₀ : Fin n) (u : Spacetime4) : SpacetimeN n :=

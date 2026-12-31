@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BlockCentreOfSU2FromTheTransportsOfACell4D/Forged_BlockCentreOfSU2FromTheTransportsOfACell4D.lean:22:2: error: Type mismatch
+  blockCentre_blockLift hNf k U y
+has type
+  blockCentre (gaugeTransform4D (fineLiftGauge k) U) y = k y * blockCentre U y * (k y)⁻¹
+but is expected to have type
+  blockCentre (gaugeTransform4D (fineLiftGauge k) U) y = blockCentre U y
+LEAN_RC=1

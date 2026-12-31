@@ -1,0 +1,6 @@
+'Aperanton.WilsonHaarContraction4D.OuterThree.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OuterThree.free_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OuterThree.walk_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OuterThree.full_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OuterThree.simultaneous_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OuterThree.either_direction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorClauseFromLatticeTwoLoopMatching4D/CorrelatorClauseFromLatticeTwoLoopMatching4DForged1.lean:77:76: error: Application type mismatch: The argument
+  hbad
+has type
+  LatticeTwoPointMatch L N_lat hN_pos a_lat β_lat φ_lat (fun r ↦ r ^ 8 * Real.log (1 / r) ^ 2) mdl'
+but is expected to have type
+  LatticeTwoPointMatch L N_lat hN_pos a_lat β_lat φ_lat (twoLoopMatchWeight (twoLoopRatio4D G L) Λ') mdl'
+in the application
+  lattice_twoLoop_match_scale_unique L N_lat hN_pos a_lat β_lat φ_lat S hLattice_origin hC₀ hlaws ho4 hreal hc_AF hΛ hΛ'
+    mdl mdl' hmdl_cont hmdl'_cont hmdl_eq hmdl'_eq h hbad
+LEAN_RC=1

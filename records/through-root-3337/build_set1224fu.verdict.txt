@@ -1,0 +1,7 @@
+the set 1224fu: the build of the module of 2026-12-25 03:16:30 at HEAD 57c9ae4ab9; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D)
+18175:✔ [10382/10382] Built Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D (18s)
+18176:Build completed successfully (10382 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2558 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224fu.out)
+ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D: probe LEAN_RC=0, 23 questions, 23 answers, 23 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

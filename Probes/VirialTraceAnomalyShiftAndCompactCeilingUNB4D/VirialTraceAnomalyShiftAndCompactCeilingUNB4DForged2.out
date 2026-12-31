@@ -1,0 +1,27 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/VirialTraceAnomalyShiftAndCompactCeilingUNB4D/VirialTraceAnomalyShiftAndCompactCeilingUNB4DForged2.lean:44:57: error: Type mismatch
+  hfreq hB
+has type
+  ∃ J_B C_B,
+    J_B.Nonempty ∧
+      0 < C_B ∧
+        ∀ k ∈ J_B,
+          ∀ (β : ℝ),
+            lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * M) ≤ β →
+              β ≤ B →
+                swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 75 →
+                  virialTraceShiftDensity SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                      (2 ^ k * M) ≤
+                    C_B / (96 * ↑(2 ^ k * M) ^ 4)
+but is expected to have type
+  ∃ J_B C_B,
+    J_B.Infinite ∧
+      0 < C_B ∧
+        ∀ k ∈ J_B,
+          ∀ (β : ℝ),
+            lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * M) ≤ β →
+              β ≤ B →
+                swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 75 →
+                  virialTraceShiftDensity SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+                      (2 ^ k * M) ≤
+                    C_B / (96 * ↑(2 ^ k * M) ^ 4)
+LEAN_RC=1

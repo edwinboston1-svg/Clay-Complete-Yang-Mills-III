@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LadderLinkSetConditionalMeanAndTowerRule4D/Forged_LadderLinkSetConditionalMeanAndTowerRule4D.lean:25:2: error: Type mismatch
+  trajCondExpect_tower G hs aSeq β₀ Nc r P₁ P₂ hsub V hΨ ω
+has type
+  trajCondExpect G s aSeq β₀ Nc r P₂ (trajCondExpect G s aSeq β₀ Nc r P₁ Ψ V) V ω =
+    trajCondExpect G s aSeq β₀ Nc r P₂ Ψ V ω
+but is expected to have type
+  trajCondExpect G s aSeq β₀ Nc r P₁ (trajCondExpect G s aSeq β₀ Nc r P₂ Ψ V) V ω =
+    trajCondExpect G s aSeq β₀ Nc r P₁ Ψ V ω
+LEAN_RC=1

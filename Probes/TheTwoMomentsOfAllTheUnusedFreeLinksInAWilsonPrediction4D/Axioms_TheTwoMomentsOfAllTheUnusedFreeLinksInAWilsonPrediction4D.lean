@@ -1,0 +1,4 @@
+import Aperanton.TheTwoMomentsOfAllTheUnusedFreeLinksInAWilsonPrediction4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindPrediction.run_ct
+#print axioms Aperanton.WilsonHaarContraction4D.WindPrediction.adjoint
+#print axioms Aperanton.WilsonHaarContraction4D.WindPrediction.prediction_sq

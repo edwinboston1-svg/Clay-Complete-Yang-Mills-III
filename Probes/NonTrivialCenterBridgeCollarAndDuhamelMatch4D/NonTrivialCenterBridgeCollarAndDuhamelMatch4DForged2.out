@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NonTrivialCenterBridgeCollarAndDuhamelMatch4D/NonTrivialCenterBridgeCollarAndDuhamelMatch4DForged2.lean:66:53: error: Application type mismatch: The argument
+  hα
+has type
+  α ≤ 0
+but is expected to have type
+  0 ≤ α
+in the application
+  hbd n_half hL hM z₀ hβ hα
+LEAN_RC=1

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedSaddleCompositeOpRG4D/UVCurvedSaddleCompositeOpRG4DForged1.lean:40:12: error: Application type mismatch: The argument
+  hF_bad
+has type
+  ∀ (U : Link4D (scaleBox4D 1 (cube4 2)) → SU2Group), F_obs (gaugeTransform4D 1 U) = F_obs U
+but is expected to have type
+  ∀ (g_top : Site4D (scaleBox4D 1 (cube4 2)) → SU2Group) (U : Link4D (scaleBox4D 1 (cube4 2)) → SU2Group),
+    F_obs (gaugeTransform4D g_top U) = F_obs U
+in the application
+  hf hF_bad
+LEAN_RC=1

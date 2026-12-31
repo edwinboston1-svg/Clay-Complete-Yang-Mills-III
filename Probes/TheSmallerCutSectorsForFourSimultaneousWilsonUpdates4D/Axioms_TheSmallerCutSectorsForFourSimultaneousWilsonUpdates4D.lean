@@ -1,0 +1,4 @@
+import Aperanton.TheSmallerCutSectorsForFourSimultaneousWilsonUpdates4D
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonThin.short_data
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonThin.count
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonThin.upper

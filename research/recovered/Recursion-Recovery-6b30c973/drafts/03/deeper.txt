@@ -1,0 +1,22 @@
+### The exact price at later ordinary levels
+
+For the unmodified tower of root 845 let $W_r=e^{-\beta\sum D_p}$ up to the constant factor and $W_j(V)=\int W_{j+1}(U)\prod_\ell k_{j,\ell}(U,V_\ell)dU$. Keep all denominators in (18). At the step from $j+1$ to $j$ let $I$ be the resampling patch and fix its complement and $V$. Write $Q^0$ for the patched reverse law with bare Wilson input and the correct $k_j$, and $Q$ for the true patched law. The exact likelihood correction is
+$$
+ H(U)=W_{j+1}(U)\exp(\beta\sum_pD_p(U)),\qquad
+ Q(F)=Q^0(F)\exp\Pi_{j,I}(F),\quad
+ \Pi_{j,I}(F)=\log\frac{Q^0(H\mid F)}{Q^0 H}.                  \tag{23}
+$$
+Take $F$ of positive reference probability. Null events transfer by positivity. Formula (23) also applies to the actual rough event of 2912. If $Q_\xi\propto H^\xi Q^0$, $0\le\xi\le1$, differentiation gives the equivalent signed integral of $Q_\xi(\log H\mid F)-Q_\xi\log H$ over $\xi$. This is a comparison on ordinary block inputs, not the interpolation of the two physical heads.
+
+For $j+1<r$, changing $I$ alone costs at most $4a_{j+1}|I|$ in $\log W_{j+1}$, by comparing the products under their common integral. The kernel denominators depend on the finer field and are the same for the two output values. The compensating Wilson sum costs at most $24\beta |I|$. Consequently
+$$
+ \Pi_{j,I}(F)\le (4a_{j+1}+24\beta)|I|.
+$$
+There is no factor from the total side or number of hidden layers. Here $|I|=O((1+L)^4)$ for a suitable local patch. For $a_j\asymp\beta$, even at fixed threshold this estimate can consume the entire negative exponent of (21). The actual sufficient target for the local single-face test is
+$$
+ \Pi_{j,I}(F)\le \tfrac12\beta\delta^2-C(1+L)^4\log(2+\beta)+\log(2g)
+$$
+with the constant of (21), uniformly as required in 2912, or the exact less restrictive $\Pi_{j,I}(F)\le\log(2g/Q^0(F))$. For instance a bound $\beta\delta^2/8$ on the price suffices eventually at fixed $\delta$ with $g=e^{-\beta\delta^2/8}$ and fixed place count. The other hypotheses $\nu+\phi\le g$ and the set conditions still need proof. On an enlarged free set the single-face estimate follows by conditioning further on the patch exterior if it holds for every such exterior.
+
+A second issue is quantitative compatibility of thresholds. Applying (20) independently at every step loses at least a fixed factor toward the coarser threshold even before its logarithms. Over $\Theta(\log R)=\Theta_\delta(\beta)$ steps this sufficient prescription would reach an exponentially small threshold, where (21) gives no decay. This is a limitation of the estimate, not an impossibility statement about the tower. If using a cost-modified ladder, all additional cost and normalization factors must be part of $H$ instead. Nothing here promotes a high-probability noisy observation statement to a for-every-held-field induction.
+

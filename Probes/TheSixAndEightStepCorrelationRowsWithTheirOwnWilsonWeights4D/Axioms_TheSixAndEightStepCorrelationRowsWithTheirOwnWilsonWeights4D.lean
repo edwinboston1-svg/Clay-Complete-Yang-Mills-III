@@ -1,0 +1,8 @@
+import Aperanton.TheSixAndEightStepCorrelationRowsWithTheirOwnWilsonWeights4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.cross_discount
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.multiplier
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.testRow
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.weighted_by_length
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.two_and_sixty_five
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.endpoint_by_length

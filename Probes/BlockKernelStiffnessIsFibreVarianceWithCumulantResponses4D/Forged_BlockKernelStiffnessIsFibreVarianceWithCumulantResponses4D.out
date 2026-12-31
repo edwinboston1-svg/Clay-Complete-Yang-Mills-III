@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D/Forged_BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.lean:29:2: error: Type mismatch
+  htrue
+has type
+  HasDerivAt (fun τ => boxProbExpect D a b (blockKernelPotential W B α y c τ) (blockKernelForce B α y c τ))
+    (α * ∑ j, c j ^ 2 -
+      α ^ 2 *
+        ((boxProbExpect D a b (blockKernelPotential W B α y c t) fun x => blockVariable B c x ^ 2) -
+          boxProbExpect D a b (blockKernelPotential W B α y c t) (blockVariable B c) ^ 2))
+    t
+but is expected to have type
+  HasDerivAt (fun τ => boxProbExpect D a b (blockKernelPotential W B α y c τ) (blockKernelForce B α y c τ))
+    (α * ∑ j, c j ^ 2) t
+LEAN_RC=1

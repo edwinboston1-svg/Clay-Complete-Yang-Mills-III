@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HalfTorusExactClosureAndFullKScheduleMGF4D/HalfTorusExactClosureAndFullKScheduleMGF4DForged3.lean:30:53: error: Application type mismatch: The argument
+  hK_bad
+has type
+  ∀ (m : ℕ), K m ≤ 2
+but is expected to have type
+  Tendsto K atTop atTop
+in the application
+  torusSixteenthCutoff_eight_fit_of_tendsto_atTop M₁ hK_bad
+LEAN_RC=1

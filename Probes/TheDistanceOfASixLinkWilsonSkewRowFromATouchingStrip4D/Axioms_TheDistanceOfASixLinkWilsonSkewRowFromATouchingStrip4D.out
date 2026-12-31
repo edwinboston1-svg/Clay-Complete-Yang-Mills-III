@@ -1,0 +1,2 @@
+'Aperanton.WilsonHaarContraction4D.TouchingSix.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.TouchingSix.distance' depends on axioms: [propext, Classical.choice, Quot.sound]

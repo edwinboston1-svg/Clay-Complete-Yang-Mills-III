@@ -1,0 +1,8 @@
+the set 1218tz: the root build of 2026-12-18 01:30:09 at HEAD 8e262b616d plus the modules and their root lines
+CB_RC=0
+37105:✔ [10769/10770] Built Aperanton (17s)
+37106:Build completed successfully (10770 jobs).
+error lines in the build: 0
+root 1477, StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D: 37104:✔ [10768/10770] Built Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 20 questions, 20 answers, 20 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

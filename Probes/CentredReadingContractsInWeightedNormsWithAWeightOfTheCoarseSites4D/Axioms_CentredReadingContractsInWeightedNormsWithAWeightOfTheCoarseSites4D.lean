@@ -1,0 +1,6 @@
+import Aperanton.CentredReadingContractsInWeightedNormsWithAWeightOfTheCoarseSites4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WeightedContractionOfTheCentredReading4D.sum_block_centredAdjR_sq_le
+#print axioms Aperanton.WeightedContractionOfTheCentredReading4D.sum_weight_centredReadR_sq_le

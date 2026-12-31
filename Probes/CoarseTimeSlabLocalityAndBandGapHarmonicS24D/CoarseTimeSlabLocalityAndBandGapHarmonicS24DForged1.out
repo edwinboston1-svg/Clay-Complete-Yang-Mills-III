@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoarseTimeSlabLocalityAndBandGapHarmonicS24D/CoarseTimeSlabLocalityAndBandGapHarmonicS24DForged1.lean:41:2: error: Type mismatch
+  htrue
+has type
+  stapledPathHolonomy U_leak (X₀, 0) (fun x => true) (Equiv.refl (Fin 4)) ≠
+    stapledPathHolonomy U_id (X₀, 0) (fun x => true) (Equiv.refl (Fin 4))
+but is expected to have type
+  stapledPathHolonomy U_leak (X₀, 0) (fun x => true) (Equiv.refl (Fin 4)) =
+    stapledPathHolonomy U_id (X₀, 0) (fun x => true) (Equiv.refl (Fin 4))
+LEAN_RC=1

@@ -1,0 +1,53 @@
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.fillAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.fillAll_of_card_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.unit_fillAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.fillAll_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.fillGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.unit_fillGrid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.fillGrid_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.gridConst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.one_le_gridConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.defect_fillGrid_le_of_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.defect_fillGrid_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.run_shiftField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.inFace_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.inFace_unshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.plaqIn_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.plaqIn_unshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.rimLink_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.rimPlaq_unshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.fillData_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.exists_moving_fills' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.shift_fillAll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D.shift_fillGrid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

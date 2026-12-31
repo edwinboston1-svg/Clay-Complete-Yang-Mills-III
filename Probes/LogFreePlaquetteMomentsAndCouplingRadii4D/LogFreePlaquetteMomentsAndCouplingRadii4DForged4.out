@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LogFreePlaquetteMomentsAndCouplingRadii4D/LogFreePlaquetteMomentsAndCouplingRadii4DForged4.lean:45:75: error: Application type mismatch: The argument
+  hM_bad
+has type
+  C_exp ≤ M_mgf
+but is expected to have type
+  4 * C_exp ≤ M_mgf
+in the application
+  spanningCutSet_mgf_pure_linear_beta_radii (SUNGroup 2) F (1 / 10) zero_lt_one zero_lt_one zero_lt_one hC1 hM_bad
+LEAN_RC=1

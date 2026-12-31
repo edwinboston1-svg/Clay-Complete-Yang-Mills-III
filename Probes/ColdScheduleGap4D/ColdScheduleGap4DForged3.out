@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdScheduleGap4D/ColdScheduleGap4DForged3.lean:53:32: error: Application type mismatch: The argument
+  ha2
+has type
+  ∀ (m : ℕ), a_lat m = 2 * ℓ / ↑(N₀ m)
+but is expected to have type
+  ∀ (m : ℕ), a_lat m = ℓ / ↑(N₀ m)
+in the application
+  cube_meshContraction_boxSchedule C N_lat a_lat β_lat hβ R hR t₀ ht₀ f hf_bdd hf_pos hV k N₀ hN₀ hN₀_top hk_top hNlat
+    hℓ ha2
+LEAN_RC=1

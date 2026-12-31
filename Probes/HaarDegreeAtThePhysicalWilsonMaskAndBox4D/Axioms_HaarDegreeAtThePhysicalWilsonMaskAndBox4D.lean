@@ -1,0 +1,11 @@
+import Aperanton.HaarDegreeAtThePhysicalWilsonMaskAndBox4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.HaarDegreeAtThePhysicalWilsonMaskAndBox4D.floorCoeff
+#print axioms Aperanton.HaarDegreeAtThePhysicalWilsonMaskAndBox4D.eta
+#print axioms Aperanton.HaarDegreeAtThePhysicalWilsonMaskAndBox4D.degree
+#print axioms Aperanton.HaarDegreeAtThePhysicalWilsonMaskAndBox4D.calibration
+#print axioms Aperanton.HaarDegreeAtThePhysicalWilsonMaskAndBox4D.degree_spec
+#print axioms Aperanton.HaarDegreeAtThePhysicalWilsonMaskAndBox4D.covers_width
+#print axioms Aperanton.HaarDegreeAtThePhysicalWilsonMaskAndBox4D.joint

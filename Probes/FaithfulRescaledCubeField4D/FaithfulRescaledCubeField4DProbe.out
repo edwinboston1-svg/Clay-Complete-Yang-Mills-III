@@ -1,0 +1,13 @@
+'Aperanton.FaithfulRescaledCubeField4DProbe.k1_field_at_a_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulRescaledCubeField4DProbe.k2_family_at_a_rung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulRescaledCubeField4DProbe.k3_six_modules_export_the_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulRescaledCubeField4DProbe.k3_six_modules_export_the_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+the set 1222yp: the build of the module of 2026-12-22 17:34:35 at HEAD 2146064d24; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D)
+17652:✔ [9601/9601] Built Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D (26s)
+17653:Build completed successfully (9601 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2102 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222yp.out)
+PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D: probe LEAN_RC=0, 11 questions, 11 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

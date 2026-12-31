@@ -1,0 +1,4 @@
+'Aperanton.WilsonTiltLayer.moment_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTiltLayer.terminal_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTiltLayer.integrated_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

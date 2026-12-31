@@ -1,0 +1,8 @@
+root 1283, OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D: the root build of 2026-12-13 22:46:07 at HEAD 700556a4c5 plus the module and its root line
+CB_RC=0
+36988:✔ [10574/10576] Built Aperanton.OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D (16s)
+36989:✔ [10575/10576] Built Aperanton (21s)
+36990:Build completed successfully (10576 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 9 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

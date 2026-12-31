@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulCurvedBCHAndIteratedPolymerFlow4D/FaithfulCurvedBCHAndIteratedPolymerFlow4DForged3.lean:69:47: error: Application type mismatch: The argument
+  hM_bad
+has type
+  sharpSchurSaddleSupConst aBlockUV * r_c + r_fluct ≤ 1
+but is expected to have type
+  sharpSchurSaddleSupConst aBlockUV * r_c + r_fluct ≤ 1 / 80
+in the application
+  multiplicative_saddle_action_cubic_sandwich (sunFaithfulGaugeCarrier 3 h3) (boxFull4D_double_eq L_c) ha hrc hrf hB hφ
+    hM_bad
+LEAN_RC=1

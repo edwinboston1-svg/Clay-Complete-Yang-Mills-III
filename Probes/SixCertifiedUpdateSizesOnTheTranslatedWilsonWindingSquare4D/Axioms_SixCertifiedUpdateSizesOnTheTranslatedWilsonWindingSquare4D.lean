@@ -1,0 +1,4 @@
+import Aperanton.SixCertifiedUpdateSizesOnTheTranslatedWilsonWindingSquare4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindTable.table
+#print axioms Aperanton.WilsonHaarContraction4D.WindTable.totals
+#print axioms Aperanton.WilsonHaarContraction4D.WindTable.funded

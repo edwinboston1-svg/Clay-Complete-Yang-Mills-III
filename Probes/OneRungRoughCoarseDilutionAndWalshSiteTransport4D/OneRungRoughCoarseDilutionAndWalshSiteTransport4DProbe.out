@@ -1,0 +1,19 @@
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransportProbe.probe_su2_quarterAngle_bed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransportProbe.probe_su2_canonicalFineField_dilution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransportProbe.probe_su2_oneRung_roughCoarse_dilution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransportProbe.probe_multiRung_threshold_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransportProbe.probe_walsh_character_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransportProbe.probe_su2_walshSite_zero_telescope_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D/Forged_CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.lean:25:2: error: Type mismatch
+  sum_centredLin_le A
+has type
+  ∑ y, ∑ μ, frobNormSqC (centredLin A (y, μ)) ≤ 17 / 36 * linkL2NormSq A
+but is expected to have type
+  ∑ y, ∑ μ, frobNormSqC (centredLin A (y, μ)) ≤ 16 / 36 * linkL2NormSq A
+LEAN_RC=1

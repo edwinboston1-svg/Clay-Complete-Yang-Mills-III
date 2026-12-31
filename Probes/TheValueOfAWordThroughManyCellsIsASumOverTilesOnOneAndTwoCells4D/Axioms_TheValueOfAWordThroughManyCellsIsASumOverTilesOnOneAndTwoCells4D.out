@@ -1,0 +1,98 @@
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.Arc' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arc_append' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.ClosedLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.turns' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.repeats' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.hill' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.turns_length' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.turns_add' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.cons_turns_snoc' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.hill_length' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.TwoCells' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.two_cells_flip' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arc_turns' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arc_hill' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arc_turns_append' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arc_append_turns' depends on axioms: [propext]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arc_step_turns' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.hill_append_turns' depends on axioms: [propext]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arcCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.hillCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.one_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.one_hill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.two_hills' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.hill_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.turns_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.cost_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.wall_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.linear_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.repeats_length' depends on axioms: [propext]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arc_repeats_append' depends on axioms: [propext]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arc_repeats' depends on axioms: [propext]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.repeats_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.cost_one_of_tile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.LineOfCells' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.two_cells_of_line' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.rise' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.fall' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.tent' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.rise_length' depends on axioms: [propext]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.fall_length' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arc_rise' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arc_fall' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.tent_rest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.tent_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.tent_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.sum_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.tileOne' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.tileTwo' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.cost_of_tiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.tent_eq_sum_of_tiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.excursion' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.arc_excursion' does not depend on any axioms
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.excursion_length' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D.run_eq_sum_of_tiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

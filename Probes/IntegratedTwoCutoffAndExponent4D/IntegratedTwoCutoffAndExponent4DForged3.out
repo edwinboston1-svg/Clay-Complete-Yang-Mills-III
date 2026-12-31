@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IntegratedTwoCutoffAndExponent4D/IntegratedTwoCutoffAndExponent4DForged3.lean:29:11: error: Application type mismatch: The argument
+  hθ_bad
+has type
+  θ ≤ 1 + (2 - υ) / ↑4
+but is expected to have type
+  θ < 1 + (2 - υ) / ↑4
+in the application
+  hf hθ_bad
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/All20FamiliesLayer3ATransferMasterWeld4D/All20FamiliesLayer3ATransferMasterWeld4DForged2.lean:31:52: error: Application type mismatch: The argument
+  hπG_surj
+has type
+  Function.Surjective ⇑π_G
+but is expected to have type
+  Function.Bijective ⇑π_G
+in the application
+  pullbackFaithfulCarrierOfBijective F π_G hπG_cont hπG_surj
+LEAN_RC=1

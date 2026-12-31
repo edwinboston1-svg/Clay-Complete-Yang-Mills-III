@@ -1,0 +1,9 @@
+Probes/Target/TargetForged133.lean:22:31: error: Application type mismatch: The argument
+  hf
+has type
+  ∀ p ∈ PositiveMassShell4D Δ', minkowskiFourier f p = 0
+but is expected to have type
+  ∀ p ∈ PositiveMassShell4D Q.Δ, minkowskiFourier f p = 0
+in the application
+  mean_cluster_of_core Q φ ψ f hf
+LEAN_RC=1

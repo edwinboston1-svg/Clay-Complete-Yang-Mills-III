@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GradedKoteckyPreissDobrushinAndScopedExit4D/GradedKoteckyPreissDobrushinAndScopedExit4DForged3.lean:34:74: error: Application type mismatch: The argument
+  halpha_weak
+has type
+  gradedKPDobrushinAlpha b β_hi C_rect A ρ ≤ 2
+but is expected to have type
+  gradedKPDobrushinAlpha b β_hi C_rect A ρ ≤ 1 / 2
+in the application
+  gradedKP_dressedSwapDefect_cold_at_logCutoff hs hb hβ_hi hCr hA hρ0 hρ1 halpha_weak
+LEAN_RC=1

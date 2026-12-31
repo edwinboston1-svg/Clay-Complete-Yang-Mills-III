@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovariantStapledHessianWeld4D/Forged3.lean:31:40: error: Application type mismatch: The argument
+  h3
+has type
+  ∀ (μ : Fin 4), cube4 L_f μ = 3 * cube4 L_c μ
+but is expected to have type
+  ∀ (μ : Fin 4), cube4 L_f μ = 2 * cube4 L_c μ
+in the application
+  @torus_bloch_walsh_plancherel SU2Group su2Subgroup.toGroup instTopologicalSpaceSubtype
+    (Subgroup.instIsTopologicalGroupSubtypeMem su2Subgroup) instCompactSpaceSU2Group instT2SpaceSubtype
+    instSecondCountableSU2Group instMeasurableSpaceSU2Group instBorelSpaceSU2Group su2IsCompactConnectedSimpleLieGroup
+    (cube4 L_c) (cube4 L_f) ?m.88 ?m.89 h3
+LEAN_RC=1

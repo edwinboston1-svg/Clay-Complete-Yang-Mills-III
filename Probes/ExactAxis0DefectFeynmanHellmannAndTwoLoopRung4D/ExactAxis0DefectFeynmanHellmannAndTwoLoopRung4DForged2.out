@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D/ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4DForged2.lean:43:83: error: Application type mismatch: The argument
+  hshift_bad
+has type
+  ∀ u ∈ Icc β β',
+    (β' - β) * (1536 * ↑N ^ 4) *
+        (meanPlaq4D G (charPlaq G R) u (cons4 (2 * N) (slice4 N)) -
+          meanPlaq4D G (charPlaq G R) u (cons4 (4 * N) (slice4 N))) ≤
+      250 / 20000
+but is expected to have type
+  ∀ u ∈ Icc β β',
+    (β' - β) * (1536 * ↑N ^ 4) *
+        (meanPlaq4D G (charPlaq G R) u (cons4 (2 * N) (slice4 N)) -
+          meanPlaq4D G (charPlaq G R) u (cons4 (4 * N) (slice4 N))) ≤
+      249 / 20000
+in the application
+  swapDefect4D_rung_of_finiteTime_plaquette_shift G R hβ hβ_le N hA hshift_bad
+LEAN_RC=1

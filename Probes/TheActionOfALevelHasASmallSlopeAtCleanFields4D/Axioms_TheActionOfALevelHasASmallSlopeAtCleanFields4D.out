@@ -1,0 +1,54 @@
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.quat_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.norm_quat_inv_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.norm_loop_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.pairFour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.crossOf_pairFour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.fourSize_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.sizesNear_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.slopeNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.fourDensity_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.abs_sub_le_of_smallFour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.SlopeAtClean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.card_placeBox_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.placeBox_subset_heightBox' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.moveSum_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.rowEnergy_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.abs_unitForm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.smallFour_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelHasASmallSlopeAtCleanFields4D.slopeAtClean_of_levelAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

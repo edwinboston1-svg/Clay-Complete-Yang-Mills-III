@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D/SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4DForged6.lean:35:37: error: Application type mismatch: The argument
+  hcum_bent
+has type
+  ∀ (β : ℝ),
+    β_floor ≤ β →
+      ∀ (r₀ : ℕ),
+        (∀ k < r₀, β_UV < iterRatioCoupling S β k) → ∑ k ∈ Finset.range r₀, S.stepErr (iterRatioCoupling S β k) ≤ 1 / 30
+but is expected to have type
+  ∀ (β : ℝ),
+    β_floor ≤ β →
+      ∀ (r₀ : ℕ),
+        (∀ k < r₀, β_UV < iterRatioCoupling S β k) →
+          ∑ k ∈ Finset.range r₀, S.stepErr (iterRatioCoupling S β k) ≤ 131 / 6300
+in the application
+  ratio_bar45_descent_to_sixteen_cold80 S hM₀ hbase700 hcum_bent
+LEAN_RC=1

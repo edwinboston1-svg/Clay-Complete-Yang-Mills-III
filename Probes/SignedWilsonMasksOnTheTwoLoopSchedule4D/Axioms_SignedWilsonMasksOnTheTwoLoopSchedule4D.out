@@ -1,0 +1,21 @@
+'Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.schedule_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.schedule_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.small_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.paid_masks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.physical_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.both_boundaries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.patch_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

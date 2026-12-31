@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D/SubLogTwoShortTimeAmplifierAndUnboundedColdIff4DForged5.lean:25:66: error: Application type mismatch: The argument
+  hsub_bent
+has type
+  exactAxis0Defect SU2Group R β n (cubeSlice4D N) ≤ Real.log (3 - δ)
+but is expected to have type
+  exactAxis0Defect SU2Group R β n (cubeSlice4D N) ≤ Real.log (2 - δ)
+in the application
+  swapDefect4D_cold_of_subLogTwo_shortTime SU2Group R hβ hδ0 hδ1 N n hnN hratio hsub_bent
+LEAN_RC=1

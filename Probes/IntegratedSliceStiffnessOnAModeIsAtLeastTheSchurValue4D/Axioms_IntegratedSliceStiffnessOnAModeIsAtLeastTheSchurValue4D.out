@@ -1,0 +1,40 @@
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.schurValue_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.schurValue_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.schurValue_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockVariable_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockVariable_sub_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockKernelTerm_midpoint_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockKernel_stiffness_lower_of_mode_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockKernel_fibre_mode_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockKernel_stiffness_lower_on_mode_of_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockKernel_stiffness_lower_on_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockKernel_stiffness_lower_on_eigenmode_of_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockKernel_stiffness_lower_on_eigenmode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D.blockKernel_stiffness_lower_on_smooth_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

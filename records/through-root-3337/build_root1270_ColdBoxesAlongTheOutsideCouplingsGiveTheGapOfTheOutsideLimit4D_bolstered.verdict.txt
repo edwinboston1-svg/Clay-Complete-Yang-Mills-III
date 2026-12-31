@@ -1,0 +1,8 @@
+root 1270, ColdBoxesAlongTheOutsideCouplingsGiveTheGapOfTheOutsideLimit4D, bolstered: the root build of 2026-12-13 03:22:26 at HEAD 373b94baea with the new text of the module
+CB_RC=0
+36988:✔ [10561/10563] Built Aperanton.ColdBoxesAlongTheOutsideCouplingsGiveTheGapOfTheOutsideLimit4D (22s)
+36989:✔ [10562/10563] Built Aperanton (19s)
+36990:Build completed successfully (10563 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 49 statements asked, 49 on axioms (every set inside [propext, Classical.choice, Quot.sound]), 0 on none

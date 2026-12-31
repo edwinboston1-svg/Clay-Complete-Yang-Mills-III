@@ -1,0 +1,46 @@
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.Covers' does not depend on any axioms
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.ringHeight_covers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.wordBox' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.wordsMap_mem_wordBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.mem_oneCell' depends on axioms: [propext]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.mem_twoCells' depends on axioms: [propext]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.covers_oneCell' depends on axioms: [propext]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.covers_twoCells' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.tile_span' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.tile_below' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.tile_length' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.hit_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.hit_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.hit_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.sum_hit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.tileAbs_hit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.tileAbs_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.tileAbs_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.tileAbs_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D.tiles_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

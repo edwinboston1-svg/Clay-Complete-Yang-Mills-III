@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GramSliceFactorizationAndDonskerVaradhanRayleigh4D/GramSliceFactorizationAndDonskerVaradhanRayleigh4DForged3.lean:45:2: error: Type mismatch
+  (subgaussian_donsker_varadhan_sqrt_kl_and_gap_bound (probHaar SU3Group) hσ hp₁ hp₁_nn hp₁_int hp₀ hp₀_nn hp₀_int hq
+      hq_pos hq_int hS hsubg).left
+has type
+  |∫ (ω : SU3Group), S ω * p₁ ω ∂probHaar SU3Group - ∫ (ω : SU3Group), S ω * q ω ∂probHaar SU3Group| ≤
+    σ * √(2 * densityKL (probHaar SU3Group) p₁ q)
+but is expected to have type
+  |∫ (g : SU3Group), S g * p₁ g ∂probHaar SU3Group - ∫ (g : SU3Group), S g * q g ∂probHaar SU3Group| ≤
+    σ * √(densityKL (probHaar SU3Group) p₁ q)
+LEAN_RC=1

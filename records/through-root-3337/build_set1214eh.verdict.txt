@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-16 00:53:01 at HEAD 44ba1f08f9 plus the changes, 1392 root lines
+modules: CurvedGaussianDetEvaluationAndOddTaylorFlow4D
+CB_RC=0
+37061:✔ [10684/10685] Built Aperanton (18s)
+37062:Build completed successfully (10685 jobs).
+modules built in this build: 4
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_CurvedGaussianDetEvaluationAndOddTaylorFlow4D: LEAN_RC=0, 14 asked, 14 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

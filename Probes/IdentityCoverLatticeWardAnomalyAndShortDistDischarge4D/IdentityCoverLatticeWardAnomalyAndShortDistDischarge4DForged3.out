@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D/IdentityCoverLatticeWardAnomalyAndShortDistDischarge4DForged3.lean:87:4: error: Application type mismatch: The argument
+  hpar_bad
+has type
+  0 ≤ |ε_par|
+but is expected to have type
+  ‖symMidpointPairExpect G s β M r_pair x₀ a_sp φ_a φ_b W (-z) -
+        symMidpointPairExpect G s β M r_pair x₀ a_sp φ_a φ_b W z‖ ≤
+    |ε_par|
+in the application
+  h2 E_ope x₀ z u_L u_R hz_pos hz_le1 hρ_cap φ_a φ_b c_id c_ope φ_ope S_jet c_jet W C_tay C_wmatch C_lip ε_tay ε_par
+    ε_wmatch ε_lip hpar_bad
+LEAN_RC=1

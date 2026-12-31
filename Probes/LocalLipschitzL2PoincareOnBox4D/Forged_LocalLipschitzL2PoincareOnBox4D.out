@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LocalLipschitzL2PoincareOnBox4D/Forged_LocalLipschitzL2PoincareOnBox4D.lean:21:2: error: Type mismatch
+  boxProbExpect_variance_le_of_local_lipschitz hlt hκ hV hF hΓ hΓ0 hV_sc hloc hFb
+has type
+  (boxProbExpect D a b V fun x => F x ^ 2) - boxProbExpect D a b V F ^ 2 ≤ boxProbExpect D a b V Γ / κ
+but is expected to have type
+  (boxProbExpect D a b V fun x => F x ^ 2) - boxProbExpect D a b V F ^ 2 ≤ boxProbExpect D a b V Γ / (2 * κ)
+LEAN_RC=1

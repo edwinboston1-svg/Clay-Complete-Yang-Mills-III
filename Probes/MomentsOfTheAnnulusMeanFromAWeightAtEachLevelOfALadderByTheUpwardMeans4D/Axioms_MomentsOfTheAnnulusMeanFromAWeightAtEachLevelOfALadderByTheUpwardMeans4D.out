@@ -1,0 +1,37 @@
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.pow_succ_tangent_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.sum_pow_succ_le_sum_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.levelBack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.continuous_levelBack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.levelBack_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.levelBack_pow_succ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.levelMean_mul_levelStep_eq_levelBack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.levelMean_levelBack_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.exists_weight_on_the_finest_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.levelMean_sum_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.ymExpect4D_abs_pow_ballCondExpect_sub_le_of_level_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromAWeightAtEachLevelOfALadderByTheUpwardMeans4D.ymExpect4D_abs_pow_annulusCondCentred_le_of_level_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

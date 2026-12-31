@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged17.lean:58:10: error: Application type mismatch: The argument
+  hgrow
+has type
+  ∀ (b : ℝ), 1 ≤ b → b + δ_step ≤ R3.step b
+but is expected to have type
+  ∀ (b : ℝ), 0 ≤ b → b + δ_step ≤ R3.step b
+in the application
+  (blueprint_2026_11_18_master_synthesis su2IsCompactConnectedSimpleLieGroup.quotientDatum one_pos ccjw_one_lt_two
+                      ccjw_two_lt_four one_pos).right.right.left.right.right.right.right.left
+    R3 hδ hgrow
+LEAN_RC=1

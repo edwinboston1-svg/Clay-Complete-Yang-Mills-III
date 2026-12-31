@@ -1,0 +1,24 @@
+Set 1227gc9200, root 3057. 2026-12-27T23:20:33-05:00. Initial build tree 9f75215c8176681e0ad721f4098324ae598173e2.
+Module ThePositiveRemainderInTheShiftedGibbsInequalityForWilsonWeights4D
+Two shifted weights on the original compact space. Observed square upper bound with the hidden term paid once. No cutoff-uniform physical price.
+CB_RC=0
+✔ [10603/10603] Built Aperanton.ThePositiveRemainderInTheShiftedGibbsInequalityForWilsonWeights4D (23s)
+Build completed successfully (10603 jobs).
+LAKE_RC=0
+Joined entire candidate root with no omissions, LEAN_RC=0, base 25a2209d69a0af69370a77c6cce735c59537cee3.
+Axiom probes on the built module, 16 public names and 3 inputs, 19 replies restricted to propext, Classical.choice, Quot.sound, or none. LEAN_RC=0.
+forged.lean with 5 type mismatches, LEAN_RC=1. Quadratic doubled, zero ratio, larger contrast, missing half and double hidden subtraction.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/gc/forged.lean:10:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/gc/forged.lean:15:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/gc/forged.lean:24:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/gc/forged.lean:30:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/gc/forged.lean:37:2: error: Type mismatch
+6deef6e490aa05a8f950332e97ede263ae54d8ff0819ef345aabb5b2fb48d3d3 *LEAN/aperanton/Aperanton/ThePositiveRemainderInTheShiftedGibbsInequalityForWilsonWeights4D.lean
+346723495f53976cdad83ad7252750f1e02fa20b2e4bc7f13d8c70903031a7cc *LEAN/aperanton/Probes/ThePositiveRemainderInTheShiftedGibbsInequalityForWilsonWeights4D/Axioms_ThePositiveRemainderInTheShiftedGibbsInequalityForWilsonWeights4D.lean
+e9f20ed5b06b80ec60c036ee63a8a78521d92c8f59f2ff746996d7e07cceac52 *LEAN/aperanton/Probes/ThePositiveRemainderInTheShiftedGibbsInequalityForWilsonWeights4D/Axioms_ThePositiveRemainderInTheShiftedGibbsInequalityForWilsonWeights4D.out
+577b0db8ccde58cf0de429c7bf26839ca233c9c2b9c203f1c6c88b30e519e214 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/gc/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/gc/joined.out
+7afd6d1b9fb5cacfe56ae6e32ab1bafdb8b57276be3945b43d50c015abe452ed */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/gc/forged.lean
+2da522f28d8d38373c7d884b2347170b77d27d466ae0df7cc5e5361d2002b0ad */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/gc/forged.out
+6dfbc8efb59416e42187b1f722271989d558fa744c4ed04868232088a1b93452 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/gc/build.out
+8c45c9ce84ad4a31efec4bfc4e70ea20c45f03ad41f1dc2f13f0ef3dde93c12f *LEAN/aperanton/.lake/build/lib/lean/Aperanton/ThePositiveRemainderInTheShiftedGibbsInequalityForWilsonWeights4D.olean

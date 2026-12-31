@@ -1,0 +1,8 @@
+the set 1214gf: the root build of 2026-12-17 09:49:56 at HEAD 74602df114 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10763/10764] Built Aperanton (18s)
+37106:Build completed successfully (10764 jobs).
+error lines in the build: 0
+root 1471, EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D: 37104:✔ [10762/10764] Built Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 13 questions, 13 answers, 13 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdSideOfEveryStageOfTheWalkAlongAScheduleAndTheStepAskedAtOneBoxAtEachStage4D/Forged_ColdSideOfEveryStageOfTheWalkAlongAScheduleAndTheStepAskedAtOneBoxAtEachStage4D.lean:17:2: error: Type mismatch
+  stageSide_le_two_pow J M₀ hJ
+has type
+  stageSide J M₀ k ≤ M₀ * 2 ^ ((11 + Jbar) * k)
+but is expected to have type
+  stageSide J M₀ k ≤ M₀ * 2 ^ ((10 + Jbar) * k)
+LEAN_RC=1

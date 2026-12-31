@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RegionalBlockStepDensityRatioAndConditionalWeight4D/Forged_RegionalBlockStepDensityRatioAndConditionalWeight4D.lean:42:2: error: Type mismatch
+  regional_stepSetCondExpect_indicator_le G R hd hNf ha β Λ hM hMε hA Vc U c hgain hcost
+has type
+  stepSetCondExpect G (charPlaq G R) a β (regNonTreeLinkSet hNf Λ) (A.indicator fun x => 1) Vc U ≤
+    (Real.exp 1 * (4 * ↑d ^ 3 * (1 + a)) ^ (d * (d * 2))) ^ (regActiveCoarseLinks Nc Λ).card * Real.exp (Cost - Gain) *
+      (↑M ^ (d * (d * 2))) ^ Fintype.card (Subtype (regNonTreeLinkSet hNf Λ))
+but is expected to have type
+  stepSetCondExpect G (charPlaq G R) a β (regNonTreeLinkSet hNf Λ) (A.indicator fun x => 1) Vc U ≤ 0
+LEAN_RC=1

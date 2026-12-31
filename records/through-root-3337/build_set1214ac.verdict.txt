@@ -1,0 +1,8 @@
+the set 1214ac: the root build of 2026-12-14 21:22:56 at HEAD 764b429e46 plus the modules and their root lines
+CB_RC=0
+37032:✔ [10617/10618] Built Aperanton (36s)
+37033:Build completed successfully (10618 jobs).
+error lines in the build: 0
+root 1325, ComparisonOfABoxReadThroughAnIsometryOfItsWaveSpace4D: 29049:✔ [9464/10618] Built Aperanton.ComparisonOfABoxReadThroughAnIsometryOfItsWaveSpace4D (32s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 22 questions, 22 answers, 22 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

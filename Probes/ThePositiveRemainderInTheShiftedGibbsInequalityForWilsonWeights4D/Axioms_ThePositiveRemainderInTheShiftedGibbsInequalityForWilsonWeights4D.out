@@ -1,0 +1,26 @@
+'Aperanton.GibbsContrast4D.cosh_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.gm_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.sum_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.centered_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.balanced_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GibbsContrast4D.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.second_log_weight_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.gibbsMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOnSU2AndGibbsInequalityWithAShift4D.gibbsMean_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

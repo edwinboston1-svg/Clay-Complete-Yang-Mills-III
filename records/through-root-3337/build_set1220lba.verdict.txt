@@ -1,0 +1,8 @@
+the set 1220lba: the root build of 2026-12-20 06:24:13 -05:00 at HEAD 24de8e12fc plus the module and its root line
+CB_RC=0
+✔ [10972/10973] Built Aperanton (21s)
+Build completed successfully (10973 jobs).
+error lines in the build: 0
+root 1680, LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D: ✔ [10197/10197] Built Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 26 questions, 26 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

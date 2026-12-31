@@ -1,0 +1,10 @@
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4DProbe4.cold_of_coarseSymanzikKPMatch_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4DProbe4.sideAfter_of_coarseSymanzikKPMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4DProbe4.unboundedCold_of_coarseSymanzikKPMatch_sideAfter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

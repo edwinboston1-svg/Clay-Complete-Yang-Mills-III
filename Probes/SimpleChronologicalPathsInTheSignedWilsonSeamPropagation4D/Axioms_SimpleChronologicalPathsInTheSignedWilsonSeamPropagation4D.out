@@ -1,0 +1,6 @@
+'Aperanton.WilsonSeamPaths.simple_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSeamPaths.route_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSeamPaths.round_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSeamPaths.crossing_of_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSeamPaths.crossing_of_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Phase0/ExpKernelShiftForged1.lean:17:2: error: Type mismatch
+  shift_seq hβ hX N a c p ha hc hp
+has type
+  (∑ n ∈ range (N + 1), wt β n * p n) ^ 2 ≤ gammaTrunc β b N * X * ∑ n ∈ range (N + 1 + 1), wt β n * a n
+but is expected to have type
+  (∑ n ∈ range (N + 1), wt β n * p n) ^ 2 ≤ gammaTrunc β b N * X * ∑ n ∈ range (N + 1), wt β n * a n
+LEAN_RC=1

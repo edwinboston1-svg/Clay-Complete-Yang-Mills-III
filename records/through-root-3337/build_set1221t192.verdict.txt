@@ -1,0 +1,8 @@
+the set 1221t192: the root build of 2026-12-21 00:52:30 at HEAD e172c2e973 plus the module and its root line
+CB_RC=0
+37105:✔ [11227/11228] Built Aperanton (20s)
+37106:Build completed successfully (11228 jobs).
+error lines in the build: 0
+root 1935, PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D: 37104:✔ [11226/11228] Built Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 18 questions, 18 answers, 18 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

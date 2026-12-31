@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TwoLoopScheduleColdnessAndSlopeBridge4D/TwoLoopScheduleColdnessAndSlopeBridge4DForged4.lean:46:88: error: Application type mismatch: The argument
+  hdown_bad
+has type
+  ∀ (m : ℕ) (β : ℝ),
+    0 ≤ β →
+      β ≤ lastColdOf G L (dyadicConfBase M₀ m) → swapDefect4D G L.carrier.wilsonPlaq β (dyadicConfBase M₀ m) ≤ 1 / 40
+but is expected to have type
+  ∀ (m : ℕ), DownwardColdFromLastCold G L (dyadicConfBase M₀ m)
+in the application
+  hcold_sc_of_lastColdOf_gain_and_downwardCold L F_sc hplaq M₀ hβ_sc₀ hδ_sc_lo h0 hgain hdown_bad
+LEAN_RC=1

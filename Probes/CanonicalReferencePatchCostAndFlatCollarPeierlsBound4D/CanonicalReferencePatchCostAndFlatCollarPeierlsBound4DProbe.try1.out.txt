@@ -1,0 +1,33 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D/CanonicalReferencePatchCostAndFlatCollarPeierlsBound4DProbe.lean:25:44: error: Function expected at
+  IsCompactConnectedSimpleLieGroup
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  G
+
+Hint: The identifier `IsCompactConnectedSimpleLieGroup` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D/CanonicalReferencePatchCostAndFlatCollarPeierlsBound4DProbe.lean:60:44: error: Function expected at
+  IsCompactConnectedSimpleLieGroup
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  G
+
+Hint: The identifier `IsCompactConnectedSimpleLieGroup` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D/CanonicalReferencePatchCostAndFlatCollarPeierlsBound4DProbe.lean:72:2: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D/CanonicalReferencePatchCostAndFlatCollarPeierlsBound4DProbe.lean:88:44: error: Function expected at
+  IsCompactConnectedSimpleLieGroup
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  G
+
+Hint: The identifier `IsCompactConnectedSimpleLieGroup` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+LEAN_RC=1

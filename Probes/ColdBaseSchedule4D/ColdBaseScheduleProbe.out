@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdBaseSchedule4D/ColdBaseScheduleProbe.lean:12:0: warning: Unscoped option linter.flexible is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option linter.flexible in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+'Aperanton.ColdBaseScheduleProbe.k_c1_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdBaseScheduleProbe.k_c1_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdBaseScheduleProbe.k_c1_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdBaseScheduleProbe.k_c_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdBaseScheduleProbe.k_c_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdBaseScheduleProbe.k_c_module' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

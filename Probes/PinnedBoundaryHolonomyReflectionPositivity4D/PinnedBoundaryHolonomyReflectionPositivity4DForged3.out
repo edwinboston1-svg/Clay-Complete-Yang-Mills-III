@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedBoundaryHolonomyReflectionPositivity4D/PinnedBoundaryHolonomyReflectionPositivity4DForged3.lean:38:12: error: Application type mismatch: The argument
+  hunit_bad
+has type
+  n₁ ^ 2 + n₂ ^ 2 + n₃ ^ 2 = 0
+but is expected to have type
+  1 ^ 2 + 0 ^ 2 + 0 ^ 2 = 1
+in the application
+  su2_pinned_mean_current_integral_bound_54_3 rfl le_rfl (of_decide_eq_true (id (Eq.refl true))) β β_pin hunit_bad
+LEAN_RC=1

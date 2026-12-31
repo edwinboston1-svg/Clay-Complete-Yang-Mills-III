@@ -1,0 +1,26 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVShortDistanceAFAndAnnulus4D/UVShortDistanceAFAndAnnulus4DForged2.lean:56:31: error: Application type mismatch: The argument
+  hmgf_bad
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * a_lat m ≤ δ_uv / 16 →
+          ymExpect4D G s (β_lat m) (cube4 (N_lat m))
+              ((G_good m R).indicator fun U ↦
+                Real.exp
+                  ((c_R * C_ann₀)⁻¹ * |annulusCondCentred G s (β_lat m) (N_lat m) R (plaqCubeCellField s) 0 U|)) ≤
+            M_mgf
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * a_lat m ≤ δ_uv / 16 →
+          ymExpect4D G s (β_lat m) (cube4 (N_lat m))
+              ((G_good m R).indicator fun U ↦
+                Real.exp
+                  ((c_R * C_ann₀)⁻¹ * ↑R ^ 4 *
+                    |annulusCondCentred G s (β_lat m) (N_lat m) R (plaqCubeCellField s) 0 U|)) ≤
+            M_mgf
+in the application
+  hann_uv_of_subexp_mgf_and_largeField_event G hs habs hs1 N_lat hcR hC₀ hM_mgf a_lat β_lat G_good hG_meas hmgf_bad
+LEAN_RC=1

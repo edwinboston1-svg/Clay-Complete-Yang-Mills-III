@@ -19,8 +19,9 @@ its forged claim are owed. PROBE AND FORGED CLAIM OWED
 
 The lattice stress field `plaqStressTensorField` and its laws (root 383); the sum of its
 component `0 0` over the torus, the response of the anisotropic partition function and the
-symmetric lattice differences (root 438). It imports root 438 alone, so that a module below
-the target (root 391) can import it.
+symmetric lattice differences (root 438). It imports root 438 alone, so that the target
+(root 391) and the channel observable of a tower (root 473) can import it; since 2026-12-26
+both do.
 
 ## Why the sign
 
@@ -32,7 +33,8 @@ components are `+ (a⁴ / 4d) Θ_{μν}` and the diagonal components are `- (a�
 plaquette character falls when the field of its plane grows. This is a count on the
 definitions and a reading by a program that transcribes them
 (`hand_20261210b/proofplan_1219/hb/tower_1224/CLAUSES.md` section 24 and
-`stress_sign_check.cjs` beside it); it is NOT a statement of the kernel. Under a turn by 45
+`stress_sign_check.cjs` beside it); on the constant fields of one colour of SU(2) it is a
+statement of the kernel (root 2579). Under a turn by 45
 degrees in a plane the sixteen components as defined leave the law of a tensor at the second
 order; with the sign of the four diagonal components changed they keep it.
 
@@ -63,10 +65,15 @@ order; with the sign of the four diagonal components changed they keep it.
 
 ## What it does not hold
 
-No statement on a limit of the lattice spacing. The target (root 391) pins its stress channel
-at `plaqStressTensorField` with two positive multipliers, and the channel observable of a
-tower (root 473) does the same; this module changes neither. No statement of the kernel says
-that either field is a tensor.
+No statement on a limit of the lattice spacing.
+
+## The rows typed on it
+
+Since 2026-12-26 the target (root 391) pins its stress channel at `plaqStressTensorFieldCov`
+with two positive multipliers, and the channel observable of a tower (root 473) does the same;
+until that day both named `plaqStressTensorField`. The second order of the two rows on constant
+fields of one colour of SU(2) is root 2580: the row on `plaqStressTensorField` turns as a tensor
+for no two positive multipliers, the row on `plaqStressTensorFieldCov` with one multiplier does.
 
 ## The field it works towards
 

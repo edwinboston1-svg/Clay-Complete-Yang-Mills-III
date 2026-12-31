@@ -1,0 +1,12 @@
+'Aperanton.WilsonInverseStep.seamCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.defect_le_slice_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.boxRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.boxRatio_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.signed_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.cost_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.cost_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.ratio_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.cost_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.simultaneous_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.hot_requires_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

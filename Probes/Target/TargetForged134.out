@@ -1,0 +1,9 @@
+Probes/Target/TargetForged134.lean:18:27: error: Application type mismatch: The argument
+  hmul
+has type
+  ∀ (g₁ : PoincareProper4D) (g₂ : PoincareProper4D), U (g₁ * g₂) = U g₁ ∘SL U g₂
+but is expected to have type
+  ∀ (g : PoincareProper4D) (φ ψ : H), ⟪(U g) φ, (U g) ψ⟫_ℂ = ⟪φ, ψ⟫_ℂ
+in the application
+  degTube_massGap hmul
+LEAN_RC=1

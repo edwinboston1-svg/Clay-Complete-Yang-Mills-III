@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxMarginalFirstAndSecondVariation4D/Forged_BoxMarginalFirstAndSecondVariation4D.lean:33:2: error: Type mismatch
+  htrue
+has type
+  HasDerivAt (fun τ => boxProbExpect D a b (Φ τ) (Φ₁ τ))
+    (boxProbExpect D a b (Φ t) (Φ₂ t) -
+      ((boxProbExpect D a b (Φ t) fun x => Φ₁ t x ^ 2) - boxProbExpect D a b (Φ t) (Φ₁ t) ^ 2))
+    t
+but is expected to have type
+  HasDerivAt (fun τ => boxProbExpect D a b (Φ τ) (Φ₁ τ)) (boxProbExpect D a b (Φ t) (Φ₂ t)) t
+LEAN_RC=1

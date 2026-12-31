@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OffDiagZeroContactSchwingerDyson4D/OffDiagZeroContactSchwingerDyson4DForged2.lean:54:54: error: Application type mismatch: The argument
+  hF
+has type
+  Measurable F
+but is expected to have type
+  Continuous[Pi.topologicalSpace, _] F
+in the application
+  ymExpect4D_linkDisjoint_schwingerDyson_zero hs β e₀ hF
+LEAN_RC=1

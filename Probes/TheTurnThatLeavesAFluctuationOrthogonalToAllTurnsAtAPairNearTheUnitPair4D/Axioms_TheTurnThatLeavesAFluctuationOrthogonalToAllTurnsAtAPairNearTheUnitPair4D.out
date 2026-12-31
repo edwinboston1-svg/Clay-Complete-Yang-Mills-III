@@ -1,0 +1,141 @@
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.exists_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.linkTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.SlowWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sum_links_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sum_links_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sqrt_sum_sq_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.inner_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sq_norm_sub_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.two_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.cross_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.flat_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.slope_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.size_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.div_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.divergence_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.fourth_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.stepInner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.stepSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.vecForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.vecForm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.links_part_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.frames_part_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.stepSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.links_le_stepSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.frames_le_stepSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.near_inner_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.stepInner_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sum_parts_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.near_own' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sum_sites_le_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sum_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sum_mul_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sum_sq_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.exists_flat_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.exists_orthogonal_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.stepSize_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.stepSize_turned_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.abs_stepInner_turn_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sum_rotation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.stepSize_le_vecForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.inner_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sum_div_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sum_divergence_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sqrt_sum_fourth_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.sum_curl_le_vecForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.fourth_le_vecForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTurnThatLeavesAFluctuationOrthogonalToAllTurnsAtAPairNearTheUnitPair4D.exists_turn_weighted_sizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

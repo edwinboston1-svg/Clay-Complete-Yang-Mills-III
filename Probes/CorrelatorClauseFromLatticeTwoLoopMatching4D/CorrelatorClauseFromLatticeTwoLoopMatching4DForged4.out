@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorClauseFromLatticeTwoLoopMatching4D/CorrelatorClauseFromLatticeTwoLoopMatching4DForged4.lean:68:47: error: Application type mismatch: The argument
+  hbad
+has type
+  ContinuousOn mdl (Set.Ioo 0 1)
+but is expected to have type
+  ContinuousOn mdl (Set.Ioi 0)
+in the application
+  radial_weighted_model_tendsto_of_lattice_siteCorr L N_lat hN_pos a_lat β_lat φ_lat S hLattice_origin hC₀ hlaws ho4
+    hreal mdl wt hbad
+LEAN_RC=1

@@ -1,0 +1,12 @@
+'Aperanton.WilsonTraceDerivative.moving_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTraceDerivative.derivative_cond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTraceDerivative.face_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTraceDerivative.move_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTraceDerivative.impact_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTraceDerivative.derivative_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTraceDerivative.derivative_move_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTraceDerivative.derivative_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTraceDerivative.impact_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTraceDerivative.signed_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTraceDerivative.word_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

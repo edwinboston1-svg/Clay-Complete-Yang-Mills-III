@@ -1,0 +1,8 @@
+SignedSecondContactAndTheWilsonCovarianceAtAllCutoffs4D. start 2026-12-26 04:08:22 at b83e1244f1
+CB_RC=0 (lake build Aperanton.SignedSecondContactAndTheWilsonCovarianceAtAllCutoffs4D)
+✔ [10561/10562] Built Aperanton.SignedSecondContactAndTheWilsonCovarianceAtAllCutoffs4D (32s)
+Build completed successfully (10562 jobs).
+2748 registered imports within combined check of 2749. LEAN_RC=0 (rootcheck.set1226rs44.out)
+Axiom probe LEAN_RC=0. 2 answers. 2 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs44.fg.lean in combined control file.
+SHA256 08c259973cc0ea012e9161eecc2f896f8799c402c2e43b01c938492c9a764747

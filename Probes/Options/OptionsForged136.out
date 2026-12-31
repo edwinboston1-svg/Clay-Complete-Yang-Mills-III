@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged136.lean:18:33: error: Application type mismatch: The argument
+  h
+has type
+  τ a = 1
+but is expected to have type
+  τ 0 = 1
+in the application
+  sum_sectorRatio G s β h
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1221t199: the root build of 2026-12-21 01:33:45 at HEAD 711883a491 plus the module and its root line
+CB_RC=0
+37105:✔ [11235/11236] Built Aperanton (21s)
+37106:Build completed successfully (11236 jobs).
+error lines in the build: 0
+root 1943, TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D: 37104:✔ [11234/11236] Built Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 26 questions, 26 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

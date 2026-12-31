@@ -1,0 +1,7 @@
+the set 1224ye: the build of the module of 2026-12-25 14:31:43 at HEAD 9407dba72a, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldBeyondACleanAnnulusAtAnyFineWeight4D)
+18083:✔ [10010/10010] Built Aperanton.MeanOfOneStepUnderAChangeOfTheCoarseFieldBeyondACleanAnnulusAtAnyFineWeight4D (22s)
+18084:Build completed successfully (10010 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2621 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224ye.out)
+MeanOfOneStepUnderAChangeOfTheCoarseFieldBeyondACleanAnnulusAtAnyFineWeight4D: no probe and no forged claim were run.

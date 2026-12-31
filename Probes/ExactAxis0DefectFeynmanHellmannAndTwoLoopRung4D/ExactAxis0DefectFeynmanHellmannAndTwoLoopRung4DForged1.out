@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D/ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4DForged1.lean:35:71: error: Application type mismatch: The argument
+  hA_bad
+has type
+  swapDefect4D G (charPlaq G R) β N ≤ 1 / 800
+but is expected to have type
+  swapDefect4D G (charPlaq G R) β N ≤ 1 / 900
+in the application
+  doubledTime_swapDefect4D_le_of_bar_nine_hundred G R hβ N hA_bad
+LEAN_RC=1

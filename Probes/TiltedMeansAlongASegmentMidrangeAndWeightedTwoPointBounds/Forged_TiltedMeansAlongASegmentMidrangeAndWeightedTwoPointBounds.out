@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds/Forged_TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.lean:21:2: error: Type mismatch
+  exists_midrange hb hosc
+has type
+  ∃ c, ∀ (x : Ω), |F x - c| ≤ D / 2
+but is expected to have type
+  ∃ c, ∀ (x : Ω), |F x - c| ≤ D / 3
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdCubeAllAxisCellCovAndTail4D/ColdCubeAllAxisCellCovAndTail4DForged3.lean:41:17: error: Application type mismatch: The argument
+  hε_bent
+has type
+  ε ≤ 0
+but is expected to have type
+  0 < ε
+in the application
+  exists_cold_cube_far_susceptibility_le SU2Group R hN₀ hε_bent
+LEAN_RC=1

@@ -1,0 +1,47 @@
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.globalProj_basis_eq_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.oneNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.natAbs_le_oneNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.infNormZ4_le_oneNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.oneNorm_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.oneNorm_unshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.oneNorm_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.add_unshift_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.add_shift_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.abs_sub_le_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.translate_neg_apply' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.starProjection_single_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.projMat_allCurls_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.inner_curl_eq_sum_projMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.abs_double_sum_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.abs_projMat_sub_entry_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingOfTwoFaceFieldsThroughTheLatticeProjection4D.exists_pairing_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

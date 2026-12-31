@@ -1,0 +1,8 @@
+the set 1214en: the root build of 2026-12-16 09:32:00 at HEAD f96169a4f3 plus the modules and their root lines
+CB_RC=0
+37058:✔ [10691/10692] Built Aperanton (25s)
+37059:Build completed successfully (10692 jobs).
+error lines in the build: 0
+root 1399, FrameOfAFaithfulCarrierAndParamagneticWholeField4D: 36967:✔ [10173/10692] Built Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D (192s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 18 questions, 18 answers, 18 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

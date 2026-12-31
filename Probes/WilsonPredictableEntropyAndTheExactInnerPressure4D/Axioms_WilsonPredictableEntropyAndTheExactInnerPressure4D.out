@@ -1,0 +1,93 @@
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.binary_affinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.retention_compensator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.Bit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.predict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.future' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.continuous_future' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.Config' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.Q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.Q_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.Q_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.predict_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.Outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.pressure_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.prefix_affinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.entropyMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.entropy_pressure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.Bit.half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.half_future_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.halfMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.restricted_entropy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.component_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.reading_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.headField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.continuous_headField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.continuous_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.attained_pressure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonPredictableEntropyAndTheExactInnerPressure4D.growing_head_entropy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

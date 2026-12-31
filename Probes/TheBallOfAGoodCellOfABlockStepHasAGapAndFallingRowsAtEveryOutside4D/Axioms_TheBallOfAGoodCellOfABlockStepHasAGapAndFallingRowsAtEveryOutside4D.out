@@ -1,0 +1,61 @@
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.fineSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.pos_of_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.near_of_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.dist_next_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.dist_next_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.exists_term_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.dist_coord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.exists_moving_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.near_of_mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.nearRef_of_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.reference_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.ball_in_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.exists_own_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.exists_small_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.box_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.gapAndFall_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.turnLog_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.exists_turnLog_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.exists_tracePull_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheBallOfAGoodCellOfABlockStepHasAGapAndFallingRowsAtEveryOutside4D.lawInPowers_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

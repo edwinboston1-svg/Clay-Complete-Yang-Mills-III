@@ -1,0 +1,16 @@
+import Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.radius
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.radius_pos
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.radius_step
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.schedule_span
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.drift_price
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.geometric_step
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.mask_cost
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.sub_sum_le_product
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.Paid
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.pay
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.all_masks
+#print axioms Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.degree_price

@@ -1,0 +1,30 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TangentialCollarSmoothedEventAndZeroCutExclusion4D/TangentialCollarSmoothedEventAndZeroCutExclusion4DForged6.lean:43:33: error: Application type mismatch: The argument
+  hbad_bent
+has type
+  ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β (cube4 M)
+      ((⋂ j ∈ Finset.range (dyadicStepsTo R hR M),
+              piecewiseCollarShellEvent4D (charPlaq SU2Group su2FundRep) δ_col M (2 ^ j * R))ᶜ.indicator
+        fun U ↦
+        Real.exp
+          (C_sh⁻¹ * ↑R ^ 4 *
+            |ballCondExpect SU2Group (charPlaq SU2Group su2FundRep) β M R 0
+                  (plaqCubeCellField (charPlaq SU2Group su2FundRep) 0) U -
+                fieldMean (charPlaq SU2Group su2FundRep) β (cube4 M)
+                  (plaqCubeCellField (charPlaq SU2Group su2FundRep))|)) ≤
+    2 * M_bad
+but is expected to have type
+  ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β (cube4 M)
+      ((⋂ j ∈ Finset.range (dyadicStepsTo R hR M),
+              piecewiseCollarShellEvent4D (charPlaq SU2Group su2FundRep) δ_col M (2 ^ j * R))ᶜ.indicator
+        fun U ↦
+        Real.exp
+          (C_sh⁻¹ * ↑R ^ 4 *
+            |ballCondExpect SU2Group (charPlaq SU2Group su2FundRep) β M R 0
+                  (plaqCubeCellField (charPlaq SU2Group su2FundRep) 0) U -
+                fieldMean (charPlaq SU2Group su2FundRep) β (cube4 M)
+                  (plaqCubeCellField (charPlaq SU2Group su2FundRep))|)) ≤
+    M_bad
+in the application
+  dyadicShellGoodEventMGF4D_of_tangentialCollar SU2Group (continuous_charPlaq SU2Group su2FundRep)
+    (charPlaq_conj SU2Group su2FundRep) β δ_col hR C_sh M_bad hshell hbad_bent
+LEAN_RC=1

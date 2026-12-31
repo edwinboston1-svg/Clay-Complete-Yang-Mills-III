@@ -1,0 +1,55 @@
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.trajCondExpectW_denom_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.trajCondExpectW_const_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.abs_trajCondExpectW_diff_le_of_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.pyrCondExpect_sub_lower_wideSliceRefPickup_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.smoothCoarseCollarSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.measurableSet_smoothCoarseCollarSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.stepSetCondExpect_near_wideSliceRefPickup_of_eq_cube4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.pyrCondExpect_finestSlice_shield_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.trajCondExpect_exp_abs_le_of_shield_and_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.trajCondExpect_signed_exp_le_step_of_roughProb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.foil_roughProb_breaks_exp_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.uvWindow_mgf_and_compl_of_walshRungTerms_public' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.clayComplete4D_of_lastCold_twoLoopLaw_and_walshRungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.clayComplete4D_of_dyadicLadderEndpoints_anchor_and_walshRungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumer4D.clayComplete4D_of_dyadicLadderEndpoints_strictColdBox_and_walshRungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumerProbe.probe_su2_trajCondExpectW_and_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumerProbe.probe_su2_pyrCondExpect_shield_constants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWalshFinishLineAndShieldedRungPickupConsumerProbe.probe_su2_signed_exp_clean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

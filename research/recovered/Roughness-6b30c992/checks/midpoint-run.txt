@@ -1,0 +1,6 @@
+M2 normal window max divided by M/T 11.636363636363637 unslid control 256
+M8 ratio error 3.552713678800501e-15 unnormalized mass control 1.2153113042390375 M9 row weight 5.545177444479565
+M12 derivative last error 1.8610113450279187e-14 halving ratios [4.16284285 3.97415067 3.96053208 3.97397511]
+M13 full two-sided Green residual 6.703390067486673e-14 wrong sign 44.3089831611815 nullity 66
+M17 operator norm 0.14036088500473667 sqrt(tau) 0.282842712474619 centered-only control 0.9999999999999999
+A1 fine and coarse errors 6.864470889049664e-16 7.147060721024445e-16 coarse deficit 1.5421237058781998e-05 omitted seam control 0.0785196315181372

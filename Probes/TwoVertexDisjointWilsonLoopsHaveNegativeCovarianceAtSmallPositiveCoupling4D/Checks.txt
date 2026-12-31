@@ -1,0 +1,45 @@
+Lean 4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+17 new modules compiled from source into a separate build directory.
+The Lean CLI used the options from LEAN/aperanton/lakefile.toml.
+Each module completed with exit code zero and no diagnostics.
+The two new root imports also elaborated together in one file.
+The pre-existing aggregate was outside this build.
+
+309 matching probe answers, including 45 without axioms.
+All dependencies fall within propext, Classical.choice and Quot.sound.
+
+Negative control compiled separately as WrongSign.lean
+
+import Aperanton.TwoVertexDisjointWilsonLoopsHaveNegativeCovarianceAtSmallPositiveCoupling4D
+open WilsonStrip.Box
+theorem forged_positive_covariance :
+    ∃ radius : ℝ, 0 < radius ∧ ∀ t, 0 < t → t < radius → 0 < loopCovariance t :=
+  negative_covariance
+
+WrongSign.lean:5:2: error: Type mismatch
+  negative_covariance
+has type
+  ∃ radius, 0 < radius ∧ ∀ (t : ℝ), 0 < t → t < radius → loopCovariance t < 0
+but is expected to have type
+  ∃ radius, 0 < radius ∧ ∀ (t : ℝ), 0 < t → t < radius → 0 < loopCovariance t
+LEAN_RC=1
+
+Checked modules in dependency order
+
+UnitQuaternionTrace4D
+HaarTraceContractions4D
+CompactUnitQuaternionLinks4D
+NormalizedHaarProbabilityOnLinks4D
+UnitQuaternionsAsSpecialUnitaryMatrices4D
+TwistedWilsonSlice4D
+WilsonStripContraction4D
+NegativeWeightOfBothTwistedWilsonStrips4D
+JointHaarWeightOfTwistedWilsonStrips4D
+JoiningTheFacesOfAWilsonStripInOrder4D
+CentralSignOfAnArbitraryWilsonWord4D
+MinimalFillingsOfTwoDisjointFourteenLinkWilsonLoops4D
+IncidenceSignsForTwoDisjointFourteenLinkWilsonLoops4D
+OrientedFacesAndTwoDisjointFourteenLinkLoops4D
+MatchingBothStripsToTheirPlaquetteProducts4D
+TheFirstNonzeroTermOfTwoDisjointWilsonLoops4D
+TwoVertexDisjointWilsonLoopsHaveNegativeCovarianceAtSmallPositiveCoupling4D

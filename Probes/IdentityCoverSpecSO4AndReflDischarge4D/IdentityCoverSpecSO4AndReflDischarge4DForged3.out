@@ -1,0 +1,33 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverSpecSO4AndReflDischarge4D/IdentityCoverSpecSO4AndReflDischarge4DForged3.lean:121:15: error: Application type mismatch: The argument
+  hgram_bad
+has type
+  ∀ (D : ℕ),
+    ∃ f₀ g₀,
+      (∀ (i : Fin D), ⟪0, (ch (embedPoly4D (properPlaqPowerWord (↑i + D + 1)))) f₀⟫_ℂ = 0) ∧
+        (∀ (i : Fin D),
+            ∑ j ∈ Finset.univ.erase i,
+                ‖⟪(ch (embedPoly4D (properPlaqPowerWord (↑i + D + 1)))) f₀,
+                    (ch (embedPoly4D (properPlaqPowerWord (↑j + D + 1)))) f₀⟫_ℂ‖ ≤
+              ‖(ch (embedPoly4D (properPlaqPowerWord (↑i + D + 1)))) f₀‖ ^ 2) ∧
+          ∀ (i : Fin D),
+            ∑ j ∈ Finset.univ.erase i,
+                ‖⟪(ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑i + D + 1)))) g₀,
+                    (ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑j + D + 1)))) g₀⟫_ℂ‖ <
+              ‖(ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑i + D + 1)))) g₀‖ ^ 2
+but is expected to have type
+  ∀ (D : ℕ),
+    ∃ f₀ g₀,
+      (∀ (i : Fin D), ⟪0, (ch (embedPoly4D (properPlaqPowerWord (↑i + D + 1)))) f₀⟫_ℂ = 0) ∧
+        (∀ (i : Fin D),
+            ∑ j ∈ Finset.univ.erase i,
+                ‖⟪(ch (embedPoly4D (properPlaqPowerWord (↑i + D + 1)))) f₀,
+                    (ch (embedPoly4D (properPlaqPowerWord (↑j + D + 1)))) f₀⟫_ℂ‖ <
+              ‖(ch (embedPoly4D (properPlaqPowerWord (↑i + D + 1)))) f₀‖ ^ 2) ∧
+          ∀ (i : Fin D),
+            ∑ j ∈ Finset.univ.erase i,
+                ‖⟪(ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑i + D + 1)))) g₀,
+                    (ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑j + D + 1)))) g₀⟫_ℂ‖ <
+              ‖(ch (embedLoopPoly4D (nontrivialLoopPowerPoly (↑i + D + 1)))) g₀‖ ^ 2
+in the application
+  dim_filtration_unbounded_of_strictly_diag_dominant_gram su2IsCompactConnectedSimpleLieGroup 0 ch hgram_bad
+LEAN_RC=1

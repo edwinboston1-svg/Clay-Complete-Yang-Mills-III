@@ -1,0 +1,8 @@
+the set 1227u6: built with 4 other module(s) by one lake build of 2026-12-27, landed at HEAD 4568f70466 (build_turns_2103.out)
+CB_RC=0 (lake build of 5 targets)
+18178:✔ [10270/10271] Built Aperanton.MeanOfAPlaquetteOfSU2OnATorusIsAtLeastItsMeanOverOneLink4D (30s)
+18180:Build completed successfully (10271 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim, on the built module: A6 OK forged_plaquette_mean_with_the_factor_three: errors=1 type mismatches=1 other messages=0, LEAN_RC=1
+a root file with the lines of all 5 built modules (3033 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.turns_2103.out); roots of HEAD left out because they have no compiled file here: 0 
+MeanOfAPlaquetteOfSU2OnATorusIsAtLeastItsMeanOverOneLink4D: probe LEAN_RC=0, 61 questions, 61 answers, 61 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

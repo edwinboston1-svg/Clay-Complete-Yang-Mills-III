@@ -1,0 +1,2 @@
+'Aperanton.ColdCubeWindowCluster4DProbe.k2_cosPlaq' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

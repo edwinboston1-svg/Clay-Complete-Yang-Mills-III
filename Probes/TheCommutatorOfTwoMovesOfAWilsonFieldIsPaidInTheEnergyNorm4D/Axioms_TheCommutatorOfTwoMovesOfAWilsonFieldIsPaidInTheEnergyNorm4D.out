@@ -1,0 +1,67 @@
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.half_smul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.inner_sub_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.frobNorm_mul_cosPart_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.frobNorm_sinPart_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.frobNorm_comm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.frobNorm_transported' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.around' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.around_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.frobNorm_commutatorBilin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.abs_para_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.abs_curl_add_cos_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.secondOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.hasDerivAt_secondOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.commutatorBilin_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.secondOrder_combination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.fourth_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.sum_around_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.sum_around_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.abs_sum_para_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.abs_sum_curl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommutatorOfTwoMovesOfAWilsonFieldIsPaidInTheEnergyNorm4D.abs_secondOrder_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

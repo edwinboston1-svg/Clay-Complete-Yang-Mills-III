@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetLayer2ARotAFUrsellReduction4D/SpanningCutSetLayer2ARotAFUrsellReduction4DForged1.lean:45:32: error: Application type mismatch: The argument
+  hm_bad
+has type
+  m < s₁
+but is expected to have type
+  s₁ ≤ m
+in the application
+  iterCoarseSiteCorr_eq_fine_siteCorr_all_octaves (sunFaithfulGaugeCarrier 2 le_rfl) 1 β 2 K hm_bad
+LEAN_RC=1

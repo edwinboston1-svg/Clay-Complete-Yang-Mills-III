@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/JointAnnulusMomentFromTheOriginMomentAtTheExteriorsOfTheGoodEvent4D/Forged_JointAnnulusMomentFromTheOriginMomentAtTheExteriorsOfTheGoodEvent4D.lean:35:60: error: Application type mismatch: The argument
+  hTA
+has type
+  T ⊆ A
+but is expected to have type
+  A ⊆ T
+in the application
+  ball_le_of_bound_at_the_exteriors_of_the_event hs β hr hA hTA
+LEAN_RC=1

@@ -1,0 +1,8 @@
+ConvergenceOfTheFirstTwoPolynomialWilsonDerivatives4D. start 2026-12-26 04:33:07 at b64117caa7
+CB_RC=0 (lake build Aperanton.ConvergenceOfTheFirstTwoPolynomialWilsonDerivatives4D)
+✔ [10397/10397] Built Aperanton.ConvergenceOfTheFirstTwoPolynomialWilsonDerivatives4D (61s)
+Build completed successfully (10397 jobs).
+2755 registered imports within combined check of 2755. LEAN_RC=0 (rootcheck.set1226rs50.out)
+Axiom probe LEAN_RC=0. 1 answers. 1 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs50.fg.lean in combined control file.
+SHA256 8989f99e39e305ac75dd63bc8ffcc8f11d3ab6ad30fe91c36a8866b6a3b4e1bc

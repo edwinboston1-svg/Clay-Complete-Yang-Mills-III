@@ -1,0 +1,13 @@
+'Aperanton.ThePositiveEigenfunctionOfTheExactWilsonLayer4D.narrower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveEigenfunctionOfTheExactWilsonLayer4D.positive_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveEigenfunctionOfTheExactWilsonLayer4D.unit_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveEigenfunctionOfTheExactWilsonLayer4D.wilson_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

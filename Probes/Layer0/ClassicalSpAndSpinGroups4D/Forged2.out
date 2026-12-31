@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/ClassicalSpAndSpinGroups4D/Forged2.lean:24:44: error: Application type mismatch: The argument
+  hk_bad
+has type
+  0 ≤ k
+but is expected to have type
+  2 ≤ k
+in the application
+  spin4k2IsCompactConnectedSimpleLieGroup k hk_bad
+LEAN_RC=1

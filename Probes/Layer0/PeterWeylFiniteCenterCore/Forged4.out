@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/PeterWeylFiniteCenterCore/Forged4.lean:26:94: error: Application type mismatch: The argument
+  hsurj
+has type
+  Function.Surjective (directSumRep (spin4kIsCompactConnectedSimpleLieGroup 2 ⋯).carrier.rep R₀).ρ
+but is expected to have type
+  Function.Injective (directSumRep (spin4kIsCompactConnectedSimpleLieGroup 2 ?m.67).carrier.rep R₀).ρ
+in the application
+  faithfulGaugeCarrier_of_directSum (spin4kIsCompactConnectedSimpleLieGroup 2 ?m.67) R₀ hsurj
+LEAN_RC=1

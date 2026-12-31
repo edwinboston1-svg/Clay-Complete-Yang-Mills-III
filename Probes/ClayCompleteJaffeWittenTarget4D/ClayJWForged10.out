@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged10.lean:12:2: error: Type mismatch
+  h
+has type
+  ClayYangMillsStatement4D
+but is expected to have type
+  ClayYangMillsUniformCarrierStatement4D
+LEAN_RC=1

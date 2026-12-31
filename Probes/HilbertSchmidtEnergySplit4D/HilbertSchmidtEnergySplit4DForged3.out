@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HilbertSchmidtEnergySplit4D/HilbertSchmidtEnergySplit4DForged3.lean:37:52: error: Application type mismatch: The argument
+  ht
+has type
+  t ≤ 0
+but is expected to have type
+  0 ≤ t
+in the application
+  mul_defectSlope_le_energy_split G R hβ N b c j hN ht
+LEAN_RC=1

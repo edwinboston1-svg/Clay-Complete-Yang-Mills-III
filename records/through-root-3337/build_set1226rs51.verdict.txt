@@ -1,0 +1,8 @@
+TheSignedCenteredEnergyLimitOfTheWilsonCovariance4D. start 2026-12-26 04:47:25 at 45ac690df4
+CB_RC=0 (lake build Aperanton.TheSignedCenteredEnergyLimitOfTheWilsonCovariance4D)
+✔ [10568/10568] Built Aperanton.TheSignedCenteredEnergyLimitOfTheWilsonCovariance4D (21s)
+Build completed successfully (10568 jobs).
+2758 registered imports within combined check of 2758. LEAN_RC=0 (rootcheck.set1226rs51.out)
+Axiom probe LEAN_RC=0. 6 answers. 6 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs51.fg.lean in combined control file.
+SHA256 3ef8297f49d53b2b8637bcf5fb1099383ea4c96cfd51792286ab923831c9c7b1

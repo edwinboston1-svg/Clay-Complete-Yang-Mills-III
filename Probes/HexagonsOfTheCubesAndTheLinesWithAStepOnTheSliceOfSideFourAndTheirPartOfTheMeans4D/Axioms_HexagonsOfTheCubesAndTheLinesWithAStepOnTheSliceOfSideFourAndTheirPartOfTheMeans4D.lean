@@ -1,0 +1,26 @@
+import Aperanton.HexagonsOfTheCubesAndTheLinesWithAStepOnTheSliceOfSideFourAndTheirPartOfTheMeans4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.HexagonsAndSteps4D.scode
+#print axioms Aperanton.HexagonsAndSteps4D.scode_injective
+#print axioms Aperanton.HexagonsAndSteps4D.startCodes
+#print axioms Aperanton.HexagonsAndSteps4D.start_of_stepAt
+#print axioms Aperanton.HexagonsAndSteps4D.map_scode_walkOf
+#print axioms Aperanton.HexagonsAndSteps4D.startsD
+#print axioms Aperanton.HexagonsAndSteps4D.nodup_sites_walkD
+#print axioms Aperanton.HexagonsAndSteps4D.descsH_sites
+#print axioms Aperanton.HexagonsAndSteps4D.descChoice
+#print axioms Aperanton.HexagonsAndSteps4D.length_of_mem_descsH
+#print axioms Aperanton.HexagonsAndSteps4D.descChoice_le
+#print axioms Aperanton.HexagonsAndSteps4D.descsHex
+#print axioms Aperanton.HexagonsAndSteps4D.descsStep
+#print axioms Aperanton.HexagonsAndSteps4D.hexFam
+#print axioms Aperanton.HexagonsAndSteps4D.stepFam
+#print axioms Aperanton.HexagonsAndSteps4D.sum_toFinset_le_length_mul
+#print axioms Aperanton.HexagonsAndSteps4D.sum_hexFam_le
+#print axioms Aperanton.HexagonsAndSteps4D.sum_stepFam_le
+#print axioms Aperanton.HexagonsAndSteps4D.sixFam
+#print axioms Aperanton.HexagonsAndSteps4D.sum_compl_le_add
+#print axioms Aperanton.HexagonsAndSteps4D.sum_means_le_six_link_walks_add_rest
+#print axioms Aperanton.HexagonsAndSteps4D.parts_of_six_link_walks_le

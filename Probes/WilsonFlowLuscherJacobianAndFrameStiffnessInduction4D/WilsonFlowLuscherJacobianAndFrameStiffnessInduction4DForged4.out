@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WilsonFlowLuscherJacobianAndFrameStiffnessInduction4D/WilsonFlowLuscherJacobianAndFrameStiffnessInduction4DForged4.lean:24:2: error: Type mismatch
+  (shellLoopSum_dimensionalCriticality_and_wfsiCandor N hN).right.left.right
+has type
+  Real.log (↑N + 1) ≤ (fun d ↦ ∑ m ∈ Icc 1 N, (↑m / ↑N) ^ (↑d - 5) * (1 / ↑N)) 4
+but is expected to have type
+  Real.log (↑N + 1) ≤ ∑ m ∈ Icc 1 N, (↑m / ↑N) ^ (5 - 5) * (1 / ↑N)
+LEAN_RC=1

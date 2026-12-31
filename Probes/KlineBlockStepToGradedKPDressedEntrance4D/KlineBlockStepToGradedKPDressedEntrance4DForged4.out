@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KlineBlockStepToGradedKPDressedEntrance4D/KlineBlockStepToGradedKPDressedEntrance4DForged4.lean:68:62: error: Application type mismatch: The argument
+  hη_bad
+has type
+  2 * η_sf_h + η_sf_f ≤ 1 / 40
+but is expected to have type
+  2 * η_sf_h + η_sf_f ≤ 11 / 720
+in the application
+  klineGradedKP_singleStep_fortyEight_cold (sunFaithfulGaugeCarrier 3 (of_decide_eq_true (id (Eq.refl true)))) hK2 hL
+    hβ1 hθ0 hθβ a c_bulk β_eff c_rect hε hA hρ0 hρ1 halpha htail_cap w hw_cont hw_bd q_h hqh_cont hqh_pos q_f hqf_cont
+    hqf_pos hη_bad
+LEAN_RC=1

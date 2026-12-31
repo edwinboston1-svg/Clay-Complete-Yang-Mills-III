@@ -1,0 +1,8 @@
+'Aperanton.WilsonStarInitialInterval4D.two_at_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStarInitialInterval4D.two_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStarInitialInterval4D.four_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStarInitialInterval4D.common_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStarInitialInterval4D.scheduled_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStarInitialInterval4D.left_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStarInitialInterval4D.exact_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStarInitialInterval4D.independent_starts' depends on axioms: [propext, Classical.choice, Quot.sound]

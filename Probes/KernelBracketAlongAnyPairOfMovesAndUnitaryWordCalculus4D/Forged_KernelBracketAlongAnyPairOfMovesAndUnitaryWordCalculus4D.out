@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D/Forged_KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.lean:22:2: error: Type mismatch
+  htrue
+has type
+  frobNorm (R.ρ (xp * yp) + R.ρ (xm * ym) - (R.ρ (x₀ * y₀) + R.ρ (x₀ * y₀))) ≤
+    frobNorm (R.ρ xp + R.ρ xm - (R.ρ x₀ + R.ρ x₀)) + frobNorm (R.ρ yp + R.ρ ym - (R.ρ y₀ + R.ρ y₀)) +
+        frobNorm (R.ρ xp - R.ρ x₀) * frobNorm (R.ρ yp - R.ρ y₀) +
+      frobNorm (R.ρ xm - R.ρ x₀) * frobNorm (R.ρ ym - R.ρ y₀)
+but is expected to have type
+  frobNorm (R.ρ (xp * yp) + R.ρ (xm * ym) - (R.ρ (x₀ * y₀) + R.ρ (x₀ * y₀))) ≤
+    frobNorm (R.ρ xp + R.ρ xm - (R.ρ x₀ + R.ρ x₀)) + frobNorm (R.ρ yp + R.ρ ym - (R.ρ y₀ + R.ρ y₀))
+LEAN_RC=1

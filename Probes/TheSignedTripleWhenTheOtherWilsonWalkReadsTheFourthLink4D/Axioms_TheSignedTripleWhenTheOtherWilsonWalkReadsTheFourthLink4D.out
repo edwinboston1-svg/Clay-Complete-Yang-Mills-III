@@ -1,0 +1,7 @@
+'Aperanton.WilsonHaarContraction4D.Uneven.adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Uneven.triple_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Uneven.asymmetric_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Uneven.cell_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Uneven.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Uneven.coincident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.Uneven.free' depends on axioms: [propext, Classical.choice, Quot.sound]

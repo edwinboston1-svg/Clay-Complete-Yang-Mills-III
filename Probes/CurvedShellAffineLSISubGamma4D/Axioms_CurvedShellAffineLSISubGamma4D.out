@@ -1,0 +1,31 @@
+'Aperanton.CurvedShellAffineLSISubGamma4D.mul_le_mul_exp_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedShellAffineLSISubGamma4D.mgf_tilt_cov_mul_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedShellAffineLSISubGamma4D.signed_linear_tilt_le_abs_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedShellAffineLSISubGamma4D.affine_carre_du_champ_lsi_subgamma_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedShellAffineLSISubGamma4D.nonneg_deficit_selfBounding_lsi_subgamma_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedShellAffineLSISubGamma4D.ballCondExpect_plaqCubeCellField_deficit_bounds_and_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedShellAffineLSISubGamma4D.curved_fibre_one_eighteenth_affine_subgamma_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedShellAffineLSISubGamma4D.smallField_indicator_mgf_of_extended_subgamma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedShellAffineLSISubGamma4D.fourD_shell_inv_pow_nine_sum_le_nine_eighths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedShellAffineLSISubGamma4D.fourD_shell_bernstein_pole_and_cumulant_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

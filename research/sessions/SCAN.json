@@ -1,0 +1,3918 @@
+{
+  "scope": "Local Codex sessions and archived_sessions; local Claude projects, including stored worker sessions. Public research text only. No cloud-only or absent archive is claimed covered.",
+  "files": [
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-15T04-47-43-01a27919-ca60-7a41-9a1f-a37bec40a269.jsonl",
+      "bytes": 846980770,
+      "researchResponses": 92,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-15T04-50-40-01a2791c-7e87-79e3-8680-9f67a4dfa4d8.jsonl.zst",
+      "bytes": 133702,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-15T04-50-49-01a2791c-a35e-7431-839e-2a5eee0c81e5.jsonl.zst",
+      "bytes": 140170,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-15T04-50-54-01a2791c-b726-7242-a5d9-01baf38c15ce.jsonl.zst",
+      "bytes": 147872,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-20T04-56-03-01a292e1-3775-7eb1-9888-a16c255981e1.jsonl.zst",
+      "bytes": 48898932,
+      "researchResponses": 21,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T00-02-52-01a2b0ba-f5df-72b1-9817-2477227bbb7d.jsonl",
+      "bytes": 2094056,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T00-02-58-01a2b0bb-0d24-7900-83d9-5f941f076e5b.jsonl",
+      "bytes": 1648413,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T00-03-04-01a2b0bb-2602-75c1-a19b-977ff534a6e8.jsonl",
+      "bytes": 1767428,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T00-38-38-01a2b0db-b51c-7911-9c05-e49e4468a68a.jsonl",
+      "bytes": 3437793,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T00-38-45-01a2b0db-d02f-7db2-9d3a-212048f6f29f.jsonl",
+      "bytes": 1776605,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T00-38-51-01a2b0db-e7a4-77b2-895a-f9cf0e4edba1.jsonl",
+      "bytes": 1618859,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T02-21-53-01a2b13a-3ab2-7e60-9e91-bf54537089f9.jsonl",
+      "bytes": 2374678,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T02-22-00-01a2b13a-5579-7dd2-b997-cb0746f47e6d.jsonl",
+      "bytes": 1809662,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T02-22-08-01a2b13a-7816-7703-a7ba-96a32ebd0080.jsonl",
+      "bytes": 1193779,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T02-51-39-01a2b155-7e84-77c2-a3d3-f350255672f4.jsonl",
+      "bytes": 466144,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T02-51-47-01a2b155-9c6b-73c0-b12f-bce4bf4cbdb8.jsonl",
+      "bytes": 2040674,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T03-14-52-01a2b16a-be89-7530-b725-cda06c73b457.jsonl",
+      "bytes": 1676625,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T03-14-56-01a2b16a-cf2d-7163-8626-bebb8d4ebd7a.jsonl",
+      "bytes": 1623618,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T03-35-50-01a2b17d-f00e-7751-9f6c-cff124601b64.jsonl",
+      "bytes": 1474518,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T03-36-10-01a2b17e-3e01-7b11-a524-a4ea0131a9da.jsonl",
+      "bytes": 1891273,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T03-36-19-01a2b17e-6179-7033-bed7-a36dc36ecf74.jsonl",
+      "bytes": 828609,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T03-42-02-01a2b183-9d29-7fb1-931c-1b242a9be120.jsonl",
+      "bytes": 1487005,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T04-17-20-01a2b1a3-ee51-7b52-b914-24edfdc5bb75.jsonl",
+      "bytes": 1776523,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T04-17-28-01a2b1a4-0f55-7f82-b322-f202e33e78cb.jsonl",
+      "bytes": 1137360,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T04-17-34-01a2b1a4-24d8-7b03-a99c-6e358b3a1035.jsonl",
+      "bytes": 1066303,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T04-50-42-01a2b1c2-7a57-75f2-986d-05bb0d9296ce.jsonl",
+      "bytes": 1011728,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T04-50-46-01a2b1c2-8c4e-7b11-ab9c-fd415cad7553.jsonl",
+      "bytes": 1188255,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T04-50-51-01a2b1c2-9c32-7e63-8918-0a6ab25ae568.jsonl",
+      "bytes": 1525395,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T05-32-04-01a2b1e8-5865-7dd0-957d-568dd252fee0.jsonl",
+      "bytes": 1507002,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T05-32-09-01a2b1e8-6ea8-7fa1-9e82-f2783320199c.jsonl",
+      "bytes": 1141346,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T05-32-14-01a2b1e8-7fa1-78a0-83c6-20d7db9af7c3.jsonl",
+      "bytes": 2908511,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T05-58-18-01a2b200-609b-7312-a11a-3c5cff336921.jsonl",
+      "bytes": 1342955,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T05-58-24-01a2b200-76be-7103-a29f-c18a38279710.jsonl",
+      "bytes": 1262390,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T06-00-11-01a2b202-16c8-7e73-b2bb-26dec5e599f6.jsonl",
+      "bytes": 460467,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T06-20-40-01a2b214-d7f6-7623-bc38-ff6871056564.jsonl",
+      "bytes": 592791,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T06-20-45-01a2b214-ea81-71a0-a281-550163c4a4fc.jsonl",
+      "bytes": 1378085,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T06-22-42-01a2b216-b3f3-7f61-a536-07ef67ad7af7.jsonl",
+      "bytes": 475414,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T06-37-32-01a2b224-4be8-7762-81b6-d900dba2f483.jsonl",
+      "bytes": 861640,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T06-37-36-01a2b224-5b14-7811-b8d1-7c8228d51e71.jsonl",
+      "bytes": 859226,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T07-07-53-01a2b240-153d-7923-b2ad-15ec6c834a64.jsonl",
+      "bytes": 1284994,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T07-07-59-01a2b240-29db-7a71-be54-68b23a358c77.jsonl",
+      "bytes": 1669642,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T07-09-03-01a2b241-2449-7970-b7fb-6801e748b097.jsonl",
+      "bytes": 813494,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T07-24-49-01a2b24f-93df-7bc1-a786-93d1ee466f7d.jsonl",
+      "bytes": 1348725,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T07-24-53-01a2b24f-a58c-7c70-b5cd-4e8c4019729b.jsonl",
+      "bytes": 1504252,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T07-27-04-01a2b251-a2f9-7c11-ba8b-a2a24dffa88f.jsonl",
+      "bytes": 885959,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T07-53-23-01a2b269-bbb3-7460-bede-20acc98413ab.jsonl",
+      "bytes": 782130,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T07-53-27-01a2b269-cc19-7b52-89c3-4f8d75037861.jsonl",
+      "bytes": 728401,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T07-54-11-01a2b26a-778a-79f3-a5ec-549ab8920264.jsonl",
+      "bytes": 817158,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T08-06-37-01a2b275-d8d2-73c2-8986-bed573315460.jsonl",
+      "bytes": 1481785,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T08-06-44-01a2b275-f2e5-71e0-ac50-afa468d55681.jsonl",
+      "bytes": 471601,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T08-06-52-01a2b276-1406-7380-9726-2a4c0faabbfd.jsonl",
+      "bytes": 618099,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T08-30-55-01a2b28c-1707-7402-8314-335eb98e489f.jsonl",
+      "bytes": 872978,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T08-30-59-01a2b28c-2774-76a0-9d31-d7e845cb46fe.jsonl",
+      "bytes": 920889,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T08-50-42-01a2b29e-3396-7d30-a1bd-f26832e58c7d.jsonl",
+      "bytes": 1188550,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T08-50-47-01a2b29e-477e-7d43-97e5-e7ce19c93cd7.jsonl",
+      "bytes": 935871,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T09-33-51-01a2b2c5-b69e-7d00-8399-7c0fdde290b4.jsonl",
+      "bytes": 2238831,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T09-33-57-01a2b2c5-ce87-7342-8344-b633320743c0.jsonl",
+      "bytes": 2350151,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T09-44-38-01a2b2cf-94cf-70a2-aa9b-4128e495c2c3.jsonl",
+      "bytes": 1012273,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T10-09-55-01a2b2e6-b9ab-7732-97e2-79edb04a919b.jsonl",
+      "bytes": 615507,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T18-11-09-01a2b49f-4fb8-7ad3-9b6c-2f065715b508.jsonl",
+      "bytes": 1226693,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T18-11-14-01a2b49f-6254-74d3-80be-c913c2f5414e.jsonl",
+      "bytes": 4459201,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T18-11-19-01a2b49f-7746-7703-9ad2-922e478cfd03.jsonl",
+      "bytes": 2504627,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T19-24-02-01a2b4e2-0c5e-7313-9b59-35a8716e8d75.jsonl",
+      "bytes": 1238064,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T19-24-08-01a2b4e2-2220-7f71-853a-a165b064adbc.jsonl",
+      "bytes": 1688773,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T19-24-28-01a2b4e2-70e2-7f32-8e96-1d995d5d6d69.jsonl",
+      "bytes": 1620179,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T19-44-07-01a2b4f4-6de8-7d22-a605-963152e49200.jsonl",
+      "bytes": 345636249,
+      "researchResponses": 38,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T20-27-15-01a2b51b-eb91-7292-936a-2ce4a7faddee.jsonl",
+      "bytes": 3052691,
+      "researchResponses": 13,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-26T20-34-56-01a2b522-f364-7a73-b1ca-0dc82aeda497.jsonl",
+      "bytes": 1799153,
+      "researchResponses": 11,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T02-55-33-01a2b67f-6a64-7713-91ad-f9ec5565da01.jsonl",
+      "bytes": 42836490,
+      "researchResponses": 9,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T02-55-59-01a2b67f-cebe-74d3-a1b0-669ac13b43bf.jsonl",
+      "bytes": 73251929,
+      "researchResponses": 57,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-02-20-01a2b685-9fda-7663-8e2f-42a90a1194d2.jsonl",
+      "bytes": 22930117,
+      "researchResponses": 8,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-02-54-01a2b686-2379-7073-a7f5-2bb807e9c414.jsonl",
+      "bytes": 28159984,
+      "researchResponses": 9,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-04-46-01a2b687-d610-70f1-818e-7d08ca73b0fd.jsonl",
+      "bytes": 12349320,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-23-10-01a2b698-b4d1-73a2-b2a2-cad2c5acfa3f.jsonl",
+      "bytes": 1374427,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-23-15-01a2b698-c66a-7781-9896-0b74c3d8278c.jsonl",
+      "bytes": 2777349,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-23-20-01a2b698-d983-76c2-bde1-9f8cf932369e.jsonl",
+      "bytes": 2154053,
+      "researchResponses": 4,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-25-29-01a2b69a-d2a2-7b13-a355-d8c8f118163b.jsonl",
+      "bytes": 1387410,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-25-31-01a2b69a-db8c-7290-85d1-4fa2275e87e7.jsonl",
+      "bytes": 5602618,
+      "researchResponses": 9,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-25-34-01a2b69a-e66e-72b1-b422-7e1f341f9777.jsonl",
+      "bytes": 1286670,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-25-39-01a2b69a-f78a-76d0-84ec-0d259e7ba7bd.jsonl",
+      "bytes": 4594906,
+      "researchResponses": 8,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-25-39-01a2b69a-f854-7a51-81f8-1eb347536355.jsonl",
+      "bytes": 1368116,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-25-43-01a2b69b-07df-7713-a82e-8cc9cac80690.jsonl",
+      "bytes": 6038351,
+      "researchResponses": 11,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-26-23-01a2b69b-a484-74c1-8162-5126849d2938.jsonl",
+      "bytes": 1546873,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-26-28-01a2b69b-b722-7523-b245-924e21c4c971.jsonl",
+      "bytes": 1778000,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-26-33-01a2b69b-caa5-7190-812d-46fde7d59443.jsonl",
+      "bytes": 1439959,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-26-48-01a2b69c-056a-7840-abbb-d973fcfe39a3.jsonl",
+      "bytes": 1486633,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-26-53-01a2b69c-18ab-7fd1-8704-705a63749ec2.jsonl",
+      "bytes": 1088792,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T03-26-58-01a2b69c-2d43-7471-9686-8032c99a5c32.jsonl",
+      "bytes": 1177964,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T04-47-02-01a2b6e5-7d2d-7ed2-ae23-03bdb13589c6.jsonl",
+      "bytes": 33042254,
+      "researchResponses": 12,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T06-54-35-01a2b75a-4141-7b62-b774-10cc0d2e80d6.jsonl",
+      "bytes": 15564295,
+      "researchResponses": 5,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-16-31-01a2b76e-5740-70f1-a10a-1ac74ec1fb26.jsonl",
+      "bytes": 46045164,
+      "researchResponses": 5,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-25-11-01a2b776-44f4-7c93-9bf8-588378e8eaf3.jsonl",
+      "bytes": 932883,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-25-14-01a2b776-5368-7cd0-8ea8-daa4c4614acb.jsonl",
+      "bytes": 810835,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-25-17-01a2b776-5e71-7c41-ae1b-340da29c30b0.jsonl",
+      "bytes": 1148822,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-25-54-01a2b776-efbe-77b0-bd7c-5a50a54fc506.jsonl",
+      "bytes": 1345147,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-27-04-01a2b778-0016-7501-ae47-6b7c5eae09ce.jsonl",
+      "bytes": 7405795,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-37-45-01a2b781-c60a-7773-b325-1e264d738319.jsonl",
+      "bytes": 31000766,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-37-57-01a2b781-f718-7ab0-8300-ff8177301b32.jsonl",
+      "bytes": 4816251,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-38-07-01a2b782-1dd5-7903-9126-3198d59095ee.jsonl",
+      "bytes": 9621205,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-38-16-01a2b782-3e6d-7ba2-8645-2776b2751fc1.jsonl",
+      "bytes": 8191035,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-38-49-01a2b782-c067-71f0-9221-a0576c8db70c.jsonl",
+      "bytes": 13693582,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-27T07-39-56-01a2b783-c8e1-7911-a0bc-de5b44ea2e30.jsonl",
+      "bytes": 6718524,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-28T00-16-55-01a2bb14-8a5e-7183-85dd-94959df8235d.jsonl",
+      "bytes": 29762146,
+      "researchResponses": 50,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-29T04-14-14-01a2c114-2bc3-73f3-afc0-5808b279460c.jsonl",
+      "bytes": 67207992,
+      "researchResponses": 33,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-29T04-14-53-01a2c114-c3f4-71f1-b0bc-e483f4c5137f.jsonl",
+      "bytes": 1464131,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-29T04-14-58-01a2c114-d8be-7863-8569-1485c4fd6756.jsonl",
+      "bytes": 1724558,
+      "researchResponses": 4,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-29T04-15-03-01a2c114-ecd3-7262-a410-988b4f2920d6.jsonl",
+      "bytes": 1788307,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-29T07-05-52-01a2c1b1-5042-7da0-98ca-7e761a8ee0f4.jsonl",
+      "bytes": 70940818,
+      "researchResponses": 34,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-29T07-17-54-01a2c1bc-527e-7560-85c1-1aa1faf6bdd5.jsonl",
+      "bytes": 7586771,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-29T21-23-19-01a2c4c2-5393-7a03-aa54-5a69e98194fd.jsonl",
+      "bytes": 23196048,
+      "researchResponses": 27,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-29T21-49-51-01a2c4da-9fe5-72d3-95d3-9d76f694a2d2.jsonl",
+      "bytes": 27984798,
+      "researchResponses": 33,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-30T00-41-11-01a2c577-7a17-7702-ab05-d0b4931b94b0.jsonl",
+      "bytes": 11232085,
+      "researchResponses": 16,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-20T03-46-13-01a292a1-489f-7ec0-ad3d-16fbc6cc5674.jsonl.zst",
+      "bytes": 82252326,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-20T03-48-43-01a292a3-9359-7c83-8e64-d1bec06f8984.jsonl.zst",
+      "bytes": 152111,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-20T03-48-49-01a292a3-a94f-7ea0-ab99-1d218effd182.jsonl.zst",
+      "bytes": 199719,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "codex",
+      "file": "rollout-2026-12-20T03-48-54-01a292a3-c05d-7c63-b0f4-5992c2162723.jsonl.zst",
+      "bytes": 163163,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "ecc3c107-6c37-44f2-bd6d-e2bbbdb57a9f.jsonl",
+      "bytes": 21430,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "6d8607f8-916f-4685-bef6-c3f7355994ba.jsonl",
+      "bytes": 6192700,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "8a5d2761-5e26-4ed2-a76d-a3aa0ae40964.jsonl",
+      "bytes": 1757632,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "e111081c-6e6c-4859-a5bc-46c53b665db5.jsonl",
+      "bytes": 5347027,
+      "researchResponses": 5,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "f8c7f9bb-5f0a-435f-92d9-010734384d27.jsonl",
+      "bytes": 2333796,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "77e18fa8-0077-477f-b15c-7eecdae5e5fe.jsonl",
+      "bytes": 1582283,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "0e42c16a-d14c-4815-b2d4-8fb5be596e60.jsonl",
+      "bytes": 24839838,
+      "researchResponses": 8,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "48e58b56-de80-4761-aeb1-c66bc60f5b23.jsonl",
+      "bytes": 69395408,
+      "researchResponses": 23,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "aebf97ed-1736-4ff9-b64d-1218046f5ab0.jsonl",
+      "bytes": 13239637,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "46a4e5d5-dd7c-4f33-861d-f62206ea03f2.jsonl",
+      "bytes": 2153061,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "baaf6fa3-b1db-4325-86df-f6d8066b5460.jsonl",
+      "bytes": 34327147,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "c8da7f9c-ffa5-4fa4-8e22-892b0de4a99e.jsonl",
+      "bytes": 2052730,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "7febc994-2151-4ed2-b0c1-70900c5f2254.jsonl",
+      "bytes": 2181365,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "7a9f138b-b4ba-4bfb-a4b0-3be6a1e8d9b8.jsonl",
+      "bytes": 21257,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "ecb75fc1-83e0-4e86-b5a7-12d35d3d0784.jsonl",
+      "bytes": 30490171,
+      "researchResponses": 17,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "023ffaff-4bc8-471c-ad29-bb6a6217d77b.jsonl",
+      "bytes": 29211353,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "037acc3b-6359-4593-af96-a54cc02a5917.jsonl",
+      "bytes": 22358667,
+      "researchResponses": 6,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad26fc91e966c3277.jsonl",
+      "bytes": 148631,
+      "researchResponses": 7,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "051bc1bd-f79b-4dd3-8f72-af2806e3f56e.jsonl",
+      "bytes": 87361541,
+      "researchResponses": 23,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "089b2b95-c6cc-4b48-8980-50a573beb8c1.jsonl",
+      "bytes": 3905304,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "0964fd4b-948b-4839-8e02-78012b892b0d.jsonl",
+      "bytes": 130494397,
+      "researchResponses": 28,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "0a1f043d-30f9-4366-87cf-a9402256d168.jsonl",
+      "bytes": 11372996,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "0aa8917d-7313-4f0e-b6a8-d3ef1cefcc81.jsonl",
+      "bytes": 28721247,
+      "researchResponses": 14,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "0ae9d872-2c20-456d-b8bd-dbb62a3bab45.jsonl",
+      "bytes": 42533,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "0c982302-542d-49c6-9941-885986198c2f.jsonl",
+      "bytes": 405080577,
+      "researchResponses": 170,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "0e4544a8-d01c-46aa-a376-1e099ac85483.jsonl",
+      "bytes": 16645123,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "13fe52a5-7117-46bc-8dd9-d1b2b0d56f09.jsonl",
+      "bytes": 4190490,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "14190380-a84b-4825-97a0-091769549767.jsonl",
+      "bytes": 901399542,
+      "researchResponses": 64,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "17b11a57-cfae-4a3a-a456-e1c5d49f8b49.jsonl",
+      "bytes": 1984252,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "193934fb-7327-4a97-a7f9-3ac66e00950e.jsonl",
+      "bytes": 16427384,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "1afa089e-44b7-4bb6-a17b-0f493bf12eb7.jsonl",
+      "bytes": 4122918,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "1bab6877-3960-4400-aeff-4fe29d121989.jsonl",
+      "bytes": 67480016,
+      "researchResponses": 18,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "1d234be2-5210-4833-9840-e8bf2a5dc5ed.jsonl",
+      "bytes": 2466447,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "1d830b0b-0193-441d-aec8-10ef35ff4616.jsonl",
+      "bytes": 6984651,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "1d9f7a42-6f53-42e6-8471-a44c2b2f924f.jsonl",
+      "bytes": 3398516,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "1e82ee23-4aae-49da-88d6-54a3486152a1.jsonl",
+      "bytes": 3499724,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "2246df05-3860-4307-9e8b-ba58ac2d4592.jsonl",
+      "bytes": 318819981,
+      "researchResponses": 76,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "22a66c2d-6a1f-4ffb-a10b-96719f7c05e9.jsonl",
+      "bytes": 142825547,
+      "researchResponses": 35,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "23afbe23-f915-4ca3-a1bd-63c6c7de9d1c.jsonl",
+      "bytes": 44927,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "2462eee2-3fe5-4838-81de-4664e23d5c48.jsonl",
+      "bytes": 49334726,
+      "researchResponses": 10,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a04ba641cab0ec18a.jsonl",
+      "bytes": 92027,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0644c12815407493.jsonl",
+      "bytes": 91971,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0834207def523039.jsonl",
+      "bytes": 92020,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a116d0b1db6292e04.jsonl",
+      "bytes": 91979,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1df4302cf11c678f.jsonl",
+      "bytes": 92027,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a261c15aee0b8d153.jsonl",
+      "bytes": 446719,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a26f9d0176a8cb042.jsonl",
+      "bytes": 384044,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a2d1af662e09e6a03.jsonl",
+      "bytes": 91965,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a30014f8601d7006d.jsonl",
+      "bytes": 92017,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a42ebb6d9598b8c4c.jsonl",
+      "bytes": 91995,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a55b0af2f0d54e579.jsonl",
+      "bytes": 91992,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a562aea35afb2dea8.jsonl",
+      "bytes": 92028,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a5e63c1bed4b84e07.jsonl",
+      "bytes": 92015,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a7dd42fc667d8d2ad.jsonl",
+      "bytes": 92018,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a87909c9962cb893f.jsonl",
+      "bytes": 505065,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a8c144c7954eba026.jsonl",
+      "bytes": 92001,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a97842c0065f27a15.jsonl",
+      "bytes": 92024,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a9adb769b9f67f86f.jsonl",
+      "bytes": 92007,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aa97940261808bd98.jsonl",
+      "bytes": 92011,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-acd5d7294dbb416c5.jsonl",
+      "bytes": 438337,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad5f2e87052cd6f0e.jsonl",
+      "bytes": 375476,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ae955617228f9b786.jsonl",
+      "bytes": 92011,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-af4a795ed458abde0.jsonl",
+      "bytes": 348336,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-afc8334a5063c0d98.jsonl",
+      "bytes": 91998,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "journal.jsonl",
+      "bytes": 3000,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a02b2083db9b684bf.jsonl",
+      "bytes": 90656,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0437dbde3030748e.jsonl",
+      "bytes": 245852,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a131cd1d60d034abb.jsonl",
+      "bytes": 381908,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a270ea36e16436d99.jsonl",
+      "bytes": 413311,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a29983f6219f17514.jsonl",
+      "bytes": 381989,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a33f2f80e6d359761.jsonl",
+      "bytes": 440518,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a534ce7c76fb01b2f.jsonl",
+      "bytes": 343662,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a548d4ccf1862d7fd.jsonl",
+      "bytes": 90861,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a5b3f9592229e4d28.jsonl",
+      "bytes": 461695,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a826eb6150b6552f3.jsonl",
+      "bytes": 428363,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a863ab48798e47f89.jsonl",
+      "bytes": 528067,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a90fca69eaf710abc.jsonl",
+      "bytes": 455951,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a95fdc701b7a1da85.jsonl",
+      "bytes": 324395,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ab454eaaf87b4da50.jsonl",
+      "bytes": 90877,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ab6e5649778a4b888.jsonl",
+      "bytes": 508044,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad277025d24f761c0.jsonl",
+      "bytes": 710713,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ade8204475e57bb17.jsonl",
+      "bytes": 496797,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ae92c71e3a1136330.jsonl",
+      "bytes": 303065,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aed94312ca6854fae.jsonl",
+      "bytes": 856632,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-af97113892c381a97.jsonl",
+      "bytes": 90896,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "journal.jsonl",
+      "bytes": 234235,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0205978d34754955.jsonl",
+      "bytes": 90157,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0218bd126c26b647.jsonl",
+      "bytes": 331098,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a03466b37b60ef86c.jsonl",
+      "bytes": 362392,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a03931e21f81eaedf.jsonl",
+      "bytes": 566886,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0616038072b6bc43.jsonl",
+      "bytes": 427185,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a07628d87f6502562.jsonl",
+      "bytes": 89838,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a091656b27d1eaf0d.jsonl",
+      "bytes": 90113,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a097e61cc503eeea7.jsonl",
+      "bytes": 1140469,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0f63c3a437fb2aa8.jsonl",
+      "bytes": 455497,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a146588f5f16ea797.jsonl",
+      "bytes": 490066,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a15d444b1e820380d.jsonl",
+      "bytes": 560793,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a16bb190db82b119a.jsonl",
+      "bytes": 90155,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1b4f81d1a7de7632.jsonl",
+      "bytes": 243681,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1c35cd61def5ea9b.jsonl",
+      "bytes": 255645,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1c39e588c0d56545.jsonl",
+      "bytes": 478899,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1f6b33467fb251f9.jsonl",
+      "bytes": 90118,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a2044f86def5dde84.jsonl",
+      "bytes": 505468,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a20eaf86601b394dc.jsonl",
+      "bytes": 629494,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a22ec275d5f72dae5.jsonl",
+      "bytes": 446488,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a23af74e900be7f57.jsonl",
+      "bytes": 272733,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a2589cde81adcf9c9.jsonl",
+      "bytes": 1475446,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a271bf563dba65dfe.jsonl",
+      "bytes": 330392,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a27220525a10b3689.jsonl",
+      "bytes": 555042,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a27dbaa21fe25d73d.jsonl",
+      "bytes": 267726,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a27ef18e53b0a08ff.jsonl",
+      "bytes": 589196,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a296b42ba796ebc34.jsonl",
+      "bytes": 334315,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a2ab65fa0e506dbf7.jsonl",
+      "bytes": 90055,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a312c39303105d1cf.jsonl",
+      "bytes": 90466,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a321d9146bd3c4fb4.jsonl",
+      "bytes": 328227,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a34d1a17454538127.jsonl",
+      "bytes": 507710,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a398dfa994e22cf28.jsonl",
+      "bytes": 90132,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a39f183b6e74f15d5.jsonl",
+      "bytes": 418365,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a3c567924ea253122.jsonl",
+      "bytes": 241513,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a3d7cbc095566b94b.jsonl",
+      "bytes": 455279,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a3d8d29c297855de4.jsonl",
+      "bytes": 321187,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a40064e9731a55d18.jsonl",
+      "bytes": 117951,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a409604f241038d00.jsonl",
+      "bytes": 435822,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a44a8c4070faf59cc.jsonl",
+      "bytes": 498611,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a46f3c9e1a0310edc.jsonl",
+      "bytes": 508908,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a48f837aa1ecd9d3b.jsonl",
+      "bytes": 370912,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a4ca9e68615b390b2.jsonl",
+      "bytes": 90140,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a4eb0c7163ffc4d89.jsonl",
+      "bytes": 517931,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a4fe19150a66869f8.jsonl",
+      "bytes": 90122,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a4fe49afb27ee3ef1.jsonl",
+      "bytes": 518361,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a53dd4b9217b1a8e8.jsonl",
+      "bytes": 511482,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a546314ef8bb8f712.jsonl",
+      "bytes": 90505,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a562849db7a281e8c.jsonl",
+      "bytes": 90152,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a579956b9d2dbedb2.jsonl",
+      "bytes": 459213,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a5fa71a8b2992094d.jsonl",
+      "bytes": 477738,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a613e22f8128f72ae.jsonl",
+      "bytes": 550871,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a614604f2b3457b10.jsonl",
+      "bytes": 90500,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a626a040a4b8349c8.jsonl",
+      "bytes": 522879,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a629adde3f1bf6640.jsonl",
+      "bytes": 530337,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a64faff108a4ea7ea.jsonl",
+      "bytes": 886033,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a6512a15d81084273.jsonl",
+      "bytes": 376215,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a68363947c158863a.jsonl",
+      "bytes": 90162,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a6b4044f01d278332.jsonl",
+      "bytes": 347976,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a6cf9e85235195d23.jsonl",
+      "bytes": 504629,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a6e08282068c8297b.jsonl",
+      "bytes": 837530,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a7085b17d8e3fbd58.jsonl",
+      "bytes": 90463,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a71756514bfc15785.jsonl",
+      "bytes": 600790,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a785c5d08c203004b.jsonl",
+      "bytes": 277402,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a78a5e0d1e74a092e.jsonl",
+      "bytes": 89835,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a796aa6412bdee2f6.jsonl",
+      "bytes": 380227,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a7e027f4d89640da8.jsonl",
+      "bytes": 484597,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a7e821c26aa9455f1.jsonl",
+      "bytes": 591419,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a7e9e0f1b7e8a01c9.jsonl",
+      "bytes": 321582,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a7ea1c7bdd79be88a.jsonl",
+      "bytes": 450516,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a7fa2e2ec16b9aafd.jsonl",
+      "bytes": 90381,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a815cce0203851f63.jsonl",
+      "bytes": 327794,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a8230dbde4c7a3fba.jsonl",
+      "bytes": 90463,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a87eec1f53e697e1e.jsonl",
+      "bytes": 90102,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a8933ee1e3cd68c96.jsonl",
+      "bytes": 362647,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a899f97fae6e6e35c.jsonl",
+      "bytes": 634269,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a9288057befc02fc6.jsonl",
+      "bytes": 90057,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a93043e551dab1f1e.jsonl",
+      "bytes": 117948,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a93fddaecde25c315.jsonl",
+      "bytes": 502557,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a93fe266673d691fb.jsonl",
+      "bytes": 90137,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a94c3a65921250e86.jsonl",
+      "bytes": 605522,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a94f79316615f1bd2.jsonl",
+      "bytes": 358755,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a952d32bef213ea92.jsonl",
+      "bytes": 494541,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a9595c2af6853ffc9.jsonl",
+      "bytes": 234351,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a9b1b8d1f800ea22d.jsonl",
+      "bytes": 90168,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a9c0441c424821597.jsonl",
+      "bytes": 553532,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a9cca3b3d06a970da.jsonl",
+      "bytes": 406710,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a9d21572e4526861f.jsonl",
+      "bytes": 468059,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a9d3d3031ae571254.jsonl",
+      "bytes": 626816,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a9f0d6ac304e97cad.jsonl",
+      "bytes": 998780,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aa2dcc2b4efbd2ba0.jsonl",
+      "bytes": 512990,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aa47aabfddbe72693.jsonl",
+      "bytes": 90378,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aa4c35ec601807e29.jsonl",
+      "bytes": 326396,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aa5a9c8861fecf3a1.jsonl",
+      "bytes": 566825,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aa724f2e8f73b7088.jsonl",
+      "bytes": 556626,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aa976c973ef817a5b.jsonl",
+      "bytes": 379374,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aaafa135a9566a4ba.jsonl",
+      "bytes": 946121,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aab489a6476494381.jsonl",
+      "bytes": 408130,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aad23899a6af444af.jsonl",
+      "bytes": 416517,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ab2e103f96e519d36.jsonl",
+      "bytes": 90060,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ab381c604a067adac.jsonl",
+      "bytes": 262938,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ab4da043d30a62161.jsonl",
+      "bytes": 437640,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ab549164dcd3832b0.jsonl",
+      "bytes": 924755,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ab569b86029cd6d13.jsonl",
+      "bytes": 90078,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ab5c144cfcc5d993c.jsonl",
+      "bytes": 494875,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ab64dcb9d8bebb565.jsonl",
+      "bytes": 470607,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ab79a63a7b990bea2.jsonl",
+      "bytes": 504796,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-abe3d6788ac2a3c44.jsonl",
+      "bytes": 516348,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-abeb89ea3a4a80689.jsonl",
+      "bytes": 90466,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ac041c059d99df059.jsonl",
+      "bytes": 645870,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ac1f022fa8a59a005.jsonl",
+      "bytes": 500592,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ac366f1f23d111650.jsonl",
+      "bytes": 528419,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ac9ca49584c80fa1d.jsonl",
+      "bytes": 90148,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-acbacd02f57a9528f.jsonl",
+      "bytes": 521013,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-acc2b65e58ff427ea.jsonl",
+      "bytes": 248739,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-acc3101cdaaf7f9de.jsonl",
+      "bytes": 563108,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-acdd9e587d6888411.jsonl",
+      "bytes": 1269079,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-acde484d2196486bf.jsonl",
+      "bytes": 90436,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad2edce0b0f807c7e.jsonl",
+      "bytes": 267182,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad73de86cc376ad46.jsonl",
+      "bytes": 714636,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad82b57bcfdb9710d.jsonl",
+      "bytes": 409578,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad84799f1de1902f8.jsonl",
+      "bytes": 545843,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad8dcd67fad317d42.jsonl",
+      "bytes": 839211,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-adc73e9108a4c4e7e.jsonl",
+      "bytes": 1115052,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-add09c784ec43e9a8.jsonl",
+      "bytes": 466459,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-add45dfb92d863e15.jsonl",
+      "bytes": 277420,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-adead17fee9f7ea93.jsonl",
+      "bytes": 90052,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ae1757a3132ba98d5.jsonl",
+      "bytes": 90083,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ae396ce20a0f1dacd.jsonl",
+      "bytes": 334312,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ae56eb88e2f0b02d2.jsonl",
+      "bytes": 433859,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ae7d0fba42fdebbc3.jsonl",
+      "bytes": 921244,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aea3da89f7e960d89.jsonl",
+      "bytes": 240203,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aea5412162552fd01.jsonl",
+      "bytes": 90082,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aeaaf82a0d87d56c5.jsonl",
+      "bytes": 588465,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aeeff2788b24d14bf.jsonl",
+      "bytes": 284320,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-af08255ec3a99ee89.jsonl",
+      "bytes": 286093,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-af126fa2273d48282.jsonl",
+      "bytes": 90142,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-af38600365e724fbe.jsonl",
+      "bytes": 1227908,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-af62a943ebe968991.jsonl",
+      "bytes": 499334,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-af777fa77b3d18077.jsonl",
+      "bytes": 475158,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-af83f76c1f8aac00e.jsonl",
+      "bytes": 90178,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-af924b121d4993341.jsonl",
+      "bytes": 1456414,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-afa141b58946d6a74.jsonl",
+      "bytes": 533299,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-afa5bb9c71336d97c.jsonl",
+      "bytes": 416880,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-afa8d2bbce3ee7339.jsonl",
+      "bytes": 90433,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-affb494f51b5bdc07.jsonl",
+      "bytes": 547487,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "journal.jsonl",
+      "bytes": 395310,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "2513dc70-eedd-47ca-aa52-53660079bb5b.jsonl",
+      "bytes": 8321054,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a18ad64689d8cd9e5.jsonl",
+      "bytes": 2028672,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a516d6301b2c655a4.jsonl",
+      "bytes": 2911274,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aa14b3f2a85e57494.jsonl",
+      "bytes": 2353910,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ac10070ac2d5a3ed8.jsonl",
+      "bytes": 2187313,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad2215b3cb167fe84.jsonl",
+      "bytes": 1955111,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-adbbe65b7603da07a.jsonl",
+      "bytes": 1670036,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "25bbb555-ffc1-45d7-8e17-49bb4462c800.jsonl",
+      "bytes": 119410192,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "284d6955-f5b8-432c-af51-73d985047057.jsonl",
+      "bytes": 17674174,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1038ff6945a93c5a.jsonl",
+      "bytes": 449800,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-abf5e6bfa77fb94ea.jsonl",
+      "bytes": 128308,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "2ae3e67d-334c-4e01-bd58-cba1130ee786.jsonl",
+      "bytes": 67968969,
+      "researchResponses": 30,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "2c299a69-8fae-40b5-83f8-3f63e91b59ce.jsonl",
+      "bytes": 3408550,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "2f0bf753-031a-4fef-83c4-d3f965e024d1.jsonl",
+      "bytes": 44195,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "2fb549f9-9e48-4aa1-985c-9ad1aa5cd0bb.jsonl",
+      "bytes": 2039928,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "334b7f60-1685-44ac-8b6e-44ae51c14a4d.jsonl",
+      "bytes": 179482100,
+      "researchResponses": 68,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "3668dd01-8f8e-4788-bb2d-c89612abe674.jsonl",
+      "bytes": 22607201,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "38806b98-1a90-4da6-9ac4-924f98f3d369.jsonl",
+      "bytes": 40760722,
+      "researchResponses": 13,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "3b66a4b8-2330-4e20-b55f-daa787b17c1a.jsonl",
+      "bytes": 6628461,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "3baa9407-c655-4fc9-818a-1669a403372c.jsonl",
+      "bytes": 6656644,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "4064c143-602b-4cc9-adb6-939be3bcb9db.jsonl",
+      "bytes": 39312292,
+      "researchResponses": 13,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "412b844c-8b17-4f70-b412-14422feb5b5e.jsonl",
+      "bytes": 2768002,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "42c2e782-58d7-4b5c-921e-9bb65c7830c9.jsonl",
+      "bytes": 94374966,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "448ac7bf-0f68-4584-81e8-52eff899217a.jsonl",
+      "bytes": 1912705,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "460d51c9-36de-4b85-a0e4-d93d13a1f898.jsonl",
+      "bytes": 9400469,
+      "researchResponses": 5,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "481ff479-eaff-4374-ab29-61c27763e681.jsonl",
+      "bytes": 48295912,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "4e5dcadb-dca4-4fe3-9ecc-06f90eb0116e.jsonl",
+      "bytes": 10716014,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "4eebd893-356c-4952-9217-5385190fbdd6.jsonl",
+      "bytes": 50804068,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ade6e58e3a11b527d.jsonl",
+      "bytes": 1673963,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "4f43dcc0-7dad-4186-8e1b-b09d85c3eb84.jsonl",
+      "bytes": 45636592,
+      "researchResponses": 4,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a16a231081a8bab4b.jsonl",
+      "bytes": 1261934,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a2b571e2e80f12e77.jsonl",
+      "bytes": 1311154,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a383d57055ff16c80.jsonl",
+      "bytes": 1219573,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a399bdf0e355e7e70.jsonl",
+      "bytes": 1014637,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a4154774b23c14831.jsonl",
+      "bytes": 2160074,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a4db805b3c7bcfe9a.jsonl",
+      "bytes": 1569088,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a500317cabd53c344.jsonl",
+      "bytes": 947135,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a591fa6847088b6af.jsonl",
+      "bytes": 1526635,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a74ee9d4787560c2b.jsonl",
+      "bytes": 1022048,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a83a9939d4a597014.jsonl",
+      "bytes": 2737228,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a90503109f0c4e3e5.jsonl",
+      "bytes": 2391735,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ac5ca9c36a47beef0.jsonl",
+      "bytes": 2531313,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad341fc02d187c3d9.jsonl",
+      "bytes": 2385244,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad6c90243d1c03d73.jsonl",
+      "bytes": 2102533,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ae0feaa5cb3f86ca2.jsonl",
+      "bytes": 3308538,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "548436d9-6e14-4677-bf65-c90032baa41c.jsonl",
+      "bytes": 7817832,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "57a94870-1c41-481c-bfee-47dec733a8be.jsonl",
+      "bytes": 69651,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "5a0c516a-b73a-47d3-b657-feebc7faf51f.jsonl",
+      "bytes": 158774849,
+      "researchResponses": 41,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "5c0d4011-358d-41d0-88e6-73ecc1f7ec71.jsonl",
+      "bytes": 69467601,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "5f0630ce-f72f-4f5d-9e63-fb0bd3107138.jsonl",
+      "bytes": 1656523,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "5ff98046-10ca-43a7-96d5-b8c5b256a87e.jsonl",
+      "bytes": 3977555,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "6191fd66-2a5a-4904-88e6-eeb72a345095.jsonl",
+      "bytes": 2010811,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "63fcdfd6-ac18-49d4-b636-5110cab7a4a9.jsonl",
+      "bytes": 5173965,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "64bd9ab9-6ae0-4bc1-864f-5ae0b363775d.jsonl",
+      "bytes": 13350133,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "655e7525-de10-436a-8673-800c8aa029ff.jsonl",
+      "bytes": 13745682,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "667b500d-f3eb-4953-a228-35001b245954.jsonl",
+      "bytes": 5350865,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "66d9fea9-7dff-4ea7-b39e-5690a0216512.jsonl",
+      "bytes": 3750919,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "69eeccb5-db59-41d7-8a23-1c4d0b8e5991.jsonl",
+      "bytes": 140662,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a8ba8fe28f28db6ff.jsonl",
+      "bytes": 156809,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "6a32c590-9b9e-4be8-bcc9-af27db8ee938.jsonl",
+      "bytes": 353554989,
+      "researchResponses": 152,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "6af4dfce-3118-431c-94f8-fd02246b2d86.jsonl",
+      "bytes": 656085396,
+      "researchResponses": 57,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "6b2530d7-b219-4ce3-83de-b5714927fca4.jsonl",
+      "bytes": 14127855,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "6edc58a6-305f-405d-801e-5c626e348bb9.jsonl",
+      "bytes": 1480381,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "7327b3d0-5767-4f6a-8288-84ae61a1356e.jsonl",
+      "bytes": 87109,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "76657e48-727e-427d-9228-f629c5d02b6e.jsonl",
+      "bytes": 15577886,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "7fd596e9-b636-4c94-b6dd-e416d6ffa083.jsonl",
+      "bytes": 3376998,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "82060134-8bf4-40fa-bb4b-03809edd29e9.jsonl",
+      "bytes": 43519,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "82a5ac18-8269-4765-a867-1f2806a68be5.jsonl",
+      "bytes": 158135,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a04719f2ee10c9b4e.jsonl",
+      "bytes": 4596613,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a08cc2a0381113e6e.jsonl",
+      "bytes": 1703415,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a09b6a789ff97e8e5.jsonl",
+      "bytes": 2618155,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0a4cc20520244560.jsonl",
+      "bytes": 1903687,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0ad07853f5368f1a.jsonl",
+      "bytes": 2780856,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0e94c77203140268.jsonl",
+      "bytes": 207623,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0ea6605157a3b464.jsonl",
+      "bytes": 1842861,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a15bf06eb13077c51.jsonl",
+      "bytes": 1736845,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1c305c87bced9435.jsonl",
+      "bytes": 1840984,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1d7ec59d2f5f552a.jsonl",
+      "bytes": 1714445,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1d9bf150abcc3a0f.jsonl",
+      "bytes": 8562174,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a231dc0caf3abb460.jsonl",
+      "bytes": 1832046,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a250adef0a16d4647.jsonl",
+      "bytes": 2809172,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a2ec3b2c72162a801.jsonl",
+      "bytes": 2016133,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a320ec457453e131b.jsonl",
+      "bytes": 4349193,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a33da03dee58de341.jsonl",
+      "bytes": 1774796,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a33f54ba366d0b620.jsonl",
+      "bytes": 2072384,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a392a8f1fe2bdbcbd.jsonl",
+      "bytes": 2384458,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a3d62fbfdd0fb6df9.jsonl",
+      "bytes": 2877179,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a43e439696fd75b1c.jsonl",
+      "bytes": 3119615,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a4f7d999bbf5a1c99.jsonl",
+      "bytes": 1765333,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a6249dda26c02f3b0.jsonl",
+      "bytes": 3839306,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a630b71d3b698ed7c.jsonl",
+      "bytes": 1812768,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a63d50fea4ac0b644.jsonl",
+      "bytes": 2736435,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a65c444350b43d277.jsonl",
+      "bytes": 1873677,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a6fc161228b3b8d9d.jsonl",
+      "bytes": 11339906,
+      "researchResponses": 7,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a792db5317ef82c9e.jsonl",
+      "bytes": 3041907,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a82515157df26f7d1.jsonl",
+      "bytes": 19743871,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a849410d4126374a5.jsonl",
+      "bytes": 1881923,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a853633ba81d18950.jsonl",
+      "bytes": 1788283,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a87bcdb75ddfc0165.jsonl",
+      "bytes": 3624953,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a87ee78752e4a5cae.jsonl",
+      "bytes": 2097618,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a8c9890d762d590da.jsonl",
+      "bytes": 4374963,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a8f5079e31dced819.jsonl",
+      "bytes": 1732386,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a90cb941ff5f8a552.jsonl",
+      "bytes": 8862346,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a98f0baf33111e9b2.jsonl",
+      "bytes": 4139515,
+      "researchResponses": 2,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aa4d3a7a72d79321b.jsonl",
+      "bytes": 3612949,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aafc78e9267d8eada.jsonl",
+      "bytes": 3827185,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ab74db3c1e1a2c250.jsonl",
+      "bytes": 1682896,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-abde9a8a91f8d20f3.jsonl",
+      "bytes": 3341443,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ac224bc33bb8e5853.jsonl",
+      "bytes": 1719789,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ac30ce70e0fadb196.jsonl",
+      "bytes": 2754134,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ac69297a3dddd0d64.jsonl",
+      "bytes": 2182273,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ac77af6164a8886fe.jsonl",
+      "bytes": 1774836,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ac83634b6a66cc884.jsonl",
+      "bytes": 2899014,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ae3603e3d16382c33.jsonl",
+      "bytes": 1817591,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ae920b7abfd696ac2.jsonl",
+      "bytes": 1844336,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-af76f73e3ffbe0bda.jsonl",
+      "bytes": 2521723,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-af7a1cce90929e612.jsonl",
+      "bytes": 1669703,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-afdab9f90218e801d.jsonl",
+      "bytes": 4475680,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aff8fc73a0dbbdb97.jsonl",
+      "bytes": 2489335,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1744bd422a1ee5d2.jsonl",
+      "bytes": 2466040,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a367e105735fc665d.jsonl",
+      "bytes": 2536361,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a4d79b320cacfb8e2.jsonl",
+      "bytes": 2790067,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aaf7f4d05308e7472.jsonl",
+      "bytes": 2733429,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "journal.jsonl",
+      "bytes": 681,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "83db4330-2da1-416d-8e3f-027fb3b4da8e.jsonl",
+      "bytes": 1299490949,
+      "researchResponses": 167,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "83ec7d9a-f84d-4bdd-8e92-9ce36e8ac846.jsonl",
+      "bytes": 2195844,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "8b029160-786f-4303-b60f-0f19f9b394b2.jsonl",
+      "bytes": 3839604,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "8b41a4ce-0441-4ced-9719-b45c0c0928e3.jsonl",
+      "bytes": 2692981,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "8b481a0d-a486-4a32-abe8-815ce12031eb.jsonl",
+      "bytes": 30667726,
+      "researchResponses": 8,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "8b52c105-f143-491a-8f69-cbfb92d81436.jsonl",
+      "bytes": 36330522,
+      "researchResponses": 4,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "8bcbe58d-358e-4ccd-b925-00c0437739d9.jsonl",
+      "bytes": 5910240,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "8c90ab3b-b092-4ed3-ba14-2bed689fdce4.jsonl",
+      "bytes": 1415859,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a207f5a133263682c.jsonl",
+      "bytes": 8007294,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a2a19bb624eeffac8.jsonl",
+      "bytes": 12380751,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a5d70dc90098d371d.jsonl",
+      "bytes": 4942558,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a6a3b22c4722c96c9.jsonl",
+      "bytes": 5947332,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a891c136fd898f519.jsonl",
+      "bytes": 9174954,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aa803543eb22484b7.jsonl",
+      "bytes": 6044715,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ae7affde0aba91781.jsonl",
+      "bytes": 2254975,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "8ea5cfe4-00f7-4620-81dd-77d3c5ce4ec5.jsonl",
+      "bytes": 69725243,
+      "researchResponses": 8,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "91adfc8f-0e5b-49b7-90f8-fa75f837f2e7.jsonl",
+      "bytes": 38157930,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "942b04bc-d395-4b87-82ca-e6ba04f61b02.jsonl",
+      "bytes": 287354390,
+      "researchResponses": 118,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "966fa72d-83ad-45a1-897a-09cbdd94cb21.jsonl",
+      "bytes": 3539963,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "99a89d84-2e6f-436f-82a7-a9ca21b61b38.jsonl",
+      "bytes": 43999203,
+      "researchResponses": 10,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "9a9a8ff3-085c-4583-b3d6-96d503de51d1.jsonl",
+      "bytes": 10464804,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "9ab4b0cb-6f6e-4390-b908-e92a6c349a97.jsonl",
+      "bytes": 332065283,
+      "researchResponses": 32,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "a067f202-d997-4a66-b1da-10c0d8384235.jsonl",
+      "bytes": 12168581,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a0804d0a2cc3b9b5e.jsonl",
+      "bytes": 2370070,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a21b1b8f8907f3bc1.jsonl",
+      "bytes": 1627357,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a29f4b83b6d701c0b.jsonl",
+      "bytes": 1656915,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a2ff6dd7dfdb98f9b.jsonl",
+      "bytes": 1640994,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a3a17b47bb7d3336e.jsonl",
+      "bytes": 2088600,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aab02c06f89d11cca.jsonl",
+      "bytes": 1314046,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ad986d9c33e07b14c.jsonl",
+      "bytes": 2087910,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "a4e2b2ba-0e0d-4566-b6f3-d4aabe69a18b.jsonl",
+      "bytes": 8054478,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "a60de729-8f39-46cc-8400-fb49d3b3dc59.jsonl",
+      "bytes": 89541986,
+      "researchResponses": 24,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a48f13e73e1a786b0.jsonl",
+      "bytes": 231595,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a8199631781883973.jsonl",
+      "bytes": 2696869,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "a9d8a420-df52-48b6-ba70-aee0d364ccd5.jsonl",
+      "bytes": 64414259,
+      "researchResponses": 7,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "aa9ef525-83e0-4495-94a0-7f05f4c820f2.jsonl",
+      "bytes": 107296751,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "ae73c13e-4cfe-461a-b9da-39e2057d7066.jsonl",
+      "bytes": 37148094,
+      "researchResponses": 10,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "afa41a8a-d549-446b-9da5-45ebf7a86fbc.jsonl",
+      "bytes": 14874754,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "afdccc20-a589-4b1d-b4eb-19ea8c27a635.jsonl",
+      "bytes": 39864840,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "b1ed2dd9-c335-4d4a-bd92-d5ce21a719e1.jsonl",
+      "bytes": 232664904,
+      "researchResponses": 90,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "b36a7900-d7d0-4544-9862-4effe8a97ebd.jsonl",
+      "bytes": 239462241,
+      "researchResponses": 102,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "b3c3b7f0-907d-49e8-bfef-a38189426d2c.jsonl",
+      "bytes": 412510461,
+      "researchResponses": 50,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a01dd686dfb588f34.jsonl",
+      "bytes": 1725403,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1c6bf308875e0c64.jsonl",
+      "bytes": 1335663,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a1e9c04ea95385f94.jsonl",
+      "bytes": 722804,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a4f666d70977630cf.jsonl",
+      "bytes": 2350542,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-accfe780060850711.jsonl",
+      "bytes": 1181656,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-acdc40f51973d2d30.jsonl",
+      "bytes": 1848835,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-ae045a6546646decf.jsonl",
+      "bytes": 1155305,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "b4849a40-1fe7-4570-9a83-bd965d2416d9.jsonl",
+      "bytes": 4697493,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "ba7b6c1f-ab5b-4e3b-9a14-2d5c96fc34ec.jsonl",
+      "bytes": 9261153,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "bcad9828-83e1-4472-8994-0c00c8eb5b45.jsonl",
+      "bytes": 22768630,
+      "researchResponses": 10,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "bf0707de-61a8-438e-a1cd-4c1c924e80e8.jsonl",
+      "bytes": 3400623,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "c09d4890-08dd-4ea7-8bf0-49377bbb469e.jsonl",
+      "bytes": 43438,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "c23f028f-4fc7-438d-bd3d-b2948565380b.jsonl",
+      "bytes": 1904007,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a798a37b7eaa02029.jsonl",
+      "bytes": 183976,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "c4d71392-622d-4366-b3ea-955c4008d77b.jsonl",
+      "bytes": 60406630,
+      "researchResponses": 9,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "c5d823f5-9807-407c-a0b2-8e4c9890dc35.jsonl",
+      "bytes": 3885573,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "c9f3f58c-c5ae-4d61-a8cd-ef56d7f44839.jsonl",
+      "bytes": 18046988,
+      "researchResponses": 3,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "cb0df8ba-4ebd-4e80-8e62-933a1a767ec1.jsonl",
+      "bytes": 1837304,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "cdf08a30-bcc7-4465-9881-24ecc1b59847.jsonl",
+      "bytes": 36956256,
+      "researchResponses": 18,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "d29ce023-fb59-488b-a147-40e2e20af403.jsonl",
+      "bytes": 3415306,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "d41f8194-0088-4836-87a1-7e7adab54c57.jsonl",
+      "bytes": 544251231,
+      "researchResponses": 101,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "d45fcd06-7719-426d-9a9b-75da6460bf44.jsonl",
+      "bytes": 16034506,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "d4e18ea5-9ea6-4ff0-a547-55daa3923666.jsonl",
+      "bytes": 13183834,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "d5a408f2-08a3-4a1f-a5f1-af5e66a2800e.jsonl",
+      "bytes": 15535981,
+      "researchResponses": 5,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "d61b589b-8dd6-4797-8644-131015a24fd8.jsonl",
+      "bytes": 60060440,
+      "researchResponses": 5,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "d84db013-aeb9-4b93-aa30-ddf2c36f94d5.jsonl",
+      "bytes": 1983849,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "dc8fbf8e-f861-4e8b-aa75-095e26c813f9.jsonl",
+      "bytes": 140126485,
+      "researchResponses": 54,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "dcafa896-00fd-4687-bf59-dca266d95839.jsonl",
+      "bytes": 2120261,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "e340a5ef-0db9-4d54-9dd6-10de795e38cb.jsonl",
+      "bytes": 48627825,
+      "researchResponses": 7,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "e37b916d-805b-41ef-9d6f-c71184b08854.jsonl",
+      "bytes": 3886253,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "e40fa2a3-f356-4541-9153-f2ae0e223ce7.jsonl",
+      "bytes": 3653203,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "e447da2f-a1b7-4700-b168-53538b1f8273.jsonl",
+      "bytes": 3380302,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "e74dbf0b-7b69-4077-b5a2-1b1e3dca4ec5.jsonl",
+      "bytes": 6824460,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "ecb8e3c1-4e72-47c6-b2ee-fd62c6a79afd.jsonl",
+      "bytes": 273994891,
+      "researchResponses": 114,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "ed5fa2ee-b15e-4ae8-b6a2-0c02dd8b1005.jsonl",
+      "bytes": 4127984,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-a147f12a00c8f63c4.jsonl",
+      "bytes": 2160205,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "agent-aa68a6cab59530a09.jsonl",
+      "bytes": 2495993,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "ed7bcd1a-7df8-4121-a7f3-0c05b2ae6f83.jsonl",
+      "bytes": 24234807,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "eec2a731-c2bf-4ea4-a0d2-2573f8867d52.jsonl",
+      "bytes": 5610735,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "eff63b26-ff3f-473f-88c7-d2ce03527e6b.jsonl",
+      "bytes": 26698839,
+      "researchResponses": 10,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "f5495f7f-e631-429f-9df4-9ebf3d9304ea.jsonl",
+      "bytes": 1831238,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "fa890458-c6c9-4b8a-9bd9-811e264387b7.jsonl",
+      "bytes": 39425072,
+      "researchResponses": 1,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "fdd783bb-5a71-493c-855e-94064e14801a.jsonl",
+      "bytes": 118828980,
+      "researchResponses": 35,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "d0dfae07-194f-4335-a58c-e7ae88fe8c55.jsonl",
+      "bytes": 1890529,
+      "researchResponses": 0,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "4114e42c-fab9-485f-b89e-a5c38343973a.jsonl",
+      "bytes": 311744928,
+      "researchResponses": 55,
+      "parseErrors": 0
+    },
+    {
+      "provider": "claude",
+      "file": "a6ea71b3-9ff5-44c5-acf7-7d7425547048.jsonl",
+      "bytes": 2175878,
+      "researchResponses": 0,
+      "parseErrors": 0
+    }
+  ]
+}

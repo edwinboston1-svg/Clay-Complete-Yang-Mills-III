@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TaperedTypicalOutsideAndCoareaDrift4D/TaperedTypicalOutsideAndCoareaDrift4DForged3.lean:68:11: error: Application type mismatch: The argument
+  hθ_bad
+has type
+  0 ≤ θ
+but is expected to have type
+  0 < θ
+in the application
+  tapered_typical_outside_operatorSq_tb μ hW B NI N_int w hn_pos hA₁ hA₂ hε_nn hσ_pos hθ_bad
+LEAN_RC=1

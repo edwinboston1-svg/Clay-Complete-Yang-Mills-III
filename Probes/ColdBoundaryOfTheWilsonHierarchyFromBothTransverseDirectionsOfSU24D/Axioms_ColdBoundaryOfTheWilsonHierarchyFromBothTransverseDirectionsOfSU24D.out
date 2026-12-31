@@ -1,0 +1,13 @@
+'Aperanton.WilsonTransverseBoundary.transverse_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTransverseBoundary.halfLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTransverseBoundary.halfStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTransverseBoundary.half_stiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTransverseBoundary.nextBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTransverseBoundary.zoom_stiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTransverseBoundary.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTransverseBoundary.paid_after_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTransverseBoundary.all_sides_after_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonTransverseBoundary.cold_boundary_after_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

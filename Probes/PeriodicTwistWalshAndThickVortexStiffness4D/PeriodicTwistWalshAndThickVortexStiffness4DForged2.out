@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PeriodicTwistWalshAndThickVortexStiffness4D/PeriodicTwistWalshAndThickVortexStiffness4DForged2.lean:36:67: error: Application type mismatch: The argument
+  hB_bad
+has type
+  SectorCold (secH SU2Group su2FundRep β L su2Twist) (secF SU2Group su2FundRep β L su2Twist) 0 (ε + 1)
+but is expected to have type
+  SectorCold (secH SU2Group su2FundRep β L su2Twist) (secF SU2Group su2FundRep β L su2Twist) 0 ε
+in the application
+  su2_swapDefect4D_le_of_neutralCold_of_twistRatio_ge hβ L hy0 hy1 hB_bad
+LEAN_RC=1

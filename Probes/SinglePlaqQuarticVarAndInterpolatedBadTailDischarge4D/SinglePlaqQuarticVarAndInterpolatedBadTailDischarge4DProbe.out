@@ -1,0 +1,34 @@
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DProbe.unbent_forged1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DProbe.unbent_forged2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DProbe.unbent_forged3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DProbe.unbent_forged4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DProbe.k1_su3_quarticVar_and_badTail_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DProbe.k2_su2_so3_faithful_and_ceiling_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DProbe.k3_forged1_countermodel_const_beta_and_twoLoop_divergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DProbe.k4_forged2_countermodel_spin8_tOne_degeneracy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DProbe.k5_forged3_countermodel_su2_so3_shift_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DProbe.k6_forged4_countermodel_beta_one_rhs_zero_defect_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DProbe.k7_spqvCutRadius_and_e6Ad_quotient_faithful_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

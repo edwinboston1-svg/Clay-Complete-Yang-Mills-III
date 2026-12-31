@@ -1,0 +1,8 @@
+import Aperanton.TheWholeTranslatedSkewAndHingeTableForTheOrderedSixLinkWilsonPairs4D
+#print axioms Aperanton.WilsonHaarContraction4D.SkewTable.pack_index
+#print axioms Aperanton.WilsonHaarContraction4D.SkewTable.move_inj
+#print axioms Aperanton.WilsonHaarContraction4D.SkewTable.coordinates
+#print axioms Aperanton.WilsonHaarContraction4D.SkewTable.full
+#print axioms Aperanton.WilsonHaarContraction4D.SkewTable.table
+#print axioms Aperanton.WilsonHaarContraction4D.SkewTable.row
+#print axioms Aperanton.WilsonHaarContraction4D.SkewTable.funded

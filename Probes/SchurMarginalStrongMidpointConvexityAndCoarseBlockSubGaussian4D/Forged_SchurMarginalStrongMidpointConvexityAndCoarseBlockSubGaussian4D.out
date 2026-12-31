@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D/Forged_SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.lean:13:2: error: Type mismatch
+  gaussianTwoBlock_joint_midpoint_parallelSum 1 one_pos one_pos x x' y y'
+has type
+  (gaussianTwoBlock 1 1 1 (fun i => (x i + x' i) / 2) fun j => (y j + y' j) / 2) ≤
+    (gaussianTwoBlock 1 1 1 x y + gaussianTwoBlock 1 1 1 x' y') / 2 - 1 * 1 / (1 + 1) / 8 * ∑ j, (y j - y' j) ^ 2
+but is expected to have type
+  (gaussianTwoBlock 1 1 1 (fun i => (x i + x' i) / 2) fun j => (y j + y' j) / 2) ≤
+    (gaussianTwoBlock 1 1 1 x y + gaussianTwoBlock 1 1 1 x' y') / 2 - (1 + 1) / 8 * ∑ j, (y j - y' j) ^ 2
+LEAN_RC=1

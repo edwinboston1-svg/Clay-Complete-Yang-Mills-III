@@ -1,0 +1,8 @@
+the set 1220mxs: the root build of 2026-12-20 15:45:26 -05:00 at HEAD fb4ed8aefc plus the module and its root line
+CB_RC=0
+✔ [11079/11080] Built Aperanton (21s)
+Build completed successfully (11080 jobs).
+error lines in the build: 0
+root 1787, MixedWilsonSweepsOnTheTwoLoopIntervals4D: ✔ [10310/10310] Built Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 21 questions, 21 answers, 21 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

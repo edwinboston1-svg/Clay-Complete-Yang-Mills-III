@@ -1,0 +1,8 @@
+the set 1220wt29: the root build of 2026-12-20 01:31:43 at HEAD f783b755f7 plus the module and its root line
+CB_RC=0
+37105:✔ [10914/10915] Built Aperanton (19s)
+37106:Build completed successfully (10915 jobs).
+error lines in the build: 0
+root 1622, QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D: 37104:✔ [10913/10915] Built Aperanton.QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

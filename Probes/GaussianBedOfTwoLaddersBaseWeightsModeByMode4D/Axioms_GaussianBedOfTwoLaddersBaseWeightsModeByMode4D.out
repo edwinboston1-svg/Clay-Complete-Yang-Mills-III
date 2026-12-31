@@ -1,0 +1,46 @@
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.integral_exp_mul_gaussianKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.inv_ladderPrecision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.ladderPrecision_add_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.ladderWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.integral_ladderWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.tiedLadderWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.twoLadder_basePrecision_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.twoLadder_basePrecision_le_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.twoLadder_shift_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.dyadic_shift_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.twoLadder_baseWeight_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.ladderDefect_eq_of_ladders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.ladderDefect_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.tied_oneRung_basePrecision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBedOfTwoLaddersBaseWeightsModeByMode4D.schurModeForm4D_rough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

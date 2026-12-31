@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SublevelSlopeOnFrequentSides4D/SublevelSlopeOnFrequentSides4DForged3.lean:29:50: error: Application type mismatch: The argument
+  hall
+has type
+  Tendsto (fun n => ∑ j ∈ Finset.range n, 1 / (1200 * K j)) atTop atTop
+but is expected to have type
+  Tendsto (fun n => ∑ j ∈ Finset.range n, J.indicator (fun j => 1 / (1200 * K j)) j) atTop atTop
+in the application
+  unboundedCold_of_slopes_on G L hM J K hK hslope hall
+LEAN_RC=1

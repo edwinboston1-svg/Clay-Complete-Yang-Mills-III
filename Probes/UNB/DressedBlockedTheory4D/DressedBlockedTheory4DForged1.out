@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/DressedBlockedTheory4D/DressedBlockedTheory4DForged1.lean:36:2: error: Type mismatch
+  dressedTheoryDefect4D_bareWilson G hs hβ L_cur M
+has type
+  dressedTheoryDefect4D G (bareWilsonDressedUV G hs hβ L_cur) M = swapDefect4D G s β M
+but is expected to have type
+  dressedTheoryDefect4D G (bareWilsonDressedUV G hs hβ L_cur) M = swapDefect4D G s β (2 * M)
+LEAN_RC=1

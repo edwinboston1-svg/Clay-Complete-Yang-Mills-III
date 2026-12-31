@@ -1,0 +1,9 @@
+import Aperanton.MeanOfTheWordOfTwoSidesOfASquareOfSU2IsALevelTimesAMemberAtTheSecondWindow4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LevelOfTwoSidesOfASquare4D.mul_abs_pair_le
+#print axioms Aperanton.LevelOfTwoSidesOfASquare4D.two_sides_core
+#print axioms Aperanton.LevelOfTwoSidesOfASquare4D.pairing_core_two
+#print axioms Aperanton.LevelOfTwoSidesOfASquare4D.su2_two_links_pairing_le_second
+#print axioms Aperanton.LevelOfTwoSidesOfASquare4D.su2_two_links_mean_eq_level_mul_member

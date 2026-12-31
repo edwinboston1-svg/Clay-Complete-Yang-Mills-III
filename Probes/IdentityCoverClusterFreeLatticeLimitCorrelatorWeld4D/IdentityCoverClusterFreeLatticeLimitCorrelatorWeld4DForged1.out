@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4D/IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4DForged1.lean:135:31: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (m : ℕ), swapDefect4D G L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ m) (dyadicConfBase M₁ m) ≤ 1 / 40
+but is expected to have type
+  ∀ (m : ℕ), swapDefect4D G L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ m) (dyadicConfBase M₁ m) ≤ 1 / 80
+in the application
+  @clayCompleteCorrelator_of_identityCover_clusterFree_at_latticeLimit G inst✝⁹ inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴
+    inst✝³ inst✝² inst✝¹ L F_sc hplaq hcR d_F F_faith ℓ_conf hℓ M₁ inst✝ β_cross δβ hβ_pos hβ_top K hK_top hKm hbad
+LEAN_RC=1

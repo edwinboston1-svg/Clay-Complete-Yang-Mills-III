@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LogFreePlaquetteMomentsAndCouplingRadii4D/LogFreePlaquetteMomentsAndCouplingRadii4DForged3.lean:41:85: error: Application type mismatch: The argument
+  ha
+has type
+  0 ≤ a
+of sort `Prop` but is expected to have type
+  ℝ
+of sort `Type` in the application
+  @annulus_expMoment_le_four_mul_of_const_exp_bound SU2Group inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance 4 inferInstance s hs habs hs1 1 1 1 zero_lt_one zero_lt_one
+    le_rfl hexp 1 le_rfl ha
+LEAN_RC=1

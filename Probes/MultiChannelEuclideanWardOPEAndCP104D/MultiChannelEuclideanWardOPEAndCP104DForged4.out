@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelEuclideanWardOPEAndCP104D/MultiChannelEuclideanWardOPEAndCP104DForged4.lean:32:6: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  0 ≤ β
+but is expected to have type
+  |β| ≤ 1 / 16200
+in the application
+  su3_nonzeroBeta_odderon_vs_su2_vanishing β hβ_bad
+LEAN_RC=1

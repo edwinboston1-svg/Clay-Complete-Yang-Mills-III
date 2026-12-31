@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged6.lean:11:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged6.lean:12:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged6.lean:18:2: error: Type mismatch
+  (poincare_diag_deriv_re_eq_zero_and_real_without_I_refused core ψ (basisVec4 0)).right.left
+has type
+  ¬∃ E, E ≠ 0 ∧ HasDerivAt (fun t ↦ ⟪ψ, (core.U_poincare { a := t • basisVec4 0, Λ := 1 }) ψ⟫_ℂ) (↑E) 0
+but is expected to have type
+  ∃ E, E ≠ 0 ∧ HasDerivAt (fun t ↦ ⟪ψ, (core.U_poincare { a := t • basisVec4 0, Λ := 1 }) ψ⟫_ℂ) (↑E) 0
+LEAN_RC=1

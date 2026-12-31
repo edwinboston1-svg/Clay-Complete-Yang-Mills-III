@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientCoverAndUVEquiv4D/QuotientCoverAndUVEquiv4DForged3.lean:54:36: error: Application type mismatch: The argument
+  hLN_bad
+has type
+  ∀ (μ : Fin 4), L μ ≤ N μ
+but is expected to have type
+  ∀ (μ : Fin 4), L μ < N μ
+in the application
+  cq2_torus_subBox_small_plaquette_lift π hπ_surj hker_cent h1V₁ hV₁_symm hV₁_conj hprod6 hV₆_ker hloc_1 hloc_uniq
+    hLN_bad
+LEAN_RC=1

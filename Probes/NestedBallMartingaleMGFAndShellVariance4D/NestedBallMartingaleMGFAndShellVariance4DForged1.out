@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NestedBallMartingaleMGFAndShellVariance4D/NestedBallMartingaleMGFAndShellVariance4DForged1.lean:47:54: error: Application type mismatch: The argument
+  hE_bad
+has type
+  ∀ (U₁ U₂ : Link4D (cube4 M) → G),
+    (∀ (e : Link4D (cube4 M)), ballLinkPred M r z e → U₁ e = U₂ e) → (U₁ ∈ E_in ↔ U₂ ∈ E_in)
+but is expected to have type
+  ∀ (U₁ U₂ : Link4D (cube4 M) → G),
+    (∀ (e : Link4D (cube4 M)), ¬ballLinkPred M r z e → U₁ e = U₂ e) → (U₁ ∈ E_in ↔ U₂ ∈ E_in)
+in the application
+  @ymExpect4D_indicator_mul_ballCondExpect_eq G instG instTop instTG instComp instT2 instSC instMeas instBor s hs β M r
+    instNe z E_in hE_meas hE_bad
+LEAN_RC=1

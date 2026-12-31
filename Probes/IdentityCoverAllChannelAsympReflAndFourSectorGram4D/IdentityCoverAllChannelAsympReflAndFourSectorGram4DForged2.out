@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverAllChannelAsympReflAndFourSectorGram4D/IdentityCoverAllChannelAsympReflAndFourSectorGram4DForged2.lean:94:4: error: Application type mismatch: The argument
+  h_bent
+has type
+  0 ≤ ↑(1 + 1) * 1
+but is expected to have type
+  ↑(1 + 1) * 1 ≤ 1 / 2
+in the application
+  bare_positiveHalf_reflection_positivity_and_lip_shift_bound.right.left 8 4 rfl (Nat.succ_pos 3)
+    (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su2GaugeCarrier)
+    (CompactNonAbelianGaugeCarrier.wilsonPlaq_conj su2GaugeCarrier)
+    (CompactNonAbelianGaugeCarrier.wilsonPlaq_inv su2GaugeCarrier) 0 1 zero_lt_one (fun x x_1 ↦ 0) 1
+    (fun x ↦ continuous_const) (fun x x_1 x_2 x_3 ↦ rfl) 1 (1 / 2) zero_lt_one one_half_pos 0
+    (fun x h ↦ False.elim (h rfl)) (fun x h ↦ False.elim (h rfl)) h_bent
+LEAN_RC=1

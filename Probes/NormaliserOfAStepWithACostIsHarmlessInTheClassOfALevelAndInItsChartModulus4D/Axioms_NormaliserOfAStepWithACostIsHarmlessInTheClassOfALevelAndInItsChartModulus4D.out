@@ -1,0 +1,258 @@
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.ClosePair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.ClosePair.mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.LocalTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.LocalTest.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.covOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.cumOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.CloseMeans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.CloseMeans.cov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.CloseMeans.cum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.thirdOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.CloseMeans.third_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.costMean_of_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.abs_costMean_le_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.ballHeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.threeHeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.NearThree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.threeHeight_le_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.threeLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.mem_threeLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.card_nearThree_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.card_threeLinks_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.levels_threeHeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.rareRough_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.stepLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.rareLaw_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.nearConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.nearConst_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.closeMeans_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.rightDers_normFree_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.rightDers_normFree_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.localTest_normScore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.abs_rightDers_normFree_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.rightDers_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.rightDers_swap_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.rightDers_first_to_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.farFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.farFactor_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.abs_rightDers_normFree_far_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.moveSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.one_le_moveSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.abs_rightDers_normFree_links_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.abs_rightDers_normFree_crude_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.halfUp' does not depend on any axioms
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.exists_growth_from' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.exists_pow_mul_half_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.farFactor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.exists_farNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.wallFor' does not depend on any axioms
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.wallFor_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.three_places' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.LinkTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.LinkTree.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.one_le_pow_mul_pairPow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.le_treeW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.weigh_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.wallNumbers_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.blockDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.blockDist_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.blockDist_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.ne_of_blockDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.isolated_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.anywhere_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.linkTree_of_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.moveSize_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.exists_linkTree_normFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.costFactor_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.normFree_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.locallyFlat_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.gaugeFun_normFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.treeBounds_of_linkTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.exists_treeBounds_normFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.treeBounds_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.abs_form_one_le_of_treeBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.regionStep_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.exists_regionStep_sub_normFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.exists_linkPairs_normFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.sharedKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.kerOf_sharedKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.heldWeight_sharedKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.exists_linkBounds_normFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.nearUnitBounds_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.exists_pow_mul_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.kernelAgainstStapled_shared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.facFine_costFactor_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.ChartModulusOfLevelWeightsWithCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.chartModulus_with_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfAStepWithACostIsHarmlessInTheClassOfALevelAndInItsChartModulus4D.su2_chartModulus_with_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

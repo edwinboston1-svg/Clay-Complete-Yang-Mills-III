@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NonlinearL3KLineLinkHaarBlockStep4D/NonlinearL3KLineLinkHaarBlockStep4DForged2.lean:32:52: error: Application type mismatch: The argument
+  hθ_bad
+has type
+  -1 ≤ θ
+but is expected to have type
+  0 ≤ θ
+in the application
+  klineSmallLargeSplit_and_couplingFree_tailBound_linkHaar4D (SUNGroup 3) (sunFundRep 3) β a ε hθ_bad
+LEAN_RC=1

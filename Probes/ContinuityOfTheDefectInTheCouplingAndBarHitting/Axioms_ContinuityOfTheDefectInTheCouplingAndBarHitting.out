@@ -1,0 +1,10 @@
+'Aperanton.ContinuityOfTheDefectInTheCouplingAndBarHitting.partition_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ContinuityOfTheDefectInTheCouplingAndBarHitting.defect_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ContinuityOfTheDefectInTheCouplingAndBarHitting.defect_meets_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,21 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovariantKatoDiamagneticAndGaugeInvFriedrichs4D/CovariantKatoDiamagneticAndGaugeInvFriedrichs4DForged6.lean:53:20: error: Application type mismatch: The argument
+  hmix_bent
+has type
+  ∀ (j : Fin K),
+    |gibbsCov (probHaar SU2Group) W (condExpSub (probHaar SU2Group) W (A j) f)
+          (condExpSub (probHaar SU2Group) W (A' j) (condExpSub (probHaar SU2Group) W (A j) f))| ≤
+      1 *
+        √(gibbsVar (probHaar SU2Group) W (condExpSub (probHaar SU2Group) W (A j) f) *
+            gibbsVar (probHaar SU2Group) W
+              (condExpSub (probHaar SU2Group) W (A' j) (condExpSub (probHaar SU2Group) W (A j) f)))
+but is expected to have type
+  ∀ (j : Fin K),
+    |gibbsCov (probHaar SU2Group) W (condExpSub (probHaar SU2Group) W (A j) f)
+          (condExpSub (probHaar SU2Group) W (A' j) (condExpSub (probHaar SU2Group) W (A j) f))| ≤
+      ε *
+        √(gibbsVar (probHaar SU2Group) W (condExpSub (probHaar SU2Group) W (A j) f) *
+            gibbsVar (probHaar SU2Group) W
+              (condExpSub (probHaar SU2Group) W (A' j) (condExpSub (probHaar SU2Group) W (A j) f)))
+in the application
+  kSlab_averaged_poincare_doubling_step (probHaar SU2Group) hW hK A A' hΓ hε0 hε1 hC hf R_comm hpoinc₁ hpoinc₂ hmix_bent
+LEAN_RC=1

@@ -1,0 +1,17 @@
+import Aperanton.TheSlopeComponentOfTheCenteredWilsonEnergyDifferences4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonSlopeProjection.energyVar
+#print axioms Aperanton.WilsonSlopeProjection.third
+#print axioms Aperanton.WilsonSlopeProjection.differences
+#print axioms Aperanton.WilsonSlopeProjection.variance_nonneg
+#print axioms Aperanton.WilsonSlopeProjection.contraction
+#print axioms Aperanton.WilsonSlopeProjection.residual
+#print axioms Aperanton.WilsonSlopeProjection.corrected
+#print axioms Aperanton.WilsonSlopeProjection.signedVar
+#print axioms Aperanton.WilsonSlopeProjection.signed_bounds
+#print axioms Aperanton.WilsonSlopeProjection.slope_component
+#print axioms Aperanton.WilsonSlopeProjection.coefficient
+#print axioms Aperanton.WilsonSlopeProjection.coefficient_bounds
+#print axioms Aperanton.WilsonSlopeProjection.exact_correction

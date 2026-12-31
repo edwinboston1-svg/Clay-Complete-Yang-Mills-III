@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConstantPyramidFiltrationPointwiseRungTelescope4D/ConstantPyramidFiltrationPointwiseRungTelescope4DForged1.lean:31:2: error: Type mismatch
+  htrue
+has type
+  (stapledBlockKer SU2Group (fun x => 1) 0 (fun x => 1) fun x => 1) = 1
+but is expected to have type
+  (stapledBlockKer SU2Group (fun x => 1) 0 (fun x => 1) fun x => 1) = 0
+LEAN_RC=1

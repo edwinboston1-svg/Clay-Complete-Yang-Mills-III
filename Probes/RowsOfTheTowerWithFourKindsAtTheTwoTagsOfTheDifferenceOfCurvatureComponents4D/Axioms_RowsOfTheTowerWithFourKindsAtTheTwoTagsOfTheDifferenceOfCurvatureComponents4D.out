@@ -1,0 +1,81 @@
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_congr_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_congr_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_neg_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_mul_add3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_eighth_sum8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_swap12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_swap34' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_swapPairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.IsCurvArray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_riemSym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.cyc_swap12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.cyc_swap34' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.cyc_swapPairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_eqInd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_kindPseudoW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.kindScalarW_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.kindStressW_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_fourKindMix_of_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.rowSum_riemSym_fourKindMix_of_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.riemSymCurvZ_fourKindZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.fourKind_rows_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.centredCurvArray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.isCurvArray_centredCurvArray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.curvQuad_obs_withFourKindRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheFourKindTowerAtTheDifferenceTags4D.curvQuad_channel_diff_withFourKindRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

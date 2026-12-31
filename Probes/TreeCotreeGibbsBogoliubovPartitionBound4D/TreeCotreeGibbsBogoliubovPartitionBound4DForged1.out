@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TreeCotreeGibbsBogoliubovPartitionBound4D/TreeCotreeGibbsBogoliubovPartitionBound4DForged1.lean:25:18: error: Application type mismatch: The argument
+  hw_weak
+has type
+  ∫ (ω : Link4D (boxFull4D 1) → SU2Group), w ω ∂linkHaar4D SU2Group (boxFull4D 1) ≤ 1
+but is expected to have type
+  ∫ (ω : Link4D (boxFull4D 1) → SU2Group), w ω ∂linkHaar4D SU2Group (boxFull4D 1) = 1
+in the application
+  gibbs_bogoliubov_partition_lower_bound (linkHaar4D SU2Group (boxFull4D 1)) hw_pos hw_int hw_weak
+LEAN_RC=1

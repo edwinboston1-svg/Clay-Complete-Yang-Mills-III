@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D/Forged_OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.lean:37:2: error: Type mismatch
+  jn_stepDefect_le κ Q Qd b G N ht hG J c hb1 h1 h1' hθ hθ' hα hφ hq
+has type
+  jn N t J J (stepDefect κ Q Qd b G J) ≤ βb + (ι + θ + θ ^ 2) * α + (ι + θ + θ ^ 2) * φ * (ι' + θ' + θ' ^ 2) * q
+but is expected to have type
+  jn N t J J (stepDefect κ Q Qd b G J) ≤ βb + α + φ * q
+LEAN_RC=1

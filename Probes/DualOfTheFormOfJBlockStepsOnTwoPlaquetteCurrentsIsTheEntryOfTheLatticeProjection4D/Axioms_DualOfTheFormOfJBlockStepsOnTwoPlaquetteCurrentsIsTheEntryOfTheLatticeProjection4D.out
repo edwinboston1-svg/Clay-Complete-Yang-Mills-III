@@ -1,0 +1,28 @@
+'Aperanton.DualOfTheFormOfJBlockStepsIsTheEntryOfTheLatticeProjection4D.two_pow_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsIsTheEntryOfTheLatticeProjection4D.normSq_two_pow_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsIsTheEntryOfTheLatticeProjection4D.tt_two_pow_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsIsTheEntryOfTheLatticeProjection4D.pnum_two_pow_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsIsTheEntryOfTheLatticeProjection4D.pim_two_pow_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsIsTheEntryOfTheLatticeProjection4D.exists_entry_scale_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsIsTheEntryOfTheLatticeProjection4D.errA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsIsTheEntryOfTheLatticeProjection4D.errB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DualOfTheFormOfJBlockStepsIsTheEntryOfTheLatticeProjection4D.exists_two_point_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

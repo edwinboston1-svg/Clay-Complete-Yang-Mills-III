@@ -1,0 +1,46 @@
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.bulkInteriorAvgPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.middleHalfSlabFinset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.middleHalfSlabAvgPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.swapInner_spatialShift_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.ymCov4D_midpoint_eq_bulkInteriorAvgPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.cutIntLinkPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.instDecidableCutIntLinkPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.patchCutIntLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.condExpCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.defectSlope_le_of_middleHalfSlab_var_and_cutProj_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.unboundedCold_of_compact_ceiling_middleSlab_cutCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.simplyConnected_and_centralCover_clayComplete4D_of_middleSlab_cutCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.all20_middleSlab_unwrapping_and_layer3A_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.su2_and_su3_beta_zero_bulkUnwrapping_and_cutVar_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpacetimeBulkUnwrappingAndCutCovCompactUNB4D.sbuc_su2_mixedAction_logConcavity_vs_bhanotCreutz_and_so3_spin8_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

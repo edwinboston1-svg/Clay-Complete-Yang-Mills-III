@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpatialSectorExchangeAndNeutralDoubling4D/SpatialSectorExchangeAndNeutralDoubling4DForged1.lean:38:2: error: Type mismatch
+  su2_sector_zero_spatial_exchange hβ T Ms j X p r hp hr hpr
+has type
+  sector SU2Group (charPlaq SU2Group su2FundRep) β (cons4 T (Function.update Ms j Xp)) su2Twist 0 *
+      sector SU2Group (charPlaq SU2Group su2FundRep) β (cons4 T (Function.update Ms j Xr)) su2Twist 0 ≤
+    sector SU2Group (charPlaq SU2Group su2FundRep) β (cons4 T (Function.update Ms j X)) su2Twist 0 *
+      sector SU2Group (charPlaq SU2Group su2FundRep) β (cons4 T (Function.update Ms j Xpr)) su2Twist 0
+but is expected to have type
+  sector SU2Group (charPlaq SU2Group su2FundRep) β (cons4 T (Function.update Ms j X)) su2Twist 0 *
+      sector SU2Group (charPlaq SU2Group su2FundRep) β (cons4 T (Function.update Ms j Xpr)) su2Twist 0 ≤
+    sector SU2Group (charPlaq SU2Group su2FundRep) β (cons4 T (Function.update Ms j Xp)) su2Twist 0 *
+      sector SU2Group (charPlaq SU2Group su2FundRep) β (cons4 T (Function.update Ms j Xr)) su2Twist 0
+LEAN_RC=1

@@ -1,0 +1,8 @@
+'Aperanton.WilsonHaarContraction4D.HingeEnergy.rim_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeEnergy.two_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeEnergy.staple_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeEnergy.tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeEnergy.free_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeEnergy.walk_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeEnergy.realize_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingeEnergy.flip' depends on axioms: [propext, Classical.choice, Quot.sound]

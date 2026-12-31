@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HelfferSjostrandZeroVarianceBEL4D/HelfferSjostrandZeroVarianceBEL4DForged3.lean:39:10: error: Application type mismatch: The argument
+  hCD_bad
+has type
+  ∀ (φ : ℝ), LinearMap.id (LinearMap.id φ) = φ
+but is expected to have type
+  ∀ (φ : ℝ), idR (idR φ) = 0
+in the application
+  hodgeTransverse_curlSquare_inv_eq_self idR idR idR idR hC hD hCD_bad
+LEAN_RC=1

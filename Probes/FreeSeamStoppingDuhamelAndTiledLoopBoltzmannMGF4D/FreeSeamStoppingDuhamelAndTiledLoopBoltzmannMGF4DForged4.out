@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4D/FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4DForged4.lean:37:63: error: Application type mismatch: The argument
+  h_no_r4
+has type
+  48 * c_tilt ≤ β
+but is expected to have type
+  48 * c_tilt * ↑R ^ 4 ≤ β
+in the application
+  sun_eightFaceExtFlux_mgf_couplingRadii_and_schf_tail.left hm2 hβ hc_nn h_no_r4
+LEAN_RC=1

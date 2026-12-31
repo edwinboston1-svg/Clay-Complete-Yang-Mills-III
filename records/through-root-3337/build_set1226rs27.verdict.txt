@@ -1,0 +1,8 @@
+TransverseVarianceAndTheLossOfStiffnessAlongTheWilsonHierarchyOfSU24D. start 2026-12-26 02:03:57 at f0f2041670
+CB_RC=0 (lake build Aperanton.TransverseVarianceAndTheLossOfStiffnessAlongTheWilsonHierarchyOfSU24D)
+✔ [10208/10208] Built Aperanton.TransverseVarianceAndTheLossOfStiffnessAlongTheWilsonHierarchyOfSU24D (22s)
+Build completed successfully (10208 jobs).
+2721 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs27.out)
+Axiom probe LEAN_RC=0. 22 answers. 22 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs27.fg.lean.
+SHA256 7472abde3a88f4ccd9ab10087e676b10cb925a947cc0b14a1c069e4215ec11f5

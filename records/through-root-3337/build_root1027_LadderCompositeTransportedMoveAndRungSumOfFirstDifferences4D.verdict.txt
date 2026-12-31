@@ -1,0 +1,7 @@
+root 1027, LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D: the root build of 2026-12-10 01:39:59 at HEAD 15e12f17f1 plus the module and its root line
+CB_RC=0
+37140:✔ [10318/10320] Built Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D (18s)
+37141:✔ [10319/10320] Built Aperanton (16s)
+37142:Build completed successfully (10320 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GramSliceTraceDerivativeAndRayleighSlope4D/GramSliceTraceDerivativeAndRayleighSlope4DForged2.lean:44:2: error: Type mismatch
+  (rayleigh_renyiHalf_defect_deriv_le hderiv hT hnn hi₀ htop hL hγ_dn hγ_up hdn hup).right.right
+has type
+  rayleighDefectDeriv hT T' i₀ L ≤ 2 * γ_dn * tracePowDefect (T β) L + γ_up * tracePowDefect (T β) (2 * L)
+but is expected to have type
+  rayleighDefectDeriv hT T' i₀ L ≤ γ_dn * tracePowDefect (T β) L + γ_up * tracePowDefect (T β) (2 * L)
+LEAN_RC=1

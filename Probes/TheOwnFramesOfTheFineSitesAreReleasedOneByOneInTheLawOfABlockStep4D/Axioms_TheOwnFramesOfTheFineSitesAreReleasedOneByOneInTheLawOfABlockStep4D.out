@@ -1,0 +1,105 @@
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.lmarginal_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.cellTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.turnCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.fieldOf_turnCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.framesOf_turnCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.oneTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.oneTurn_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.oneTurn_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.TouchedBy' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.measurePreserving_cellTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.cellTurn_of_not_touched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.measurable_oneTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.measurable_turnCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.lmarginal_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.measurable_pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.pullMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.le_pullMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.pullMass_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.farFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.measurableSet_farFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.farMass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.farMass_le_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.ownFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.measurable_ownFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.measurable_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.ownFrame_turn_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.ownFrame_turn_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.held_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.release_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.release_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.chance_held_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.chance_far_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheOwnFramesOfTheFineSitesAreReleasedOneByOneInTheLawOfABlockStep4D.chance_bad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

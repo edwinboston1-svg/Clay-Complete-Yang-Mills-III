@@ -1,0 +1,8 @@
+RepeatedVisitsInTheSignedDerivativeOfTheSU2WilsonMove4D. start 2026-12-26 19:29:21 0ced4edc6c.
+CB_RC=0 (lake build Aperanton.RepeatedVisitsInTheSignedDerivativeOfTheSU2WilsonMove4D)
+✔ [10258/10258] Built Aperanton.RepeatedVisitsInTheSignedDerivativeOfTheSU2WilsonMove4D (35s)
+Build completed successfully (10258 jobs).
+2859 registered imports checked together at 346a6021dd plus the new module. LEAN_RC=0. Import list SHA256 964ce14cba6b4d34fb79902d13dbe0363e8ff7a403162c54fb5b11a87d67a367
+Axiom probe LEAN_RC=0. 5 answers. 5 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when 2304 squared is replaced by 2304 in the repeated product estimate.
+SHA256 c1df157ce1e521841022241e37c7e81db726a6620604c35be3772435219229d0

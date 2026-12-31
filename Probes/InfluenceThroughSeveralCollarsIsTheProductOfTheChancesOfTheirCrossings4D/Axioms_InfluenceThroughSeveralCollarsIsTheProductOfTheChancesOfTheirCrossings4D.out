@@ -1,0 +1,124 @@
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.glueOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.glueOn_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.glueOn_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.heldCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.measurable_glueOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.measurable_glueOn_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.held_localCosts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.held_cleanUpTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.measurePreserving_glueOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.cluster_congr_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.CrossNumbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.crossNumbers_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.lintegral_costLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.lintegral_costLaw_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.lintegral_reach_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.Crossed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.crossed_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.Collars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.crossChance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.crossChance_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.lintegral_crossed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.lintegral_all_crossed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.setIntegral_all_crossed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.innerPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.lt_of_mem_innerPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.mid_subset_innerPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.innerPart_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.exists_le_of_mem_hullOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.hullOf_innerPart_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.costPair_swapOn_of_not_crossed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.abs_integral_exchange_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.CollarLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.setIntegral_all_crossed_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.exchangeSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.exists_exchangeSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.abs_integral_pair_le_of_collars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.abs_costMean_sub_le_of_collars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.abs_costCov_le_mean_of_collars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.abs_costCov_le_of_collars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.costMean_abs_le_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InfluenceThroughSeveralCollarsIsTheProductOfTheChancesOfTheirCrossings4D.abs_costCov_le_sqrt_of_collars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

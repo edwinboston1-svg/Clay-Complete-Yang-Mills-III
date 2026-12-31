@@ -1,0 +1,4 @@
+'Aperanton.WilsonHaarContraction4D.WindJoint.free_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindJoint.all_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindJoint.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindJoint.pair' depends on axioms: [propext, Classical.choice, Quot.sound]

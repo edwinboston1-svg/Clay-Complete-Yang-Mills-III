@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D/IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4DForged4.lean:103:87: error: Application type mismatch: The argument
+  hbad
+has type
+  Tendsto K atTop (𝓝 0)
+but is expected to have type
+  Tendsto K atTop atTop
+in the application
+  specSO4Reduced_of_continuumSO4Master F_sc L F_faith hplaq hℓ M₁ β_cross δβ β_sc K ν₀ hbad
+LEAN_RC=1

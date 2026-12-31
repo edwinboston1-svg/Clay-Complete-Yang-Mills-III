@@ -1,0 +1,10 @@
+'Aperanton.ConcentricAnnulusMarkovShellProbe.kat1_annulus_twoShell_and_su2_dim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellProbe.kat2_convex_interp_linearization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellProbe.kat3_zero_beta_wilson_crossLip_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

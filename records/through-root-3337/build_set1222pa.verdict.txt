@@ -1,0 +1,7 @@
+the set 1222pa, entered on the fast path: the build of the module of 2026-12-26 02:19:43 at HEAD 631ee442f7
+CB_RC=0 (lake build Aperanton.ChartModulusOfAStepFromTheSecondDerivativesOfItsFineWeightNearTheUnit4D)
+18120:✔ [10316/10316] Built Aperanton.ChartModulusOfAStepFromTheSecondDerivativesOfItsFineWeightNearTheUnit4D (31s)
+18121:Build completed successfully (10316 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2724 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222pa.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of ChartModulusOfAStepFromTheSecondDerivativesOfItsFineWeightNearTheUnit4D were not run (the user's order of 2026-12-22)

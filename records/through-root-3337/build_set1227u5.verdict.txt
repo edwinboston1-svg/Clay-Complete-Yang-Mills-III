@@ -1,0 +1,8 @@
+the set 1227u5: built with 4 other module(s) by one lake build of 2026-12-27, landed at HEAD 7ec1fa95f2 (build_turns_2103.out)
+CB_RC=0 (lake build of 5 targets)
+18177:✔ [10267/10271] Built Aperanton.TorusOfSU2WithSignsAtItsPlanesFromTheSumsOverTheWindingClassesAtItsSites4D (32s)
+18180:Build completed successfully (10271 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim, on the built module: A5 OK forged_box_with_one_logarithm_of_the_half_box: errors=1 type mismatches=1 other messages=0, LEAN_RC=1
+a root file with the lines of all 5 built modules (3033 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.turns_2103.out); roots of HEAD left out because they have no compiled file here: 0 
+TorusOfSU2WithSignsAtItsPlanesFromTheSumsOverTheWindingClassesAtItsSites4D: probe LEAN_RC=0, 55 questions, 55 answers, 55 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

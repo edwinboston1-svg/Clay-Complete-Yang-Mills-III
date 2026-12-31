@@ -1,0 +1,8 @@
+the set 1220t126: the root build of 2026-12-20 21:11:18 at HEAD 8e94b7cf2b plus the module and its root line
+CB_RC=0
+37105:✔ [11170/11171] Built Aperanton (22s)
+37106:Build completed successfully (11171 jobs).
+error lines in the build: 0
+root 1878, SimultaneousHarmonicControlOfWilsonShellsThroughTheTwentyFourthRoot4D: 37104:✔ [11169/11171] Built Aperanton.SimultaneousHarmonicControlOfWilsonShellsThroughTheTwentyFourthRoot4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

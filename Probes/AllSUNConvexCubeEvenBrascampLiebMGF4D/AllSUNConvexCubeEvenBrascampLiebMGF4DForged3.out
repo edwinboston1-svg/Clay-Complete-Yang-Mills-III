@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AllSUNConvexCubeEvenBrascampLiebMGF4D/AllSUNConvexCubeEvenBrascampLiebMGF4DForged3.lean:68:25: error: Application type mismatch: The argument
+  hκ_bad
+has type
+  0 ≤ κ
+but is expected to have type
+  0 < κ
+in the application
+  @zero_extension_cube_mgf_discharges_single_shell_hoffB 1 1 κ 0 one_pos hκ_bad
+LEAN_RC=1

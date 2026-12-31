@@ -1,0 +1,11 @@
+'Aperanton.WilsonStaticVisits.visit_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStaticVisits.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStaticVisits.cost_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStaticVisits.static_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStaticVisits.round_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStaticVisits.selected_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStaticVisits.middle_invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStaticVisits.middle_cost_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStaticVisits.seam_round_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStaticVisits.adaptive_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

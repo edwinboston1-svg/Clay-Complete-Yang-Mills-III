@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FlatFormWithThePathBlockReadingHasAFloorUniformInTheBox4D/Forged_FlatFormWithThePathBlockReadingHasAFloorUniformInTheBox4D.lean:21:2: error: Type mismatch
+  cube_pathReading_real φ ε₀ ε₁ h01
+has type
+  ∑ ε, φ ε ^ 2 ≤ 17 / 2 * cubeEnergy 4 φ + 8 * (φ ε₀ + φ ε₁) ^ 2
+but is expected to have type
+  ∑ ε, φ ε ^ 2 ≤ 17 / 2 * cubeEnergy 4 φ
+LEAN_RC=1

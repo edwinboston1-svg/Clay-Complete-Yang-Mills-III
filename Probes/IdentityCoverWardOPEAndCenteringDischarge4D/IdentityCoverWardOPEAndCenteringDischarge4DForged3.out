@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverWardOPEAndCenteringDischarge4D/IdentityCoverWardOPEAndCenteringDischarge4DForged3.lean:110:63: error: Application type mismatch: The argument
+  hGY_loc_wide
+has type
+  ∀ (α : FullChannelIdx4D) (m R : ℕ) (U₁ U₂ : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → G),
+    (∀ (e : Link4D (cube4 (twoLoopTorusSide M₁ K m))),
+        ballLinkPred (twoLoopTorusSide M₁ K m) (2 * R + 2) 0 e → U₁ e = U₂ e) →
+      (U₁ ∈ G_loc α m R ↔ U₂ ∈ G_loc α m R) ∧ Y_loc α m R U₁ = Y_loc α m R U₂
+but is expected to have type
+  ∀ (α : FullChannelIdx4D) (m R : ℕ) (U₁ U₂ : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → G),
+    (∀ (e : Link4D (cube4 (twoLoopTorusSide M₁ K m))),
+        ballLinkPred (twoLoopTorusSide M₁ K m) (2 * R + 1) 0 e → U₁ e = U₂ e) →
+      (U₁ ∈ G_loc α m R ↔ U₂ ∈ G_loc α m R) ∧ Y_loc α m R U₁ = Y_loc α m R U₂
+in the application
+  idc_joint_weibull_mgf_of_collarUniform_origin L F_sc F_faith hℓ hM_mgf β_cross δβ β_sc K base L_weib p_uv c_weib
+    C_lf_1 G_loc Y_loc hG_meas hY_cont hGY_loc_wide
+LEAN_RC=1

@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdBaseSchedule4D/ColdBaseScheduleForged4.lean:49:22: error: Application type mismatch: The argument
+  hUb
+has type
+  ∀ B ≤ B₀, ∃ β, B ≤ β ∧ ∃ N, 0 < N ∧ swapDefect4D SU2Group su2GaugeCarrier.wilsonPlaq β N ≤ 1 / 80
+but is expected to have type
+  UnboundedCold (swapDefect4D SU2Group su2GaugeCarrier.wilsonPlaq)
+in the application
+  @unboundedCold_cold_base_schedule SU2Group inferInstance inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance 2 su2GaugeCarrier hUb
+LEAN_RC=1

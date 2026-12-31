@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubExpMGFCoverCorrelatorScheduleWeld4D/SubExpMGFCoverCorrelatorScheduleWeld4DForged2.lean:142:68: error: Application type mismatch: The argument
+  hbad
+has type
+  Tendsto (twoLoopBetaSchedule G L β_cross δβ) atTop (𝓝 1)
+but is expected to have type
+  Tendsto (twoLoopBetaSchedule G L β_cross δβ) atTop atTop
+in the application
+  exists_cantor_mixed_limit_along_schedule_subseq L R_aux hℓ hβ_pos hbad
+LEAN_RC=1

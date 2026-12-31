@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverWardOPEAndCenteringDischarge4D/IdentityCoverWardOPEAndCenteringDischarge4DForged4.lean:61:4: error: Application type mismatch: The argument
+  hH_ext_inner
+has type
+  ∀ (i : Fin k) (U₁ U₂ : Link4D (cube4 M) → G),
+    (∀ (e : Link4D (cube4 M)), ¬ballLinkPred M R (σ i) e → U₁ e = U₂ e) → H_ext U₁ = H_ext U₂
+but is expected to have type
+  ∀ (i : Fin k) (U₁ U₂ : Link4D (cube4 M) → G),
+    (∀ (e : Link4D (cube4 M)), ¬ballLinkPred M (2 * R) (σ i) e → U₁ e = U₂ e) → H_ext U₁ = H_ext U₂
+in the application
+  ymExpect4D_ext_mul_centred_prod_eq_annulusCondCentred_prod G hs β hR hr_le σ hsep H_ext hH_cont hH_ext_inner
+LEAN_RC=1

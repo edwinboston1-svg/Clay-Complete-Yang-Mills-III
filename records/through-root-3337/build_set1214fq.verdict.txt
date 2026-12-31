@@ -1,0 +1,8 @@
+the set 1214fq: the root build of 2026-12-17 04:47:30 at HEAD 7bb60af465 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10748/10749] Built Aperanton (23s)
+37106:Build completed successfully (10749 jobs).
+error lines in the build: 0
+root 1456, StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D: 37104:✔ [10746/10749] Built Aperanton.StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

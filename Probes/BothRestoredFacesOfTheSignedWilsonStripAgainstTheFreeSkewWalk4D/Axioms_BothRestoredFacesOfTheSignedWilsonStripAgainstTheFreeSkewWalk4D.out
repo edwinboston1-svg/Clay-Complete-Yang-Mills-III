@@ -1,0 +1,8 @@
+'Aperanton.WilsonHaarContraction4D.HingePrediction.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingePrediction.full_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingePrediction.simultaneous_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingePrediction.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingePrediction.either_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingePrediction.both_available' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingePrediction.directed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.HingePrediction.cheaper_direction' depends on axioms: [propext, Classical.choice, Quot.sound]

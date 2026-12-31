@@ -1,0 +1,11 @@
+import Aperanton.TheTwoSubtractionsOnTheSixStepWilsonRowsAgainstTheFullBand4D
+#print axioms Aperanton.WilsonHaarContraction4D.WholeSixCheck.nodup_six
+#print axioms Aperanton.WilsonHaarContraction4D.WholeSixCheck.six_size
+#print axioms Aperanton.WilsonHaarContraction4D.WholeSixCheck.member
+#print axioms Aperanton.WilsonHaarContraction4D.WholeSixCheck.six_floor
+#print axioms Aperanton.WilsonHaarContraction4D.WholeSixCheck.principal
+#print axioms Aperanton.WilsonHaarContraction4D.WholeSixCheck.no_wholesale
+#print axioms Aperanton.WilsonHaarContraction4D.WholeSixCheck.band
+#print axioms Aperanton.WilsonHaarContraction4D.WholeSixCheck.two_corrections
+#print axioms Aperanton.WilsonHaarContraction4D.WholeSixCheck.one_correction_too_costly
+#print axioms Aperanton.WilsonHaarContraction4D.WholeSixCheck.signed_six

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D/IdentityCoverPolyTowerWitnessAndCollarVacuumSD4DForged1.lean:39:67: error: Application type mismatch: The argument
+  he₀_bad
+has type
+  ballLinkPred M (r + 1) z e₀
+but is expected to have type
+  ballLinkPred M r z e₀
+in the application
+  ballCondExpect_linkVar_schwingerDyson_eq_zero hs β z he₀_bad
+LEAN_RC=1

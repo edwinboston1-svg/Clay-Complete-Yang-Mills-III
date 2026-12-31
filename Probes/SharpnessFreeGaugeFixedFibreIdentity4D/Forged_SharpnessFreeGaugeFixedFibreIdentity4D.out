@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SharpnessFreeGaugeFixedFibreIdentity4D/Forged_SharpnessFreeGaugeFixedFibreIdentity4D.lean:20:2: error: Type mismatch
+  gaugeAveraged_div_self_eq_one G ν hν hρ hpos U
+has type
+  gaugeAveraged G ν (fun U' => ρ₀ U' / gaugeAveraged G ν ρ₀ U') U = 1
+but is expected to have type
+  gaugeAveraged G ν (fun U' => ρ₀ U' / gaugeAveraged G ν ρ₀ U') U = 2
+LEAN_RC=1

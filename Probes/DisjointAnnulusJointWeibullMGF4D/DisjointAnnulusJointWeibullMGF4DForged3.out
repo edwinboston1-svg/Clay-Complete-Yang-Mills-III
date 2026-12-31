@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DisjointAnnulusJointWeibullMGF4D/DisjointAnnulusJointWeibullMGF4DForged3.lean:31:86: error: Application type mismatch: The argument
+  hW
+has type
+  ∀ (e : Link4D (cube4 8)), ballLinkPred 8 1 0 e → W₁ e = W₂ e
+but is expected to have type
+  ∀ (e : Link4D (cube4 8)), ballLinkPred 8 (2 * 1 + 1) 0 e → W₁ e = W₂ e
+in the application
+  annulusCondCentred_congr_ball_two_mul_add_one SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β le_rfl
+    le_rfl ψ 0 hψ_loc hW
+LEAN_RC=1

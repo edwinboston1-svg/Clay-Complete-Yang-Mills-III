@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D/SubLogTwoShortTimeAmplifierAndUnboundedColdIff4DForged4.lean:74:35: error: Application type mismatch: The argument
+  hrat_bent
+has type
+  Tendsto (fun m ↦ ↑(n_seq m) / ↑(dyadicConfBase M₀ m)) atTop (𝓝 1)
+but is expected to have type
+  Tendsto (fun m ↦ ↑(n_seq m) / ↑(dyadicConfBase M₀ m)) atTop (𝓝 0)
+in the application
+  @clayComplete4D_of_sublinear_subLogTwo_twoLoop (SUNGroup 2) inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance inferInstance L F_sc hplaq hcR ℓ_conf hℓ M₀ inferInstance
+    β_sc₀ hβ_sc₀ δβ_sc hδ_sc_lo hδ_sc_zero n_seq inferInstance hrat_bent
+LEAN_RC=1

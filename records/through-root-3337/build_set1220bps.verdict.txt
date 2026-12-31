@@ -1,0 +1,8 @@
+the set 1220bps: the root build of 2026-12-20 11:42:07 -05:00 at HEAD 8a2548f824 plus the module and its root line
+CB_RC=0
+✔ [11016/11017] Built Aperanton (17s)
+Build completed successfully (11017 jobs).
+error lines in the build: 0
+root 1724, StraightTransportsBetweenTwoPrescribedWilsonSlices4D: ✔ [10280/10280] Built Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D (29s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 82 questions, 82 answers, 82 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

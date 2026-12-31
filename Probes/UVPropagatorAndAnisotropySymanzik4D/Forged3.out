@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVPropagatorAndAnisotropySymanzik4D/Forged3.lean:57:34: error: Application type mismatch: The argument
+  F
+has type
+  SchwartzMap (SpacetimeN 2) ℂ
+but is expected to have type
+  ↥(OffDiagSchwartzSubmodule 2)
+in the application
+  (rescaled_hrot_of_simplyConnected su2IsCompactConnectedSimpleLieGroup rfl hℓ β_cross δβ K hsym_ge2).right 2 F
+LEAN_RC=1

@@ -83,6 +83,8 @@ set_option autoImplicit false
 
 namespace Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 open Filter Set Topology MeasureTheory Finset
 open scoped InnerProductSpace ComplexConjugate
 open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
@@ -1683,7 +1685,8 @@ theorem idc_hward_m0_zero_and_localSD_reduction
               Continuous (latticeChannelObs4D L.carrier F_faith.rep (twoLoopTorusSide M₁ K)
                 φ_0pp P_ctr (embedTag4D (.stress2pp μ ν_dir)) m y) := fun y ↦ by
             refine (continuous_const.mul
-              (continuous_plaqStressTensorField L.carrier.continuous_wilsonPlaq μ ν_dir y)).add ?_
+              (continuous_plaqStressTensorFieldCov L.carrier.continuous_wilsonPlaq
+                μ ν_dir y)).add ?_
             split_ifs
             · exact continuous_const.mul ((continuous_const.mul (hφ_cont m y)).sub continuous_const)
             · exact continuous_const

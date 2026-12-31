@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/CrossLayerLogRateAndCenteredSynthesisWeld4DForged2.lean:56:30: error: Application type mismatch: The argument
+  hα_bad
+has type
+  0 ≤ α
+but is expected to have type
+  0 < α
+in the application
+  And.intro hα_bad
+LEAN_RC=1

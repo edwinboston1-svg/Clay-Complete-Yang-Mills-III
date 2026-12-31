@@ -1,0 +1,4 @@
+import Aperanton.GeneratorFormIffOneSidedRatesDistinctLevels4D
+
+#print axioms Aperanton.GeneratorFormIffOneSidedRatesDistinctLevels4D.generatorFormAt_of_oneSided
+#print axioms Aperanton.GeneratorFormIffOneSidedRatesDistinctLevels4D.generatorFormAt_iff_oneSided

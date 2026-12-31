@@ -1,0 +1,8 @@
+the set 1220t69: the root build of 2026-12-20 15:34:02 at HEAD 55455af2a0 plus the module and its root line
+CB_RC=0
+37105:✔ [11075/11076] Built Aperanton (18s)
+37106:Build completed successfully (11076 jobs).
+error lines in the build: 0
+root 1783, ComparingSquaredGramSumsOfLatticeForms: 37104:✔ [11074/11076] Built Aperanton.ComparingSquaredGramSumsOfLatticeForms (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

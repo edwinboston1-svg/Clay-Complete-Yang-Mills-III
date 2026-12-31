@@ -1,0 +1,109 @@
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.Quat4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qnormSq4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qchord4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.mkVec3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qvec3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qdot3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qnormSq3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qcross3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqCrossSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qmul4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qconj4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qone4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qpure4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qad3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.quat4ToMat2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.quat4ToSU2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.quat4ToSU2_char_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qad3_normSq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qad3_sub_self_norm_le_two_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.qcayley' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqBaseHolonomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqTransportedZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqCovCurl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqFlatCurl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqDeficitCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqGaugeTransformU' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqGaugeTransformXi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqDeficitCurve_gauge_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqDeficitFirstDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqDeficitCurve_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.plaqDeficitFirstDeriv_hasDerivAt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.onePlaq_axialTree_secondDeriv_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.spqvDeltaTotal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.spqv_rational_sqrt_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.spqv_rational_sqrt_thresholds_and_cshm_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PlaquetteSecondVariationAndAxialGaugeCurvature4D.flatPlaq_vs_antipodalPlaq_secondDeriv_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

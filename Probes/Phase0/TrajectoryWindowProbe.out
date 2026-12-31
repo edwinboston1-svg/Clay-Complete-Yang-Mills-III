@@ -1,0 +1,4 @@
+'k1_traj_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k2_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k2_known_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+the set 1224kf: the build of the module of 2026-12-27 04:09:26 at HEAD b5e59ea47f; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.AFieldOfSU2IsCutOffRoundABoxAtTheSizeOfItsPlaquettesThere4D)
+1:✔ [9049/9049] Built Aperanton.AFieldOfSU2IsCutOffRoundABoxAtTheSizeOfItsPlaquettesThere4D (34s)
+2:Build completed successfully (9049 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2913 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224kf.out)
+AFieldOfSU2IsCutOffRoundABoxAtTheSizeOfItsPlaquettesThere4D: probe LEAN_RC=0, 92 questions, 92 answers, 84 with every axiom inside [propext, Classical.choice, Quot.sound], 8 with no axiom

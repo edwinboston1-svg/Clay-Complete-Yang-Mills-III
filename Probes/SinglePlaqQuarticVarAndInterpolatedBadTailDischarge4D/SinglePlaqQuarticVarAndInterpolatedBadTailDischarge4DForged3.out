@@ -1,0 +1,18 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D/SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DForged3.lean:114:31: error: Application type mismatch: The argument
+  hcold_shift
+has type
+  ∀ (m : ℕ),
+    swapDefect4D G_sc F_sc.wilsonPlaq (killingCouplingRatio F_sc L * twoLoopBetaSchedule G L β_cross δβ m + 0)
+        (dyadicConfBase M₁ m) ≤
+      1 / 80
+but is expected to have type
+  ∀ (m : ℕ),
+    swapDefect4D G_sc F_sc.wilsonPlaq
+        (killingCouplingRatio F_sc L * twoLoopBetaSchedule G L β_cross δβ m +
+          hasenfratzOneLoopShift F_sc L π hπ_cont hπ_surj hπ_ker_fin)
+        (dyadicConfBase M₁ m) ≤
+      1 / 80
+in the application
+  hlayer3A_transfer_of_collarOnlyBridgeII F_sc L π_G π hπG_cont hπG_surj hπG_cent hπG_haar hπ_cont hπ_surj hπG_ker_fin
+    hπ_ker_fin hcompat hfaith_G hℓ hcol_only hβc hδ_lo hδ_zero K hK_top hcold_shift
+LEAN_RC=1

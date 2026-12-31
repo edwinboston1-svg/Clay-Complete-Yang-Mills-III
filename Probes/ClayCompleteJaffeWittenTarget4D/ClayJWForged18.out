@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged18.lean:59:13: error: Application type mismatch: The argument
+  hε
+has type
+  0 ≤ ε
+but is expected to have type
+  0 < ε
+in the application
+  (blueprint_2026_11_18_master_synthesis su2IsCompactConnectedSimpleLieGroup.quotientDatum one_pos ccjw_one_lt_two
+                ccjw_two_lt_four one_pos).right.left.right.right.right
+    hε
+LEAN_RC=1

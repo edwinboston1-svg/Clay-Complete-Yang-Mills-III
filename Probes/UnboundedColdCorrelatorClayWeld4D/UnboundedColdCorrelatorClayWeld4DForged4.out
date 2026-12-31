@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UnboundedColdCorrelatorClayWeld4D/UnboundedColdCorrelatorClayWeld4DForged4.lean:90:20: error: Application type mismatch: The argument
+  hbad
+has type
+  Tendsto β_lat atTop (𝓝 1)
+but is expected to have type
+  Tendsto β_lat atTop atTop
+in the application
+  clayCompleteCorrelator_of_coldSchedule_spanningCutSet_and_layer3B_atLatticeLimit L hfaith F_faith hℓ β_lat hβ_pos hbad
+LEAN_RC=1

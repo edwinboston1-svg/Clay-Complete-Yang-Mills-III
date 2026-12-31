@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FiniteGroupColdControl4D/FiniteGroupColdForged2.lean:19:36: error: Application type mismatch: The argument
+  hweak
+has type
+  ∀ (g : H), g ≠ 1 → s g ≤ s 1
+but is expected to have type
+  ∀ (g : H), g ≠ 1 → s g < s 1
+in the application
+  finiteGroup_has_strict_plaq_gap H hweak
+LEAN_RC=1

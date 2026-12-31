@@ -1,0 +1,40 @@
+commit 9bd135b0b4f3e4b3f2f90a72bbfcacf5176cd4bb
+Author:     Edwin Boston <266570876+edwinboston1-svg@users.noreply.github.com>
+AuthorDate: Sun Dec 27 04:05:28 2026 -0500
+Commit:     Edwin Boston <266570876+edwinboston1-svg@users.noreply.github.com>
+CommitDate: Sun Dec 27 04:05:28 2026 -0500
+
+    Use the graded filling of root 2911 for ordinary Wilson exterior histories
+    
+    Cancel inner-link costs with box pivots and a tilted trial at the boundary minimum. Iterate the two shell estimates and record the needed unrevealed region for both staple observables.
+
+commit cd57e61e1338f2392c2d16aa4ec061bc805ea105
+Author:     Edwin Boston <266570876+edwinboston1-svg@users.noreply.github.com>
+AuthorDate: Sun Dec 27 04:01:51 2026 -0500
+Commit:     Edwin Boston <266570876+edwinboston1-svg@users.noreply.github.com>
+CommitDate: Sun Dec 27 04:01:51 2026 -0500
+
+    Keep all four Wilson holonomies in the pressure ratio and remove the volume cutoff
+    
+    Audit the two Haar prefactors, compare the two commutator integrals, propagate the uniform estimate to the actual staples, and add rational and word checks. Include an isolated Lean pressure-to-mean candidate.
+
+commit de21764aed7ff92798fe2379ff1a188ff6fe8523
+Author:     Edwin Boston <266570876+edwinboston1-svg@users.noreply.github.com>
+AuthorDate: Sun Dec 27 03:54:34 2026 -0500
+Commit:     Edwin Boston <266570876+edwinboston1-svg@users.noreply.github.com>
+CommitDate: Sun Dec 27 03:54:34 2026 -0500
+
+    Wilson ladder: local energy, weighted faces and a volume-free range of depths
+    
+    2026-12-27 03:54 EST, Codex seat 7db71b2b. Paper proof for the original
+    normalized 192-term SU(2) step, through 2^J <= beta^(1/46). Separate
+    the unconditional pressure and closed unit tiles from estimates under
+    the fixed retained field. Preserve the declining clean radius, the
+    remaining harmonic sign question on growing tori and the large-depth
+    loss. Include both triangular Haar orders, folded homotopy weights and
+    one-step constant-sector sign certificates at three finite sides.
+    
+    Ran the incidence, power, tile, pivot and determinant checks. Five
+    altered arithmetic checks failed at their intended assertions. The
+    source candidate for the direct root 1690 bound is uncompiled. Keep
+    the root list, paper, other edits and shared builds untouched.

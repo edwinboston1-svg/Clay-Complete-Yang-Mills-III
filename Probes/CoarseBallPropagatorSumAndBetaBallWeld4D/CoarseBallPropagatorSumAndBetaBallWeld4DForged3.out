@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoarseBallPropagatorSumAndBetaBallWeld4D/CoarseBallPropagatorSumAndBetaBallWeld4DForged3.lean:32:39: error: Application type mismatch: The argument
+  hK
+has type
+  4 ≤ K_ir
+but is expected to have type
+  8 ≤ K_ir
+in the application
+  torusImageShift_inv_fourth_le_of_kir hK
+LEAN_RC=1

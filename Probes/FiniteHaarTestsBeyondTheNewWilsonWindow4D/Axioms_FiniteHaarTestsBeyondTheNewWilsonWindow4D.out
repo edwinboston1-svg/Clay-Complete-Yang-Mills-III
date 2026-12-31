@@ -1,0 +1,51 @@
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.field_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.field_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.productField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.expect_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.order_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.normalize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.polynomial_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.scaleAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.tolerance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.tolerance_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.charge_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.charge_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.half_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarTestsBeyondTheNewWilsonWindow4D.half_iff_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,76 @@
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expMean_sub_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expMean_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expMean_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expCov_sub_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expCov_const_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expCov_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expCov_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expCov_prod_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expCum3_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expCum3_sub_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expCum3_prod_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.expCum4_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.centredFourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.abs_prod_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.abs_expMean_prod_four_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.abs_expMean_prod_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.abs_expMean_prod_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.abs_expCum4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.abs_sub_sub_mul_le_of_second_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.abs_expCov_dial_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.abs_expCum3_sub_le_of_two_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.abs_expCum3_sub_deriv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.levelMean_eq_expMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.rungStressThird_eq_expCum3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantFromTwoPairCovariancesAndFourthMomentsAlongADial4D.abs_rungStressThird_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

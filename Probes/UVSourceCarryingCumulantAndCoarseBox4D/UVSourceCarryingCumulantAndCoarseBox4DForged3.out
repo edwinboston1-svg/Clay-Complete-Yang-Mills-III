@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSourceCarryingCumulantAndCoarseBox4D/UVSourceCarryingCumulantAndCoarseBox4DForged3.lean:46:15: error: Application type mismatch: The argument
+  hsep_bad
+has type
+  ∀ (i j : Fin 4), i ≠ j → R ≤ torusInfDist M (z i) (z j)
+but is expected to have type
+  ∀ (i j : Fin 4), i ≠ j → 2 * R + 3 ≤ torusInfDist M (z i) (z j)
+in the application
+  fineSourceGenZ_eq_jointTraj_pyrSourceCGF G hs aSeq β₀ z hsep_bad
+LEAN_RC=1

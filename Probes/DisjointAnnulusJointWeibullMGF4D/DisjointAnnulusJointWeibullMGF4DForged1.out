@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DisjointAnnulusJointWeibullMGF4D/DisjointAnnulusJointWeibullMGF4DForged1.lean:43:86: error: Application type mismatch: The argument
+  hdisj_bad
+has type
+  ∀ (i j : Fin 2), i ≠ j → 1 + 1 ≤ torusInfDist 8 (σ i) (σ j)
+but is expected to have type
+  ∀ (i j : Fin 2), i ≠ j → 1 + 1 < torusInfDist 8 (σ i) (σ j)
+in the application
+  ymExpect4D_disjoint_balls_measurable_bdd_prod_le SU2Group
+    (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su2IsCompactConnectedSimpleLieGroup.carrier) β σ (fun x ↦ 1)
+    hdisj_bad
+LEAN_RC=1

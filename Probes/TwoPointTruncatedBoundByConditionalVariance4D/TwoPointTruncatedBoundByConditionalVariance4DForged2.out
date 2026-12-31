@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TwoPointTruncatedBoundByConditionalVariance4D/TwoPointTruncatedBoundByConditionalVariance4DForged2.lean:45:77: error: Application type mismatch: The argument
+  hr_bad
+has type
+  r_loc ≤ R + 1
+but is expected to have type
+  r_loc ≤ R
+in the application
+  abs_ymExpect4D_centred_pair_le_condSecondMoment G hs β hR hr_bad
+LEAN_RC=1

@@ -1,0 +1,16 @@
+import Aperanton.TheTwoFaceDiagonalAndItsActualMeanInTheUnshiftedWilsonSquare4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.joined_projection
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.twoTraces
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.two_projected
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.two_cell
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.ceiling
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.weighted_second
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.assignment_count
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.cell_and_mean
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.diagonal_price
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.otherEntries
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.otherAmount
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.once_only
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.pay_diagonal
+#print axioms Aperanton.WilsonHaarContraction4D.AllSlabs.signed_after_diagonal

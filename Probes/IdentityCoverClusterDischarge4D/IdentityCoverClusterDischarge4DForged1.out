@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverClusterDischarge4D/IdentityCoverClusterDischarge4DForged1.lean:103:32: error: Application type mismatch: The argument
+  hcold
+has type
+  ∀ (m : ℕ), swapDefect4D G F_sc.wilsonPlaq (β_sc m) (dyadicConfBase M₁ m) ≤ 1 / 8
+but is expected to have type
+  ∀ (m : ℕ), swapDefect4D G F_sc.wilsonPlaq (β_sc m) (dyadicConfBase M₁ m) ≤ 1 / 80
+in the application
+  reduced_of_clusterFree L F_sc hcR hℓ F_faith β_cross δβ β_sc K ν₀ hC₀ S hlaws ho4 hreal hβc hδ_lo hK_top hKm hmatch
+    hcold
+LEAN_RC=1

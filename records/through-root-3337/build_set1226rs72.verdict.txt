@@ -1,0 +1,8 @@
+TheSignedPartitionRatiosOnOneSliceOfTheSU2WilsonHierarchy4D. start 2026-12-26 17:20:09 d9a5fe0b01.
+CB_RC=0 (lake build Aperanton.TheSignedPartitionRatiosOnOneSliceOfTheSU2WilsonHierarchy4D)
+✔ [10230/10230] Built Aperanton.TheSignedPartitionRatiosOnOneSliceOfTheSU2WilsonHierarchy4D (32s)
+Build completed successfully (10230 jobs).
+2830 registered imports checked together at d9a5fe0b01 plus the new module. LEAN_RC=0. Import list SHA256 7ff40198e720025f9bf0d3e93e12e9a6e79ff986168154b6fd207dfa3dcf0c1a
+Axiom probe LEAN_RC=0. 11 answers. 11 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the proven quadratic coefficient 18 is replaced with 9.
+SHA256 d2494736552392fcf727e75a0995d983c42b62de0fad03976d2847b9eab263ae

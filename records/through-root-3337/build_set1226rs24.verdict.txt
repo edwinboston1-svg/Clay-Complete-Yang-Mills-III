@@ -1,0 +1,8 @@
+SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D. start 2026-12-26 01:04:18 at 050ecef22d
+CB_RC=0 (lake build Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D)
+✔ [10537/10537] Built Aperanton.SignedFluctuationControlOnTheSteepPartOfEveryWilsonRise4D (27s)
+Build completed successfully (10537 jobs).
+2714 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs24.out)
+Axiom probe LEAN_RC=0. 20 answers. 20 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs24.fg.lean.
+SHA256 1c1e53b488a4829ebb200f9e4594fe6384ab4e8643705da0d7477a5e256d25a9

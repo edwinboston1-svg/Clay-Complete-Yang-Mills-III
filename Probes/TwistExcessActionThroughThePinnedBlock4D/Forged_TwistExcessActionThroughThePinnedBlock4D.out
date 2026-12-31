@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TwistExcessActionThroughThePinnedBlock4D/Forged_TwistExcessActionThroughThePinnedBlock4D.lean:43:2: error: Type mismatch
+  htrue
+has type
+  |ymExpect4D G s β (scaleBox4D r Nc) f' -
+          (ymExpect4D G s β (scaleBox4D r Nc) fun U => ρ U * f U) / ymExpect4D G s β (scaleBox4D r Nc) ρ -
+        (g - g_tw)| ≤
+    δ + δ_tw
+but is expected to have type
+  |ymExpect4D G s β (scaleBox4D r Nc) f' -
+        (ymExpect4D G s β (scaleBox4D r Nc) fun U => ρ U * f U) / ymExpect4D G s β (scaleBox4D r Nc) ρ| ≤
+    δ + δ_tw
+LEAN_RC=1

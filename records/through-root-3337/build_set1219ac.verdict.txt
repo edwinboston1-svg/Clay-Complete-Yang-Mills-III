@@ -1,0 +1,8 @@
+the set 1219ac: the root build of 2026-12-19 22:16:50 at HEAD bb10b1f614 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10857/10858] Built Aperanton (17s)
+37106:Build completed successfully (10858 jobs).
+error lines in the build: 0
+root 1565, AngularCompensationInTheWilsonBlock4D: 37072:✔ [10682/10858] Built Aperanton.AngularCompensationInTheWilsonBlock4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

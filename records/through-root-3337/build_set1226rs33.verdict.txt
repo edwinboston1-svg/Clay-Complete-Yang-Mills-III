@@ -1,0 +1,8 @@
+TheVolumeFloorInTheHalfBoxVarianceTest4D. start 2026-12-26 02:59:27 at c8eea30c7e
+CB_RC=0 (lake build Aperanton.TheVolumeFloorInTheHalfBoxVarianceTest4D)
+✔ [10539/10539] Built Aperanton.TheVolumeFloorInTheHalfBoxVarianceTest4D (20s)
+Build completed successfully (10539 jobs).
+2734 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs33.out)
+Axiom probe LEAN_RC=0. 6 answers. 6 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs33.fg.lean.
+SHA256 8bafabe1ad440e7964cbf597e4e1ae3f902d5339a4e3c789800e7c704c300b8c

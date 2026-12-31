@@ -1,0 +1,7 @@
+the set 1222pl, entered on the fast path: the build of the module of 2026-12-26 06:37:46 at HEAD ced5a813e2
+CB_RC=0 (lake build Aperanton.EnergyIdentityOfAChainClosesInWeightedNormsAtASlopeFreeOfTheDepth4D)
+18120:✔ [10349/10349] Built Aperanton.EnergyIdentityOfAChainClosesInWeightedNormsAtASlopeFreeOfTheDepth4D (29s)
+18121:Build completed successfully (10349 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2773 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222pl.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of EnergyIdentityOfAChainClosesInWeightedNormsAtASlopeFreeOfTheDepth4D were not run (the user's order of 2026-12-22)

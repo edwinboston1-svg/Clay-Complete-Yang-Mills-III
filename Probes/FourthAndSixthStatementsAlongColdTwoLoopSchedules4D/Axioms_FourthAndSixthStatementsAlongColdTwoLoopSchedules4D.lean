@@ -1,0 +1,6 @@
+import Aperanton.FourthAndSixthStatementsAlongColdTwoLoopSchedules4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FourthAndSixthStatementsAlongColdTwoLoopSchedules4D.condPlanarSquareBox_lastCold_of_coldTwoLoop
+#print axioms Aperanton.FourthAndSixthStatementsAlongColdTwoLoopSchedules4D.logSubgridTwoLoopCoarse_lastCold_of_coldTwoLoop

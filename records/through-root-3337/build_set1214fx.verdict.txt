@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-17 06:58:53 at HEAD c644465dfa plus the changes, 1460 root lines
+modules: SchurFormOfTheBlockStepAtThePeriodicImageOfAHalfBoxField4D
+CB_RC=0
+37105:✔ [10752/10753] Built Aperanton (19s)
+37106:Build completed successfully (10753 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_SchurFormOfTheBlockStepAtThePeriodicImageOfAHalfBoxField4D: LEAN_RC=0, 50 asked, 50 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

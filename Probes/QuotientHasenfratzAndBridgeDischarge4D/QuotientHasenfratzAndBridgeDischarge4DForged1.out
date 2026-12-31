@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientHasenfratzAndBridgeDischarge4D/QuotientHasenfratzAndBridgeDischarge4DForged1.lean:37:34: error: Application type mismatch: The argument
+  hker_bad
+has type
+  (↑π.ker).Countable
+but is expected to have type
+  (↑π.ker).Finite
+in the application
+  coverLieEquiv F_sc L π hπ_cont hπ_surj hker_bad
+LEAN_RC=1

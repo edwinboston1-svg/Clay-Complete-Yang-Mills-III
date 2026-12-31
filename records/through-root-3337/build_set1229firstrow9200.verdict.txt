@@ -1,0 +1,47 @@
+Set 1229firstrow9200. 2026-12-29T07:24:14-05:00, master 2e533829f1a6f6338f0f81a1a7861cbafb33ab02 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10730 jobs).
+LAKE_RC=0
+All 3240 imports together. LEAN_RC=0. Root base 2e533829f1a6f6338f0f81a1a7861cbafb33ab02.
+3375c0f4e2b42fd76a9fef3b6367a24eb13d86fbab272ecbeb16f5f26d7f23fd */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group71160/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group71160/joined.out
+7dbca337808e5ed6c17f842c9b7201531f3280c67d10cc35e278771be939f6f5 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group71160/build.out
+Root 3240. TheCostLeftAfterEveryPairOfCompensatedWilsonShellAssignments4D
+Bound the total improvement in the explicit comparison of root 3239 by a constant times n/R^5 on each arm of the convergent schedule. This includes every squared difference of the normalized predictions. Separately bound the outer price by 24 times the absolute coupling times the first-row quaternion discrepancy with facewise gauges fixing each free link. A sheet of actual crossing faces forces a cubic discrepancy for a pair of allowed exteriors. Both limitations concern these upper estimates. The uniform signed bound remains open.
+✔ [10730/10730] Built Aperanton.TheCostLeftAfterEveryPairOfCompensatedWilsonShellAssignments4D (23s)
+Built import. 32 public names and 245 inputs, 277 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Explicit printing and reducible transparency for signature tests.
+Controls. 24 original signatures accepted and 24 altered conclusions rejected with type mismatches, LEAN_RC=1.
+Altered distances, cardinality, costs, orientation, signs and physical constants.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:51:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:55:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:61:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:67:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:76:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:85:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:102:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:106:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:146:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:149:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:152:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:158:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:164:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:168:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:174:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:178:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:186:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:220:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:224:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:228:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:234:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:239:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:244:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean:259:20: error: Type mismatch
+c4f9e81bdf801228435e2d81574ff1410aef2a90248ec93a796c0889e12e2dac *LEAN/aperanton/Aperanton/TheCostLeftAfterEveryPairOfCompensatedWilsonShellAssignments4D.lean
+356d60c1e710f90ac69e8939256010a19fe45266674a7926d23cd24e8fd256bf */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/good.out
+b9c3f99ff896ff50f5cd001c93c545231c4c296eceec7cbd9de0b13b484d53a2 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.lean
+6b638add6337b00237bfc17f648f834aaa305c74061a0dcac268d7892b6d093e */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length71160/forged.out
+f13c78f2f1b352f0b705c5a52ac655e609fe93d099a14198053978375156ed5a *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheCostLeftAfterEveryPairOfCompensatedWilsonShellAssignments4D.olean
+dcac7383b4c5e4b807ac0f630738ff1619dd1ec476c7f9b7e19e52eaa83e6694 *LEAN/aperanton/Probes/TheCostLeftAfterEveryPairOfCompensatedWilsonShellAssignments4D/Axioms_TheCostLeftAfterEveryPairOfCompensatedWilsonShellAssignments4D.lean
+06f8544ef361151f04ed43f150a53569ba02957d382791dc5e58545ef67f97e0 *LEAN/aperanton/Probes/TheCostLeftAfterEveryPairOfCompensatedWilsonShellAssignments4D/Axioms_TheCostLeftAfterEveryPairOfCompensatedWilsonShellAssignments4D.out

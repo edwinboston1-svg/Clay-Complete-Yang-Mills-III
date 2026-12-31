@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StaticFarOutsideMixingAndPropBColdBox4D/StaticFarOutsideMixingAndPropBColdBox4DForged1.lean:36:55: error: Application type mismatch: The argument
+  hdiff_bad
+has type
+  ∀ τ ∈ Set.Icc 0 1, ∀ p ∈ cutPlaquettes4D (boxHalf4D L) L, cutPlaqMeanDiff4D SU2Group L s β τ p ≤ 2 * η
+but is expected to have type
+  ∀ τ ∈ Set.Icc 0 1, ∀ p ∈ cutPlaquettes4D (boxHalf4D L) L, cutPlaqMeanDiff4D SU2Group L s β τ p ≤ η
+in the application
+  swapDefect4D_le_48_beta_L3_of_cutDiff hL hs hb hβ hη hdiff_bad
+LEAN_RC=1

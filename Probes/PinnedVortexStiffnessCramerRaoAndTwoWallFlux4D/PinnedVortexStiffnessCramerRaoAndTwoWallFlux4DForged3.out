@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D/PinnedVortexStiffnessCramerRaoAndTwoWallFlux4DForged3.lean:25:2: error: Type mismatch
+  (su2_spin_stiffness_sharp_52_2_and_so3_foil.left p hp0 hp1).right.right.left
+has type
+  1 - centerTwistCharRatio p ≤ 2 * casimirStiffness p - 16 / 3 * posIntWeight p
+but is expected to have type
+  1 - centerTwistCharRatio p ≤ casimirStiffness p - 16 / 3 * posIntWeight p
+LEAN_RC=1

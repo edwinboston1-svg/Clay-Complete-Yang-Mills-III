@@ -1,0 +1,61 @@
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.sum_symm_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.sideDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.curl_eq_sideDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.curl_add_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.back_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.divReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.allDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.sum_side_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.allDiff_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.divReal_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.divReal_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.sum_mul_divReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.screened' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.screened_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.exists_screened' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.screened_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.sqrt_sum_four_links_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.mem_nearSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.sum_sq_frames_shift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D.exists_gauge_norms_le_stepForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

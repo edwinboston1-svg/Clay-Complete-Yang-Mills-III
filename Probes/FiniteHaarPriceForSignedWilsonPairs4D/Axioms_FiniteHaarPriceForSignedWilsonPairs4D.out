@@ -1,0 +1,36 @@
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.product_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.arg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.shiftedZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.full_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.density_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.shiftedZ_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.haar_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.mark_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.mark_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.pairQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.price_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.lateQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.price_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.finite_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.contracts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.finite_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteHaarPriceForSignedWilsonPairs4D.finite_stress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

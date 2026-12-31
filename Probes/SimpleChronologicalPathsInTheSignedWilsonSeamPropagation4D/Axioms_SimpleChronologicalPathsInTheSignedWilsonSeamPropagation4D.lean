@@ -1,0 +1,7 @@
+import Aperanton.SimpleChronologicalPathsInTheSignedWilsonSeamPropagation4D
+
+#print axioms Aperanton.WilsonSeamPaths.simple_route
+#print axioms Aperanton.WilsonSeamPaths.route_distance
+#print axioms Aperanton.WilsonSeamPaths.round_witness
+#print axioms Aperanton.WilsonSeamPaths.crossing_of_hit
+#print axioms Aperanton.WilsonSeamPaths.crossing_of_term

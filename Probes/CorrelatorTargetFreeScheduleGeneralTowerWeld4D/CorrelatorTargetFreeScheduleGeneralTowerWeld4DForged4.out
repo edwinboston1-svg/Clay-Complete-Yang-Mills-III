@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorTargetFreeScheduleGeneralTowerWeld4D/CorrelatorTargetFreeScheduleGeneralTowerWeld4DForged4.lean:345:92: error: Application type mismatch: The argument
+  hbad
+has type
+  Tendsto renorm.Z_trace_mix atTop (𝓝 (z_tr + 1))
+but is expected to have type
+  Tendsto renorm.Z_trace_mix atTop (𝓝 z_tr)
+in the application
+  clayCompleteCorrelator_of_freeSchedule_generalTower_and_ward_ope L F_faith N_sub a_sub ha_pos ha_zero hIR β_sub hβ_pos
+    hβ_top Z_sub hC₀ S hlaws hconv_G ho4 hreal hEuclid hgap hSchw1_zero hUrs hc_AF hLat_af hΛ_pos mdl₂ hmdl₂_cont
+    hmdl₂_eq hLat_af2 renorm hc_sub_zero hz_tr_ne hbad
+LEAN_RC=1

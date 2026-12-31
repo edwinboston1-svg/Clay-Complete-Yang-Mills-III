@@ -1,0 +1,83 @@
+Set 1229creditc1b15042. 2026-12-29T07:44:25-05:00. Root 3241. TheMaximumCreditOfTheCompensatedWilsonShellTransport4D
+Base at build 70b4db88b786d7b2027126158526a182efd4f9e7. Base at joined check 70b4db88b786d7b2027126158526a182efd4f9e7.
+Registry base 70b4db88b786d7b2027126158526a182efd4f9e7.
+FIFO leanslot codex-credit-c1b15042-work2. Acquired 2026-12-29T07:27:19-05:00. LEAN_NUM_THREADS=1.
+Inputs 3239 at 2e533829f1a6f6338f0f81a1a7861cbafb33ab02 and 3240 at 70b4db88b786d7b2027126158526a182efd4f9e7.
+SHA256 relative to LEAN/aperanton
+87b487afc92f25f2cae265c8f6c5a2c6aa4f73c88880520830d2125ac767e61e *Aperanton/ContractionOfTheCompensatedCostAcrossTwoWilsonShells4D.lean
+56a8676ce3d08bf0a47d555aca410cf789983d2d2788d6220df92603db6b4a64 *.lake/build/lib/lean/Aperanton/ContractionOfTheCompensatedCostAcrossTwoWilsonShells4D.olean
+c4f9e81bdf801228435e2d81574ff1410aef2a90248ec93a796c0889e12e2dac *Aperanton/TheCostLeftAfterEveryPairOfCompensatedWilsonShellAssignments4D.lean
+f13c78f2f1b352f0b705c5a52ac655e609fe93d099a14198053978375156ed5a *.lake/build/lib/lean/Aperanton/TheCostLeftAfterEveryPairOfCompensatedWilsonShellAssignments4D.olean
+90b93f1c48c4610eb0c5c700675038797e1df6e584f669acea512c548cc6f811 *Aperanton/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.lean
+a450579b4b6f977c687b6186e7663829dcff39ac80dd0ba002dc29186846c5f5 *.lake/build/lib/lean/Aperanton/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.olean
+b72dc41d2d5c5e8051a64e39289836aeda5ab6536445cb76bd7a664dd7bd9d62 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/build.out
+a7ec656c076d9fdf1ab001d6aad2e177e53a12be95637c575bc5678695243e21 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/source
+cf4ac00d25a00b3cba10f114352fcbc76300bd42470cb2a33cd81440d1fc526c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/parents
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/fix4.out
+Isolated source fix4. LEAN_RC=0. Target CB_RC=0.
+✔ [10731/10731] Built Aperanton.TheMaximumCreditOfTheCompensatedWilsonShellTransport4D (21s)
+Build completed successfully (10731 jobs).
+LAKE_RC=0
+All 3241 imports together. LEAN_RC=0.
+3375c0f4e2b42fd76a9fef3b6367a24eb13d86fbab272ecbeb16f5f26d7f23fd */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/base.lean
+636b51d0cc51ce6b21792b09701d768ae2ba35ebd6a0d3b8348624b798a9253b */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/joined.out
+12 theorems and one definition, 73 inherited names, 86 axiom replies limited to propext, Classical.choice, Quot.sound or none. LEAN_RC=0.
+Source specialization. All four signed single-head sources, the exterior action and a full simultaneous mixed source, individual positive denominators. The seventh example combines the budgets with physical_transport at the same D, P, masks and assignments. LEAN_RC=0.
+Probe and signature examples run as standalone lake env lean files. The extra mathlib style pass flags the long qualified probe name and test-only printing and heartbeat options. The module and source specialization pass the package settings.
+16 original signatures accepted with reducible transparency, LEAN_RC=0. Each single change rejected at its exact application with a type mismatch, LEAN_RC=1.
+1. redraw_sub_le_localPrice    - redraw β t H T u H W   =>   - redraw β 0 H T u H W
+2. gain_le_localPrice_sq    u T) ^ 2   =>   u T) ^ 1
+3. price_mono_of_room    Room H T Z   =>   Room H Z T
+4. credit_le_terminal_price    (T (d + a)) ^ 2   =>   (T d) ^ 2
+5. credit_le_terminal_price    (i + 1)   =>   (i + 2)
+6. credit_le_terminal_price    1 - keep β T d a   =>   keep β T d a
+7. balance_loss    p ^ 2 / 4   =>   p ^ 2 / 8
+8. shell_fraction_le    1 + |β|) ^ 2   =>   1 + |β|) ^ 3
+9. keep_shells     ^ 15   =>    ^ 16
+10. shell_saving     ^ 10   =>    ^ 11
+11. both_savings    (localHead β R c b σ x)   =>   (localHead β R c b (!σ) x)
+12. both_savings    (edge β u v) u Z   =>   (edge β u v) v Z
+13. physical_credit_loss    inward R i x   =>   outward R i x
+14. five_price_loss    (ε * min p (n : ℝ))   =>   (ε * min p 1)
+15. five_budget    S / 2 ≤ B   =>   S ≤ B
+16. five_budget    R / 32 - 4 * D   =>   R / 32 - 5 * D
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:41:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:46:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:51:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:57:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:63:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:69:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:77:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:83:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:90:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:104:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:121:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:138:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:161:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:189:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:215:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean:241:20: error: Type mismatch
+Discarded preliminary runs with ambiguous tilt or elaboration and printing timeouts. Final normalization pairs use lake env lean -Dpp.explicit=true -DmaxHeartbeats=1200000. Unfold redraw, average and meanAt explicitly and compare the quotient with reducible transparency. Three corresponding originals accepted. LEAN_RC=0.
+Three normalized prediction controls. Shared V denominator, exterior pin v in place of u, tilt zero in place of t. All rejected at the prediction application. LEAN_RC=1.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/changedLaw.lean:55:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/changedLaw.lean:71:17: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/changedLaw.lean:88:17: error: Type mismatch
+34116872799cd8e5ef769db7a9b41f5f7f4e7898a8e5de5372cafd5a4db57eda */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/good.out
+130fa72c0e6c5f534d317b3e26b46d5868b3ac701462298179b8104e44873028 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.lean
+a916dc3deccd4c51c73cf5c0bc1492184a1674d200bcd922211c77465b6ca41d */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/forged.out
+b42edde1d2e12a7c04c621931b6dc2c4300cf1ade5b6b7529bd04aadb44bc96d */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/correctLaw.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/correctLaw.out
+be261a8945e570cf656676b9b745474362e2e89701ee355eed05653fec2ae415 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/changedLaw.lean
+9b2c5afdea2eeed7078d67324e9bae088052eda9f9f67d8a129ffd3ea78f0ed9 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/changedLaw.out
+7c68bb7e90f75d363f82a6bcafee47b180a4b7bf85a3394200f3ae36efdd275d */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/specialization.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/specialization.out
+05d7029d070506fc8e84c414d6b627c45493f759246b3776cc1338ca687fa58f */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/probe.lean
+ae1514bfe2b5040f84a1b6b1c87233fdd99dfcff9586f0dddb3ea0c66de6098c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/credit_1229_c1b15042/probe.out
+Uniform Room credit at most (1 - keep) p^2 / 4 for terminal p. Shell loss at most the smaller of (1 + C/4) p / (P^4 R^10) and (C + C^2/4) / (P^4 R^5), with C = creditScale c.
+Lower-bounded remainder includes bounded physical sequences. No use of the divergent diagonal schedule to infer a physical counterexample. No bound on the terminal prices, uniform signed estimate or continuum gap.
+05d7029d070506fc8e84c414d6b627c45493f759246b3776cc1338ca687fa58f *LEAN/aperanton/Probes/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D/Axioms_TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.lean
+ae1514bfe2b5040f84a1b6b1c87233fdd99dfcff9586f0dddb3ea0c66de6098c *LEAN/aperanton/Probes/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D/Axioms_TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.out
+7c68bb7e90f75d363f82a6bcafee47b180a4b7bf85a3394200f3ae36efdd275d *LEAN/aperanton/Probes/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D/Specialization_TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c *LEAN/aperanton/Probes/TheMaximumCreditOfTheCompensatedWilsonShellTransport4D/Specialization_TheMaximumCreditOfTheCompensatedWilsonShellTransport4D.out

@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CombGaugeBandSlopeAndAsymmetricWindingUNB4D/CombGaugeBandSlopeAndAsymmetricWindingUNB4DForged1.lean:65:57: error: Application type mismatch: The argument
+  hseed_forged
+has type
+  swapDefect4D (SUNGroup 3) su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β₀ M₀ ≤ 1 / 40
+but is expected to have type
+  swapDefect4D (SUNGroup 3) su3IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β₀ M₀ ≤ 1 / 80
+in the application
+  @unboundedCold_of_weakCoupling_band_wrapShift (SUNGroup 3) (instGroupSUNGroup 3) instTopologicalSpaceSubtype
+    (instIsTopologicalGroupSUNGroup 3) (instCompactSpaceSUNGroup 3) (instT2SpaceSUNGroup 3)
+    (instSecondCountableSUNGroup 3) (instMeasurableSpaceSUNGroup 3) (instBorelSpaceSUNGroup 3)
+    su3IsCompactConnectedSimpleLieGroup β₀ M₀ hM₀ hseed_forged
+LEAN_RC=1

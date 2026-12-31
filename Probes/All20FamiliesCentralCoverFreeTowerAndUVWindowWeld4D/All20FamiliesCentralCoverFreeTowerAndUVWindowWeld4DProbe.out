@@ -1,0 +1,10 @@
+'Aperanton.All20FamiliesCentralCoverFreeTowerProbe.probe_wall3A_ratios_and_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesCentralCoverFreeTowerProbe.probe_primary18_so3_refl0SymPartner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesCentralCoverFreeTowerProbe.probe_all20_su2_spin8_so5_e6ad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

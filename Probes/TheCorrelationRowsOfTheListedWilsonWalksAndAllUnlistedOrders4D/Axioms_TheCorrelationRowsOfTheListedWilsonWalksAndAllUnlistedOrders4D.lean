@@ -1,0 +1,23 @@
+import Aperanton.TheCorrelationRowsOfTheListedWilsonWalksAndAllUnlistedOrders4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.representative
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.column
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.corr
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.row
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.standardized
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.price
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.combination
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.FrameBound
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.row_bound
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.weighted_rows
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.listedDiagonal
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.price_rows
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.unlisted
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.unlistedSquare
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.mixedOrder
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.exact_orders
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.both_orders
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.reserve
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.two
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.four_and_quarter
+#print axioms Aperanton.WilsonHaarContraction4D.ListedFrame.endpoint_of_rows

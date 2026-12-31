@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TwoLoopScheduleColdnessAndSlopeBridge4D/TwoLoopScheduleColdnessAndSlopeBridge4DForged3.lean:53:70: error: Application type mismatch: The argument
+  hasymp_bad
+has type
+  Tendsto (fun m ↦ β_lat m / F.c_R - 11 / (24 * Real.pi ^ 2) * Real.log (1 / (Λ * twoLoopSpacing ℓ_conf M₀ m))) atTop
+    (𝓝 0)
+but is expected to have type
+  Tendsto
+    (fun m ↦
+      β_lat m / F.c_R - 11 / (24 * Real.pi ^ 2) * Real.log (1 / (Λ * twoLoopSpacing ℓ_conf M₀ m)) -
+        11 / (24 * Real.pi ^ 2) * (51 / 121) * Real.log (Real.log (1 / (Λ * twoLoopSpacing ℓ_conf M₀ m))))
+    atTop (𝓝 0)
+in the application
+  faithfulTwoLoopSchedule_of_twoLoopAsymptotic_cold F hℓ hM₀ hΛ β_lat hasymp_bad
+LEAN_RC=1

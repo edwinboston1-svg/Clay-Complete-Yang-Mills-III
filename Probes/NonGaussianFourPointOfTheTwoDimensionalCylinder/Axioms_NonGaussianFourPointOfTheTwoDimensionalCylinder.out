@@ -1,0 +1,10 @@
+'Aperanton.NonGaussianFourPointOfTheTwoDimensionalCylinder.gaussian_connected_four_point_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonGaussianFourPointOfTheTwoDimensionalCylinder.cylinder_connected_four_point_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonGaussianFourPointOfTheTwoDimensionalCylinder.gaussian_or_interacting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

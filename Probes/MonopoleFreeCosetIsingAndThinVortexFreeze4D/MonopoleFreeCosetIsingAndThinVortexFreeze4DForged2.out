@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MonopoleFreeCosetIsingAndThinVortexFreeze4D/MonopoleFreeCosetIsingAndThinVortexFreeze4DForged2.lean:33:2: error: Type mismatch
+  exists_frustrated_plaquette_on_twoTorus x₂ x₃ ζ
+has type
+  ∑ ty, ζ (site4DOf ty.1 ty.2 x₂ x₃, ⟨(0, 1), ⋯⟩) = 1 →
+    ∀ (σ : Link4D N → ZMod 2),
+      ∃ ty, ζ (site4DOf ty.1 ty.2 x₂ x₃, ⟨(0, 1), ⋯⟩) + isingD1 σ (site4DOf ty.1 ty.2 x₂ x₃, ⟨(0, 1), ⋯⟩) ≠ 0
+but is expected to have type
+  ∀ (σ : Link4D N → ZMod 2),
+    ∃ ty, ζ (site4DOf ty.1 ty.2 x₂ x₃, ⟨(0, 1), ⋯⟩) + isingD1 σ (site4DOf ty.1 ty.2 x₂ x₃, ⟨(0, 1), ⋯⟩) ≠ 0
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoupledSchurExitAndDressedHeatBath4D/CoupledSchurExitAndDressedHeatBath4DForged3.lean:60:12: error: Application type mismatch: The argument
+  hr₀_bad
+has type
+  1 ≤ r₀
+but is expected to have type
+  2 ≤ r₀
+in the application
+  @dressedCutMid_lazyHeatBath_cold_of_gap G inst1 inst2 inst3 inst4 inst5 inst6 inst7 inst8 L r₀ iL hr₀_bad
+LEAN_RC=1

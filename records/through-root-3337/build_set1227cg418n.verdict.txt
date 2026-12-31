@@ -1,0 +1,8 @@
+the set 1227cg418n: built with 6 other module(s) by one lake build of 2026-12-27, landed at HEAD 37e4071db9 (build_cg418pair4_202836.out)
+CB_RC=0 (lake build of 8 targets)
+18203:✔ [10480/10483] Built Aperanton.SignedForceOnTheCorrectedWilsonWall4D (22s)
+18208:Build completed successfully (10487 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim, on the built module: 14 OK rejected by a type mismatch in the joint negative controls, LEAN_RC=1
+a root file with the lines of all 7 built modules (3028 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.cg418pair4_202836.out); roots of HEAD left out because they have no compiled file here: 0 
+SignedForceOnTheCorrectedWilsonWall4D: probe LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MidpointConvexFibreSharpVarianceAndMeanResponse4D/Forged_MidpointConvexFibreSharpVarianceAndMeanResponse4D.lean:23:2: error: Type mismatch
+  boxProbExpect_mean_response_le_of_family hlt hκ hLg hℓ hW hg hW_sc hg_lip hcross
+has type
+  |boxProbExpect D a b (W 1) g - boxProbExpect D a b (W 0) g| ≤ L_g * ℓ / κ
+but is expected to have type
+  |boxProbExpect D a b (W 1) g - boxProbExpect D a b (W 0) g| ≤ L_g * ℓ / (2 * κ)
+LEAN_RC=1

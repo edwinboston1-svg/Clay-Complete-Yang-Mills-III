@@ -1,0 +1,40 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConcentricBallChartEventFourPointRatio4D/Forged_ConcentricBallChartEventFourPointRatio4D.lean:110:2: error: Type mismatch
+  h hNf z₀ n W_bg_Λ W_out₁ W_out₀ Vc Ψ_in ha_pos ha_max hβ hrsf_pos hrplaq hralign hrm_le hr_cap hcollar_cap hplaq_col
+    halign_act hΨ_c hΨ_nn fun {U₁ U₂} => hΨ_loc
+has type
+  let Λ_ann := concentricBlockAnnulus4D z₀ 0 (n + 1);
+  have D := annulusShellDim4D L hNf z₀ 0 (n + 1);
+  have κ := kappaStapledChart L a_ker β;
+  have ℓ_c := annulusCleanCrossConst L (a_ker * β) β;
+  have lam := (72 * √↑L.repDim * β + 480 * √↑L.repDim * (a_ker * β)) * √↑(D 0);
+  have Ω_n := chainSlopeConst κ ℓ_c lam n * (√↑(D (n + 1)) * (2 * r_sf));
+  regTreeGaugeIntegral G hNf Λ_ann L.carrier.wilsonPlaq (a_ker * β) β
+        ((regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator fun U => Ψ_in fun e => (carrierOnto L) (U e)) Vc
+        W_out₁ *
+      regTreeGaugeIntegral G hNf Λ_ann L.carrier.wilsonPlaq (a_ker * β) β
+        ((regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator fun x => 1) Vc W_out₀ ≤
+    Real.exp (2 * Ω_n) *
+      (regTreeGaugeIntegral G hNf Λ_ann L.carrier.wilsonPlaq (a_ker * β) β
+          ((regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator fun U => Ψ_in fun e => (carrierOnto L) (U e)) Vc
+          W_out₀ *
+        regTreeGaugeIntegral G hNf Λ_ann L.carrier.wilsonPlaq (a_ker * β) β
+          ((regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator fun x => 1) Vc W_out₁)
+but is expected to have type
+  let Λ_ann := concentricBlockAnnulus4D z₀ 0 (n + 1);
+  let D := annulusShellDim4D L hNf z₀ 0 (n + 1);
+  let κ := kappaStapledChart L a_ker β;
+  let ℓ_c := annulusCleanCrossConst L (a_ker * β) β;
+  let lam := (72 * √↑L.repDim * β + 480 * √↑L.repDim * (a_ker * β)) * √↑(D 0);
+  let Ω_n := chainSlopeConst κ ℓ_c lam n * (√↑(D (n + 1)) * (2 * r_sf));
+  regTreeGaugeIntegral G hNf Λ_ann L.carrier.wilsonPlaq (a_ker * β) β
+        ((regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator fun U => Ψ_in fun e => (carrierOnto L) (U e)) Vc
+        W_out₁ *
+      regTreeGaugeIntegral G hNf Λ_ann L.carrier.wilsonPlaq (a_ker * β) β
+        ((regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator fun x => 1) Vc W_out₀ ≤
+    1 *
+      (regTreeGaugeIntegral G hNf Λ_ann L.carrier.wilsonPlaq (a_ker * β) β
+          ((regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator fun U => Ψ_in fun e => (carrierOnto L) (U e)) Vc
+          W_out₀ *
+        regTreeGaugeIntegral G hNf Λ_ann L.carrier.wilsonPlaq (a_ker * β) β
+          ((regNonTreeChartEvent4D L hNf Λ_ann W_bg_Λ r_sf).indicator fun x => 1) Vc W_out₁)
+LEAN_RC=1

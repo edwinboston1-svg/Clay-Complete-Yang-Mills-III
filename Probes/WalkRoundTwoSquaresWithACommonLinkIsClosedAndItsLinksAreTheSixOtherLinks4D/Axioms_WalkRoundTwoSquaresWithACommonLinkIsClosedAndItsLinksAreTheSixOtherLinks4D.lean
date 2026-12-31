@@ -1,0 +1,20 @@
+import Aperanton.WalkRoundTwoSquaresWithACommonLinkIsClosedAndItsLinksAreTheSixOtherLinks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WalkRoundTwoSquares4D.stepSrc_rev
+#print axioms Aperanton.WalkRoundTwoSquares4D.stepDst_rev
+#print axioms Aperanton.WalkRoundTwoSquares4D.chained_append
+#print axioms Aperanton.WalkRoundTwoSquares4D.chained_revWalk
+#print axioms Aperanton.WalkRoundTwoSquares4D.map_fst_revWalk
+#print axioms Aperanton.WalkRoundTwoSquares4D.sideOrder
+#print axioms Aperanton.WalkRoundTwoSquares4D.sideOrder_props
+#print axioms Aperanton.WalkRoundTwoSquares4D.chained_sideWalk
+#print axioms Aperanton.WalkRoundTwoSquares4D.chained_sixWalk
+#print axioms Aperanton.WalkRoundTwoSquares4D.length_sideWalk
+#print axioms Aperanton.WalkRoundTwoSquares4D.length_sixWalk
+#print axioms Aperanton.WalkRoundTwoSquares4D.map_fst_sideWalk
+#print axioms Aperanton.WalkRoundTwoSquares4D.map_fst_sixWalk
+#print axioms Aperanton.WalkRoundTwoSquares4D.mem_map_fst_sixWalk
+#print axioms Aperanton.WalkRoundTwoSquares4D.nodup_map_fst_sixWalk
+#print axioms Aperanton.WalkRoundTwoSquares4D.choicePart_sixWalk_le

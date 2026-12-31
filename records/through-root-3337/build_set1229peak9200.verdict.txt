@@ -1,0 +1,38 @@
+Set 1229peak9200. 2026-12-29T06:28:05-05:00, master 7ecb987c5ce043bc5debd70b54fff8b22dda2f24 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10727 jobs).
+LAKE_RC=0
+All 3230 imports together. LEAN_RC=0. Root base 7ecb987c5ce043bc5debd70b54fff8b22dda2f24.
+a0c5e8359468532ba5cee6597a5a681966cea5ddf7e478014fc765f79ee3a0b4 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7850/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7850/joined.out
+ceab8518b0e1182962f13a1abb1450796f269de5b6031cbf4a246ecb67b9c631 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7850/build.out
+Root 3230. OneSlowWilsonShellSelectedByTheSignedPredictionOfBothElectricHeads4D
+For every maximum of the weighted signed prediction before the terminal shell, all admissible redraws still return at least half the energy. A covering representing measure must place at least half at one width. The original prediction retains at least two thirds of its energy after conditioning on each later pair through the selected distance. A sixth power allowance at one maximizing depth suffices on the convergent schedules. The required upper estimate is open.
+✔ [10727/10727] Built Aperanton.OneSlowWilsonShellSelectedByTheSignedPredictionOfBothElectricHeads4D (25s)
+Built import. 24 public names and 135 inputs, 159 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Explicit printing and reducible transparency for signature tests.
+Controls. 15 original signatures accepted and 15 altered conclusions rejected with type mismatches, LEAN_RC=1.
+Altered depth, growth, return, collar, cap and physical coefficients.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:42:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:47:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:53:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:68:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:74:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:82:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:85:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:90:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:97:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:110:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:155:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:160:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:168:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:171:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean:183:20: error: Type mismatch
+a2ebaff467fd70e53f3f66989a9ce61b81625813c1fe8debf3209622a8d62b14 *LEAN/aperanton/Aperanton/OneSlowWilsonShellSelectedByTheSignedPredictionOfBothElectricHeads4D.lean
+30ab60d2e143f001b9f3fb4d1332f7c0dcf0d84c60a7f143815fff57db44b837 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/good.out
+05af81d3a073b76bf859d2997f0b64874b35a2cfd336abc80bee824f5a05954c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.lean
+ad503c4d643b7e757292e52bf36bbca5f294063b64292f99482a85b78d02dd7c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7850/forged.out
+17bc7aa339f01df6075a13c5025d889505c8617051bd0942a2ae98c50ec95e60 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/OneSlowWilsonShellSelectedByTheSignedPredictionOfBothElectricHeads4D.olean
+4415ca7af24392dc0ba099aa76055293b92b0979a3f4c79a47722a4c7384a0f6 *LEAN/aperanton/Probes/OneSlowWilsonShellSelectedByTheSignedPredictionOfBothElectricHeads4D/Axioms_OneSlowWilsonShellSelectedByTheSignedPredictionOfBothElectricHeads4D.lean
+59446746c02af987b97f1649cad05cae84c642561cf77710e791fce78a45c4e7 *LEAN/aperanton/Probes/OneSlowWilsonShellSelectedByTheSignedPredictionOfBothElectricHeads4D/Axioms_OneSlowWilsonShellSelectedByTheSignedPredictionOfBothElectricHeads4D.out

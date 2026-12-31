@@ -1,0 +1,7 @@
+the set 1222om, entered on the fast path: the build of the module of 2026-12-25 20:08:56 at HEAD 31045468da
+CB_RC=0 (lake build Aperanton.StiffnessOfTheFirstBlockWeightAtAnyOneOutsideWithAnErrorOfTheSecondOrder4D)
+18196:✔ [10528/10528] Built Aperanton.StiffnessOfTheFirstBlockWeightAtAnyOneOutsideWithAnErrorOfTheSecondOrder4D (278s)
+18197:Build completed successfully (10528 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2672 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222om.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of StiffnessOfTheFirstBlockWeightAtAnyOneOutsideWithAnErrorOfTheSecondOrder4D were not run (the user's order of 2026-12-22)

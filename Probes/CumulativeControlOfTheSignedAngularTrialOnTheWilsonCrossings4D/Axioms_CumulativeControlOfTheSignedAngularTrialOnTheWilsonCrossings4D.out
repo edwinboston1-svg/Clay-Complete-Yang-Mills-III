@@ -1,0 +1,58 @@
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.clippedTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.duration_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.magneticTrial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.rate_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.rate_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.angularRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.angular_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.signed_angular_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.excessPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.signedCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.uniform_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeControlOfTheSignedAngularTrialOnTheWilsonCrossings4D.subcritical_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

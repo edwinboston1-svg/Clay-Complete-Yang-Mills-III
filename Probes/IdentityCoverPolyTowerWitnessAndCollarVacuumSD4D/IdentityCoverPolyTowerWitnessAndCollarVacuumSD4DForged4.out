@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D/IdentityCoverPolyTowerWitnessAndCollarVacuumSD4DForged4.lean:32:70: error: Application type mismatch: The argument
+  hmu_bad
+has type
+  ∀ _x ∈ l, 0 ≤ B
+but is expected to have type
+  ∀ x ∈ l, |mu x| ≤ B
+in the application
+  centeredSublistMix_abs_sum_le_two_mul_pow mu hB l hmu_bad
+LEAN_RC=1

@@ -1,3 +1,9 @@
+# Current and historical provenance
+
+The current source snapshot is III commit `98c0d29dcdbbe7d19053af2b2f86fa0e013fbd7e`, through root 3337. See [CURRENT-ROOTS.tsv](CURRENT-ROOTS.tsv), [the 744 new roots](ROOTS-2594-3337.tsv), and [commit narratives](COMMITS-2026-12-25-through-3337.md). The tables described below remain the historical December 25 census. They are preserved as dated evidence, not regenerated claims about the current tree.
+
+---
+
 # The dated records of the library
 
 Library commit: `23f87e388628df8688e743a762ccf5f2503b5f40`, 2026-12-25T11:43:32-05:00.

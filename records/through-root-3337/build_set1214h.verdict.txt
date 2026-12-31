@@ -1,0 +1,11 @@
+the set 1214h: the root build of 2026-12-14 13:04:30 at HEAD be80c685f8 plus the modules and their root lines
+CB_RC=0
+37033:✔ [10603/10604] Built Aperanton (17s)
+37034:Build completed successfully (10604 jobs).
+error lines in the build: 0
+root 1310, IntrinsicOrbitLaplacianAndBanachStep4D: 37031:✔ [10171/10604] Built Aperanton.IntrinsicOrbitLaplacianAndBanachStep4D (89s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1311, CoarseSmallFieldCutoffAndPeierlsMismatch4D: 37032:✔ [10236/10604] Built Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D (56s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 15 questions, 15 answers, 15 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

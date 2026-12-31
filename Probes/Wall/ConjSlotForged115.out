@@ -1,0 +1,9 @@
+ConjSlotForged115.lean:12:24: error: Application type mismatch: The argument
+  hF
+has type
+  HasDerivAt F F' y₀
+but is expected to have type
+  HasDerivAt F F' ((starRingEnd ℂ) y₀)
+in the application
+  hasDerivAt_inner_conj hF
+LEAN_RC=1

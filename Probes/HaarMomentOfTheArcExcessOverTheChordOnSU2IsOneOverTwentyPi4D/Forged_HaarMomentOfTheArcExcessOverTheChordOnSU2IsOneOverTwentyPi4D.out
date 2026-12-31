@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D/Forged_HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D.lean:26:2: error: Type mismatch
+  haar_moment
+has type
+  ∫ (g : SU2Group), fhat (χ g) * (sc g ^ 2 - 1 / 4) ∂μH = 1 / (20 * Real.pi)
+but is expected to have type
+  ∫ (g : SU2Group), fhat (χ g) * (sc g ^ 2 - 1 / 4) ∂μH = 1 / (19 * Real.pi)
+LEAN_RC=1

@@ -1,0 +1,20 @@
+import Aperanton.TheCostOfEveryFourLinkExchangeAmongTheListedWilsonHexagonsAndOctagons4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.exchange
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.distance_four_listed
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.degreeLoss
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.neighbors
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.lost_incidence
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.exchanges
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.row
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.faceCost
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.six_total
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.exchange_bound
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.changed
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.changed_bound
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.leftPairs
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.remaining
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.split_rest
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.joint_after_exchange
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.endpoint_of_remaining
+#print axioms Aperanton.WilsonHaarContraction4D.JointExchange4D.winding_control

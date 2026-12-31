@@ -1,0 +1,8 @@
+root 1178, MomentsOfTheHessianKernelFromItsDecayAndTheQuadraticClauseInClosedForm4D: the root build of 2026-12-11 02:40:24 at HEAD 1a602e8823 plus the module and its root line
+CB_RC=0
+37140:✔ [10469/10471] Built Aperanton.MomentsOfTheHessianKernelFromItsDecayAndTheQuadraticClauseInClosedForm4D (20s)
+37141:✔ [10470/10471] Built Aperanton (22s)
+37142:Build completed successfully (10471 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 19 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

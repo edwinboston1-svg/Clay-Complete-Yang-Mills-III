@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientUrsell4AndMovingOctaveAFWeld4D/QuotientUrsell4AndMovingOctaveAFWeld4DForged3.lean:22:20: error: Application type mismatch: The argument
+  hr_bad
+has type
+  r ≤ ℓ_conf
+but is expected to have type
+  r ≤ ℓ_conf / 2
+in the application
+  exists_moving_octave_spacing_and_log_sandwich hℓ M₁ q_uv hr_pos hr_bad
+LEAN_RC=1

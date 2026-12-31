@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SmallFieldLaplaceCoulombAndIROctaveStability4D/SmallFieldLaplaceCoulombAndIROctaveStability4DForged2.lean:29:44: error: Application type mismatch: The argument
+  le_rfl
+has type
+  1 ≤ 1
+but is expected to have type
+  1 ≤ movingOctaveRadiusCap 1 1
+in the application
+  fixedOctave_physicalBox_and_torusImage_bounds one_pos 0 0 one_pos le_rfl
+LEAN_RC=1

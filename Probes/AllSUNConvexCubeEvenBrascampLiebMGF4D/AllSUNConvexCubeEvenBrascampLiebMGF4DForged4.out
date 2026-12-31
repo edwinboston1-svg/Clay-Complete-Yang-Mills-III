@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AllSUNConvexCubeEvenBrascampLiebMGF4D/AllSUNConvexCubeEvenBrascampLiebMGF4DForged4.lean:26:62: error: Application type mismatch: The argument
+  hu_bad
+has type
+  |u| ≤ Real.pi
+but is expected to have type
+  |u| < Real.pi
+in the application
+  sun_haar_log_jacobian_concave_on_alcove_cube.right.right.right.left hu0 hu_bad
+LEAN_RC=1

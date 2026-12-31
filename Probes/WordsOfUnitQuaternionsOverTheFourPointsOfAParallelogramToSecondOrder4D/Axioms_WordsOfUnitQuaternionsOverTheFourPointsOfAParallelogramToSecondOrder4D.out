@@ -1,0 +1,163 @@
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.Letter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.star_mul_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.mul_star_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.mul_self_of_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.letter_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.letter_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.norm_letter_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.norm_letter_sub_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.arcOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.abs_sqrt_one_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.sq_norm_coe_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.letter_arcOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.arcOf_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.norm_im_le_dev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.mat_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.chartE_add_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.hasDerivAt_chart_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.hasDerivAt_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.chartLin_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.letter_chartE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wordOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wordForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wordForm_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.norm_wordForm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.word_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.word_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wide_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.thin_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wide_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.thin_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wide_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.thin_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.cross_bilinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wordBil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wordBil_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.norm_cross_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.norm_cross_word_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.cross_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wide_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.thin_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wordForm_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wordOf_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.linkErr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.linkErr_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.abs_re_le_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.sq_dev_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.re_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.norm_commutator_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.wordForm_framed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.abs_re_wordForm_framed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordsOfUnitQuaternionsOverTheFourPointsOfAParallelogramToSecondOrder4D.abs_cross_framed_link_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

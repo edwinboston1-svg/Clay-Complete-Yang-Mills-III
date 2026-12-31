@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedCosetTwistCovarianceAndSectorSlope4D/PinnedCosetTwistCovarianceAndSectorSlope4DForged1.lean:33:21: error: Application type mismatch: The argument
+  hF_bad
+has type
+  ∀ (U : Link4D N → SU2Group), F U = F U
+but is expected to have type
+  ∀ (m : { e // e ∉ S } → ↥C) (U : Link4D N → SU2Group), F (pinnedLinkAct SU2Group S m U) = F U
+in the application
+  ymCov4D_twRatio_eq_pinnedCosetTwistRatio SU2Group C S hs β ζ hF_cont hF_bad
+LEAN_RC=1

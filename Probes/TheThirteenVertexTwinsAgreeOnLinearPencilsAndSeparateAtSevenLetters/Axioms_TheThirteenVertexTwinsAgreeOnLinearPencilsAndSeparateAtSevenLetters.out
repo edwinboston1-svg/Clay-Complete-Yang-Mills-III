@@ -1,0 +1,44 @@
+'ThirteenVertexTwins.Vertex' does not depend on any axioms
+'ThirteenVertexTwins.Square' does not depend on any axioms
+'ThirteenVertexTwins.Faces' does not depend on any axioms
+'ThirteenVertexTwins.firstFaces' depends on axioms: [propext]
+'ThirteenVertexTwins.secondFaces' depends on axioms: [propext]
+'ThirteenVertexTwins.adjacency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.degreeMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.Letter' does not depend on any axioms
+'ThirteenVertexTwins.orderedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.orderedTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.forward' does not depend on any axioms
+'ThirteenVertexTwins.backward' does not depend on any axioms
+'ThirteenVertexTwins.rotations' does not depend on any axioms
+'ThirteenVertexTwins.forwardValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.backwardValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.shortWordsAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.sevenLetterClassification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.distinctRotations' does not depend on any axioms
+'ThirteenVertexTwins.traceRecord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.exceptionalRecords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.liftEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.traceLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.productIntertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.noSimultaneousSimilarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.movingMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.movingMatrixIntertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.universalPencilIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.allLinearPencilsAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.movingMatrixOnCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.Enlarged' does not depend on any axioms
+'ThirteenVertexTwins.inCore' does not depend on any axioms
+'ThirteenVertexTwins.attachedPencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.attachedPencilEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.arbitraryCoreDeterminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.degreeFilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.filteredWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.returnInFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.noReturnInSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.everyCommonIntertwinerVanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.exceptionalTermsCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.firstDifferenceAtSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirteenVertexTwins.pencilAgreementAndZeroCommonIntertwiner' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

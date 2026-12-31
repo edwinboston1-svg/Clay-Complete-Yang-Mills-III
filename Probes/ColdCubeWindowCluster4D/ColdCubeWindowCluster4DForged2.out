@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdCubeWindowCluster4D/ColdCubeWindowCluster4DForged2.lean:49:65: error: Application type mismatch: The argument
+  hF_gauge_bad
+has type
+  ∀ (U : Link4D (cons4 (2 * M) fun x => 2 * M) → G), F (gaugeTransform4D (fun x => 1) U) = F U
+but is expected to have type
+  ∀ (γ : Site4D (cons4 (2 * M) fun x => 2 * M) → G) (U : Link4D (cons4 (2 * M) fun x => 2 * M) → G),
+    F (gaugeTransform4D γ U) = F U
+in the application
+  coldCube_window_variance_cluster G R hβ hN₀ hcold k M hM hw hF hF_gauge_bad
+LEAN_RC=1

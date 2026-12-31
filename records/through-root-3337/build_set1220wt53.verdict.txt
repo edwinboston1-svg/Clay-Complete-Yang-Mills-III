@@ -1,0 +1,8 @@
+the set 1220wt53: the root build of 2026-12-20 02:19:21 at HEAD 7631895cc5 plus the module and its root line
+CB_RC=0
+37105:✔ [10931/10932] Built Aperanton (16s)
+37106:Build completed successfully (10932 jobs).
+error lines in the build: 0
+root 1639, TheWilsonStencilBetweenTwoIndependentPhasesOverAnyCoefficientRing4D: 37104:✔ [10930/10932] Built Aperanton.TheWilsonStencilBetweenTwoIndependentPhasesOverAnyCoefficientRing4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

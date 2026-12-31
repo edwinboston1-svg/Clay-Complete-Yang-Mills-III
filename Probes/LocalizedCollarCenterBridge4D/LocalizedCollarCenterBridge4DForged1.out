@@ -1,0 +1,35 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LocalizedCollarCenterBridge4D/LocalizedCollarCenterBridge4DForged1.lean:40:2: error: Type mismatch
+  (discrete_singlePlaq_twoPoint_anchor_step (linkHaar4D SU2Group (cube4 2)) hH_m hΔ_m hH_b hΔ_b Z_G hO_m hO_b).right
+has type
+  ((discreteGibbsExpect (linkHaar4D SU2Group (cube4 2)) (fun ω ↦ H ω + Δ ω) fun ω ↦
+        discreteGibbsCentered (linkHaar4D SU2Group (cube4 2)) (fun ω ↦ H ω + Δ ω) Z_G (O 0) ω *
+          discreteGibbsCentered (linkHaar4D SU2Group (cube4 2)) (fun ω ↦ H ω + Δ ω) Z_G (O 1) ω) -
+      discreteGibbsExpect (linkHaar4D SU2Group (cube4 2)) H fun ω ↦
+        discreteGibbsCentered (linkHaar4D SU2Group (cube4 2)) H Z_G (O 0) ω *
+          discreteGibbsCentered (linkHaar4D SU2Group (cube4 2)) H Z_G (O 1) ω) =
+    ((discreteGibbsCov (linkHaar4D SU2Group (cube4 2)) H
+          (discreteGibbsCentered (linkHaar4D SU2Group (cube4 2)) H Z_G (O 1)) fun ω ↦
+          discreteGibbsCentered (linkHaar4D SU2Group (cube4 2)) H Z_G (O 0) ω *
+            ((fun ω ↦ Real.exp (Δ ω)) ω -
+              discreteGibbsExpect (linkHaar4D SU2Group (cube4 2)) H fun ω ↦ Real.exp (Δ ω))) /
+        discreteGibbsExpect (linkHaar4D SU2Group (cube4 2)) H fun ω ↦ Real.exp (Δ ω)) -
+      ((discreteGibbsCov (linkHaar4D SU2Group (cube4 2)) H
+            (discreteGibbsCentered (linkHaar4D SU2Group (cube4 2)) H Z_G (O 0)) fun ω ↦
+            (fun ω ↦ Real.exp (Δ ω)) ω - 1) *
+          discreteGibbsCov (linkHaar4D SU2Group (cube4 2)) H
+            (discreteGibbsCentered (linkHaar4D SU2Group (cube4 2)) H Z_G (O 1)) fun ω ↦
+            (fun ω ↦ Real.exp (Δ ω)) ω - 1) /
+        (discreteGibbsExpect (linkHaar4D SU2Group (cube4 2)) H fun ω ↦ Real.exp (Δ ω)) ^ 2
+but is expected to have type
+  let μ := linkHaar4D SU2Group (cube4 2);
+  let H' := fun U ↦ H U + Δ U;
+  let Φ₀ := discreteGibbsCentered μ H Z_G (O 0);
+  let Φ₁ := discreteGibbsCentered μ H Z_G (O 1);
+  let Φ₀' := discreteGibbsCentered μ H' Z_G (O 0);
+  let Φ₁' := discreteGibbsCentered μ H' Z_G (O 1);
+  let E_Δ := fun U ↦ Real.exp (Δ U);
+  let m_Δ := discreteGibbsExpect μ H E_Δ;
+  ((discreteGibbsExpect μ H' fun U ↦ Φ₀' U * Φ₁' U) - discreteGibbsExpect μ H fun U ↦ Φ₀ U * Φ₁ U) =
+    (discreteGibbsCov μ H Φ₁ fun U ↦ Φ₀ U * (E_Δ U - m_Δ)) / m_Δ -
+      ((discreteGibbsCov μ H Φ₀ fun U ↦ E_Δ U - 1) * discreteGibbsCov μ H Φ₁ fun U ↦ E_Δ U - 1) / m_Δ
+LEAN_RC=1

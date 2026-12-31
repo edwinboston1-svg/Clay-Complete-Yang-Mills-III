@@ -1,0 +1,9 @@
+import Aperanton.ExactWilsonTemporalTraceBetweenDyadicBoxes4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonBetweenBoxes4D.fixed_time
+#print axioms Aperanton.WilsonBetweenBoxes4D.fixed_time_excited
+#print axioms Aperanton.WilsonBetweenBoxes4D.CubeBound
+#print axioms Aperanton.WilsonBetweenBoxes4D.all_sizes
+#print axioms Aperanton.WilsonBetweenBoxes4D.first_interval

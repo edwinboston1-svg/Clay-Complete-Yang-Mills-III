@@ -1,0 +1,8 @@
+root 1536, HaarIdentityOfTheCentredStapledKernel4D, bolstered: the root build of 2026-12-19 17:10:32 at HEAD 9f25b76af9 with the new text of the module
+CB_RC=0
+36864:✔ [10019/10835] Built Aperanton.HaarIdentityOfTheCentredStapledKernel4D (23s)
+37105:✔ [10834/10835] Built Aperanton (21s)
+37106:Build completed successfully (10835 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 4 statements asked, 4 on axioms (every set inside [propext, Classical.choice, Quot.sound]), 0 on none

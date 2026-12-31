@@ -1,0 +1,50 @@
+the set 1214dc: the root build of 2026-12-15 16:11:19 at HEAD b2dbcd21c5 plus the modules and their root lines
+CB_RC=0
+37057:✔ [10653/10654] Built Aperanton (19s)
+37058:Build completed successfully (10654 jobs).
+error lines in the build: 0
+root 1347, BalabanBlockPropagatorCoercivity4D: 72:ℹ [9081/10654] Built Aperanton.BalabanBlockPropagatorCoercivity4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 16 questions, 16 answers, 16 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1348, BalabanShermanMorrisonAndTomboulisDecimation4D: 71:✔ [9076/10654] Built Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D (159s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 16 questions, 16 answers, 16 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1349, LogBlock: 37046:✔ [10544/10654] Built Aperanton.LogBlock (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1350, WilsonBlock: 37047:✔ [10579/10654] Built Aperanton.WilsonBlock (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1351, WilsonRemainder: 37048:✔ [10584/10654] Built Aperanton.WilsonRemainder (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1352, WilsonTilt: 37049:✔ [10619/10654] Built Aperanton.WilsonTilt (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1353, WilsonInduction: 37050:✔ [10645/10654] Built Aperanton.WilsonInduction (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1354, WilsonAccuracy: 37052:✔ [10648/10654] Built Aperanton.WilsonAccuracy (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1355, WilsonTrace: 36955:✔ [10089/10654] Built Aperanton.WilsonTrace (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1356, SignedContact: 66:✔ [9070/10654] Built Aperanton.SignedContact (114s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 2 questions, 2 answers, 2 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1357, SignedTwoLoop: 37051:✔ [10647/10654] Built Aperanton.SignedTwoLoop (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1358, SignedArea: 37053:✔ [10649/10654] Built Aperanton.SignedArea (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1359, SignedUniform: 37054:✔ [10650/10654] Built Aperanton.SignedUniform (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1360, SignedDensity: 37055:✔ [10651/10654] Built Aperanton.SignedDensity (17s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1361, SignedWindow: 37056:✔ [10652/10654] Built Aperanton.SignedWindow (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,7 @@
+the set 1224ic: the build of the module of 2026-12-26 20:25:27 at HEAD e89add39fd; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D)
+18182:✔ [10506/10506] Built Aperanton.MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D (54s)
+18183:Build completed successfully (10506 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2873 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224ic.out)
+MarginalNumbersOfTwoPotentialsJoinedByABoundedFieldAgreeUpToASmallPart4D: probe LEAN_RC=0, 185 questions, 185 answers, 184 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

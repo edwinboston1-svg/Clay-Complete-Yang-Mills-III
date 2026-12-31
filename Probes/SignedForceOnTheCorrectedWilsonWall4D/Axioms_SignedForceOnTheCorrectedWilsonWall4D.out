@@ -1,0 +1,6 @@
+'Aperanton.SignedForceOnTheCorrectedWilsonWall4D.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedForceOnTheCorrectedWilsonWall4D.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedForceOnTheCorrectedWilsonWall4D.corrected_wilson_currents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

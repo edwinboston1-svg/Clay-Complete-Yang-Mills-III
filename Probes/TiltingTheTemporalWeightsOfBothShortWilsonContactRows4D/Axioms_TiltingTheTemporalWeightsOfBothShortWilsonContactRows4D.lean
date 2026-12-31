@@ -1,0 +1,7 @@
+import Aperanton.TiltingTheTemporalWeightsOfBothShortWilsonContactRows4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.Rooted.comparison_nn
+#print axioms Aperanton.WilsonHaarContraction4D.Rooted.compare_weights
+#print axioms Aperanton.WilsonHaarContraction4D.Rooted.comparison_positive
+#print axioms Aperanton.WilsonHaarContraction4D.Rooted.kernel_positive
+#print axioms Aperanton.WilsonHaarContraction4D.Rooted.short_diagonal

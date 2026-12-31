@@ -1,0 +1,4 @@
+import Aperanton.AnEighthMomentForFourPrivateLinksOfAWilsonWalk4D
+#print axioms Aperanton.WilsonHaarContraction4D.FourthPrivate.eighth
+#print axioms Aperanton.WilsonHaarContraction4D.FourthPrivate.product_four
+#print axioms Aperanton.WilsonHaarContraction4D.FourthPrivate.walk_price

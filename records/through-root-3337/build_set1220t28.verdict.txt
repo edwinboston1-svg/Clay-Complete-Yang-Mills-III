@@ -1,0 +1,8 @@
+the set 1220t28: the root build of 2026-12-20 09:55:42 at HEAD 849801f84b plus the module and its root line
+CB_RC=0
+37105:✔ [10996/10997] Built Aperanton (28s)
+37106:Build completed successfully (10997 jobs).
+error lines in the build: 0
+root 1704, RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D: 37104:✔ [10995/10997] Built Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D (43s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 26 questions, 26 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

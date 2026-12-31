@@ -1,0 +1,24 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ExteriorMeanJensenOntoAnyLadderLinkSet4D/Forged_ExteriorMeanJensenOntoAnyLadderLinkSet4D.lean:46:2: error: Type mismatch
+  ymExpect4D_weight_mul_exp_exteriorMean_le_iterTowerExpect4D_trajCondExpect G hs aSeq β₀ Nc r P P_top hgeo hψ hb hχ hχ0
+    hb_ext hχ_ext hlaw a c
+has type
+  (ymExpect4D G s β₀ (scaleBox4D (r + 1) Nc) fun U => χ U * Real.exp (a * (b U - c))) ≤
+    iterTowerExpect4D G s aSeq β₀ Nc (r + 1) fun tr =>
+      χ (towerTopConfig (r + 1) tr) *
+        Real.exp
+          (a *
+            (trajCondExpect G s aSeq β₀ Nc (r + 1) P
+                (fun ω' => ψ (trajTopConfig ((towerToTrajHomeomorph G Nc (r + 1)) tr).1 ω'))
+                ((towerToTrajHomeomorph G Nc (r + 1)) tr).1 ((towerToTrajHomeomorph G Nc (r + 1)) tr).2 -
+              c))
+but is expected to have type
+  (ymExpect4D G s β₀ (scaleBox4D (r + 1) Nc) fun U => χ U * Real.exp (a * (b U - c))) ≤
+    iterTowerExpect4D G s aSeq β₀ Nc (r + 1) fun tr =>
+      χ (towerTopConfig (r + 1) tr) *
+        Real.exp
+          (-a *
+            (trajCondExpect G s aSeq β₀ Nc (r + 1) P
+                (fun ω' => ψ (trajTopConfig ((towerToTrajHomeomorph G Nc (r + 1)) tr).1 ω'))
+                ((towerToTrajHomeomorph G Nc (r + 1)) tr).1 ((towerToTrajHomeomorph G Nc (r + 1)) tr).2 -
+              c))
+LEAN_RC=1

@@ -1,0 +1,18 @@
+'Aperanton.WeightedMoveCurvature4D.continuous_moveCurv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.weightedMove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.weightedMove_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.zoomLog_osc_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.tailWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.tailWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.tailWeight_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.tailWeight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.PaidTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.paidTail_of_osc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.wilson_paidTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.wilson_weightedMove_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.every_side_of_small_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.levelDefect_small_setting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightedMoveCurvature4D.weightedMove_sum_from_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

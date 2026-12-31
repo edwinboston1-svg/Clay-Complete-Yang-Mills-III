@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D/PinnedVortexStiffnessCramerRaoAndTwoWallFlux4DForged2.lean:37:25: error: Application type mismatch: The argument
+  h_wrong_dir
+has type
+  ∀ t ∈ Set.Icc 0 T_end, wilsonPartition4D SU2Group (charPlaq SU2Group su2FundRep) β N ≤ pathPartition4D SU2Group N S t
+but is expected to have type
+  ∀ t ∈ Set.Icc 0 T_end, pathPartition4D SU2Group N S t ≤ wilsonPartition4D SU2Group (charPlaq SU2Group su2FundRep) β N
+in the application
+  (pinned_mean_current_integral_bound_54_3 SU2Group (charPlaq SU2Group su2FundRep) β N hS0 hS hS' hdS hT).right
+    h_wrong_dir
+LEAN_RC=1

@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.JointScreen.crossed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.JointScreen.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.JointScreen.unpaid_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]

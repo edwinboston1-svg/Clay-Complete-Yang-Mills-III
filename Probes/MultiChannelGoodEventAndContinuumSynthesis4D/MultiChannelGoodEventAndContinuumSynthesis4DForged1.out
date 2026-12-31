@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelGoodEventAndContinuumSynthesis4D/MultiChannelGoodEventAndContinuumSynthesis4DForged1.lean:276:47: error: Application type mismatch: The argument
+  hG_bad
+has type
+  ∀ (m : ℕ) {δ : ℝ}, 0 < δ → (G_good m δ).Nonempty
+but is expected to have type
+  ∀ (m : ℕ) {δ : ℝ}, 0 < δ → MeasurableSet (G_good m δ)
+in the application
+  @goodEvent_cover_to_quotient_schwinger_and_shell_growth SU2Group SU2Group inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance inferInstance inferInstance 2 2 F2 (MonoidHom.id SU2Group)
+    inferInstance su2IsCompactConnectedSimpleLieGroup F2 1 one_pos 2 inferInstance
+    (2 * oneLoopBetaSlope4D SU2Group su2IsCompactConnectedSimpleLieGroup) le_rfl (fun x => 0) hδ_lo tendsto_const_nhds
+    id tendsto_id id strictMono_id C₀ hC₀ S hlaws hconv_G ho4 hreal C_OS q_OS hEuclid Δ hgap hSchw1_zero hUrs c_AF hc_AF
+    hLat_af_ν₀ P_full β_sc r_loc_sc r_max_sc hr_le_max hr_sc_zero κ hκ c_amp C_dip B_ψ hCdip hBψ ψ_sc hψ_cont hψ_shift
+    hψ_loc hψ_bdd G_good hG_bad
+LEAN_RC=1

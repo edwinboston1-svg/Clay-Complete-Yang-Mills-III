@@ -1,0 +1,8 @@
+the set 1221t150: the root build of 2026-12-20 20:39:43 at HEAD 42ce086c05 plus the module and its root line
+CB_RC=0
+37105:✔ [11164/11165] Built Aperanton (17s)
+37106:Build completed successfully (11165 jobs).
+error lines in the build: 0
+root 1872, TheRelativePhaseBetweenTwoRetainedWilsonFieldsAtComplexCoupling4D: 37104:✔ [11163/11165] Built Aperanton.TheRelativePhaseBetweenTwoRetainedWilsonFieldsAtComplexCoupling4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 32 questions, 32 answers, 32 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

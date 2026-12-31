@@ -1,0 +1,8 @@
+root 1161, ScaleIdentityOfTwoLoopLawsAlongASequenceOfSpacings4D: the root build of 2026-12-10 21:38:10 at HEAD bdd0dfd21a plus the module and its root line
+CB_RC=0
+37140:✔ [10452/10454] Built Aperanton.ScaleIdentityOfTwoLoopLawsAlongASequenceOfSpacings4D (16s)
+37141:✔ [10453/10454] Built Aperanton (16s)
+37142:Build completed successfully (10454 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 3 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.WindPrediction.run_ct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindPrediction.adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindPrediction.prediction_sq' depends on axioms: [propext, Classical.choice, Quot.sound]

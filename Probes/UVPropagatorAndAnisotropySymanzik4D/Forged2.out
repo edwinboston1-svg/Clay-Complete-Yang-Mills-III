@@ -1,0 +1,28 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVPropagatorAndAnisotropySymanzik4D/Forged2.lean:62:2: error: Type mismatch
+  (symanzik_dim6_rotational_defect_bound su2IsCompactConnectedSimpleLieGroup.carrier hℓ K β_lat c_R Q F_s hiso₁
+      hiso₂).left
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    have a_m := twoLoopSpacing ℓ_conf M₀ m;
+    have φ_m :=
+      rescaledCubeField su2IsCompactConnectedSimpleLieGroup.carrier
+        (canonicalCubeScale c_R (twoLoopSpacing ℓ_conf M₀) m) (β_lat m) (cube4 (twoLoopTorusSide M₀ K m));
+    ‖(latticeSchwinger su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq (β_lat m)
+              (cube4 (twoLoopTorusSide M₀ K m)) a_m φ_m k)
+            ((schwartzO4N k Q) ↑F_s) -
+          (latticeSchwinger su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq (β_lat m)
+              (cube4 (twoLoopTorusSide M₀ K m)) a_m φ_m k)
+            ↑F_s‖ ≤
+      (C₁ + C₂) * a_m ^ 2 * (1 + |Real.log a_m|) ^ p_k
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    let L := su2IsCompactConnectedSimpleLieGroup;
+    let a_m := twoLoopSpacing ℓ_conf M₀ m;
+    let φ_m :=
+      rescaledCubeField L.carrier (canonicalCubeScale c_R (twoLoopSpacing ℓ_conf M₀) m) (β_lat m)
+        (cube4 (twoLoopTorusSide M₀ K m));
+    ‖(latticeSchwinger L.carrier.wilsonPlaq (β_lat m) (cube4 (twoLoopTorusSide M₀ K m)) a_m φ_m k)
+            ((schwartzO4N k Q) ↑F_s) -
+          (latticeSchwinger L.carrier.wilsonPlaq (β_lat m) (cube4 (twoLoopTorusSide M₀ K m)) a_m φ_m k) ↑F_s‖ ≤
+      (C₁ + C₂) * a_m ^ 3 * (1 + |Real.log a_m|) ^ p_k
+LEAN_RC=1

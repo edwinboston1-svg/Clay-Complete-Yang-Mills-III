@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReverseMartingaleShellMGF4D/ReverseMartingaleShellMGF4DForged4.lean:38:27: error: Application type mismatch: The argument
+  hcov_bad
+has type
+  M ≤ R + R + n + 4
+but is expected to have type
+  M ≤ R + R + n
+in the application
+  @annulusCondCentred_eq_all_shells SU2Group inferInstance inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance (charPlaq SU2Group su2FundRep) (continuous_charPlaq SU2Group su2FundRep) 0
+    M R n inferInstance hR hcov_bad
+LEAN_RC=1

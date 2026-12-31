@@ -1,0 +1,44 @@
+import Aperanton.PartitionFunctionOfSU2OnTheTorusOfSideFourFromBelow4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.sq_integral_le
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.pow_four_le
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.form_sub_sum_eq
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.integral_pos_cont
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.shift_ne
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.squareWalk
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.squareWalk_links
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.walkVal_squareWalk
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.chained_squareWalk
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.nodup_squareWalk
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.squareWalk_diff
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.liveLinks
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.liveSquares
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.continuous_timeW
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.stepWeight_timeW
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.integral_stepKernel_mul_walk
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.integral_stepKernel
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.sqFun
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.sqVal
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.form_ge
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.liveZ_eq_chain
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.plaqPartition_one
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.liveW_inl_dead
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.spaceW_erase
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.liveZ_eq_slice
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.prod_update_mul
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.integral_plaquette_eq_slice
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.liveZ_step
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.card_liveSquares
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.liveZ_of_perm
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.liveZ_eq_one
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.sideA
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.sideB
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.sideC
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.instNeZeroSideA
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.instNeZeroSideB
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.instNeZeroSideC
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.liveZ_four_ge
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.liveZ_univ
+#print axioms Aperanton.TorusOfSideFourFromBelow4D.wilsonPartition4D_four_ge

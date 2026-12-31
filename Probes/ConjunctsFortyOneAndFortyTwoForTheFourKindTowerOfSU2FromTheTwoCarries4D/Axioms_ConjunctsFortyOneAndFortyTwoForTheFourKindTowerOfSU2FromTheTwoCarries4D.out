@@ -1,0 +1,6 @@
+'Aperanton.FourKindTowerPseudoscalarAndStressFloors4D.idcRawField_withCurvatureRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourKindTowerPseudoscalarAndStressFloors4D.su2_fourKindTower_floors_of_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

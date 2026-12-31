@@ -1,0 +1,47 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HandEntry20261209/Forged10_CornerFirstDifferenceWithoutTheComparisonWords.lean:39:2: error: Type mismatch
+  htrue
+has type
+  frobNorm
+      (R.ρ (plaquetteHolonomy4D (transMove hNf σ₀ W U) (blockSite4D X ξ, pq)) -
+        R.ρ (plaquetteHolonomy4D U (blockSite4D X ξ, pq))) ≤
+    frobNorm (R.ρ (plaquetteHolonomy4D (V * W) (X, pq)) - R.ρ (plaquetteHolonomy4D V (X, pq))) +
+            2 * frobNorm (R.ρ (W (X, (↑pq).1)) - 1) *
+              frobNorm
+                (R.ρ
+                    ((V (X, (↑pq).1))⁻¹ *
+                      (c * U (blockSite4D X ξ, (↑pq).1) *
+                        (farTrans σ₀ U (X, (↑pq).1) (Function.update ξ (↑pq).1 false))⁻¹)) -
+                  1) +
+          2 * frobNorm (R.ρ (W (shiftSite4D X (↑pq).1, (↑pq).2)) - 1) *
+            frobNorm
+              (R.ρ
+                  ((V (X, (↑pq).1) * V (shiftSite4D X (↑pq).1, (↑pq).2))⁻¹ *
+                    (c * U (blockSite4D X ξ, (↑pq).1) *
+                        U (blockSite4D (shiftSite4D X (↑pq).1) (Function.update ξ (↑pq).1 false), (↑pq).2) *
+                      (farTrans σ₀ U (shiftSite4D X (↑pq).1, (↑pq).2)
+                          (Function.update (Function.update ξ (↑pq).1 false) (↑pq).2 false))⁻¹)) -
+                1) +
+        2 * frobNorm (R.ρ (W (shiftSite4D X (↑pq).2, (↑pq).1)) - 1) *
+          frobNorm
+            (R.ρ
+                ((V (X, (↑pq).1) * V (shiftSite4D X (↑pq).1, (↑pq).2))⁻¹ *
+                  (c * U (blockSite4D X ξ, (↑pq).1) *
+                      U (blockSite4D (shiftSite4D X (↑pq).1) (Function.update ξ (↑pq).1 false), (↑pq).2) *
+                    (farTrans σ₀ U (shiftSite4D X (↑pq).2, (↑pq).1)
+                        (Function.update (Function.update ξ (↑pq).2 false) (↑pq).1 false))⁻¹)) -
+              1) +
+      2 * frobNorm (R.ρ (W (X, (↑pq).2)) - 1) *
+        frobNorm
+          (R.ρ
+              ((V (X, (↑pq).1) * V (shiftSite4D X (↑pq).1, (↑pq).2) * (V (shiftSite4D X (↑pq).2, (↑pq).1))⁻¹)⁻¹ *
+                (c * U (blockSite4D X ξ, (↑pq).1) *
+                      U (blockSite4D (shiftSite4D X (↑pq).1) (Function.update ξ (↑pq).1 false), (↑pq).2) *
+                    (U (blockSite4D (shiftSite4D X (↑pq).2) (Function.update ξ (↑pq).2 false), (↑pq).1))⁻¹ *
+                  (farTrans σ₀ U (X, (↑pq).2) (Function.update ξ (↑pq).2 false))⁻¹)) -
+            1)
+but is expected to have type
+  frobNorm
+      (R.ρ (plaquetteHolonomy4D (transMove hNf σ₀ W U) (blockSite4D X ξ, pq)) -
+        R.ρ (plaquetteHolonomy4D U (blockSite4D X ξ, pq))) ≤
+    frobNorm (R.ρ (plaquetteHolonomy4D (V * W) (X, pq)) - R.ρ (plaquetteHolonomy4D V (X, pq)))
+LEAN_RC=1

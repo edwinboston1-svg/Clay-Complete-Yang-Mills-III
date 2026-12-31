@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LayerChainLinearPathCouplingAndBoundedPickup4D/Forged_LayerChainLinearPathCouplingAndBoundedPickup4D.lean:39:2: error: Type mismatch
+  boxProbExpect_bounded_pickup_behind_chain hlt hκ hℓ hlam hB₀ hh hhb hh_lip N hAc hX hCC hJ hG hGb
+has type
+  |boxProbExpect (D (N + 1)) a b (fun y => J y + layeredExteriorV D a b A (linPath B₀ h) (N + 1) 1 y) G -
+        boxProbExpect (D (N + 1)) a b (fun y => J y + layeredExteriorV D a b A (linPath B₀ h) (N + 1) 0 y) G| ≤
+    2 * BG * (Real.exp (2 * (chainSlopeConst κ ℓ lam N * (√↑(D (N + 1)) * (b - a)))) - 1)
+but is expected to have type
+  |boxProbExpect (D (N + 1)) a b (fun y => J y + layeredExteriorV D a b A (linPath B₀ h) (N + 1) 1 y) G -
+        boxProbExpect (D (N + 1)) a b (fun y => J y + layeredExteriorV D a b A (linPath B₀ h) (N + 1) 0 y) G| ≤
+    2 * BG * (Real.exp (chainSlopeConst κ ℓ lam N * (√↑(D (N + 1)) * (b - a))) - 1)
+LEAN_RC=1

@@ -1,0 +1,6 @@
+'Aperanton.CentredReadingIsTheDerivativeProbe.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeProbe.ka2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeProbe.ka5' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

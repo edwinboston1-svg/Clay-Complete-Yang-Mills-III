@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AdditiveSlackTraceRungAndChiSqMutual4D/AdditiveSlackTraceRungAndChiSqMutual4DForged2.lean:40:46: error: Application type mismatch: The argument
+  hη_bent
+has type
+  η_same ≤ 1
+but is expected to have type
+  η_same ≤ 7 / 100
+in the application
+  swapDefect4D_rung_of_sameTime_trace_slack SU2Group R hβ hβ' N hA hη_bent
+LEAN_RC=1

@@ -1,0 +1,20 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RegionalChartIntegralAtFixedExterior4D/Forged_RegionalChartIntegralAtFixedExterior4D.lean:56:2: error: Type mismatch
+  regTreeGaugeCondExpect_chartEvent_eq_boxWeight_mul_boxProbExpect L hNf Λ a β W_bg_Λ hr_pos hr_lt W_out V hΨ
+has type
+  regTreeGaugeCondExpect G hNf Λ L.carrier.wilsonPlaq a β
+      ((regNonTreeChartEvent4D L hNf Λ W_bg_Λ r_sf).indicator fun U => Ψ fun e => (carrierOnto L) (U e)) V W_out =
+    regChartBoxWeight L hNf Λ a β W_bg_Λ r_sf V W_out *
+      boxProbExpect (regBlockFibreDim L hNf Λ) (-r_sf) r_sf (regStapledChartNegLogDensity L hNf Λ a β W_bg_Λ W_out V)
+        fun x_Λ =>
+        Ψ
+          (blockFibreGroupField L Nc Nf (nonTreeBgToGroupField L (patchNonTree hNf Λ W_bg_Λ W_out))
+            (embedRegChartVec L hNf Λ x_Λ))
+but is expected to have type
+  regTreeGaugeCondExpect G hNf Λ L.carrier.wilsonPlaq a β
+      ((regNonTreeChartEvent4D L hNf Λ W_bg_Λ r_sf).indicator fun U => Ψ fun e => (carrierOnto L) (U e)) V W_out =
+    boxProbExpect (regBlockFibreDim L hNf Λ) (-r_sf) r_sf (regStapledChartNegLogDensity L hNf Λ a β W_bg_Λ W_out V)
+      fun x_Λ =>
+      Ψ
+        (blockFibreGroupField L Nc Nf (nonTreeBgToGroupField L (patchNonTree hNf Λ W_bg_Λ W_out))
+          (embedRegChartVec L hNf Λ x_Λ))
+LEAN_RC=1

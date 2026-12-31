@@ -1,0 +1,8 @@
+root 1261, AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D, bolstered: the root build of 2026-12-12 10:39:50 at HEAD e1b80f290e with the new text of the module
+CB_RC=0
+37140:✔ [10553/10555] Built Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D (35s)
+37141:✔ [10554/10555] Built Aperanton (23s)
+37142:Build completed successfully (10555 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 266 statements asked, 266 on axioms (every set inside [propext, Classical.choice, Quot.sound]), 0 on none

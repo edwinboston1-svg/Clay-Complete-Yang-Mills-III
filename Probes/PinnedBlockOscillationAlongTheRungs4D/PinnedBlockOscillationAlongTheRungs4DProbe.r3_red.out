@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/exothen2/unify/rak/PinnedBlockOscillationAlongTheRungs4DProbe.lean:1:0: error: unknown module prefix 'PinnedBlockOscillationAlongTheRungs4D'
+
+No directory 'PinnedBlockOscillationAlongTheRungs4D' or file 'PinnedBlockOscillationAlongTheRungs4D.olean' in the search path entries:
+C:\Users\Edwin Boston\OneDrive\Desktop\III\LEAN\aperanton\.lake\packages\Cli\.lake\build\lib\lean
+C:\Users\Edwin Boston\OneDrive\Desktop\III\LEAN\aperanton\.lake\packages\batteries\.lake\build\lib\lean
+C:\Users\Edwin Boston\OneDrive\Desktop\III\LEAN\aperanton\.lake\packages\Qq\.lake\build\lib\lean
+C:\Users\Edwin Boston\OneDrive\Desktop\III\LEAN\aperanton\.lake\packages\aesop\.lake\build\lib\lean
+C:\Users\Edwin Boston\OneDrive\Desktop\III\LEAN\aperanton\.lake\packages\proofwidgets\.lake\build\lib\lean
+C:\Users\Edwin Boston\OneDrive\Desktop\III\LEAN\aperanton\.lake\packages\importGraph\.lake\build\lib\lean
+C:\Users\Edwin Boston\OneDrive\Desktop\III\LEAN\aperanton\.lake\packages\LeanSearchClient\.lake\build\lib\lean
+C:\Users\Edwin Boston\OneDrive\Desktop\III\LEAN\aperanton\.lake\packages\plausible\.lake\build\lib\lean
+C:\Users\Edwin Boston\OneDrive\Desktop\III\LEAN\aperanton\.lake\packages\mathlib\.lake\build\lib\lean
+C:\Users\Edwin Boston\OneDrive\Desktop\III\LEAN\aperanton\.lake\build\lib\lean
+c:\Users\Edwin Boston\.elan\toolchains\leanprover--lean4---v4.35.0\lib\lean
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/exothen2/unify/rak
+c:\Users\Edwin Boston\.elan\toolchains\leanprover--lean4---v4.35.0\lib\lean
+LEAN_RC=1

@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.OctagonCover.translates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OctagonCover.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OctagonCover.not_four' depends on axioms: [propext, Classical.choice, Quot.sound]

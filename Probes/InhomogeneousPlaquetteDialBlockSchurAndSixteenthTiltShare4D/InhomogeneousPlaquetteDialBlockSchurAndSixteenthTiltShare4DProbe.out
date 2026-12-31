@@ -1,0 +1,10 @@
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurProbe.kat1_descend_const_mass_and_fineOffset_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurProbe.kat2_inhom_schur_gauge_inv_floor_and_sixteenth_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurProbe.kat3_freeEnergy_const_pickup_sandwich_collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

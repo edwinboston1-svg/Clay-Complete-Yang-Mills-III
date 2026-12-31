@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClusteringAlongEveryAxisAtEveryStageOfAScheduleFromTheColdBoxOfTheStage4D/Forged_ClusteringAlongEveryAxisAtEveryStageOfAScheduleFromTheColdBoxOfTheStage4D.lean:48:2: error: Type mismatch
+  carrier_axis_slabSum_cluster_at_the_stage_sides C J b hbpos hM₀ hbase hstep k j N hlo hhi μ p hs₁ hs₂ dd g' hL hg' h₁
+    h₂
+has type
+  |(ymExpect4D G C.wilsonPlaq (b k) (cube4 (2 * N)) fun U => axisSlabObs μ F₁ U * axisSlabObs μ F₂ U) -
+        ymExpect4D G C.wilsonPlaq (b k) (cube4 (2 * N)) (axisSlabObs μ F₁) *
+          ymExpect4D G C.wilsonPlaq (b k) (cube4 (2 * N)) (axisSlabObs μ F₂)| ≤
+    W₁ * W₂ * ((1 / 2) ^ (↑(dd + 1) / (64 * ↑(stageSide J M₀ k))) + 3 / 10 * (1 / 2) ^ 2 ^ j)
+but is expected to have type
+  |(ymExpect4D G C.wilsonPlaq (b k) (cube4 (2 * N)) fun U => axisSlabObs μ F₁ U * axisSlabObs μ F₂ U) -
+        ymExpect4D G C.wilsonPlaq (b k) (cube4 (2 * N)) (axisSlabObs μ F₁) *
+          ymExpect4D G C.wilsonPlaq (b k) (cube4 (2 * N)) (axisSlabObs μ F₂)| ≤
+    W₁ * W₂ * ((1 / 2) ^ (↑(dd + 1) / (32 * ↑(stageSide J M₀ k))) + 3 / 10 * (1 / 2) ^ 2 ^ j)
+LEAN_RC=1

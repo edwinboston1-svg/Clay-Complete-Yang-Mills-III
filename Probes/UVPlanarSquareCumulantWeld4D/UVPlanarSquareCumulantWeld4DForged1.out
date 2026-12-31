@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVPlanarSquareCumulantWeld4D/UVPlanarSquareCumulantWeld4DForged1.lean:138:47: error: Application type mismatch: The argument
+  hcold_bad
+has type
+  ∀ (m : ℕ),
+    swapDefect4D G_sc F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc δβ_sc m) (dyadicConfBase M₀ m) ≤ 1 / 40
+but is expected to have type
+  ∀ (m : ℕ),
+    swapDefect4D G_sc F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc δβ_sc m) (dyadicConfBase M₀ m) ≤ 1 / 80
+in the application
+  unpacked_continuum_and_grounded_of_faithfulFormB_cover L_sc F_sc L hℓ hρ Δβ_1loop f_af_sc hβ_sc hβ_shift hδ_sc_lo
+    hδ_sc_zero hcold_bad
+LEAN_RC=1

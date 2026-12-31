@@ -1,0 +1,8 @@
+the set 1220wt54: the root build of 2026-12-20 02:56:59 at HEAD 95c33b98d9 plus the module and its root line
+CB_RC=0
+37105:✔ [10945/10946] Built Aperanton (21s)
+37106:Build completed successfully (10946 jobs).
+error lines in the build: 0
+root 1653, FirstAndSecondWilsonVerticesAsPhaseFunctionsOfSixVariables4D: 37104:✔ [10944/10946] Built Aperanton.FirstAndSecondWilsonVerticesAsPhaseFunctionsOfSixVariables4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

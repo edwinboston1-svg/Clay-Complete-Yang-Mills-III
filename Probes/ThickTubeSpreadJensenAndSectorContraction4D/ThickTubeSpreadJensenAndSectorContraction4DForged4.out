@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ThickTubeSpreadJensenAndSectorContraction4D/ThickTubeSpreadJensenAndSectorContraction4DForged4.lean:35:63: error: Application type mismatch: The argument
+  hy_bad
+has type
+  y ≤ 1 / 240
+but is expected to have type
+  y ≤ 1 / 281
+in the application
+  sun_neutralCold140_and_twistLeak281_contraction hn hβ L hy0 hy_bad
+LEAN_RC=1

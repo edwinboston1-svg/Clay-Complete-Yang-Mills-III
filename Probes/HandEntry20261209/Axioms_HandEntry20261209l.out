@@ -1,0 +1,58 @@
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.pinTo_apply_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.pinTo_apply_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.pinTo_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.pinTo_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.pinTo_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.pinTo_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.measurable_pinTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.measurable_update_config' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.weight_comp_pinTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.cond_comp_pinTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.integral_update_bounds_of_cond_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.cond_le_prod_mul_cond_of_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.pinned_integral_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.weight_point_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.abs_log_weight_div_integral_sub_sum_log_cond_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.cond_le_mul_cond_iterStapledBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.abs_log_ladderMarginalRatio_add_oneLinkTerm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.abs_marginalDefect_add_oneLinkTerms_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseMarginalChainRuleAndTotalMixedDependence4D.abs_swapDefect4D_sub_conditioned_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

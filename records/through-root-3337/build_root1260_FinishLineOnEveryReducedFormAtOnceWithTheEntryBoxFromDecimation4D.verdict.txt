@@ -1,0 +1,8 @@
+root 1260, FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D: the root build of 2026-12-12 03:17:16 at HEAD e923e61cc6 plus the module and its root line
+CB_RC=0
+37140:✔ [10551/10553] Built Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D (34s)
+37141:✔ [10552/10553] Built Aperanton (32s)
+37142:Build completed successfully (10553 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 13 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RoughCellSetJointBound4D/Forged_RoughCellSetJointBound4D.lean:27:2: error: Type mismatch
+  wilsonProb4D_roughCells_le n hN n' hn' hs hs_conj hs_inv hmax hW h1W hm hβ hε B hB cellP hcard hdisj
+has type
+  wilsonProb4D G s β N {U | ∀ x ∈ B, ∃ p ∈ cellP x, δ ≤ s 1 - s (plaquetteHolonomy4D U p)} ≤
+    ↑c ^ B.card * (((probHaar G) W).toReal⁻¹ ^ 16 * Real.exp (-(β * δ / 4))) ^ ((B.card + 23) / 24)
+but is expected to have type
+  wilsonProb4D G s β N {U | ∀ x ∈ B, ∃ p ∈ cellP x, δ ≤ s 1 - s (plaquetteHolonomy4D U p)} ≤
+    (((probHaar G) W).toReal⁻¹ ^ 16 * Real.exp (-(β * δ / 4))) ^ ((B.card + 23) / 24)
+LEAN_RC=1

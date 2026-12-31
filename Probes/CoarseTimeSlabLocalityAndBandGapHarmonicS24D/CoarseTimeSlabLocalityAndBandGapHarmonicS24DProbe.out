@@ -1,0 +1,53 @@
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.fwdTransPath_congr_of_eta_zero_false' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.fwdTransPath_congr_of_two_times' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.stapledLinkAct_spatial_slab_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.stapledLinkKer_spatial_slab_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.stapledLinkAct_temporal_slab_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.stapledLinkKer_temporal_slab_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.coarseTimeSlabKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.stapledBlockKer_eq_prod_coarseTimeSlabs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.unfiltered_eta_zero_true_reads_next_slab_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.log_one_add_excitedNormSum_le_tracePowDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.nearDegenerate_mode_refutes_cold_tracePowDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.gramSlice_cold_excited_gap_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.gramSliceOneSidedRates_of_cold_additive_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.HarmonicLadderLogRatesHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS24D.oneColdBox_S2_of_harmonicLadder_logRates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS2Probe.probe_su2_coarseTimeSlabs_and_foil1A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS2Probe.probe_su2_cold_gap_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseTimeSlabLocalityAndBandGapHarmonicS2Probe.probe_su2_harmonicLadder_S2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

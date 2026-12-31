@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/VarianceUnderAGeneralMidpointModulusAndFormLowerSideOfStiffness4D/Forged_VarianceUnderAGeneralMidpointModulusAndFormLowerSideOfStiffness4D.lean:24:2: error: Type mismatch
+  htrue
+has type
+  (boxProbExpect D a b W fun x => f x ^ 2) - boxProbExpect D a b W f ^ 2 ≤ L ^ 2
+but is expected to have type
+  (boxProbExpect D a b W fun x => f x ^ 2) - boxProbExpect D a b W f ^ 2 ≤ L ^ 2 / 2
+LEAN_RC=1

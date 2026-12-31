@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CombGaugeBandSlopeAndAsymmetricWindingUNB4D/CombGaugeBandSlopeAndAsymmetricWindingUNB4DForged4.lean:51:60: error: Application type mismatch: The argument
+  hm_forged
+has type
+  L / 2 ≤ L
+but is expected to have type
+  L / 2 + m ≤ L
+in the application
+  @cutOpened_midPatch_and_combNonTree_expect_eq SU2Group su2Subgroup.toGroup instTopologicalSpaceSubtype
+    (Subgroup.instIsTopologicalGroupSubtypeMem su2Subgroup) instCompactSpaceSU2Group instT2SpaceSubtype
+    instSecondCountableSU2Group instMeasurableSpaceSU2Group instBorelSpaceSU2Group L m inst✝ hm hm_forged
+LEAN_RC=1

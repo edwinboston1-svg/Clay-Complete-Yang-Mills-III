@@ -1,0 +1,23 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StepAndExitUnboundedCold4D/StepAndExitUnboundedCold4DForged2.lean:47:7: error: Type mismatch
+  hSbad
+has type
+  β_target < ?m.85 →
+    ∀ (T : GeneralRangeCoupledExitTheory G d F r₀ B_Φ M₀),
+      T.β_bare = ?m.85 →
+        InGeneralRangeCoupledExitTube G F r₀ B_Φ β_floor ?m.85 C_rect T →
+          β_target < T.β_eff →
+            ∃ T',
+              T'.β_bare = ?m.85 ∧
+                T'.sharpnesses.length = T.sharpnesses.length + 1 ∧
+                  InGeneralRangeCoupledExitTube G F r₀ B_Φ β_floor ?m.85 C_rect T' ∧ c_lo / 2 ≤ T.β_eff - T'.β_eff
+but is expected to have type
+  β_target < β_bare✝ →
+    ∀ (T : GeneralRangeCoupledExitTheory G d F r₀ B_Φ M₀),
+      T.β_bare = β_bare✝ →
+        InGeneralRangeCoupledExitTube G F r₀ B_Φ β_floor β_bare✝ C_rect T →
+          β_target < T.β_eff →
+            ∃ T',
+              T'.β_bare = β_bare✝ ∧
+                T'.sharpnesses.length = T.sharpnesses.length + 1 ∧
+                  InGeneralRangeCoupledExitTube G F r₀ B_Φ β_floor β_bare✝ C_rect T' ∧ c_lo ≤ T.β_eff - T'.β_eff
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVPlanarSquareCumulantDischarge4D/Forged4.lean:25:2: error: Type mismatch
+  (nonAbelian_lieDim_ge_three_and_c_AF_ym_sharp L).right.left
+has type
+  9 / Real.pi ^ 4 ≤ c_AF_ym G L
+but is expected to have type
+  10 / Real.pi ^ 4 ≤ c_AF_ym G L
+LEAN_RC=1

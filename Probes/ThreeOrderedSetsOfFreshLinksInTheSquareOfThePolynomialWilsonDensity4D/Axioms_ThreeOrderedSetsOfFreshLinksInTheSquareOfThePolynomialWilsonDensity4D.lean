@@ -1,0 +1,3 @@
+import Aperanton.ThreeOrderedSetsOfFreshLinksInTheSquareOfThePolynomialWilsonDensity4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.ThreeSheets.spatial_square

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSubExpCompositeAndOrbitLaplacian4D/UVSubExpCompositeAndOrbitLaplacian4DForged1.lean:26:12: error: Application type mismatch: The argument
+  hα_bad
+has type
+  0 ≤ α
+but is expected to have type
+  0 < α
+in the application
+  hf1 hα_bad
+LEAN_RC=1

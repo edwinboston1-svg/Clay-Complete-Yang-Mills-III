@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SublevelSlopeOnFrequentSides4D/SublevelSlopeOnFrequentSides4DForged1.lean:29:46: error: Application type mismatch: The argument
+  hfreq
+has type
+  ∃ᶠ (k : ℕ) in atTop,
+    ∀ (β : ℝ),
+      lastColdOf G L (2 ^ k * M) ≤ β →
+        swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 80 → defectSlope L.carrier.wilsonPlaq β (2 ^ k * M) ≤ c
+but is expected to have type
+  ∃ᶠ (k : ℕ) in atTop,
+    ∀ (β : ℝ),
+      lastColdOf G L (2 ^ k * M) ≤ β →
+        swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 75 → defectSlope L.carrier.wilsonPlaq β (2 ^ k * M) ≤ c
+in the application
+  unboundedCold_of_slope_frequently G L hM hc hfreq
+LEAN_RC=1

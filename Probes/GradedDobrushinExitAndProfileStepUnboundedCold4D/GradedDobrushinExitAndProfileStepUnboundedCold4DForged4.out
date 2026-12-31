@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GradedDobrushinExitAndProfileStepUnboundedCold4D/GradedDobrushinExitAndProfileStepUnboundedCold4DForged4.lean:40:47: error: Application type mismatch: The argument
+  hbad
+has type
+  InGeneralRangeCoupledExitTube G F r₀ B_Φ β_floor (β_target + 1) C_rect T
+but is expected to have type
+  InGeneralRangeCoupledExitTube G F r₀ B_Φ β_floor β_target C_rect T
+in the application
+  h.right.right M₀ hM T hbad
+LEAN_RC=1

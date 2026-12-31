@@ -1,0 +1,46 @@
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.hasDerivAt_wirePathForce_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.stapledLinkKer_haar_force_identity_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.stapledLinkKer_haar_basis_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.stapledLinkDeficit_haar_zero_sharpness_eq_repDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.sum_wirePathForce_sq_le_two_mul_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.stapledLinkKer_stapledLinkDeficit_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.foil_unsubtracted_bessel_exceeds_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.weighted_stapledBlockKer_marginal_link_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.coarseSliceExpect_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.weighted_joint_stapledLinkDeficit_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.hasDerivAt_sliceLinkHessianTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.sliceLinkHessianTrace_le_sub_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.expected_sliceLinkHessianTrace_softening_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.sum_canonicalLieBasis_weighted_second_variation_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.oneColdBox_S2_of_softTailTopWindow_pinnedMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,49 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KovacsTomboulisCosetTwistIdentity4D/KovacsTomboulisCosetTwistIdentity4DForged4.lean:39:79: error: Application type mismatch: The argument
+  h_bad
+has type
+  ∀ (B : ℝ),
+    ∃ β,
+      B ≤ β ∧
+        0 ≤ β ∧
+          ∃ L ε y,
+            0 ≤ y ∧
+              y < 1 ∧
+                ε - 2 * Real.log (1 - y) ≤ 10 ∧
+                  SectorCold (secH SU2Group su2FundRep β (L + 1) su2Twist) (secF SU2Group su2FundRep β (L + 1) su2Twist)
+                      0 ε ∧
+                    ∀ (a : SU2Twists),
+                      ∃ χ c,
+                        Continuous χ ∧
+                          (∀ (U : Link4D (boxHalf4D (L + 1)) → SU2Group), 0 ≤ χ U) ∧
+                            (∀ (U : Link4D (boxHalf4D (L + 1)) → SU2Group), χ U ≤ 1) ∧
+                              1 - y ≤ c * ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β (boxHalf4D (L + 1)) χ ∧
+                                ∀ (U : Link4D (boxHalf4D (L + 1)) → SU2Group),
+                                  χ U * c ≤
+                                    χ U *
+                                      cosetTwistRatio SU2Group ⊥ (charPlaq SU2Group su2FundRep) β
+                                        (timeTwist 0 (su2Twist a)) U
+but is expected to have type
+  ∀ (B : ℝ),
+    ∃ β,
+      B ≤ β ∧
+        0 ≤ β ∧
+          ∃ L ε y,
+            0 ≤ y ∧
+              y < 1 ∧
+                ε - 2 * Real.log (1 - y) ≤ 1 / 80 ∧
+                  SectorCold (secH SU2Group su2FundRep β (L + 1) su2Twist) (secF SU2Group su2FundRep β (L + 1) su2Twist)
+                      0 ε ∧
+                    ∀ (a : SU2Twists),
+                      ∃ χ c,
+                        Continuous χ ∧
+                          (∀ (U : Link4D (boxHalf4D (L + 1)) → SU2Group), 0 ≤ χ U) ∧
+                            (∀ (U : Link4D (boxHalf4D (L + 1)) → SU2Group), χ U ≤ 1) ∧
+                              1 - y ≤ c * ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β (boxHalf4D (L + 1)) χ ∧
+                                ∀ (U : Link4D (boxHalf4D (L + 1)) → SU2Group),
+                                  χ U * c ≤
+                                    χ U *
+                                      cosetTwistRatio SU2Group ⊥ (charPlaq SU2Group su2FundRep) β
+                                        (timeTwist 0 (su2Twist a)) U
+in the application
+  su2_unboundedCold_of_neutralCold_and_cosetTwistRatio ⊥ h_bad
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NonTrivialCenterBridgeCollarAndDuhamelMatch4D/NonTrivialCenterBridgeCollarAndDuhamelMatch4DForged4.lean:54:41: error: Application type mismatch: The argument
+  hβ_sc
+has type
+  β_sc = β_G + Δβ_1loop
+but is expected to have type
+  β_sc = killingCouplingRatio F_sc L * β_G + Δβ_1loop
+in the application
+  bridgeIIPlaqActionDiff_smallField_and_quartic_laws F_sc L π_G π hπ_cont hπ_surj hker_fin hcompat hβ hα hβ_sc
+LEAN_RC=1

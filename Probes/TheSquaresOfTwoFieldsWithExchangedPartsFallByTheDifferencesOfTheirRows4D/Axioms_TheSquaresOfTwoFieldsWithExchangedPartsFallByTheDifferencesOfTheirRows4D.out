@@ -1,0 +1,76 @@
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.MixedAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.mixed_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.norm_mix_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.norm_mix_le'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.first_mix_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.second_mix_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.cross_mix_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.norm_seven_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.mixed_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.mixed_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.pointAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.norm_map_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.mixed_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.mixed_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.sq_mixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.MixedWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.norm_quat4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.wordLaw_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.mixed_letter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.exchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.Parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.parts_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.rows_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.boxSquares_exchanged_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaresOfTwoFieldsWithExchangedPartsFallByTheDifferencesOfTheirRows4D.boxSquares_exchanged_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,166 @@
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.sideForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.sideForm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.sideForm_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.sq_inner_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.sideForm_self_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.sideForm_self_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.abs_sideForm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.abs_sideForm_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.abs_norm_expand_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.linMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.meanSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.meanSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.linMean_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.linMean_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.linMean_thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.norm_linMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.sq_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.cross_noise_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.between_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.between_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.between_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.wordOf_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.sum_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.letter_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.turnBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.norm_turnBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.lineTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.norm_lineTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.lineExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.lineLet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.letter_lineLet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.framedLine_eq_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.turnBy_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.turnBy_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.turnBy_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.cross_turnBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.lineMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.lineExp_wide_thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.lineExp_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.sum_norm_lineExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.flatLine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.flatMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.lineLen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.lineSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.lineDev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.lineLen_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.lineSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.norm_mul_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.norm_star_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.norm_axisHol_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.reference_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.norm_turnBy_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.norm_lineExp_sum_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheNoiseOfACoarseLinkOverTheFourPointsOfAParallelogram4D.link_noise_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

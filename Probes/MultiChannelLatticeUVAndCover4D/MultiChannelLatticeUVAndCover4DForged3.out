@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelLatticeUVAndCover4D/MultiChannelLatticeUVAndCover4DForged3.lean:117:9: error: Application type mismatch: The argument
+  hc_AF_bad
+has type
+  0 ≤ c_AF
+but is expected to have type
+  0 < c_AF
+in the application
+  layer3B_multichannel_subseq_and_parametric_jw2 so3IsCompactConnectedSimpleLieGroup
+    (sonFaithfulGaugeCarrier 3 (Nat.le_refl 3)) one_pos hβc hδ_lo hδ_zero K hK_top hν₀ hC₀ S hlaws hconv_G ho4 hreal
+    hEuclid hgap hSchw1_zero hUrs hc_AF_bad
+LEAN_RC=1

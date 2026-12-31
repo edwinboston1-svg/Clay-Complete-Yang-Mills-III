@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelGlaserBoostAndOPE4D/MultiChannelGlaserBoostAndOPE4DForged3.lean:55:18: error: Application type mismatch: The argument
+  hF_bad
+has type
+  ∀ (x : SpacetimeN 2), F_s x ≠ 0 → minkowskiSq4 (x 0 - x ⟨↑0 + 1, hi⟩) ≤ 0
+but is expected to have type
+  ∀ (x : SpacetimeN 2), F_s x ≠ 0 → minkowskiSq4 (x 0 - x ⟨↑0 + 1, hi⟩) < 0
+in the application
+  mc_boundaryDist_locality sys hHolo hPoly hBridge 2 αs 0 hi F_s hF_bad
+LEAN_RC=1

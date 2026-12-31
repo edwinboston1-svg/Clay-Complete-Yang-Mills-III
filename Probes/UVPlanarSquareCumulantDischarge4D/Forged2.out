@@ -1,0 +1,27 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVPlanarSquareCumulantDischarge4D/Forged2.lean:72:69: error: Application type mismatch: The argument
+  huv_box_bad
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    g_floor ≤ |g_eff m| ∧
+      ∀ (x : SpacetimeN 4),
+        (∀ (i : Fin 4), ((uvPlanarSquareQuadruple4D ℓ_conf hℓ s₀).f i) (x i) ≠ 0) →
+          |(canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀) m ^ 4 *
+                  connSiteCumulant4 G L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ m)
+                    (cube4 (twoLoopTorusSide M₀ K m)) (plaqCubeCellField L.carrier.wilsonPlaq) fun i ↦
+                    idxSite (cube4 (twoLoopTorusSide M₀ K m)) (cellIdx (twoLoopSpacing ℓ_conf M₀ m) 4 x i)) -
+                ymFreeUrsell4 (lieDimOf G L) x * g_eff m ^ 4| ≤
+            1 / 2 * (ymFreeUrsell4 (lieDimOf G L) (squareConfig4D (uvOctaveScale ℓ_conf s₀ / 20)) * g_eff m ^ 4)
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    g_floor ≤ |g_eff m| ∧
+      ∀ (x : SpacetimeN 4),
+        (∀ (i : Fin 4), ((uvPlanarSquareQuadruple4D ℓ_conf hℓ s₀).f i) (x i) ≠ 0) →
+          |(canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀) m ^ 4 *
+                  connSiteCumulant4 G L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ m)
+                    (cube4 (twoLoopTorusSide M₀ K m)) (plaqCubeCellField L.carrier.wilsonPlaq) fun i ↦
+                    idxSite (cube4 (twoLoopTorusSide M₀ K m)) (cellIdx (twoLoopSpacing ℓ_conf M₀ m) 4 x i)) -
+                ymFreeUrsell4 (lieDimOf G L) x * g_eff m ^ 4| ≤
+            1 / 4 * (ymFreeUrsell4 (lieDimOf G L) (squareConfig4D (uvOctaveScale ℓ_conf s₀ / 20)) * g_eff m ^ 4)
+in the application
+  rescaled_hUrsell4_lb_of_simple L hℓ β_cross δβ K s₀ hg_floor g_eff huv_box_bad
+LEAN_RC=1

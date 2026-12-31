@@ -1,0 +1,8 @@
+the set 1220wfs: the root build of 2026-12-20 09:11:42 -05:00 at HEAD 0e1768fd06 plus the module and its root line
+CB_RC=0
+✔ [10989/10990] Built Aperanton (23s)
+Build completed successfully (10990 jobs).
+error lines in the build: 0
+root 1697, PrescribingStraightHolonomiesInTheWilsonComparison4D: ✔ [10244/10244] Built Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 40 questions, 40 answers, 39 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

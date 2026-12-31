@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedCollarAndLatticeAF4D/UVCurvedCollarAndLatticeAF4DForged4.lean:25:65: error: Application type mismatch: The argument
+  hc_bad
+has type
+  0 ≤ c_min
+but is expected to have type
+  0 < c_min
+in the application
+  schurBndMat_coercive_and_quadForm_split Q hQ hc_bad
+LEAN_RC=1

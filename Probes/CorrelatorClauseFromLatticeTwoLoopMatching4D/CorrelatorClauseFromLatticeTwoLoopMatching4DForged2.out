@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorClauseFromLatticeTwoLoopMatching4D/CorrelatorClauseFromLatticeTwoLoopMatching4DForged2.lean:51:60: error: Application type mismatch: The argument
+  hbad
+has type
+  Tendsto
+    (fun r ↦
+      twoLoopMatchWeight (twoLoopRatio4D G L) (2 * Λ) r *
+        (tp r - twoLoopModelRadial c_AF (twoLoopRatio4D G L) (2 * Λ) r))
+    (𝓝[>] 0) (𝓝 0)
+but is expected to have type
+  Tendsto
+    (fun r ↦ twoLoopMatchWeight (twoLoopRatio4D G L) Λ r * (tp r - twoLoopModelRadial c_AF (twoLoopRatio4D G L) Λ r))
+    (𝓝[>] 0) (𝓝 0)
+in the application
+  corrTwoLoopAsymptotic_of_weighted_twoLoop_match G L hc hΛ hbad
+LEAN_RC=1

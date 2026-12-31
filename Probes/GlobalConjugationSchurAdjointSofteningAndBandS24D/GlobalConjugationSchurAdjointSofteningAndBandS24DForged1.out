@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GlobalConjugationSchurAdjointSofteningAndBandS24D/GlobalConjugationSchurAdjointSofteningAndBandS24DForged1.lean:28:2: error: Type mismatch
+  htrue
+has type
+  256 * softAlpha (softTailSharpness 2) 2 ≤ 1 / 2
+but is expected to have type
+  1 / 2 < 256 * softAlpha (softTailSharpness 2) 2
+LEAN_RC=1

@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CombGaugeBandSlopeAndAsymmetricWindingUNB4D/CombGaugeBandSlopeAndAsymmetricWindingUNB4DForged3.lean:47:11: error: Application type mismatch: The argument
+  hh_forged
+has type
+  ∀ (pq : { pq // pq.1 < pq.2 }),
+    |(ymExpect4D (SUNGroup 3) (charPlaq (SUNGroup 3) su3FundRep) β (boxHalf4D L) fun U ↦
+            charPlaq (SUNGroup 3) su3FundRep (plaquetteHolonomy4D U (0, pq))) -
+          c_bulk pq| ≤
+      C_wrap / (β * ↑L ^ 3)
+but is expected to have type
+  ∀ (pq : { pq // pq.1 < pq.2 }),
+    |(ymExpect4D (SUNGroup 3) (charPlaq (SUNGroup 3) su3FundRep) β (boxHalf4D L) fun U ↦
+            charPlaq (SUNGroup 3) su3FundRep (plaquetteHolonomy4D U (0, pq))) -
+          c_bulk pq| ≤
+      C_wrap / (β * ↑L ^ 4)
+in the application
+  (defectSlope_le_inv_beta_of_wrapShift_and_cutSeam_integral hs3 hb3 hβ L).left c_bulk hh_forged
+LEAN_RC=1

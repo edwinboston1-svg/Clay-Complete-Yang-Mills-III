@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D/Forged_FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D.lean:42:2: error: Type mismatch
+  htrue
+has type
+  HasDerivAt (fun τ => softFibreMean G s β (fun U => κ₀ U * Real.exp (a * f τ U)) (g τ))
+    (softFibreMean G s β (fun U => κ₀ U * Real.exp (a * f t U)) (g1 t) +
+      a *
+        ((softFibreMean G s β (fun U => κ₀ U * Real.exp (a * f t U)) fun U => g t U * f1 t U) -
+          softFibreMean G s β (fun U => κ₀ U * Real.exp (a * f t U)) (g t) *
+            softFibreMean G s β (fun U => κ₀ U * Real.exp (a * f t U)) (f1 t)))
+    t
+but is expected to have type
+  HasDerivAt (fun τ => softFibreMean G s β (fun U => κ₀ U * Real.exp (a * f τ U)) (g τ))
+    (softFibreMean G s β (fun U => κ₀ U * Real.exp (a * f t U)) (g1 t)) t
+LEAN_RC=1

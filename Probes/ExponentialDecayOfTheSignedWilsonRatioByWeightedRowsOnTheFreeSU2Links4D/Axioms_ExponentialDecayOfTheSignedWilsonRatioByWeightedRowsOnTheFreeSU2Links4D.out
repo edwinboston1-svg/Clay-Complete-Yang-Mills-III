@@ -1,0 +1,7 @@
+'Aperanton.TiltFifth.tiltKR_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonWeightedRow.weighted_free_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonWeightedRow.su2_window_1905' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.dyadic_weighted_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.all_side_ratio_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonInverseStep.no_hot_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Decimation/PerfectDecimationForged1.lean:20:51: error: Application type mismatch: The argument
+  hβ_forged
+has type
+  β ≤ 121 / 1000
+but is expected to have type
+  β ≤ 241 / 2000
+in the application
+  h N hN β hβ hβ_forged
+LEAN_RC=1

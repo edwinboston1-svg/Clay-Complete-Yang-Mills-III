@@ -1,0 +1,87 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D/IdentityCoverLatticeWardAnomalyAndShortDistDischarge4DForged1.lean:130:82: error: Application type mismatch: The argument
+  hclov_bent
+has type
+  ∀ (ν_dir : Fin 4),
+    ∃ r_sd k_terms e_at g_step K_pre,
+      (∀ (m : ℕ) (α : Fin k_terms) (x : Site4D (cube4 (twoLoopTorusSide M₁ K m))),
+          SiteNear4D (cube4 (twoLoopTorusSide M₁ K m)) r_sd x (e_at m α x).1 ∧
+            Continuous[Pi.topologicalSpace, _] (K_pre m α x)) ∧
+        (∀ (m : ℕ) (x v : Site4D (cube4 (twoLoopTorusSide M₁ K m))) (U : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → G),
+            latWardCloverDefect L.carrier F_faith.rep (twoLoopTorusSide M₁ K)
+                (twoLoopCubeField4D L ℓ_conf M₁ β_cross δβ K) P_ctr (twoLoopSpacing ℓ_conf M₁ m)
+                (twoLoopBetaSchedule G L β_cross δβ m) m ν_dir (e_at m) (g_step m) (K_pre m) (x + v)
+                ((shiftConfig v) U) =
+              latWardCloverDefect L.carrier F_faith.rep (twoLoopTorusSide M₁ K)
+                (twoLoopCubeField4D L ℓ_conf M₁ β_cross δβ K) P_ctr (twoLoopSpacing ℓ_conf M₁ m)
+                (twoLoopBetaSchedule G L β_cross δβ m) m ν_dir (e_at m) (g_step m) (K_pre m) x U) ∧
+          ∀ (r_ord : ℕ) (ξ₀ : Fin (r_ord + 2) → FullChannelIdx4D) (i₀ : Fin (r_ord + 2))
+            (G_s : ↥(OffDiagSchwartzSubmodule (r_ord + 2))),
+            ∃ B_spec2,
+              (∀ (m : ℕ), 0 ≤ B_spec2 m) ∧
+                (∀ᶠ (m : ℕ) in atTop,
+                    ∀ (y : SpacetimeN (r_ord + 2)),
+                      ↑G_s y ≠ 0 →
+                        (ymExpect4D G L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ m)
+                            (cube4 (twoLoopTorusSide M₁ K m)) fun U ↦
+                            (∏ j ∈ Finset.univ.erase i₀,
+                                latticeChannelObs4D L.carrier F_faith.rep (twoLoopTorusSide M₁ K)
+                                  (twoLoopCubeField4D L ℓ_conf M₁ β_cross δβ K) P_ctr (ξ₀ j) m
+                                  (idxSite (cube4 (twoLoopTorusSide M₁ K m))
+                                    (cellIdx (twoLoopSpacing ℓ_conf M₁ m) (r_ord + 2) y j))
+                                  U) ^
+                              2) ≤
+                          B_spec2 m) ∧
+                  Tendsto
+                    (fun m ↦
+                      (ymExpect4D G L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ m)
+                          (cube4 (twoLoopTorusSide M₁ K m)) fun U ↦
+                          latWardCloverDefect L.carrier F_faith.rep (twoLoopTorusSide M₁ K)
+                              (twoLoopCubeField4D L ℓ_conf M₁ β_cross δβ K) P_ctr (twoLoopSpacing ℓ_conf M₁ m)
+                              (twoLoopBetaSchedule G L β_cross δβ m) m ν_dir (e_at m) (g_step m) (K_pre m) 0 U ^
+                            2) *
+                        B_spec2 m)
+                    atTop (𝓝 1)
+but is expected to have type
+  ∀ (ν_dir : Fin 4),
+    ∃ r_sd k_terms e_at g_step K_pre,
+      (∀ (m : ℕ) (α : Fin k_terms) (x : Site4D (cube4 (twoLoopTorusSide M₁ K m))),
+          SiteNear4D (cube4 (twoLoopTorusSide M₁ K m)) r_sd x (e_at m α x).1 ∧
+            Continuous[Pi.topologicalSpace, _] (K_pre m α x)) ∧
+        (∀ (m : ℕ) (x v : Site4D (cube4 (twoLoopTorusSide M₁ K m))) (U : Link4D (cube4 (twoLoopTorusSide M₁ K m)) → G),
+            latWardCloverDefect L.carrier F_faith.rep (twoLoopTorusSide M₁ K)
+                (twoLoopCubeField4D L ℓ_conf M₁ β_cross δβ K) P_ctr (twoLoopSpacing ℓ_conf M₁ m)
+                (twoLoopBetaSchedule G L β_cross δβ m) m ν_dir (e_at m) (g_step m) (K_pre m) (x + v)
+                ((shiftConfig v) U) =
+              latWardCloverDefect L.carrier F_faith.rep (twoLoopTorusSide M₁ K)
+                (twoLoopCubeField4D L ℓ_conf M₁ β_cross δβ K) P_ctr (twoLoopSpacing ℓ_conf M₁ m)
+                (twoLoopBetaSchedule G L β_cross δβ m) m ν_dir (e_at m) (g_step m) (K_pre m) x U) ∧
+          ∀ (r_ord : ℕ) (ξ₀ : Fin (r_ord + 2) → FullChannelIdx4D) (i₀ : Fin (r_ord + 2))
+            (G_s : ↥(OffDiagSchwartzSubmodule (r_ord + 2))),
+            ∃ B_spec2,
+              (∀ (m : ℕ), 0 ≤ B_spec2 m) ∧
+                (∀ᶠ (m : ℕ) in atTop,
+                    ∀ (y : SpacetimeN (r_ord + 2)),
+                      ↑G_s y ≠ 0 →
+                        (ymExpect4D G L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ m)
+                            (cube4 (twoLoopTorusSide M₁ K m)) fun U ↦
+                            (∏ j ∈ Finset.univ.erase i₀,
+                                latticeChannelObs4D L.carrier F_faith.rep (twoLoopTorusSide M₁ K)
+                                  (twoLoopCubeField4D L ℓ_conf M₁ β_cross δβ K) P_ctr (ξ₀ j) m
+                                  (idxSite (cube4 (twoLoopTorusSide M₁ K m))
+                                    (cellIdx (twoLoopSpacing ℓ_conf M₁ m) (r_ord + 2) y j))
+                                  U) ^
+                              2) ≤
+                          B_spec2 m) ∧
+                  Tendsto
+                    (fun m ↦
+                      (ymExpect4D G L.carrier.wilsonPlaq (twoLoopBetaSchedule G L β_cross δβ m)
+                          (cube4 (twoLoopTorusSide M₁ K m)) fun U ↦
+                          latWardCloverDefect L.carrier F_faith.rep (twoLoopTorusSide M₁ K)
+                              (twoLoopCubeField4D L ℓ_conf M₁ β_cross δβ K) P_ctr (twoLoopSpacing ℓ_conf M₁ m)
+                              (twoLoopBetaSchedule G L β_cross δβ m) m ν_dir (e_at m) (g_step m) (K_pre m) 0 U ^
+                            2) *
+                        B_spec2 m)
+                    atTop (𝓝 0)
+in the application
+  ward_symDiv_of_cloverDefect_origin_L2 L F_faith hℓ M₁ β_cross δβ K hK_top P_ctr hclov_bent
+LEAN_RC=1

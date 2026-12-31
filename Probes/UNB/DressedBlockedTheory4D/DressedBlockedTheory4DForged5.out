@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/DressedBlockedTheory4D/DressedBlockedTheory4DForged5.lean:66:6: error: Application type mismatch: The argument
+  hElf_h_bad
+has type
+  |∫ (U : Link4D (boxHalf4D L_c) → G), E_lf_h U ∂linkHaar4D G (boxHalf4D L_c)| ≤
+    2 * ε_lf *
+      (z_half *
+        dressedPartition4D G s β c_rect (boxHalf4D L_c) fun U' ↦ localPatchAction4D Φ U' + K_long_h U' + R_wrap_h U')
+but is expected to have type
+  |∫ (U : Link4D (boxHalf4D L_c) → G), E_lf_h U ∂linkHaar4D G (boxHalf4D L_c)| ≤
+    ε_lf *
+      (z_half *
+        dressedPartition4D G s β c_rect (boxHalf4D L_c) fun U' ↦ localPatchAction4D Φ U' + K_long_h U' + R_wrap_h U')
+in the application
+  additive_lf_dressedSwapDefect4D_bridge G hs β c_rect hΦ hKl_h hRw_h hKl_f hRw_f hz hε_lf0 hε_lf_cap hbud hKl_h_bd
+    hKl_f_bd hRw_h_bd hRw_f_bd P hP_half hP_full hElf_h_bad
+LEAN_RC=1

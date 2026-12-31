@@ -1,0 +1,52 @@
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.duhamelWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.duhamelZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.duhamelExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.duhamelConnCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.hasDerivAt_duhamelExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.duhamelExpect_diff_eq_cov_at_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.duhamelExpect_diff_le_sum_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.plaqsTouchingLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.card_plaqsTouchingLinks_le_eighteen_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.activeBallDefectPlaqs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.ballStapleAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.ballCondExpect_defect_duhamel_dipole_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.centeredCubeSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.centeredCubeSites_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.centeredCubeSites_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.topological_lump_volume_average_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D.spanningCutSet_hmgf_of_duhamel_and_osc_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

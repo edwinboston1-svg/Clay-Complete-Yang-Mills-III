@@ -1,0 +1,8 @@
+TheSignedContactAndOffDiagonalPairsOfTheWilsonTransfer4D. start 2026-12-26 05:28:04 at ae585a2e59
+CB_RC=0 (lake build Aperanton.TheSignedContactAndOffDiagonalPairsOfTheWilsonTransfer4D)
+✔ [10569/10569] Built Aperanton.TheSignedContactAndOffDiagonalPairsOfTheWilsonTransfer4D (80s)
+Build completed successfully (10569 jobs).
+2763 registered imports within combined check of 2763. LEAN_RC=0 (rootcheck.set1226rs52.out)
+Axiom probe LEAN_RC=0. 20 answers. 20 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs52.fg.lean in combined control file.
+SHA256 93cd82a469dd68abf2ddc3d8fef3f835685320e8543868c2a0e7337a7306a664

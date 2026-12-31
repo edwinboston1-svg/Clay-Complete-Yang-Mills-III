@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WilsonActionUnderTheCoMovingMoveAtCentralTurns4D/Forged_WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.lean:24:2: error: Type mismatch
+  htrue
+has type
+  plaquetteHolonomy4D (canonicalFineField hNf W) (blockSite4D X ξ, pq) =
+    if ξ (↑pq).1 = true ∧ ξ (↑pq).2 = true then plaquetteHolonomy4D W (X, pq) else 1
+but is expected to have type
+  plaquetteHolonomy4D (canonicalFineField hNf W) (blockSite4D X ξ, pq) = plaquetteHolonomy4D W (X, pq)
+LEAN_RC=1

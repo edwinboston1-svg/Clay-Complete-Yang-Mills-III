@@ -1,0 +1,7 @@
+the set 1224fs: the build of the module of 2026-12-25 02:01:27 at HEAD 9b2d71e4ca; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D)
+18175:✔ [10381/10381] Built Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D (28s)
+18176:Build completed successfully (10381 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2549 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224fs.out)
+LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D: probe LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

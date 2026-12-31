@@ -1,0 +1,7 @@
+the set 1224kb: the build of the module of 2026-12-27 02:39:51 at HEAD a70d150717; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.EndTheoremOfSU2OnTheTowerOfScalarLoopRowsWithFreeMixingOfItsCurvatureRows4D)
+18226:✔ [10462/10462] Built Aperanton.EndTheoremOfSU2OnTheTowerOfScalarLoopRowsWithFreeMixingOfItsCurvatureRows4D (119s)
+18227:Build completed successfully (10462 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2908 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224kb.out)
+EndTheoremOfSU2OnTheTowerOfScalarLoopRowsWithFreeMixingOfItsCurvatureRows4D: probe LEAN_RC=0, 33 questions, 33 answers, 24 with every axiom inside [propext, Classical.choice, Quot.sound], 9 with no axiom

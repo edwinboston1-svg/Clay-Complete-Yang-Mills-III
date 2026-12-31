@@ -1,0 +1,18 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdBaseSchedule4D/ColdBaseScheduleForged2.lean:12:0: warning: Unscoped option linter.flexible is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option linter.flexible in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdBaseSchedule4D/ColdBaseScheduleForged2.lean:24:32: error: Application type mismatch: The argument
+  r
+has type
+  ℕ
+of sort `Type` but is expected to have type
+  swapDefect4D G C.wilsonPlaq ?m.78 nb ≤ 1 / 80
+of sort `Prop` in the application
+  dyad_rate_of_cold_base C hnb r
+LEAN_RC=1

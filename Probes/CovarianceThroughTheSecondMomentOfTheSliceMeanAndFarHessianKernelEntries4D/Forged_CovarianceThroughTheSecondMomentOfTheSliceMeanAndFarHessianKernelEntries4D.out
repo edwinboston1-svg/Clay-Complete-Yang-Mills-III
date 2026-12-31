@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovarianceThroughTheSecondMomentOfTheSliceMeanAndFarHessianKernelEntries4D/Forged_CovarianceThroughTheSecondMomentOfTheSliceMeanAndFarHessianKernelEntries4D.lean:42:2: error: Type mismatch
+  htrue
+has type
+  (stepSetCondExpect G s a β S (fun U' => Φ U' * Ψ U') Vc U -
+        stepSetCondExpect G s a β S Φ Vc U * stepSetCondExpect G s a β S Ψ Vc U) ^
+      2 ≤
+    ε ^ 2 * stepSetCondExpect G s a β S (fun U' => (Ψ U' - d) ^ 2) Vc U
+but is expected to have type
+  (stepSetCondExpect G s a β S (fun U' => Φ U' * Ψ U') Vc U -
+        stepSetCondExpect G s a β S Φ Vc U * stepSetCondExpect G s a β S Ψ Vc U) ^
+      2 ≤
+    0
+LEAN_RC=1

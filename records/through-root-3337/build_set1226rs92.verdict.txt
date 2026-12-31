@@ -1,0 +1,8 @@
+StaticTestLossAndFieldDependentSelectionInTheOriginalWilsonSeamSeries4D. start 2026-12-26 20:12:49 0c2c5757a9.
+CB_RC=0 (lake build Aperanton.StaticTestLossAndFieldDependentSelectionInTheOriginalWilsonSeamSeries4D)
+✔ [10292/10292] Built Aperanton.StaticTestLossAndFieldDependentSelectionInTheOriginalWilsonSeamSeries4D (31s)
+Build completed successfully (10292 jobs).
+2870 imports through this entry. Checked in the joint root file based on 0c2c5757a9 with the one-sided round square estimate. LEAN_RC=0. Import prefix SHA256 b613290e6a52ce37a118125c048ede2f4570b66c8e9968c3512f2c21a68cb7c5
+Axiom probe LEAN_RC=0. 10 answers. 10 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the repeated static cost is replaced by the reverse variance loss.
+SHA256 ed61055d93ec5a546a7d3d1b5a2d865cb07ba912507db46fd956bfb798d49cc3

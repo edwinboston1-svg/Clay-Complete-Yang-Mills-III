@@ -1,0 +1,9 @@
+import Aperanton.TheSignedTripleWhenTheOtherWilsonWalkReadsTheFourthLink4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.adjoint
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.triple_variance
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.asymmetric_covariance
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.cell_limit
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.different
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.coincident
+#print axioms Aperanton.WilsonHaarContraction4D.Uneven.free

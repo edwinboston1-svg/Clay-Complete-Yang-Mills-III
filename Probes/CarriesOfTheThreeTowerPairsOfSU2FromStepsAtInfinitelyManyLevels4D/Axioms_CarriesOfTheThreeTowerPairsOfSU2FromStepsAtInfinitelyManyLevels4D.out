@@ -1,0 +1,15 @@
+'Aperanton.TowerPairRungStepsAtInfinitelyManyLevels.PairRungStepsFrequently' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerPairRungStepsAtInfinitelyManyLevels.pairRungStepsFrequently_of_pairRungSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerPairRungStepsAtInfinitelyManyLevels.pairCarry_of_frequentRungSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerPairRungStepsAtInfinitelyManyLevels.su2_threeTowerCarries_of_frequentRungSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerPairRungStepsAtInfinitelyManyLevels.su2_complete_of_cold_schedule_frequent_steps_and_five_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

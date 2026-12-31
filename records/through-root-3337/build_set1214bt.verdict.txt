@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-15 09:04:05 at HEAD ff3383bb00 plus the changes, 1335 root lines
+modules: ExactCurvedWilsonHessianAndParamagneticSplit4D
+CB_RC=0
+37025:✔ [10627/10628] Built Aperanton (34s)
+37026:Build completed successfully (10628 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_ExactCurvedWilsonHessianAndParamagneticSplit4D: LEAN_RC=0, 92 asked, 92 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

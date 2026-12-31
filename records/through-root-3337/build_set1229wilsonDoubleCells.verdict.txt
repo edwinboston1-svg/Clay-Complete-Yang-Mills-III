@@ -1,0 +1,13 @@
+Roots 3242 through 3242 on 59cef422a298ef9e942e1b64473b71aba8e15c25. Bound the two-face diagonal of the polynomial endpoint on the actual shared-link law.
+The residual upper bound, full H12/F12 endpoint and mass gap remain open.
+TARGETS_RC=0 (lake build on the two-face diagonal)
+Build completed successfully (10346 jobs).
+COMBINED_RC=0 for 3242 imports, byte matched to the registered file.
+AGGREGATE_RC=0 (lake build Aperanton)
+Build completed successfully (12555 jobs).
+PROBE_RC=0 on 14 named declarations. Only propext, Classical.choice and Quot.sound allowed. 6 exact arithmetic checks.
+CONTROL_RC=1 with six type mismatches as expected. Alter the count, price, deletion, mean or signed reserve.
+cf573ff3ab8fc1b27415f03dbd724f56a46f05eef152665873c39e7753492989 *Aperanton.lean
+56753df84cc057a64c5f16049c46ec0480fafee029f868c9a3b41729163c2fb2 *Aperanton/TheTwoFaceDiagonalAndItsActualMeanInTheUnshiftedWilsonSquare4D.lean
+a36dfdf1052130bfcd36769355e9aedd5bd5510c3f7c471aca6c20846aa9d896 *Probes/TheTwoFaceDiagonalAndItsActualMeanInTheUnshiftedWilsonSquare4D/Axioms_TheTwoFaceDiagonalAndItsActualMeanInTheUnshiftedWilsonSquare4D.lean
+3757ea8613e1d3ffb3ed9a41344dc8de4a5e0a0066740d909364ad04a3a164f6 *Probes/TheTwoFaceDiagonalAndItsActualMeanInTheUnshiftedWilsonSquare4D/Axioms_TheTwoFaceDiagonalAndItsActualMeanInTheUnshiftedWilsonSquare4D.out

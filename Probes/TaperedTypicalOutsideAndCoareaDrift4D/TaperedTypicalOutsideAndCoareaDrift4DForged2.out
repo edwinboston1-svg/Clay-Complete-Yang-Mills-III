@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TaperedTypicalOutsideAndCoareaDrift4D/TaperedTypicalOutsideAndCoareaDrift4DForged2.lean:28:74: error: Application type mismatch: The argument
+  hpd_bad
+has type
+  p ≤ d
+but is expected to have type
+  p < d
+in the application
+  (torus_codim_patch_obstruction_dichotomy hm1 hmL).left x₀ S_dirs hcard hp1 hpd_bad
+LEAN_RC=1

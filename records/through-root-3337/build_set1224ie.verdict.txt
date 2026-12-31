@@ -1,0 +1,7 @@
+the set 1224ie: the build of the module of 2026-12-26 20:29:50 at HEAD fc9bd14326; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D)
+18182:✔ [10512/10512] Built Aperanton.ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D (33s)
+18183:Build completed successfully (10512 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2875 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224ie.out)
+ChainOfBlockAveragesContractsAKernelNullOnGradientsAlongTheLiftsOfACoarseLink4D: probe LEAN_RC=0, 61 questions, 61 answers, 61 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

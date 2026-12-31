@@ -1,0 +1,79 @@
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.clearBelt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.onBelt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.fill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.innerMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.predict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.fill_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.inner_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.inner_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.predict_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.predict_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.predict_belt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.belt_misses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.pin_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.join_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.fixed_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.belt_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.belt_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.belt_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.belt_multiply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.flux_at_wall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.lift_belt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.mass_at_wall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.score_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.substitution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.parent_substitution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedJointWallPredictionAtEveryWilsonRecord4D.both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

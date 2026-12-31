@@ -1,0 +1,7 @@
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.integral_patchLinks_regNonTree_eq_treeGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.stepSetCondExpect_regNonTree_eq_treeGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

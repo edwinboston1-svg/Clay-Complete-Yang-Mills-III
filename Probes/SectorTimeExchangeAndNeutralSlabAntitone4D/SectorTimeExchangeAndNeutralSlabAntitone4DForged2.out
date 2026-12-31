@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SectorTimeExchangeAndNeutralSlabAntitone4D/SectorTimeExchangeAndNeutralSlabAntitone4DForged2.lean:35:2: error: Type mismatch
+  slabNeutralDefect_antitone G R hβ L L' hLL' Ms hτc hρ hη hmul
+has type
+  slabNeutralDefect G R β L' Ms τ ≤ slabNeutralDefect G R β L Ms τ
+but is expected to have type
+  slabFluxBracket G R β L' Ms τ ≤ slabFluxBracket G R β L Ms τ
+LEAN_RC=1

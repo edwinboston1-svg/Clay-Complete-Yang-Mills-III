@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SecondOrderCoefficientAtTheTopConvergesUnderAGrowingDefectBound4D/Forged_SecondOrderCoefficientAtTheTopConvergesUnderAGrowingDefectBound4D.lean:30:2: error: Type mismatch
+  jn_topInv_succ_sub_le_growing κ Q Qd b G N ht hb hQd hG hr hB J
+has type
+  jn N t 0 0 (topInv κ Q Qd b G (J + 1) - topInv κ Q Qd b G J) ≤ B * (r * g) ^ J
+but is expected to have type
+  jn N t 0 0 (topInv κ Q Qd b G (J + 1) - topInv κ Q Qd b G J) ≤ B * r ^ J
+LEAN_RC=1

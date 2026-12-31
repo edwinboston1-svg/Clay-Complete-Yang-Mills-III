@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RingIndexedChessboardAndOddSliceJointBound4D/Forged_RingIndexedChessboardAndOddSliceJointBound4D.lean:19:48: error: Application type mismatch: The argument
+  hodd
+has type
+  n = 2 * n' + 1
+but is expected to have type
+  n = 2 * ?m.98
+in the application
+  @ymExpect4D_multi_odd_slice_chess_axis0 G inst✝⁹ inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³ inst✝² N inst✝¹ n ?m.98
+    inst✝ hN0 hn hodd
+LEAN_RC=1

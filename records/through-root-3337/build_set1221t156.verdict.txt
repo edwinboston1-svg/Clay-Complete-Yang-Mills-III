@@ -1,0 +1,8 @@
+the set 1221t156: the root build of 2026-12-20 21:47:49 at HEAD 43172d2431 plus the module and its root line
+CB_RC=0
+37105:✔ [11178/11179] Built Aperanton (18s)
+37106:Build completed successfully (11179 jobs).
+error lines in the build: 0
+root 1886, TheWilsonActionAroundALinkWithSmallStapleRadius4D: 37104:✔ [11177/11179] Built Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 38 questions, 38 answers, 38 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

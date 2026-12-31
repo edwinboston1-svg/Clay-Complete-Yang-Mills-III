@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TangentialCollarSmoothedEventAndZeroCutExclusion4D/TangentialCollarSmoothedEventAndZeroCutExclusion4DForged3.lean:49:46: error: Application type mismatch: The argument
+  h1_bent
+has type
+  (fun x ↦ 1) ∉ E
+but is expected to have type
+  (fun x ↦ 1) ∈ E
+in the application
+  outerDisjointEvent_shellBound_iff_unconditioned SU2Group s β hr z hΦ_loc h1_bent
+LEAN_RC=1

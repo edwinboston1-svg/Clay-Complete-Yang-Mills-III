@@ -1,0 +1,8 @@
+root 1048, HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D: the root build of 2026-12-10 06:15:25 at HEAD 2e05d574e0 plus the module and its root line
+CB_RC=0
+37140:✔ [10339/10341] Built Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D (18s)
+37141:✔ [10340/10341] Built Aperanton (16s)
+37142:Build completed successfully (10341 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 29 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

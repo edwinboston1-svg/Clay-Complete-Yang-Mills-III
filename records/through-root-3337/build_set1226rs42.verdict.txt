@@ -1,0 +1,8 @@
+SecondContactOfTheWilsonTransferDerivative4D. start 2026-12-26 04:00:50 at 9904a3e231
+CB_RC=0 (lake build Aperanton.SecondContactOfTheWilsonTransferDerivative4D)
+✔ [10396/10396] Built Aperanton.SecondContactOfTheWilsonTransferDerivative4D (83s)
+Build completed successfully (10396 jobs).
+2746 registered imports within combined check of 2747. LEAN_RC=0 (rootcheck.set1226rs42.out)
+Axiom probe LEAN_RC=0. 6 answers. 6 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs42.fg.lean in combined control file.
+SHA256 3dc719f1975931e7c834c87bc38425672b82ae1ccbcffc995ea1fc945fc51bce

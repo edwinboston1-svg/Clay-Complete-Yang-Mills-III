@@ -1,0 +1,22 @@
+import Aperanton.AnEventWithRoughPlacesIsRareAsSoonAsTheSameEventWithoutOneIs4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.ind_nonneg
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.abs_ind_le
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.ind_union_le
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.cleanOn
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.subset_clean_union
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.measurable_ind
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.measurableSet_cleanOn
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.chanceOn
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.chanceOn_nonneg
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.chanceOn_le_one
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.chanceOn_mono
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.chanceOn_union_le
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.chanceOn_empty
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.chanceOn_biUnion_le
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.chanceOn_inter_le
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.chanceOn_le_of_held
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.chanceOn_le_of_resampled
+#print axioms Aperanton.CoherentFieldWithOneRoughPlace4D.recursion_closes

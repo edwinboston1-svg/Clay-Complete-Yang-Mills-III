@@ -1,0 +1,49 @@
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.exists_linear_constrained_minimiser' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.eq_zero_of_pullOf_offsetLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.offsetLin_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.chain_prolong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.exists_linear_chain_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.exists_linear_avgChain_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.free_curl_le_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.free_maxwellCur_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.free_levels_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.free_energy_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.free_weighted_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.free_three_sizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.free_link_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.free_tailedLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.exists_tailedLifts_offset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D.curl_le_form_offset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

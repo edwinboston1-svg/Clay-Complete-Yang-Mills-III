@@ -1,0 +1,10 @@
+'Aperanton.MidpointFiniteModeNecessaryConditions4D.finiteMode_asymptotic_o4_equivariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointFiniteModeNecessaryConditions4D.finiteMode_polylog_bound_on_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointFiniteModeNecessaryConditions4D.finiteMode_of_vanishing_on_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

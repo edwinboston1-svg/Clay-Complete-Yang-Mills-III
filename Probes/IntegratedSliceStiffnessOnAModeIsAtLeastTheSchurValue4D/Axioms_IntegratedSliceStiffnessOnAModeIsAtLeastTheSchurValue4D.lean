@@ -1,0 +1,17 @@
+import Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D
+
+open Aperanton.IntegratedSliceStiffnessOnAModeIsAtLeastTheSchurValue4D
+
+#print axioms schurValue_eq
+#print axioms schurValue_ge
+#print axioms schurValue_le
+#print axioms blockVariable_sub
+#print axioms blockVariable_sub_sq_le
+#print axioms blockKernelTerm_midpoint_eq
+#print axioms blockKernel_stiffness_lower_of_mode_modulus
+#print axioms blockKernel_fibre_mode_modulus
+#print axioms blockKernel_stiffness_lower_on_mode_of_sum
+#print axioms blockKernel_stiffness_lower_on_mode
+#print axioms blockKernel_stiffness_lower_on_eigenmode_of_sum
+#print axioms blockKernel_stiffness_lower_on_eigenmode
+#print axioms blockKernel_stiffness_lower_on_smooth_mode

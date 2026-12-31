@@ -1,0 +1,6 @@
+import Aperanton.SecondDerivativeOfTheLogOfALinkNormalisationAtTheUnit4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SecondDerivativeOfTheLogOfALinkNormalisationAtTheUnit4D.deriv_deriv_log_integral_exp_eq_linkTiltMean
+#print axioms Aperanton.SecondDerivativeOfTheLogOfALinkNormalisationAtTheUnit4D.card_mul_deriv_deriv_log_linkNorm_of_paths_eq

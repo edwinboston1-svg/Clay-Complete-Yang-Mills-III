@@ -1,0 +1,8 @@
+the set 1221t170: the root build of 2026-12-20 23:20:16 at HEAD 661f7eb213 plus the module and its root line
+CB_RC=0
+37105:✔ [11199/11200] Built Aperanton (15s)
+37106:Build completed successfully (11200 jobs).
+error lines in the build: 0
+root 1907, HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D: 37104:✔ [11198/11200] Built Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D (17s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 45 questions, 45 answers, 45 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

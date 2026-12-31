@@ -1,0 +1,22 @@
+import Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.cone
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.shell
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.gaps
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.unitGap
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.unit_step
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.quad
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.region
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.quad_unit
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.unit_mem
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.angle
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.profile
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.profile_lip
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.profile_eq
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.base
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.base_pos
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.profile_lower
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.fits
+#print axioms Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.profile_price

@@ -1,0 +1,28 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FibreMeanResponseToACoarseLinkIsAKernelCovariance4D/Forged_FibreMeanResponseToACoarseLinkIsAKernelCovariance4D.lean:44:2: error: Type mismatch
+  htrue
+has type
+  HasDerivAt
+    (fun τ =>
+      softFibreMean (↥(carrierRange L)) (matrixPlaq L) β
+        (fun U => ω U * stapledBlockKer (↥(carrierRange L)) (matrixPlaq L) a U (coarseCurve L ℓ₀ V X τ)) F)
+    (a *
+      ((softFibreMean (↥(carrierRange L)) (matrixPlaq L) β
+          (fun U => ω U * stapledBlockKer (↥(carrierRange L)) (matrixPlaq L) a U (coarseCurve L ℓ₀ V X t)) fun U =>
+          F U * stapledFibrePair L ℓ₀ V X (↑X * 1) t U) -
+        softFibreMean (↥(carrierRange L)) (matrixPlaq L) β
+            (fun U => ω U * stapledBlockKer (↥(carrierRange L)) (matrixPlaq L) a U (coarseCurve L ℓ₀ V X t)) F *
+          softFibreMean (↥(carrierRange L)) (matrixPlaq L) β
+            (fun U => ω U * stapledBlockKer (↥(carrierRange L)) (matrixPlaq L) a U (coarseCurve L ℓ₀ V X t))
+            (stapledFibrePair L ℓ₀ V X (↑X * 1) t)))
+    t
+but is expected to have type
+  HasDerivAt
+    (fun τ =>
+      softFibreMean (↥(carrierRange L)) (matrixPlaq L) β
+        (fun U => ω U * stapledBlockKer (↥(carrierRange L)) (matrixPlaq L) a U (coarseCurve L ℓ₀ V X τ)) F)
+    (a *
+      softFibreMean (↥(carrierRange L)) (matrixPlaq L) β
+        (fun U => ω U * stapledBlockKer (↥(carrierRange L)) (matrixPlaq L) a U (coarseCurve L ℓ₀ V X t)) fun U =>
+        F U * stapledFibrePair L ℓ₀ V X (↑X * 1) t U)
+    t
+LEAN_RC=1

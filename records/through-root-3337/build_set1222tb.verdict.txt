@@ -1,0 +1,7 @@
+the set 1222tb: built with 5 other module(s) by one lake build on 2026-12-28, landed at HEAD 4e84984866 (build_vf_1228_0803.out); the root file is not rebuilt
+CB_RC=0 (lake build Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D Aperanton.TwoFieldsOnTheRunsThroughABoxAreComparedByTheirTilesOnFourAxes4D Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D Aperanton.TheHeightsAndTheNumberOfTheTilesOfABoxOnFourAxes4D Aperanton.AFunctionSmallNearTheUnitFieldChangesByASmallMultipleOfTheEnergyNearTheChange4D)
+18193:✔ [10321/10322] Built Aperanton.TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D (24s)
+18202:Build completed successfully (10596 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the root file of HEAD with the lines of all 6 built module(s) (3146 import lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.vf_1228_0803.out); roots of HEAD left out because they have no compiled file here: 0: 
+TheChangeOfAFunctionInABoxIsReadOffItsTilesByCopiesOfTheBox4D: probe LEAN_RC=0, 38 questions, 38 answers, 34 with every axiom inside [propext, Classical.choice, Quot.sound], 4 with no axiom

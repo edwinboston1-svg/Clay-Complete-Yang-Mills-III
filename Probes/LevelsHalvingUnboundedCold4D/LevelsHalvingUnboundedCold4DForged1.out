@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LevelsHalvingUnboundedCold4D/LevelsHalvingUnboundedCold4DForged1.lean:19:2: error: Type mismatch
+  normTrace_double_le_of_levelsHalve G M R h n
+has type
+  normTrace G M R β₁ K (2 * n) ≤ normTrace G M R β₀ K n
+but is expected to have type
+  normTrace G M R β₁ K n ≤ normTrace G M R β₀ K n
+LEAN_RC=1

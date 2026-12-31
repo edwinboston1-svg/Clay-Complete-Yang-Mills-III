@@ -1,0 +1,91 @@
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.detail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.split_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.tangential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.tangential_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.normal_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.orient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.orient_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.uncentred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.plane_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.forceEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.force_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.action_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.blocks_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.forceEnergy_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.differences_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.action_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.blocks_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.sample_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.wound_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.blocks_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.slope_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.slope_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.signedAngular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.signed_angular_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D.signed_angular_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

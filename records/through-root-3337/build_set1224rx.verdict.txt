@@ -1,0 +1,8 @@
+the set 1224rx: built with 6 other module(s) by one lake build of 2026-12-27, landed at HEAD f882721bf9 (build_1227b.out)
+CB_RC=0 (lake build of 7 targets)
+18196:✔ [10550/10561] Built Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D (63s)
+18203:Build completed successfully (10568 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (joined run): s26a OK errors=1 type mismatches=1 in the forged theorem=true warnings=0 notes=0, LEAN_RC=1
+a root file with the lines of all 7 built modules (2925 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.1227b.out); roots of HEAD left out because they have no compiled file here: 0 
+ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D: probe LEAN_RC=0, 15 questions, 15 answers, 15 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

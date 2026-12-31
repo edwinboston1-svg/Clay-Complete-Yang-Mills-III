@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WindowRecordOfColdBoxAndUnboundedColdIff4D/WindowRecordOfColdBoxAndUnboundedColdIff4DForged5.lean:38:82: error: Application type mismatch: The argument
+  hbad
+has type
+  2 * (a * ↑d) * ↑(Fintype.card (Link4D (boxFull4D M₀))) ≤ 1 / 1280
+but is expected to have type
+  2 * (a * ↑d) * ↑(Fintype.card (Link4D (boxFull4D M₀))) ≤ 1 / 2560
+in the application
+  exists_windowRecord_of_small_defect G F r₀ hr₀ M₀ hBΦ hC_rect htarget hβ ha hεh hbad
+LEAN_RC=1

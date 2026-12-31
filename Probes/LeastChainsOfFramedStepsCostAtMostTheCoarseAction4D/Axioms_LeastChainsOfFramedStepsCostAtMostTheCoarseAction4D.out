@@ -1,0 +1,202 @@
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.spot' depends on axioms: [propext, Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.unroll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.unit_unroll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.spot_next' depends on axioms: [propext, Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.spot_val' depends on axioms: [propext, Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.up_up' depends on axioms: [propext, Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.run_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.norm_mul_sub_mul_le_of_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.norm_run_sub_run_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.place_spot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.fld_spot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.defect_fld_spot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.run_fld_spot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.side_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.act_le_of_hood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.exists_filled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.wide_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.sum_wide_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.le_sum_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.hood_le_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.up_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.pt_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Within' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Within.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Within.step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Within.pay_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Within.near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Within.strip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Within.load_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Within.rim_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Within.flux_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Within.patch_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Within.patch2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.norm_face_le_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.defect_le_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.cube_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.cube_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.cube_le_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.calm_of_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.norm_unitAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.exists_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Mean.step_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.one_le_pow_mul_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.exists_means' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Around' does not depend on any axioms
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Small.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.norm_unit_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Small.step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Small.reads_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Mean.centre_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Mean.link_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Mean.run_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.Mean.noises_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.levelSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.levelSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.pow_mul_levelSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.pow_mul_levelSize_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.small_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.runs_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.norm_first_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.noises_first_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.small_filled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.top_le_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.exists_total_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.plaquettes_over_small_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LeastChainsOfFramedStepsCostAtMostTheCoarseAction4D.finest_plaquettes_after_halvings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,12 @@
+import Aperanton.StaticTestLossAndFieldDependentSelectionInTheOriginalWilsonSeamSeries4D
+
+#print axioms Aperanton.WilsonStaticVisits.visit_nonneg
+#print axioms Aperanton.WilsonStaticVisits.cost_nonneg
+#print axioms Aperanton.WilsonStaticVisits.cost_repeat
+#print axioms Aperanton.WilsonStaticVisits.static_loss
+#print axioms Aperanton.WilsonStaticVisits.round_squares
+#print axioms Aperanton.WilsonStaticVisits.selected_mean
+#print axioms Aperanton.WilsonStaticVisits.middle_invisible
+#print axioms Aperanton.WilsonStaticVisits.middle_cost_zero
+#print axioms Aperanton.WilsonStaticVisits.seam_round_squares
+#print axioms Aperanton.WilsonStaticVisits.adaptive_link

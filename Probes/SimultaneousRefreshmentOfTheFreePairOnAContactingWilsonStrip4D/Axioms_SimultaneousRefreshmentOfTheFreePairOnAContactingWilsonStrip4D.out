@@ -1,0 +1,2 @@
+'Aperanton.WilsonHaarContraction4D.ContactPrefix.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.ContactPrefix.charge_at' depends on axioms: [propext, Classical.choice, Quot.sound]

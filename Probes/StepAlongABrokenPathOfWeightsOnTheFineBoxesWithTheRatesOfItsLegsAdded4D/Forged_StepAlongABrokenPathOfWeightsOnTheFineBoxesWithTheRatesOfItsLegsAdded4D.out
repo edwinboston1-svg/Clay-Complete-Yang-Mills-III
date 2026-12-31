@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D/Forged_StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.lean:34:2: error: Type mismatch
+  weightPath_mix_leg G hs N hpath hκ' hleg
+has type
+  WeightPath G Ph Pf (κ + κ') (mixWeight G (boxHalf4D N) s (u + du) (τ + dτ))
+    (mixWeight G (boxFull4D N) s (u + du) (τ + dτ))
+but is expected to have type
+  WeightPath G Ph Pf κ (mixWeight G (boxHalf4D N) s (u + du) (τ + dτ)) (mixWeight G (boxFull4D N) s (u + du) (τ + dτ))
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientContinuumUniversality4D/QuotientContinuumUniversality4DForged3.lean:38:23: error: Application type mismatch: The argument
+  hdist_bad
+has type
+  torusInfDist (2 * n) 0 p.1 ≤ n
+but is expected to have type
+  torusInfDist (2 * n) 0 p.1 < n
+in the application
+  antipodalTwistCochain_eq_one_of_torusInfDist_lt n π_G hcent f p hdist_bad
+LEAN_RC=1

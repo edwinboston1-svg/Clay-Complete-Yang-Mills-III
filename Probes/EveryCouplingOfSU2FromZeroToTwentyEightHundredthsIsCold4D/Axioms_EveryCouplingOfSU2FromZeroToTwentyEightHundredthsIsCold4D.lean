@@ -1,0 +1,41 @@
+import Aperanton.EveryCouplingOfSU2FromZeroToTwentyEightHundredthsIsCold4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ColdIntervalFromZero4D.parS_lt_two
+#print axioms Aperanton.ColdIntervalFromZero4D.exists_lone
+#print axioms Aperanton.ColdIntervalFromZero4D.PP_eq_zero_of_mean_zero
+#print axioms Aperanton.ColdIntervalFromZero4D.linkPP_setFam_smul
+#print axioms Aperanton.ColdIntervalFromZero4D.linkPP_setFam_eq_zero_of_lone
+#print axioms Aperanton.ColdIntervalFromZero4D.linkPP_one
+#print axioms Aperanton.ColdIntervalFromZero4D.linkPP_sub_one_le_pow
+#print axioms Aperanton.ColdIntervalFromZero4D.linkPP_setFam_eq_zero
+#print axioms Aperanton.ColdIntervalFromZero4D.linkPP_sub_one_le_pow_four
+#print axioms Aperanton.ColdIntervalFromZero4D.uP
+#print axioms Aperanton.ColdIntervalFromZero4D.wP_eq_one_add
+#print axioms Aperanton.ColdIntervalFromZero4D.snn_uP
+#print axioms Aperanton.ColdIntervalFromZero4D.mean_uP
+#print axioms Aperanton.ColdIntervalFromZero4D.snn_scaled_sub
+#print axioms Aperanton.ColdIntervalFromZero4D.linkPP_wP_sub_one_le
+#print axioms Aperanton.ColdIntervalFromZero4D.linkPP_r3P_le
+#print axioms Aperanton.ColdIntervalFromZero4D.linkPP_wP_le_h2P
+#print axioms Aperanton.ColdIntervalFromZero4D.linkPP_h2P_le_hP
+#print axioms Aperanton.ColdIntervalFromZero4D.linkPP_wP_le_halfLayer
+#print axioms Aperanton.ColdIntervalFromZero4D.shift_diff_mono
+#print axioms Aperanton.ColdIntervalFromZero4D.square_core_upto
+#print axioms Aperanton.ColdIntervalFromZero4D.su2_square_sq_mean_le_upto
+#print axioms Aperanton.ColdIntervalFromZero4D.su2_integral_square_sq_le_upto
+#print axioms Aperanton.ColdIntervalFromZero4D.even_side_four
+#print axioms Aperanton.ColdIntervalFromZero4D.momentCeiling_four_upto
+#print axioms Aperanton.ColdIntervalFromZero4D.momentCeiling_upto
+#print axioms Aperanton.ColdIntervalFromZero4D.halfLayer_mean_le_upto
+#print axioms Aperanton.ColdIntervalFromZero4D.abs_rW_sub_rJ_le_upto
+#print axioms Aperanton.ColdIntervalFromZero4D.full_weight_ge_upto
+#print axioms Aperanton.ColdIntervalFromZero4D.cut_weight_ge_upto
+#print axioms Aperanton.ColdIntervalFromZero4D.full_weight_le_cut_upto
+#print axioms Aperanton.ColdIntervalFromZero4D.half_add_hi_le_cut_upto
+#print axioms Aperanton.ColdIntervalFromZero4D.level_one_le_interval
+#print axioms Aperanton.ColdIntervalFromZero4D.half_add_hi_le_interval
+#print axioms Aperanton.ColdIntervalFromZero4D.trace_le_interval
+#print axioms Aperanton.ColdIntervalFromZero4D.su2_coldCoupling_interval
+#print axioms Aperanton.ColdIntervalFromZero4D.su2_coldCoupling_interval_and_first_rung

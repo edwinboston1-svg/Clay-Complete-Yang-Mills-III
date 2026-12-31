@@ -1,0 +1,13 @@
+Roots 3238 through 3238 on 4f2e5179b02bb1df6e96119f3cfc0173bb7d2dad. Six two-layer reflections on the polynomial transfer, counting trial assignments only once.
+The residual upper bound, full H12/F12 endpoint and mass gap remain open.
+TARGETS_RC=0 (lake build on the six slab estimates)
+Build completed successfully (10345 jobs).
+COMBINED_RC=0 for 3238 imports, byte matched to the registered file.
+AGGREGATE_RC=0 (lake build Aperanton)
+Build completed successfully (12551 jobs).
+PROBE_RC=0 on 55 named declarations. Only propext, Classical.choice and Quot.sound allowed. 8 exact arithmetic checks.
+CONTROL_RC=1 with six type mismatches as expected. Alter ordered counts, multiplicities, the trial or root credit and signed reserve.
+b495a71f7915267f33774e79bb11f061f3d9ad94d64df95b6f492ac94e84ef38 *Aperanton.lean
+1a6af41232d0002c1116b97edf7067d113ac0092afdb120e7ab93ad855579555 *Aperanton/TheSixReflectedSlabsAndTheUnorderedTwoFaceWilsonTrials4D.lean
+688b073cab0fce68009657ec7b6fc69896728818cc83b9d0bcff13625d72ca4b *Probes/TheSixReflectedSlabsAndTheUnorderedTwoFaceWilsonTrials4D/Axioms_TheSixReflectedSlabsAndTheUnorderedTwoFaceWilsonTrials4D.lean
+f645e0057df6277b6c857787c32c2c47e34238fe0774536a467f4c8376d8655c *Probes/TheSixReflectedSlabsAndTheUnorderedTwoFaceWilsonTrials4D/Axioms_TheSixReflectedSlabsAndTheUnorderedTwoFaceWilsonTrials4D.out

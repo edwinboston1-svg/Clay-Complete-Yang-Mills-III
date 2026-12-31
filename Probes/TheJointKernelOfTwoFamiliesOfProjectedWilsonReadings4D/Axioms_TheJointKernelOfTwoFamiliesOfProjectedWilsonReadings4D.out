@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.JointWilsonFrame.kernel_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.JointWilsonFrame.joint_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.JointWilsonFrame.shared_gram' depends on axioms: [propext, Classical.choice, Quot.sound]

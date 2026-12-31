@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D/Forged_HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.lean:27:2: error: Type mismatch
+  haar_moment4
+has type
+  ∫ (g : SU2Group), fhat (χ g) * (sc g ^ 4 - 1 / 8) ∂μH = 107 / (2520 * Real.pi)
+but is expected to have type
+  ∫ (g : SU2Group), fhat (χ g) * (sc g ^ 4 - 1 / 8) ∂μH = 107 / (2521 * Real.pi)
+LEAN_RC=1

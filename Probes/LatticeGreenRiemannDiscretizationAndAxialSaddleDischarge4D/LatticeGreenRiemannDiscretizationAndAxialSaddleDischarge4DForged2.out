@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D/LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4DForged2.lean:40:50: error: Application type mismatch: The argument
+  hRM_weak
+has type
+  R_B < M
+but is expected to have type
+  R_B + 1 < M
+in the application
+  treeFixed_linPlaqCurl_coercive_and_zero_kernel hRM_weak
+LEAN_RC=1

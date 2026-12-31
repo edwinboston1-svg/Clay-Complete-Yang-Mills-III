@@ -1,0 +1,11 @@
+'Aperanton.WilsonBoundaryHeat.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBoundaryHeat.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBoundaryHeat.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBoundaryHeat.at_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBoundaryHeat.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBoundaryHeat.measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBoundaryHeat.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBoundaryHeat.amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBoundaryHeat.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBoundaryHeat.on_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

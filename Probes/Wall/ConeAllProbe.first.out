@@ -1,0 +1,12 @@
+ConeAllProbe.lean:51:34: error: Function expected at
+  zero_le
+but this term has type
+  0 ≤ ?m.283
+
+Note: Expected a function because this term is being applied to the argument
+  _
+'k48_a' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'k48_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k48_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k48_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=1

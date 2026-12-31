@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TaperedTypicalOutsideAndCoareaDrift4D/TaperedTypicalOutsideAndCoareaDrift4DForged1.lean:80:8: error: Application type mismatch: The argument
+  hrm_bad
+has type
+  r₀ ≤ m_patch
+but is expected to have type
+  r₀ < m_patch
+in the application
+  window_dressedCutMid_poincare_of_fenced_roughSet_tb hr₀ hrm_bad
+LEAN_RC=1

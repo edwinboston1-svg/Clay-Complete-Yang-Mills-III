@@ -1,0 +1,232 @@
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.corner' does not depend on any axioms
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.freeAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.mem_freeAxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.corner_dvd' depends on axioms: [propext]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.corner_le' depends on axioms: [propext]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.lt_corner_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.corner_of_dvd' depends on axioms: [propext]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.add_le_of_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.corner_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.linkIn_smallest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.corner_of_linkIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.dvd_of_onWall' depends on axioms: [propext]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.smallest_of_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.Active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.active_of_smallest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.active_smallest_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.Field4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.refill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.Fills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.unit_refill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.refill_of_card_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.refill_of_not_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.refill_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.refill_eq_of_not_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.defect_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.FaceOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.FaceOf.dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.FaceOf.plaq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.FaceOf.rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.FaceOf.wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.RefillsWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.exists_refill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.up_comm' depends on axioms: [propext, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.up_apply' depends on axioms: [propext]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.norm_ladder_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.norm_rect_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.run_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.square_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.OnGrid' does not depend on any axioms
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.sitesNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.mem_sitesNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.dev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.near_term_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.near_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.near_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.dev_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.dev_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.sq_dev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.defect_le_dev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.sum_comp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.square_le_dev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.lo' depends on axioms: [propext]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.sd' depends on axioms: [propext]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.cor' depends on axioms: [propext]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.InBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.two_pow_le' depends on axioms: [propext]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.lo_add_sd' depends on axioms: [propext, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.box_numbers' depends on axioms: [propext, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.plaqIn_univ_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.inBox_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.exists_cell_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.exists_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.active_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.plaqIn_of_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.defect_eq_of_not_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.active_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.inBox_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.FaceOf.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.dev_le_dev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.scaled_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.Stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.stage_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.defect_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.Stage.succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.exists_stage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.InSlab' depends on axioms: [propext]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.allSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.mem_allSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.shellSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.shell_term_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.shellSum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.near_le_shellSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.exists_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.energyIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.ite_sq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.energyIn_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.sum_axes_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.card_le_of_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.card_Icc_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.card_sitesNear_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.InShell' depends on axioms: [propext]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.inShell_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.shellSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.mem_shellSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.card_shellSites_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.sum_near_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.near_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.mesh_energy_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.shiftField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.defect_shiftField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.unit_shiftField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.mem_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.card_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.card_grid_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.card_slab_places_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.card_places_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.ringSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.sum_shellSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.exists_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.min_le_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.exists_sum_min_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.grid_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.near_le_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.shellSum_le_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.mesh_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.boxEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.InnerLink' does not depend on any axioms
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.sum_pairs_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.boxEnergy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.boxEnergy_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.ringSum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.BoxPlaq' does not depend on any axioms
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.exists_filling_of_box_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedMeshOfAFieldOfUnitQuaternions4D.exists_filling_of_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/UVEntranceTwoLoopMatch4D/UVEntranceTwoLoopMatch4DForged4.lean:32:59: error: Application type mismatch: The argument
+  hsT_bad
+has type
+  T.s_plaq = T.s_plaq
+but is expected to have type
+  T.s_plaq = L.carrier.wilsonPlaq
+in the application
+  dressedRecord_sideTheory_mem_uvTargetDressedBall L hβt T hsT_bad
+LEAN_RC=1

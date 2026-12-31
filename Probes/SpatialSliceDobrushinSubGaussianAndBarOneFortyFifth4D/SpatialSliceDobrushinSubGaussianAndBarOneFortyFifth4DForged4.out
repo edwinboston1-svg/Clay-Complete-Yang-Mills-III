@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D/SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4DForged4.lean:61:2: error: Type mismatch
+  martingale_dobrushin_slice_subgaussian_mgf_le hq_cont hq_nn hq_mass hS_cont hα_nn hα_lt1 R hR_nn hrow hcol c hc_nn e Δ
+    d hd_nn htel hd_dob hpeel η
+has type
+  Real.log
+      (∫ (U : Link3D M → SU3Group),
+        Real.exp (η * (S U - ∫ (W : Link3D M → SU3Group), S W * q W ∂sliceHaar3D SU3Group M)) *
+          q U ∂sliceHaar3D SU3Group M) ≤
+    η ^ 2 * ((∑ ℓ, c ℓ ^ 2) / (4 * (1 - α_Dob) ^ 2)) / 2
+but is expected to have type
+  Real.log
+      (∫ (U : Link3D M → SU3Group),
+        Real.exp (η * (S U - ∫ (W : Link3D M → SU3Group), S W * q W ∂sliceHaar3D SU3Group M)) *
+          q U ∂sliceHaar3D SU3Group M) ≤
+    η ^ 2 * ((∑ ℓ, c ℓ ^ 2) / 4) / 2
+LEAN_RC=1

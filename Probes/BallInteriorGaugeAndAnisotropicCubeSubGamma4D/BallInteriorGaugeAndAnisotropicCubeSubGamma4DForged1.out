@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BallInteriorGaugeAndAnisotropicCubeSubGamma4D/BallInteriorGaugeAndAnisotropicCubeSubGamma4DForged1.lean:34:13: error: Application type mismatch: The argument
+  hg_weak
+has type
+  g z = 1
+but is expected to have type
+  ∀ (x : Site4D (cube4 M)), ¬ballInteriorVertexPred M R z x → g x = 1
+in the application
+  (patchBallLinks_gaugeTransform_exterior_and_forest_eq G M R z).left hg_weak
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/EvenParityJacobianAndFirstCrossingWeld4D/EvenParityJacobianAndFirstCrossingWeld4DForged3.lean:42:15: error: Application type mismatch: The argument
+  hwin_bad
+has type
+  c_lo ≤ β_target - β_floor
+but is expected to have type
+  c_hi ≤ β_target - β_floor
+in the application
+  first_crossing_from_top_into_window P hc_lo hcle hwin_bad
+LEAN_RC=1

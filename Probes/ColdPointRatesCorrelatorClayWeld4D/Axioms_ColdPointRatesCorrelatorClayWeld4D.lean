@@ -1,0 +1,6 @@
+import Aperanton.ColdPointRatesCorrelatorClayWeld4D
+
+open Aperanton.ColdPointRatesCorrelatorClayWeld4D
+
+#print axioms
+  clayCompleteCorrelator_of_coldPointRates_farGeometry_twoLoop_and_primitive_or_spectral_layer3B

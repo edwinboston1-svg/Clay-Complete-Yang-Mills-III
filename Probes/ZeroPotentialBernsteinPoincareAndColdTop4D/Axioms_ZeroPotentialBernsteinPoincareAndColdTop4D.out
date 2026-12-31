@@ -1,0 +1,22 @@
+'Aperanton.ZeroPotentialBernsteinPoincareAndColdTop4D.uvRadius_div_dyadicTopSixteenth_pow4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroPotentialBernsteinPoincareAndColdTop4D.macro_top_scale_eventually_le_half_uv_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroPotentialBernsteinPoincareAndColdTop4D.ymExpect4D_exp_terminal_ballIncrement_eq_ballCondExpect_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroPotentialBernsteinPoincareAndColdTop4D.ymExpect4D_exp_terminal_ballIncrement_le_two_of_bernstein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroPotentialBernsteinPoincareAndColdTop4D.ymExpect4D_exp_terminal_ballIncrement_le_two_of_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroPotentialBernsteinPoincareAndColdTop4D.zeroPotential_bernstein_shells_and_macro_top_discharges_hoffB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroPotentialBernsteinPoincareAndColdTop4D.terminal_ballIncrement_exp_le_two_of_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FarGeometryCorrelatorClayWeld4D/FarGeometryCorrelatorClayWeld4DForged2.lean:91:20: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      CoverFarGeometryLayer2AHyp L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ℓ_conf (A_G + 1) M₀ K
+        (dyadicLastColdSchedule G L M₀)
+but is expected to have type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      CoverFarGeometryLayer2AHyp L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ℓ_conf A_G ?m.206 K
+        (dyadicLastColdSchedule G L ?m.206)
+in the application
+  h F_faith hℓ hU hbad
+LEAN_RC=1

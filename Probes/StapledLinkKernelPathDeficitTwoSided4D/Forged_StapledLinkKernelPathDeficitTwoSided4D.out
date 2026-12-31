@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StapledLinkKernelPathDeficitTwoSided4D/Forged_StapledLinkKernelPathDeficitTwoSided4D.lean:15:2: error: Type mismatch
+  exp_neg_mul_deficit_le_stapledLinkKer G R ha U ℓ v
+has type
+  Real.exp (-a * stapledPathDeficit R U ℓ v) ≤ stapledLinkKer G (charPlaq G R) a U ℓ v
+but is expected to have type
+  2 ≤ stapledLinkKer G (charPlaq G R) a U ℓ v
+LEAN_RC=1

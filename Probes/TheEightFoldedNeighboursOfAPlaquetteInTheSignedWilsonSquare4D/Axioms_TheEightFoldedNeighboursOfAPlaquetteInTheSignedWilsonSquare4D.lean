@@ -1,0 +1,13 @@
+import Aperanton.TheEightFoldedNeighboursOfAPlaquetteInTheSignedWilsonSquare4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.Folded.one_variance
+#print axioms Aperanton.WilsonHaarContraction4D.Folded.crossing
+#print axioms Aperanton.WilsonHaarContraction4D.Folded.neighbours
+#print axioms Aperanton.WilsonHaarContraction4D.Folded.eight
+#print axioms Aperanton.WilsonHaarContraction4D.Folded.exclusive
+#print axioms Aperanton.WilsonHaarContraction4D.Folded.replaced_row
+#print axioms Aperanton.WilsonHaarContraction4D.Folded.polynomial
+#print axioms Aperanton.WilsonHaarContraction4D.Folded.four_walks
+#print axioms Aperanton.WilsonHaarContraction4D.Folded.signed_square
+#print axioms Aperanton.WilsonHaarContraction4D.Folded.signed_return
+#print axioms Aperanton.WilsonHaarContraction4D.Folded.endpoint_of_paid_tail

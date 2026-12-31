@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D/Forged_LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D.lean:31:2: error: Type mismatch
+  class_law hu s
+has type
+  ∫ (k : SU2Group), Real.exp (s * χ (u * (k * tracelessRef * k⁻¹))) ∂μH = shc (2 * s)
+but is expected to have type
+  ∫ (k : SU2Group), Real.exp (s * χ (u * (k * tracelessRef * k⁻¹))) ∂μH = shc (3 * s)
+LEAN_RC=1

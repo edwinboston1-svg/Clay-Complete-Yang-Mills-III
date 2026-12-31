@@ -1,0 +1,8 @@
+root 1095, OscillationContractionOfPositiveKernelSteps: the root build of 2026-12-10 16:16:45 at HEAD 03cb160d8d plus the module and its root line
+CB_RC=0
+37140:✔ [10386/10388] Built Aperanton.OscillationContractionOfPositiveKernelSteps (18s)
+37141:✔ [10387/10388] Built Aperanton (16s)
+37142:Build completed successfully (10388 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 8 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

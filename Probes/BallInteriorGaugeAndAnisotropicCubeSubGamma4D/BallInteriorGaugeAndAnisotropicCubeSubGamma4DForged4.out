@@ -1,0 +1,101 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BallInteriorGaugeAndAnisotropicCubeSubGamma4D/BallInteriorGaugeAndAnisotropicCubeSubGamma4DForged4.lean:95:24: error: Application type mismatch: The argument
+  hpyr_gevrey2
+has type
+  ∀ (s k : ℕ),
+    2 ≤ k →
+      ∀ᶠ (m : ℕ) in atTop,
+        ∀ (y : Site4D (scaleBox4D (m - s) (cube4 (uvCoarseSide M₁ K s m)))),
+          ∃ E_col,
+            MeasurableSet E_col ∧
+              (∫ (p :
+                      (Link4D (cube4 (uvCoarseSide M₁ K s m)) → G_sc) ×
+                        (TrajLink4D (cube4 (uvCoarseSide M₁ K s m)) (m - s) → G_sc)),
+                      E_col.indicator
+                        (fun p ↦
+                          iterTrajBoltzmann G_sc F_sc.wilsonPlaq (aSeq m) (β_sc m) (cube4 (uvCoarseSide M₁ K s m))
+                              (m - s) p.1 p.2 *
+                            Real.exp
+                              (η₀ * twoLoopSpacing ℓ_conf M₁ s ^ 4 *
+                                |pyrCondExpect G_sc F_sc.wilsonPlaq (aSeq m) (β_sc m) (uvCoarseSide M₁ K s m) (m - s) R₀
+                                    (coarseProjSite (m - s) y)
+                                    (fun U ↦
+                                      faithfulRescaledCubeField F_sc
+                                        (canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁) m) (β_sc m)
+                                        (scaleBox4D (m - s) (cube4 (uvCoarseSide M₁ K s m))) y U)
+                                    p.1 p.2|))
+                        p ∂(linkHaar4D G_sc (cube4 (uvCoarseSide M₁ K s m))).prod
+                        (trajHaar4D G_sc (cube4 (uvCoarseSide M₁ K s m)) (m - s))) /
+                    wilsonPartition4D G_sc F_sc.wilsonPlaq (β_sc m)
+                      (scaleBox4D (m - s) (cube4 (uvCoarseSide M₁ K s m))) ≤
+                  M_pyr ∧
+                (∫ (p :
+                      (Link4D (cube4 (uvCoarseSide M₁ K s m)) → G_sc) ×
+                        (TrajLink4D (cube4 (uvCoarseSide M₁ K s m)) (m - s) → G_sc)),
+                      E_colᶜ.indicator
+                        (fun p ↦
+                          iterTrajBoltzmann G_sc F_sc.wilsonPlaq (aSeq m) (β_sc m) (cube4 (uvCoarseSide M₁ K s m))
+                              (m - s) p.1 p.2 *
+                            |pyrCondExpect G_sc F_sc.wilsonPlaq (aSeq m) (β_sc m) (uvCoarseSide M₁ K s m) (m - s) R₀
+                                  (coarseProjSite (m - s) y)
+                                  (fun U ↦
+                                    faithfulRescaledCubeField F_sc
+                                      (canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁) m) (β_sc m)
+                                      (scaleBox4D (m - s) (cube4 (uvCoarseSide M₁ K s m))) y U)
+                                  p.1 p.2| ^
+                              k)
+                        p ∂(linkHaar4D G_sc (cube4 (uvCoarseSide M₁ K s m))).prod
+                        (trajHaar4D G_sc (cube4 (uvCoarseSide M₁ K s m)) (m - s))) /
+                    wilsonPartition4D G_sc F_sc.wilsonPlaq (β_sc m)
+                      (scaleBox4D (m - s) (cube4 (uvCoarseSide M₁ K s m))) ≤
+                  (η₀⁻¹ * (twoLoopSpacing ℓ_conf M₁ s)⁻¹ ^ 4) ^ k * ↑k.factorial ^ 2
+but is expected to have type
+  ∀ (s k : ℕ),
+    2 ≤ k →
+      ∀ᶠ (m : ℕ) in atTop,
+        ∀ (y : Site4D (scaleBox4D (m - s) (cube4 (uvCoarseSide M₁ K s m)))),
+          ∃ E_col,
+            MeasurableSet E_col ∧
+              (∫ (p :
+                      (Link4D (cube4 (uvCoarseSide M₁ K s m)) → G_sc) ×
+                        (TrajLink4D (cube4 (uvCoarseSide M₁ K s m)) (m - s) → G_sc)),
+                      E_col.indicator
+                        (fun p ↦
+                          iterTrajBoltzmann G_sc F_sc.wilsonPlaq (aSeq m) (β_sc m) (cube4 (uvCoarseSide M₁ K s m))
+                              (m - s) p.1 p.2 *
+                            Real.exp
+                              (η₀ * twoLoopSpacing ℓ_conf M₁ s ^ 4 *
+                                |pyrCondExpect G_sc F_sc.wilsonPlaq (aSeq m) (β_sc m) (uvCoarseSide M₁ K s m) (m - s) R₀
+                                    (coarseProjSite (m - s) y)
+                                    (fun U ↦
+                                      faithfulRescaledCubeField F_sc
+                                        (canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁) m) (β_sc m)
+                                        (scaleBox4D (m - s) (cube4 (uvCoarseSide M₁ K s m))) y U)
+                                    p.1 p.2|))
+                        p ∂(linkHaar4D G_sc (cube4 (uvCoarseSide M₁ K s m))).prod
+                        (trajHaar4D G_sc (cube4 (uvCoarseSide M₁ K s m)) (m - s))) /
+                    wilsonPartition4D G_sc F_sc.wilsonPlaq (β_sc m)
+                      (scaleBox4D (m - s) (cube4 (uvCoarseSide M₁ K s m))) ≤
+                  M_pyr ∧
+                (∫ (p :
+                      (Link4D (cube4 (uvCoarseSide M₁ K s m)) → G_sc) ×
+                        (TrajLink4D (cube4 (uvCoarseSide M₁ K s m)) (m - s) → G_sc)),
+                      E_colᶜ.indicator
+                        (fun p ↦
+                          iterTrajBoltzmann G_sc F_sc.wilsonPlaq (aSeq m) (β_sc m) (cube4 (uvCoarseSide M₁ K s m))
+                              (m - s) p.1 p.2 *
+                            |pyrCondExpect G_sc F_sc.wilsonPlaq (aSeq m) (β_sc m) (uvCoarseSide M₁ K s m) (m - s) R₀
+                                  (coarseProjSite (m - s) y)
+                                  (fun U ↦
+                                    faithfulRescaledCubeField F_sc
+                                      (canonicalCubeScale F_sc.c_R (twoLoopSpacing ℓ_conf M₁) m) (β_sc m)
+                                      (scaleBox4D (m - s) (cube4 (uvCoarseSide M₁ K s m))) y U)
+                                  p.1 p.2| ^
+                              k)
+                        p ∂(linkHaar4D G_sc (cube4 (uvCoarseSide M₁ K s m))).prod
+                        (trajHaar4D G_sc (cube4 (uvCoarseSide M₁ K s m)) (m - s))) /
+                    wilsonPartition4D G_sc F_sc.wilsonPlaq (β_sc m)
+                      (scaleBox4D (m - s) (cube4 (uvCoarseSide M₁ K s m))) ≤
+                  (η₀⁻¹ * (twoLoopSpacing ℓ_conf M₁ s)⁻¹ ^ 4) ^ k * ↑k.factorial
+in the application
+  fixedOctave_pyr_subgamma_to_hoffB_weld F_sc hℓ β_sc K hK_top hR₀ hη₀ hM_pyr aSeq hpyr_gevrey2
+LEAN_RC=1

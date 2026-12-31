@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MassGapChainContinuumInterfaces4D/MassGapChainContinuumInterfaces4DForged2.lean:37:12: error: Application type mismatch: The argument
+  hcold_bad
+has type
+  swapDefect4D SU2Group su2GaugeCarrier.wilsonPlaq (β m) (rungN M m) ≤ 1 / 40
+but is expected to have type
+  swapDefect4D SU2Group su2GaugeCarrier.wilsonPlaq (β m) (rungN M m) ≤ 1 / 80
+in the application
+  not_interfaceIState_of_periodic_posVar (swapDefect4D SU2Group su2GaugeCarrier.wilsonPlaq) a_UV β M hM 𝔇 evLat Ksup m
+    hA_nn hcold_bad
+LEAN_RC=1

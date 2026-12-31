@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulTwoLoopScheduleAndStaggeredSchur4D/FaithfulTwoLoopScheduleAndStaggeredSchur4DForged4.lean:22:47: error: Application type mismatch: The argument
+  hcold_bad
+has type
+  ∀ T ∈ 𝒜, theoryDefect (Spin4kGroup 2) T M ≤ 1
+but is expected to have type
+  ColdAt (Spin4kGroup 2) 𝒜 M
+in the application
+  faithful_not_coldAt_of_unbounded_wilsonTheory_mem (spin4kDiracFaithfulCarrier 2 le_rfl) hunb hcold_bad
+LEAN_RC=1

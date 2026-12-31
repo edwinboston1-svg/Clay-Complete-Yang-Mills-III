@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DyadicL2CurvedRGInvariantAndHafnian4D/DyadicL2CurvedRGInvariantAndHafnian4DForged3.lean:19:2: error: Type mismatch
+  s3MonotoneCone_separates_wilson_kline_from_bcStar_and_so3.right.right.left
+has type
+  ¬InS3MonotoneCone (148 / 100) (90 / 100)
+but is expected to have type
+  InS3MonotoneCone (148 / 100) (90 / 100)
+LEAN_RC=1

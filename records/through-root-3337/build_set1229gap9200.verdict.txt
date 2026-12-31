@@ -1,0 +1,37 @@
+Set 1229gap9200. 2026-12-29T05:53:29-05:00, master e285717a815d7cedfce508e489901a8d72e821df at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10725 jobs).
+LAKE_RC=0
+All 3227 imports together. LEAN_RC=0. Root base e285717a815d7cedfce508e489901a8d72e821df.
+2e082ae7760026ae36e7ca0946b2674cf8db3e1ae3a9a9dd03bd6322e991aa2c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7800/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7800/joined.out
+2823cab5206c2a672f262fef817ddbd96e6472f3b520cb27b967a803c57f1217 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7800/build.out
+Root 3227. TheExcludedIntervalAndTheFiniteDepthCostOfTheWilsonWallComparison4D
+Exclude the interval up to half the comparison constant for every representing measure. The resulting geometric factor stays close to one on every actual shell under the convergent schedule. Applying this upper estimate to the scale price still costs at least the cube of the radius after normalization. This lower bound concerns the proposed upper price only. The signed return sum remains open.
+✔ [10725/10725] Built Aperanton.TheExcludedIntervalAndTheFiniteDepthCostOfTheWilsonWallComparison4D (25s)
+Built import. 17 public names and 87 inputs, 104 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Explicit printing and reducible transparency for signature tests.
+Controls. 14 original signatures accepted and 14 altered conclusions rejected with type mismatches, LEAN_RC=1.
+Altered exponents, touching count, shell indices, signed correlations, depth and normalization.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:43:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:52:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:56:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:60:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:66:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:73:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:79:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:86:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:90:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:99:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:110:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:118:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:140:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean:150:20: error: Type mismatch
+7a601cb9a297eb8e287d66ee09b0524fe435c202b1336d3da25d7a8fb34de86e *LEAN/aperanton/Aperanton/TheExcludedIntervalAndTheFiniteDepthCostOfTheWilsonWallComparison4D.lean
+d0d131ed1930166bd851526aa77c13f1ead4a88b78306cf3fd84f748cd96b833 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/good.out
+038f778d88799854f267fb5544a0bb20a45f01e793f29be80c408e6da00ca0b6 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.lean
+052d1abe33212039f969aa48f45caf10ec52f41b0a7000a7a685bccea0e42e0b */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7800/forged.out
+a42fca1400008d8a750c7cdcc878171d9d62919fce2b0f84e4cf5441308b41b9 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheExcludedIntervalAndTheFiniteDepthCostOfTheWilsonWallComparison4D.olean
+7b07cab7c185e7f641044ddbe929ff4b30aadb3dc80e888298d3b09c5320a4de *LEAN/aperanton/Probes/TheExcludedIntervalAndTheFiniteDepthCostOfTheWilsonWallComparison4D/Axioms_TheExcludedIntervalAndTheFiniteDepthCostOfTheWilsonWallComparison4D.lean
+717f788b57121cadcda59a6676f0642927d4136a51406e95e42fda3ea488855e *LEAN/aperanton/Probes/TheExcludedIntervalAndTheFiniteDepthCostOfTheWilsonWallComparison4D/Axioms_TheExcludedIntervalAndTheFiniteDepthCostOfTheWilsonWallComparison4D.out

@@ -1,0 +1,28 @@
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.radius' depends on axioms: [propext]
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.radius_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.radius_step' depends on axioms: [propext]
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.schedule_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.drift_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.geometric_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.mask_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.sub_sum_le_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.Paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.all_masks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryMaskOfTheTwoLoopWilsonPowerWindow4D.degree_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

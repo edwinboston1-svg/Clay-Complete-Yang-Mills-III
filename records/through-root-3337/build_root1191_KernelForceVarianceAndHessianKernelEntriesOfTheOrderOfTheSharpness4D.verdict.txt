@@ -1,0 +1,8 @@
+root 1191, KernelForceVarianceAndHessianKernelEntriesOfTheOrderOfTheSharpness4D: the root build of 2026-12-11 07:13:42 at HEAD 0b6c91a2fa plus the module and its root line
+CB_RC=0
+37140:✔ [10482/10484] Built Aperanton.KernelForceVarianceAndHessianKernelEntriesOfTheOrderOfTheSharpness4D (23s)
+37141:✔ [10483/10484] Built Aperanton (17s)
+37142:Build completed successfully (10484 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 10 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

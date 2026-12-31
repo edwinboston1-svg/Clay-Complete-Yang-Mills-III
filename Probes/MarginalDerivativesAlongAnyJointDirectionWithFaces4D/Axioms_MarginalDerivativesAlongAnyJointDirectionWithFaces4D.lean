@@ -1,0 +1,8 @@
+import Aperanton.MarginalDerivativesAlongAnyJointDirectionWithFaces4D
+
+open Aperanton.MarginalDerivativesAlongAnyJointDirectionWithFaces4D
+
+#print axioms dir_force_mean_eq
+#print axioms boxMarginal_first_variation_along_joint_direction
+#print axioms hasDerivAt_jointDerivative_mean
+#print axioms jointDerivative_mean_response_sandwich

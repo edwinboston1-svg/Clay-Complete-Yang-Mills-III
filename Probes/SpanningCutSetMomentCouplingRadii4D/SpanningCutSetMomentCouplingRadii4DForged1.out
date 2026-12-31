@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetMomentCouplingRadii4D/SpanningCutSetMomentCouplingRadii4DForged1.lean:52:31: error: Application type mismatch: The argument
+  hMn
+has type
+  M = 2 * n + 1
+but is expected to have type
+  M = 2 * n
+in the application
+  @h d F hplaq ε₀ C_ann₀ M_mgf hC₀ hMmgf n M ?m.343 hMn
+LEAN_RC=1

@@ -1,0 +1,8 @@
+ColdBoundaryOfTheWilsonHierarchyFromBothTransverseDirectionsOfSU24D. start 2026-12-26 16:05:02 7c58d1b565.
+CB_RC=0 (lake build Aperanton.ColdBoundaryOfTheWilsonHierarchyFromBothTransverseDirectionsOfSU24D)
+✔ [10212/10212] Built Aperanton.ColdBoundaryOfTheWilsonHierarchyFromBothTransverseDirectionsOfSU24D (26s)
+Build completed successfully (10212 jobs).
+2819 registered imports checked together at abace47dea. LEAN_RC=0. Import list SHA256 fcb2a5002aa475d09a2c88669436222ed88c4b5e5d6839a9d80e3445b27648ad
+Axiom probe LEAN_RC=0. 10 answers. 10 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when b/(8*(b+1)) in the decrement is replaced by b/(4*(b+1)).
+SHA256 359d230472452d0fdd0e5ddcbf660e0fa62acb799b9f9cc9c2d63929afedd158

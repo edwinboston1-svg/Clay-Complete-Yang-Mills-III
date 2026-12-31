@@ -1,0 +1,8 @@
+TheActionJumpAtTheColdBoundaryOfTheWilsonCurvature4D. start 2026-12-26 07:04:24 at 66acbff0c8
+CB_RC=0 (lake build Aperanton.TheActionJumpAtTheColdBoundaryOfTheWilsonCurvature4D)
+✔ [10574/10574] Built Aperanton.TheActionJumpAtTheColdBoundaryOfTheWilsonCurvature4D (32s)
+Build completed successfully (10574 jobs).
+2778 registered imports within combined check of 2778. LEAN_RC=0 (rootcheck.set1226rs56.out)
+Axiom probe LEAN_RC=0. 10 answers. 10 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs56.fg.lean in combined control file.
+SHA256 eba3b19be3dda20e3b401064df5a5f841128d00f2f906af75bd8228230743009

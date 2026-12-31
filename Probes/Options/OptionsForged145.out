@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged145.lean:24:51: error: Application type mismatch: The argument
+  hBb
+has type
+  BotInv hm B
+but is expected to have type
+  BotInv hm A
+in the application
+  integral_wilson_eq_form hs hconj hinv β hm hA hB hBb
+LEAN_RC=1

@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged129.lean:20:87: error: Application type mismatch: The argument
+  hnot
+has type
+  ¬FullCold h f (1 / 80)
+but is expected to have type
+  ¬FullCold h f (-Real.log ((1 - (↑(Fintype.card ι) - 1) * κ) * (1 - (↑(Fintype.card ι) - 1) * κ - ε)))
+in the application
+  exists_two_weighted_pure_of_weightedCold_of_not_fullCold hh hf hfh hH hW hκ hκ1 hpos hnot
+LEAN_RC=1

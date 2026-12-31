@@ -1,0 +1,7 @@
+'Aperanton.FourthStatementIsItsSmallFieldFormAndForcesACumulantFloor4D.condBox_iff_smallFieldTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthStatementIsItsSmallFieldFormAndForcesACumulantFloor4D.condFloor_and_ratio_of_condBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

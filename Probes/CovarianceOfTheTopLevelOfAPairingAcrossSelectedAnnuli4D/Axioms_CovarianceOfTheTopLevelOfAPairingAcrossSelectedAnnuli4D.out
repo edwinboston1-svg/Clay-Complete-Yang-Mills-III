@@ -1,0 +1,13 @@
+'Aperanton.CovarianceOfTheTopLevelOfAPairingAcrossSelectedAnnuli4D.towerLevelWeight_below_top_eq_retainedWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheTopLevelOfAPairingAcrossSelectedAnnuli4D.levelStep_top_eq_pickup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheTopLevelOfAPairingAcrossSelectedAnnuli4D.levelCov_top_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheTopLevelOfAPairingAcrossSelectedAnnuli4D.levelCov_top_le_of_selected_annuli' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

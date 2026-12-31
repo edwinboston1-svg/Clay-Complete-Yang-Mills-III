@@ -1,0 +1,6 @@
+'Aperanton.WilsonHaarContraction4D.SeparatedDifference.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SeparatedDifference.fourth_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SeparatedDifference.fourth_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SeparatedDifference.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SeparatedDifference.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SeparatedDifference.corner' depends on axioms: [propext, Classical.choice, Quot.sound]

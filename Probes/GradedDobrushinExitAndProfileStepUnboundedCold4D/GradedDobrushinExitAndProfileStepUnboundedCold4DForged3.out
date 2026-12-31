@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GradedDobrushinExitAndProfileStepUnboundedCold4D/GradedDobrushinExitAndProfileStepUnboundedCold4DForged3.lean:39:69: error: Application type mismatch: The argument
+  hbad
+has type
+  Antitone Bfun
+but is expected to have type
+  Monotone ?m.122
+in the application
+  unboundedCold_of_profileStep_and_gradedDobrushinWindow G F r₀ hr₀ hbad
+LEAN_RC=1

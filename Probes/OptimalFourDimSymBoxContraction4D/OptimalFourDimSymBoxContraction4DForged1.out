@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OptimalFourDimSymBoxContraction4D/OptimalFourDimSymBoxContraction4DForged1.lean:24:60: error: Application type mismatch: The argument
+  hA_bad
+has type
+  swapDefect4D G (charPlaq G R) β N ≤ 1 / 40
+but is expected to have type
+  swapDefect4D G (charPlaq G R) β N ≤ 1 / 45
+in the application
+  swapDefect4D_sixteen_le_cold_of_le_one_fortyfifth G R β N hA_bad
+LEAN_RC=1

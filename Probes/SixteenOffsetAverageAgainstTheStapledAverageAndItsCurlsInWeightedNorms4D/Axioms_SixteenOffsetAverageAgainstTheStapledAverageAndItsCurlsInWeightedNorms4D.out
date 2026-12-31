@@ -1,0 +1,35 @@
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.WeightNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.weightNear_le_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.sum_weight_linOrientedCurl_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.sum_weight_ribbonSq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.sum_weight_linStapledPath_one_sub_corner_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.sum_weight_allOffsetsAvg_sub_corner_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.sum_weight_stapAvg_sub_corner_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.wNormSq_stapAvg_sub_allOffsetsAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.wCurlSq_allOffsetsAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.wCurlSq_le_wNormSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.wNormSq_add_le_par' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenOffsetAverageInWeightedNorms4D.wCurlSq_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

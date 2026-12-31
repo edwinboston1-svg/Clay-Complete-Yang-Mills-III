@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D/IdentityCoverCloverCommutatorAndEvenMidpointTaylor4DForged1.lean:53:29: error: Application type mismatch: The argument
+  hφ_bad
+has type
+  ∀ (k : ℕ) (x : Site4D (cube4 (N_lat k))) (U : Link4D (cube4 (N_lat k)) → G), φ_0pp k x U = φ_0pp k x U
+but is expected to have type
+  ∀ (k : ℕ) (x : Site4D (cube4 (N_lat k))) (v : Site4D (cube4 (N_lat k))) (U : Link4D (cube4 (N_lat k)) → G),
+    φ_0pp k (x + v) ((shiftConfig v) U) = φ_0pp k x U
+in the application
+  ymExpect4D_linkMulRight_and_origin_cloverDefect_sd.right C R_aux N_lat φ_0pp hφ_c hφ_bad
+LEAN_RC=1

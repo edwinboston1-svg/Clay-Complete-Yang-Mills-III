@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverClusterDischarge4D/IdentityCoverClusterDischarge4DForged3.lean:102:2: error: Type mismatch
+  reduced_of_clusterFree L F_sc hcR hℓ F_faith β_cross δβ β_sc K ν₀ hC₀ S hlaws ho4 hreal hβc hδ_lo hK_top hKm hmatch
+    hcold hcf
+has type
+  Layer3BIdentityCoverReducedHyp F_sc L F_faith ℓ_conf M₁ β_cross δβ β_sc K ν₀ hC₀ S hlaws ho4 hreal
+    (Real.log (20 / 17) / ℓ_conf)
+but is expected to have type
+  Layer3BIdentityCoverReducedHyp F_sc L F_faith ℓ_conf M₁ β_cross δβ β_sc K ν₀ hC₀ S hlaws ho4 hreal
+    (2 * (Real.log (20 / 17) / ℓ_conf))
+LEAN_RC=1

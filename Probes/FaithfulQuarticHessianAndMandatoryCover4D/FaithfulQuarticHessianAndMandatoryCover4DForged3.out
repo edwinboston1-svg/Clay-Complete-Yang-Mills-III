@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulQuarticHessianAndMandatoryCover4D/FaithfulQuarticHessianAndMandatoryCover4DForged3.lean:37:58: error: Application type mismatch: The argument
+  hδ_bad
+has type
+  2 ≤ 2
+but is expected to have type
+  2 ≤ 2 / 2
+in the application
+  hermitian_log_det_second_order_cumulant_bound H₀ V hH₀ hV hc0 hδ0 hδ_bad
+LEAN_RC=1

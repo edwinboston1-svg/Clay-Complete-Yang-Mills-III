@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NeutralColdFluxSeqHypAndSU2GroundedStatement4D/NeutralColdFluxSeqHypAndSU2GroundedStatement4DForged2.lean:42:83: error: Application type mismatch: The argument
+  hlayer2A_bad
+has type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      CoverSpanningCutSetLayer2AHyp su2IsCompactConnectedSimpleLieGroup
+        (FaithfulGaugeCarrier.ofSimpleLieGroup su2IsCompactConnectedSimpleLieGroup su2_carrier_faithful) ℓ_conf M₀ K
+        fun x ↦ 1
+but is expected to have type
+  Layer2AAlongLastColdHyp su2IsCompactConnectedSimpleLieGroup su2_carrier_faithful ℓ_conf ?m.79
+in the application
+  groundedYangMills4D_of_neutralColdFluxSeqHyp_and_layer2AAlongLastCold su2IsCompactConnectedSimpleLieGroup
+    su2_carrier_faithful hℓ su2SignTwists hseq hlayer2A_bad
+LEAN_RC=1

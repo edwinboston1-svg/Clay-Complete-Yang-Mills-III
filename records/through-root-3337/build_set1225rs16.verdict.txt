@@ -1,0 +1,8 @@
+EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D. start 2026-12-25 23:47:14 at 037f1613cc
+CB_RC=0 (lake build Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D)
+✔ [10531/10531] Built Aperanton.EquipartitionAndTheSignOfTheLeadingMagneticExcessOnWilsonCrossings4D (25s)
+Build completed successfully (10531 jobs).
+2698 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs16.out)
+Axiom probe LEAN_RC=0. 10 answers. 10 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs16.fg.lean.
+SHA256 b8b8babc1f0e0a0b8ecaf3f4c2ef02275db2578b0b59761055a4464ef47dc4bb

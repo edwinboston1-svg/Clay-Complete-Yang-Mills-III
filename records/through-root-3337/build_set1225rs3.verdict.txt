@@ -1,0 +1,8 @@
+TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D. start 2026-12-25 20:35:47 at b8f93358aa
+CB_RC=0 (lake build Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D)
+✔ [10516/10516] Built Aperanton.TheConditionalAngularMomentOfTheUnnormalizedWilsonSlope4D (30s)
+Build completed successfully (10516 jobs).
+2675 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs3.out)
+Axiom probe LEAN_RC=0. 18 answers. 18 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs3.fg.lean.
+SHA256 64c0172743d0d39d0ce9e4b4cdb2d6689c9d090e4adf5bba929639637e96c5d6

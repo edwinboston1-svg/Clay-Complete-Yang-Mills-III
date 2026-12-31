@@ -1,0 +1,8 @@
+the set 1220isb: the root build of 2026-12-20 14:54:54 -05:00 at HEAD 529a42deaf plus the module and its root line
+CB_RC=0
+✔ [11061/11062] Built Aperanton (20s)
+Build completed successfully (11062 jobs).
+error lines in the build: 0
+root 1769, IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D: ✔ [10300/10300] Built Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 23 questions, 23 answers, 23 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

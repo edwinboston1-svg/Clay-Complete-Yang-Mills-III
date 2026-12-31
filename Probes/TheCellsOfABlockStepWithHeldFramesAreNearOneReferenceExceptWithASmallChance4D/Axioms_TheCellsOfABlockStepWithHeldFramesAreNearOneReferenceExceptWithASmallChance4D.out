@@ -1,0 +1,45 @@
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.frameEnergy_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.linkLaw_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.frameMass_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.cellWeight_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.canSave_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.exists_least_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.NearRef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.nearBlock_own' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.nearRef_of_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.exists_own_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.innerSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.mem_innerSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.card_innerSites_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.held_eq_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCellsOfABlockStepWithHeldFramesAreNearOneReferenceExceptWithASmallChance4D.chance_off_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

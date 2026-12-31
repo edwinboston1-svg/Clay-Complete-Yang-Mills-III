@@ -1,0 +1,8 @@
+the set 1220wt35: the root build of 2026-12-20 01:44:29 at HEAD 543e70bf43 plus the module and its root line
+CB_RC=0
+37105:✔ [10918/10919] Built Aperanton (16s)
+37106:Build completed successfully (10919 jobs).
+error lines in the build: 0
+root 1626, SmoothingAndConservationOfIntegrableWilsonSources4D: 37104:✔ [10917/10919] Built Aperanton.SmoothingAndConservationOfIntegrableWilsonSources4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

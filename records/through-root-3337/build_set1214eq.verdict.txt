@@ -1,0 +1,17 @@
+the set 1214eq: the root build of 2026-12-16 11:32:32 at HEAD 7e9428643b plus the modules and their root lines
+CB_RC=0
+37102:✔ [10697/10698] Built Aperanton (26s)
+37103:Build completed successfully (10698 jobs).
+error lines in the build: 0
+root 1402, GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D: 36876:✔ [10001/10698] Built Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D (32s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 68 questions, 68 answers, 68 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1403, SparseWilson4D: 37069:✔ [10695/10698] Built Aperanton.SparseWilson4D (37s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 35 questions, 35 answers, 35 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1404, SU2WilsonVariance4D: 33056:ℹ [9740/10698] Built Aperanton.SU2WilsonVariance4D (174s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 37 questions, 37 answers, 37 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1405, SparseWilsonResponse4D: 37070:ℹ [10696/10698] Built Aperanton.SparseWilsonResponse4D (36s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 76 questions, 76 answers, 76 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

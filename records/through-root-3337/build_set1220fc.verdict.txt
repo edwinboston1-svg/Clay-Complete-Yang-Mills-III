@@ -1,0 +1,7 @@
+the set 1220fc: the build of the module of 2026-12-20 14:05:46 at HEAD 1c48cb407b; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D)
+18113:✔ [10081/10081] Built Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D (27s)
+18114:Build completed successfully (10081 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 1754 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1220fc.out)
+FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D: probe LEAN_RC=0, 17 questions, 17 answers, 17 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

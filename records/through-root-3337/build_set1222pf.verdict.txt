@@ -1,0 +1,7 @@
+the set 1222pf, entered on the fast path: the build of the module of 2026-12-26 05:09:13 at HEAD acd0f7fd8d
+CB_RC=0 (lake build Aperanton.DerivativesOfTheFreeEnergyOfAStepAtANearlyCriticalPointOfItsPotential4D)
+18120:✔ [10334/10334] Built Aperanton.DerivativesOfTheFreeEnergyOfAStepAtANearlyCriticalPointOfItsPotential4D (33s)
+18121:Build completed successfully (10334 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2759 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222pf.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of DerivativesOfTheFreeEnergyOfAStepAtANearlyCriticalPointOfItsPotential4D were not run (the user's order of 2026-12-22)

@@ -1,0 +1,8 @@
+the set 1214o: the root build of 2026-12-14 17:14:56 at HEAD f5fe8e0473 plus the modules and their root lines
+CB_RC=0
+37038:✔ [10612/10613] Built Aperanton (21s)
+37039:Build completed successfully (10613 jobs).
+error lines in the build: 0
+root 1320, CurvedStapledKernelNormalizationAndGaussianSaddle4D: 37031:ℹ [10270/10613] Built Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D (145s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 13 questions, 13 answers, 13 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

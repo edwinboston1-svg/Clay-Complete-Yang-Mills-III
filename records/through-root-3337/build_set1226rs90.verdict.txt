@@ -1,0 +1,8 @@
+APositiveIntegratedSecondMomentInTheLastTiltIntervalOfTheSU2WilsonMove4D. start 2026-12-26 19:56:38 d542e5d7ce.
+CB_RC=0 (lake build Aperanton.APositiveIntegratedSecondMomentInTheLastTiltIntervalOfTheSU2WilsonMove4D)
+✔ [10332/10332] Built Aperanton.APositiveIntegratedSecondMomentInTheLastTiltIntervalOfTheSU2WilsonMove4D (73s)
+Build completed successfully (10332 jobs).
+2867 imports through this entry. Checked in the joint root file based on 49e24f692b with the integrated floor. LEAN_RC=0. Import prefix SHA256 afa8187749c173499b480654956b07e68d3abc15eab034ba3a4bbd2c499ca90c
+Axiom probe LEAN_RC=0. 3 answers. 3 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the terminal integral lower bound a squared / 8 is doubled.
+SHA256 42998f9bf34ac98a4e80858da5d8c3ba2808559afbae3a95bc91680ac112d4fb

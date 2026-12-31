@@ -1,0 +1,55 @@
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.contact_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.contact_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.contact_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.marginal_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.abs_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.signed_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.parallel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.prediction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.right_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.direct_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.tilt_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.prediction_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoFreeWallMarginalsAcrossParallelWilsonColumns4D.parallel_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

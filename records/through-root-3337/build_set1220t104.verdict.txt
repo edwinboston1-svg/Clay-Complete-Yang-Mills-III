@@ -1,0 +1,8 @@
+the set 1220t104: the root build of 2026-12-20 17:05:16 at HEAD 0f2f075027 plus the module and its root line
+CB_RC=0
+37105:✔ [11107/11108] Built Aperanton (19s)
+37106:Build completed successfully (11108 jobs).
+error lines in the build: 0
+root 1815, TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D: 37104:✔ [11106/11108] Built Aperanton.TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

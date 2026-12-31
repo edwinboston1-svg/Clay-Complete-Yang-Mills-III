@@ -111,6 +111,8 @@ set_option autoImplicit false
 
 namespace Aperanton.MultiChannelCurvedUVAndOPEDischarge4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 open Filter Set Topology MeasureTheory Matrix Finset
 open scoped InnerProductSpace ComplexConjugate
 open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
@@ -2880,28 +2882,28 @@ theorem hypercube18_cellRefl0SymPartner_eq_self_exact
     | stress2pp μ ν =>
         change (1 / 2 : ℝ) *
             (((if μ = ν then P.Z_2pp_diag m else P.Z_2pp_off m) *
-                plaqStressTensorField C.wilsonPlaq μ ν x U +
+                plaqStressTensorFieldCov C.wilsonPlaq μ ν x U +
               if μ = ν then
                 (1 / 4 : ℝ) * (P.Z_trace_mix m * φ_0pp m x U - P.c_trace_sub m)
               else 0) +
             ((if μ = 0 then -1 else 1) * (if ν = 0 then -1 else 1)) *
               ((if μ = ν then P.Z_2pp_diag m else P.Z_2pp_off m) *
-                  plaqStressTensorField C.wilsonPlaq μ ν (cellRefl0 x) (reflLinkConfig0 U) +
+                  plaqStressTensorFieldCov C.wilsonPlaq μ ν (cellRefl0 x) (reflLinkConfig0 U) +
                 if μ = ν then
                   (1 / 4 : ℝ) *
                     (P.Z_trace_mix m * φ_0pp m (cellRefl0 x) (reflLinkConfig0 U) -
                       P.c_trace_sub m)
                 else 0)) =
           (if μ = ν then P.Z_2pp_diag m else P.Z_2pp_off m) *
-              plaqStressTensorField C.wilsonPlaq μ ν x U +
+              plaqStressTensorFieldCov C.wilsonPlaq μ ν x U +
             if μ = ν then
               (1 / 4 : ℝ) * (P.Z_trace_mix m * φ_0pp m x U - P.c_trace_sub m)
             else 0
-        have hT : plaqStressTensorField C.wilsonPlaq μ ν (cellRefl0 x) (reflLinkConfig0 U) =
+        have hT : plaqStressTensorFieldCov C.wilsonPlaq μ ν (cellRefl0 x) (reflLinkConfig0 U) =
             (if μ = 0 then -1 else 1) * (if ν = 0 then -1 else 1) *
-              plaqStressTensorField C.wilsonPlaq μ ν x U := by
+              plaqStressTensorFieldCov C.wilsonPlaq μ ν x U := by
           rw [← actCellIso_reflAxis0_eq_cellRefl0 x, ← actConfIso_reflAxis0_eq_reflLinkConfig0 U,
-            plaqStressTensorField_actConfIso (reflAxis 0) C.wilsonPlaq
+            plaqStressTensorFieldCov_actConfIso (reflAxis 0) C.wilsonPlaq
               C.wilsonPlaq_conj C.wilsonPlaq_inv μ ν x U,
             axisSign_reflAxis 0 μ, axisSign_reflAxis 0 ν]
           simp only [reflAxis_perm, Equiv.Perm.one_apply]
@@ -2922,7 +2924,7 @@ theorem hypercube18_cellRefl0SymPartner_eq_self_exact
             calc (sμ * sν) * (sμ * sν) = (sμ * sμ) * (sν * sν) := by ring
               _ = 1 := by rw [hsq_μ, hsq_ν, mul_one]
           linear_combination
-            (1 / 2 : ℝ) * P.Z_2pp_off m * plaqStressTensorField C.wilsonPlaq μ ν x U * hprod_sq
+            (1 / 2 : ℝ) * P.Z_2pp_off m * plaqStressTensorFieldCov C.wilsonPlaq μ ν x U * hprod_sq
   refine ⟨card_hypercubeCurv18Tag4D, hresc_cell, hpt, fun m n β a hs F ↦ ?_⟩
   have hfun : (fun i : Fin n ↦ cellRefl0SymPartner (mcTagThetaSign4D (hs i).toCurvatureTag)
       (latticeChannelObs4D C R_aux N_lat φ_0pp P (embedTag4D (hs i).toCurvatureTag) m)) =
@@ -3056,18 +3058,18 @@ theorem hypercube18_latticeMixedSchwinger_signedPerm384_equivariant
         ring
     | stress2pp μ ν =>
         change (if μ = ν then P.Z_2pp_diag m else P.Z_2pp_off m) *
-              plaqStressTensorField C.wilsonPlaq μ ν (actCellIso g x) (actConfIso G g U) +
+              plaqStressTensorFieldCov C.wilsonPlaq μ ν (actCellIso g x) (actConfIso G g U) +
             (if μ = ν then
               (1 / 4 : ℝ) *
                 (P.Z_trace_mix m * φ_0pp m (actCellIso g x) (actConfIso G g U) - P.c_trace_sub m)
             else 0) =
           (axisSign g μ * axisSign g ν) *
             ((if g.perm μ = g.perm ν then P.Z_2pp_diag m else P.Z_2pp_off m) *
-                plaqStressTensorField C.wilsonPlaq (g.perm μ) (g.perm ν) x U +
+                plaqStressTensorFieldCov C.wilsonPlaq (g.perm μ) (g.perm ν) x U +
               if g.perm μ = g.perm ν then
                 (1 / 4 : ℝ) * (P.Z_trace_mix m * φ_0pp m x U - P.c_trace_sub m)
               else 0)
-        rw [hZ_iso, plaqStressTensorField_actConfIso g C.wilsonPlaq
+        rw [hZ_iso, plaqStressTensorFieldCov_actConfIso g C.wilsonPlaq
             C.wilsonPlaq_conj C.wilsonPlaq_inv μ ν x U,
           hφ_b4 g x U]
         by_cases hμν : μ = ν
@@ -3319,7 +3321,7 @@ theorem mcFullyCenteredRenormTower_primary_expect_eq_zero
     | stress2pp μ ν =>
         change ymExpect4D G C.wilsonPlaq (β_lat m) (cube4 (N_lat m))
             (fun U ↦ (if μ = ν then base.Z_2pp_diag m else base.Z_2pp_off m) *
-                plaqStressTensorField C.wilsonPlaq μ ν x U +
+                plaqStressTensorFieldCov C.wilsonPlaq μ ν x U +
               if μ = ν then
                 (1 / 4 : ℝ) * (base.Z_trace_mix m * φ_0pp m x U - 0)
               else 0) = 0
@@ -3328,20 +3330,20 @@ theorem mcFullyCenteredRenormTower_primary_expect_eq_zero
           simp only [↓reduceIte, sub_zero]
           have hadd := Aperanton.WilsonTimeSymmetries4D.ymExpect4D_add G C.continuous_wilsonPlaq
             (β_lat m) (cube4 (N_lat m))
-            (F := fun U ↦ base.Z_2pp_diag m * plaqStressTensorField C.wilsonPlaq μ μ x U)
+            (F := fun U ↦ base.Z_2pp_diag m * plaqStressTensorFieldCov C.wilsonPlaq μ μ x U)
             (F' := fun U ↦ (1 / 4 : ℝ) * (base.Z_trace_mix m * φ_0pp m x U))
             (continuous_const.mul
-              (continuous_plaqStressTensorField C.continuous_wilsonPlaq μ μ x))
+              (continuous_plaqStressTensorFieldCov C.continuous_wilsonPlaq μ μ x))
             (continuous_const.mul (continuous_const.mul (hφ_cont m x)))
           rw [hadd,
             Aperanton.WilsonTimeSymmetries4D.ymExpect4D_const_mul,
-            ymExpect4D_stress_eq_zero C (β_lat m) (N_lat m) x μ μ, mul_zero, zero_add,
+            ymExpect4D_stressCov_eq_zero C (β_lat m) (N_lat m) x μ μ, mul_zero, zero_add,
             Aperanton.WilsonTimeSymmetries4D.ymExpect4D_const_mul,
             Aperanton.WilsonTimeSymmetries4D.ymExpect4D_const_mul,
             hφ_mean0 m x, mul_zero, mul_zero]
         · simp only [hμν, ↓reduceIte, add_zero]
           rw [Aperanton.WilsonTimeSymmetries4D.ymExpect4D_const_mul,
-            ymExpect4D_stress_eq_zero C (β_lat m) (N_lat m) x μ ν, mul_zero]
+            ymExpect4D_stressCov_eq_zero C (β_lat m) (N_lat m) x μ ν, mul_zero]
     | curvQuad i j k l =>
         have hfn : latticeChannelObs4D C R_aux N_lat φ_0pp P_ctr
             (embedTag4D (.curvQuad i j k l)) m x =

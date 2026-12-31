@@ -1,0 +1,8 @@
+root 1268, ConvergenceOnADenseSetWithOneSeminormBoundIsConvergenceEverywhere, bolstered: the root build of 2026-12-13 03:20:53 at HEAD 2973b75b8c with the new text of the module
+CB_RC=0
+36988:✔ [10561/10563] Built Aperanton.ConvergenceOnADenseSetWithOneSeminormBoundIsConvergenceEverywhere (18s)
+36989:✔ [10562/10563] Built Aperanton (17s)
+36990:Build completed successfully (10563 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 3 statements asked, 3 on axioms (every set inside [propext, Classical.choice, Quot.sound]), 0 on none

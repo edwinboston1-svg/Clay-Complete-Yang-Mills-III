@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCurvedPyramidAndBoxCumulant4D/UVCurvedPyramidAndBoxCumulant4DForged1.lean:38:2: error: Type mismatch
+  (jointTrajCumulant4_L4_transfer_and_L8_goodEvent_le G hs aSeq β₀ Nc r hg_cont hψ_cont).left hB hε hg4 hψ4 hd4
+has type
+  |jointTrajCumulant4 G s aSeq β₀ Nc r g - jointTrajCumulant4 G s aSeq β₀ Nc r ψ| ≤ 16 * B ^ 3 * ε
+but is expected to have type
+  |jointTrajCumulant4 G s aSeq β₀ Nc r g - jointTrajCumulant4 G s aSeq β₀ Nc r ψ| ≤ 8 * B ^ 3 * ε
+LEAN_RC=1

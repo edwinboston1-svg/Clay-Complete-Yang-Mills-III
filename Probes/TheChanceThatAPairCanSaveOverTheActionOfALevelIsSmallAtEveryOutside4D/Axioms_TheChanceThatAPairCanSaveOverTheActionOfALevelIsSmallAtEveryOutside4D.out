@@ -1,0 +1,87 @@
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.chance_of_saving_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.chance_of_saving_good_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.restDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.restDensity_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.restDensity_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.overWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.overEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.overWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.continuous_overWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.overWeight_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.SquareIn' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.strictClean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.cleanOn_of_strictClean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.continuous_offOne_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.isOpen_strictClean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.siteRest_eq_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.continuous_overEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.saveOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.isOpen_exists_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.isOpen_saveOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.mem_saveOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.mem_place_of_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.links_move_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.windowRest_move_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.clean_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.overEnergy_move_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.chance_of_can_save_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.saveNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheChanceThatAPairCanSaveOverTheActionOfALevelIsSmallAtEveryOutside4D.chance_of_saveOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

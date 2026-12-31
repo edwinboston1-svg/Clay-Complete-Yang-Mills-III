@@ -1,0 +1,55 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVMultiscaleCollarAndSymanzikAF4D/UVMultiscaleCollarAndSymanzikAF4DForged3.lean:63:28: error: Application type mismatch: The argument
+  hiso_bad
+has type
+  ∀ ⦃k : ℕ⦄,
+    2 ≤ k →
+      ∀ (F_s : ↥(OffDiagSchwartzSubmodule k)),
+        ∃ I_iso C_F p_k,
+          0 ≤ C_F ∧
+            (∀ (m : ℕ) (Q : ↥(orthogonalGroup (Fin 4) ℝ)), I_iso m ((schwartzO4N k Q⁻¹) ↑F_s) = I_iso m ↑F_s) ∧
+              (∀ (m : ℕ),
+                  Continuous fun Q ↦
+                    (latticeSchwinger F_sc.wilsonPlaq 1 (cube4 (twoLoopTorusSide 1 (fun j ↦ j) m))
+                        (twoLoopSpacing 1 1 m)
+                        (faithfulRescaledCubeField F_sc (canonicalCubeScale F_sc.c_R (twoLoopSpacing 1 1) m) 1
+                          (cube4 (twoLoopTorusSide 1 (fun j ↦ j) m)))
+                        k)
+                      ((schwartzO4N k Q⁻¹) ↑F_s)) ∧
+                ∀ᶠ (m : ℕ) in atTop,
+                  ∀ (Q : ↥(orthogonalGroup (Fin 4) ℝ)),
+                    let a_m := twoLoopSpacing 1 1 m;
+                    let φ_m :=
+                      faithfulRescaledCubeField F_sc (canonicalCubeScale F_sc.c_R (twoLoopSpacing 1 1) m) 1
+                        (cube4 (twoLoopTorusSide 1 (fun j ↦ j) m));
+                    ‖(latticeSchwinger F_sc.wilsonPlaq 1 (cube4 (twoLoopTorusSide 1 (fun j ↦ j) m)) a_m φ_m k)
+                            ((schwartzO4N k Q⁻¹) ↑F_s) -
+                          I_iso m ((schwartzO4N k Q⁻¹) ↑F_s)‖ ≤
+                      C_F * a_m * (1 + |Real.log a_m|) ^ p_k
+but is expected to have type
+  ∀ ⦃k : ℕ⦄,
+    2 ≤ k →
+      ∀ (F_s : ↥(OffDiagSchwartzSubmodule k)),
+        ∃ I_iso C_F p_k,
+          0 ≤ C_F ∧
+            (∀ (m : ℕ) (Q : ↥(orthogonalGroup (Fin 4) ℝ)), I_iso m ((schwartzO4N k Q⁻¹) ↑F_s) = I_iso m ↑F_s) ∧
+              (∀ (m : ℕ),
+                  Continuous fun Q ↦
+                    (latticeSchwinger F_sc.wilsonPlaq 1 (cube4 (twoLoopTorusSide 1 (fun j ↦ j) m))
+                        (twoLoopSpacing 1 1 m)
+                        (faithfulRescaledCubeField F_sc (canonicalCubeScale F_sc.c_R (twoLoopSpacing 1 1) m) 1
+                          (cube4 (twoLoopTorusSide 1 (fun j ↦ j) m)))
+                        k)
+                      ((schwartzO4N k Q⁻¹) ↑F_s)) ∧
+                ∀ᶠ (m : ℕ) in atTop,
+                  ∀ (Q : ↥(orthogonalGroup (Fin 4) ℝ)),
+                    have a_m := twoLoopSpacing 1 1 m;
+                    have φ_m :=
+                      faithfulRescaledCubeField F_sc (canonicalCubeScale F_sc.c_R (twoLoopSpacing 1 1) m) 1
+                        (cube4 (twoLoopTorusSide 1 (fun j ↦ j) m));
+                    ‖(latticeSchwinger F_sc.wilsonPlaq 1 (cube4 (twoLoopTorusSide 1 (fun j ↦ j) m)) a_m φ_m k)
+                            ((schwartzO4N k Q⁻¹) ↑F_s) -
+                          I_iso m ((schwartzO4N k Q⁻¹) ↑F_s)‖ ≤
+                      C_F * a_m ^ 2 * (1 + |Real.log a_m|) ^ p_k
+in the application
+  o4HaarIsoSchwinger_symanzik_of_midpoint_kernel F_sc one_pos (fun x ↦ 1) (fun j ↦ j) hiso_bad
+LEAN_RC=1

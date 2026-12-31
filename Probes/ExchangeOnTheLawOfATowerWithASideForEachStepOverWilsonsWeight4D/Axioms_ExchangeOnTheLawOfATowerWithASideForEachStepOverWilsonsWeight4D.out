@@ -1,0 +1,156 @@
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.siteEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.siteEnergy_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.continuous_siteExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.siteNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.siteNorm_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.integral_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.siteNorm_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.continuous_siteNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.continuous_linkLaw_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.linePull_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.linkLaw_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.continuous_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.continuous_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.seenBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.mem_seenBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.links_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.frames_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.links_own_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.links_last_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.towerDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.Spot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.prod_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.factor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.continuous_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.towerDensity_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.continuous_towerDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.towerMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.integral_towerDensity_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.readBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.window_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.beside_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.factor_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.factor_eq_of_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.towerCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.towerWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.stride' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.gap_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.reach_towerCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.close_towerCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.prod_ofReal_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.weight_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.Fits' depends on axioms: [propext]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.Fits.pos' depends on axioms: [propext, Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.Fits.range_cast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.tower_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.ofReal_towerMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.towerMean_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.towerBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExchangeOnTheLawOfATowerWithASideForEachStep4D.tower_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

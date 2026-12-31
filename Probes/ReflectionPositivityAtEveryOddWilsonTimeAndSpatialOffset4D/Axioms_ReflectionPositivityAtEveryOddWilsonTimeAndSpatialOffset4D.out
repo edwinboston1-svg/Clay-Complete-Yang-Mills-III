@@ -1,0 +1,40 @@
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.reflected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.mark_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.as_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.interiorTime' does not depend on any axioms
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.odd_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.spatial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.displaced_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.box_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityAtEveryOddWilsonTimeAndSpatialOffset4D.stress_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

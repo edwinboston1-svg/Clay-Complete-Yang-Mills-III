@@ -1,0 +1,4 @@
+import Aperanton.EveryWindingTableOmissionIsAnEarlierWilsonDeletion4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindUndo.descriptor
+#print axioms Aperanton.WilsonHaarContraction4D.WindUndo.cut
+#print axioms Aperanton.WilsonHaarContraction4D.WindUndo.exact_test

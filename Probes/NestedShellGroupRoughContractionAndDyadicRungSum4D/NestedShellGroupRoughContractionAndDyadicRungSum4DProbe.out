@@ -1,0 +1,10 @@
+'Aperanton.NestedShellGroupRoughContractionProbe.kat1_dyadic_rung_sum_and_polylog_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionProbe.kat2_unit_tower_clean_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionProbe.kat3_su2_zero_field_subexp_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

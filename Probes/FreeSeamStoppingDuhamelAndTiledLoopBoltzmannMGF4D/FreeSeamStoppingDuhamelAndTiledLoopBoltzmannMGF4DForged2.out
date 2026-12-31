@@ -1,0 +1,46 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4D/FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4DForged2.lean:97:54: error: Application type mismatch: The argument
+  hseam_dom_r6
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      R₀ < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ∀ W ∈ roughSpanGoodEvent F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R,
+            ∀
+              p ∈
+                domSeamPlaqs (twoLoopTorusSide M₁ K m)
+                  (roughStopDom F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W),
+              ∀ t ∈ Set.Icc 0 1,
+                |domSeamCov G_sc F_sc.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                      (roughStopDom F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W) W t
+                      (plaqCubeCellField F_sc.wilsonPlaq 0) fun u_in ↦
+                      F_sc.wilsonPlaq
+                        (plaquetteHolonomy4D
+                          (patchDomLinks (twoLoopTorusSide M₁ K m)
+                            (roughStopDom F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W) u_in W)
+                          p)| ≤
+                  C_dip / (β_sc m ^ 2 * ↑R ^ 6) + C_lin / (β_sc m * ↑R ^ 8) * Φ_ext m R W
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      R₀ < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ∀ W ∈ roughSpanGoodEvent F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R,
+            ∀
+              p ∈
+                domSeamPlaqs (twoLoopTorusSide M₁ K m)
+                  (roughStopDom F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W),
+              ∀ t ∈ Set.Icc 0 1,
+                |domSeamCov G_sc F_sc.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                      (roughStopDom F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W) W t
+                      (plaqCubeCellField F_sc.wilsonPlaq 0) fun u_in ↦
+                      F_sc.wilsonPlaq
+                        (plaquetteHolonomy4D
+                          (patchDomLinks (twoLoopTorusSide M₁ K m)
+                            (roughStopDom F_sc.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W) u_in W)
+                          p)| ≤
+                  C_dip / (β_sc m ^ 2 * ↑R ^ 8) + C_lin / (β_sc m * ↑R ^ 8) * Φ_ext m R W
+in the application
+  hmgf_shell_of_freeSeam_bdryCov_and_extMGF F_sc hℓ hC_mgf hC_dip hC_lin hM_ext huv_pos hR₀ hK_top hβ_top Φ_ext
+    hΦ_ext_meas hΦ_ext_nn hΦ_ext_one hΦ_ext_bdd hseam_dom_r6
+LEAN_RC=1

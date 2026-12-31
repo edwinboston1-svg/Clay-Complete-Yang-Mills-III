@@ -1,0 +1,64 @@
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.one_sub_one_div_one_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.weight_of_continuous_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.cond_le_mul_cond_of_mixedRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.interdep_of_mixedRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.interdep_of_mixedRatio_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.stepStapledWeight_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.stepStapledWeight_update_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.stepStapledWeight_mixed_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.stepStapledWeight_mixedRatio_of_fibreMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.interdep_stepStapledWeight_of_fibreMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.linkKerRatio_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.stepFibreMean_ge_of_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.interdep_stepStapledWeight_of_fibreCov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.continuous_iterUpperWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.iterUpperWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.iterStapledWeight_succ_eq_stepStapledWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.continuous_ladderUpperWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.ladderUpperWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.iterStapledBoltzmann4D_succ_eq_stepStapledWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.interdep_iterStapledBoltzmann4D_of_fibreMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedLadderMixedSecondDiffAndDobrushin4D.interdep_iterStapledBoltzmann4D_of_fibreCov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

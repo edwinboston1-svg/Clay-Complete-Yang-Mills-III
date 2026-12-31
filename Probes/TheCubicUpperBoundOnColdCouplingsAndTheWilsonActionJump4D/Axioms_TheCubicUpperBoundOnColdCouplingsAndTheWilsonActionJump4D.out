@@ -1,0 +1,12 @@
+'Aperanton.WilsonLineGap.winding_spin_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLineGap.line_sq_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLineGap.axis_trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLineGap.axis_trace_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLineGap.slice_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLineGap.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLineGap.double_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLineGap.cold_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLineGap.jump_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLineGap.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonLineGap.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

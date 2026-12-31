@@ -1,0 +1,8 @@
+root 1207, HessianOfTheIntegratedSliceInTheWordsOfAnyLift4D: the root build of 2026-12-11 12:59:18 at HEAD 7c15a11b95 plus the module and its root line
+CB_RC=0
+37140:✔ [10498/10500] Built Aperanton.HessianOfTheIntegratedSliceInTheWordsOfAnyLift4D (17s)
+37141:✔ [10499/10500] Built Aperanton (17s)
+37142:Build completed successfully (10500 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 8 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

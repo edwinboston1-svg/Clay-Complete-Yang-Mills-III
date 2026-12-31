@@ -1,0 +1,76 @@
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.side' depends on axioms: [propext]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.InMesh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.lo_add_side' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.inMesh_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.active_side_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.inMesh_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.MStage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.mstage_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.mstage_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.exists_mstage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.edgeSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.norm_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.edgeSquare_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.unit_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.active_one_of_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.turned_of_not_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.turned_up' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.run_turned_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.star_mul_self_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.run_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.MeshWith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.cor_last' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.side_last' depends on axioms: [propext]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.not_active_of_wall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D.exists_mesh_with_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

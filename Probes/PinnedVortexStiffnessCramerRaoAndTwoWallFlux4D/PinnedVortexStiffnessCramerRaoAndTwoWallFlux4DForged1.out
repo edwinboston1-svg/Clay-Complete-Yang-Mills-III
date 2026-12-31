@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D/PinnedVortexStiffnessCramerRaoAndTwoWallFlux4DForged1.lean:37:2: error: Type mismatch
+  (wilson_stiffness_contact_minus_var_and_cramerRao_50_10_1 SU2Group (continuous_charPlaq SU2Group su2FundRep) β N hS0
+        hS hS' hS'' hdS hdS').right
+    hJ0 O hOc hO0 hO2
+has type
+  (ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β N fun U ↦ -S'' 0 U) -
+      ((ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β N fun U ↦ S' 0 U ^ 2) -
+        ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β N (S' 0) ^ 2) ≤
+    (ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β N fun U ↦ -S'' 0 U) -
+      (ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β N fun U ↦ S' 0 U * O U) ^ 2 /
+        ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β N fun U ↦ O U ^ 2
+but is expected to have type
+  let E0 := ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β N;
+  ((E0 fun U ↦ -S'' 0 U) - (E0 fun U ↦ S' 0 U * O U) ^ 2 / E0 fun U ↦ O U ^ 2) ≤
+    (E0 fun U ↦ -S'' 0 U) - ((E0 fun U ↦ S' 0 U ^ 2) - E0 (S' 0) ^ 2)
+LEAN_RC=1

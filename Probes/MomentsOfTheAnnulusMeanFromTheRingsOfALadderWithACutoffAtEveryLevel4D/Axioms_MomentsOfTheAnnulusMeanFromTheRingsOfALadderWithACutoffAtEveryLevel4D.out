@@ -1,0 +1,100 @@
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.parts_of_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.ymExpect4D_pow_le_of_weighted_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.ymExpect4D_abs_pow_ballCondExpect_sub_le_of_invariant_pairings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.isMean_ladMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.isMean_ladStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.bddMeas_ladStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.meanChain_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.ladCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.ladCut_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.ladCut_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.bddMeas_ladCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.cutChain_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.ladFine_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.ladStep_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.ladCut_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.scaleBox4D_of_succ' does not depend on any axioms
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.LadderRings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.holeNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.holeNumber_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.holeNumber_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.holeNumber_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.ringNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.LadderRings.one_sub_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.LadderRings.ringNumber_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.LadderRings.outsideUpTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.LadderRings.cov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.cleanWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.continuous_cleanWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.cleanWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.sum_levels_le_cleanWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.castCfg_gauge' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.ymExpect4D_abs_pow_annulusCondCentred_le_of_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.LadderRings.pairing_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromTheRingsOfALadderWithCutoffs4D.ymExpect4D_abs_pow_annulusCondCentred_le_of_rings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

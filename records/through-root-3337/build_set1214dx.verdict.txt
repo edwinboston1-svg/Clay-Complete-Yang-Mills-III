@@ -1,0 +1,14 @@
+the set 1214dx: the root build of 2026-12-15 21:57:18 at HEAD d98c81717c plus the modules and their root lines
+CB_RC=0
+37058:✔ [10680/10681] Built Aperanton (24s)
+37059:Build completed successfully (10681 jobs).
+error lines in the build: 0
+root 1386, WilsonChart: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 2 questions, 2 answers, 2 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1387, WilsonCosine: held built from an earlier run of this set (the build of this run found it up to date)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1388, WilsonDeterminant: 37050:✔ [10191/10681] Built Aperanton.WilsonDeterminant (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

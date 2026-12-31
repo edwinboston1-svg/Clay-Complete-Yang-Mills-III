@@ -1,0 +1,52 @@
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.three_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.redraw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.sweep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.charge_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.traverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.pair_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.weight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.weight_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.paid_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.block_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.average_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyLossThroughThreeWallsOfTheSignedWilsonTrial4D.thick_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

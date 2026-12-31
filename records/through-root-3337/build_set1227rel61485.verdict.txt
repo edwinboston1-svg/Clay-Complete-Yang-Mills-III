@@ -1,0 +1,18 @@
+set 1227rel61485 module at 2026-12-27T10:23:23-05:00 starting tree 6d3c1b3cbc760eaaa18aa49b46efe7e2df3f74d8
+CB_RC=0 (lake build Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D)
+✔ [10424/10424] Built Aperanton.TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D (52s)
+Build completed successfully (10424 jobs).
+LAKE_RC=0
+No warnings, errors or notes naming this module.
+Negative control refused with one type mismatch when replacing half the radius-26 refund by the full refund.
+Probe LEAN_RC=0. All 43 names answered in order. Only propext, Classical.choice and Quot.sound permitted.
+439f78fb0d4dc8ceff51ad2f187b0b8cdde9124e0e6839a151a3a06b8f3f448f TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.lean
+e799e8e9e380f031e826623e7fee37eda977682b7be0bff01fc0d09d22bd7a70 Axioms_TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.lean
+edfd1d05a3885f4ee4bda45f5304a0fa2e2dda14bef887921423fd267da2e58f Axioms_TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.out
+02820eff1e223c6de80094160c11ff21f80449dc9b939f0acdec7e044d66d9d8 forged.lean
+fab296f1b318eba1534f698f4d9fbcac1454f2abf1dc27a581967f06e8e61a97 forged.out
+Candidate root 2951 complete import check LEAN_RC=0, no omissions.
+ac028c4dbe7692e4af2e87e8f5aa1feb38f4a542c1c9565f7ac4b74dbc342172 *STDLIB/build/aperanton/exothen2/unify/hand_20261210b/rootcheck.set1227rel61485.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c *STDLIB/build/aperanton/exothen2/unify/hand_20261210b/rootcheck.set1227rel61485.out
+e13902fa10737c0d198c0d92ee3d87115a2a49973f2e6b52a2c1e044d31608b0 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheWilsonActionPaidByOneListOfRepairsAtARecordedDisplay4D.olean
+2d291d69e70cdd85bfbfda60db2f9436ee7f9a483b78911aed05c9211b330483 *STDLIB/build/aperanton/relative_61485ce/build.out

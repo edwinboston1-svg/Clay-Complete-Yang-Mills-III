@@ -1,0 +1,49 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoarseBallPropagatorSumAndBetaBallWeld4D/CoarseBallPropagatorSumAndBetaBallWeld4DForged1.lean:49:62: error: Application type mismatch: The argument
+  hcoarse_kir
+has type
+  ∀ (ε : ℝ),
+    0 < ε →
+      ∃ q_uv K_ir r_max,
+        2 ≤ q_uv ∧
+          8 ≤ K_ir ∧
+            0 < r_max ∧
+              ∀ {r : ℝ},
+                0 < r →
+                  r ≤ r_max →
+                    ∀ {m : ℕ},
+                      a_lat m ≤ 2 ^ (-↑q_uv) * r →
+                        K_ir * r ≤ ↑(N_lat m) * a_lat m →
+                          ∀ {δ : ℝ},
+                            0 < δ →
+                              4 * δ ≤ r →
+                                ∀ (x : SpacetimeN 2),
+                                  euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                                    euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                                      r ^ 8 * Real.log (1 / r) ^ 2 *
+                                          |C_seq m x - twoPointRadialAF c_AF (euclidNorm4 (x 0 - x 1))| ≤
+                                        2 * ε
+but is expected to have type
+  ∀ (ε : ℝ),
+    0 < ε →
+      ∃ q_uv K_ir r_max,
+        2 ≤ q_uv ∧
+          8 ≤ K_ir ∧
+            0 < r_max ∧
+              ∀ {r : ℝ},
+                0 < r →
+                  r ≤ r_max →
+                    ∀ {m : ℕ},
+                      a_lat m ≤ 2 ^ (-↑q_uv) * r →
+                        K_ir * r ≤ ↑(N_lat m) * a_lat m →
+                          ∀ {δ : ℝ},
+                            0 < δ →
+                              4 * δ ≤ r →
+                                ∀ (x : SpacetimeN 2),
+                                  euclidNormSq4 (x 0) ≤ δ ^ 2 →
+                                    euclidNormSq4 (x 1 - ![r, 0, 0, 0]) ≤ δ ^ 2 →
+                                      r ^ 8 * Real.log (1 / r) ^ 2 *
+                                          |C_seq m x - twoPointRadialAF c_AF (euclidNorm4 (x 0 - x 1))| ≤
+                                        ε
+in the application
+  coarseBall_kir_propagator_weld_to_hLat_af ha_zero hIR C_seq hcoarse_kir
+LEAN_RC=1

@@ -1,0 +1,135 @@
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.cutPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.cutPart_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.cutPart_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.cutPart_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.PositionBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.positionBox_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.slope_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.abs_partOf_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.partsData_of_position' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.norm_arcOf_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.norm_middle_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.norm_mul_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.norm_star_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.norm_four_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.sideLinks' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.sideSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.ArcsRound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.quat_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.norm_arcOf_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.norm_plaquette_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.boxLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.mem_boxLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.nearTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.nearFour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.nearTwo_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.nearFour_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.sqrt_nearFour_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.near_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.partMass_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.norm_link_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.weight_mul_linkFour_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.weighted_site_error_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.curl_weighted_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.gain_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.sq_curl_weighted_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.sideLinks_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.sum_sides_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.sum_site_error_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.sum_gain_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.linkFour_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.squareSum_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.sum_rim_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.siteErrors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOverAnActionInTheFlatNormsOfTheWeightedDifference4D.exchange_in_flat_norms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

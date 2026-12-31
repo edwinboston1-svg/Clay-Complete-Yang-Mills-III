@@ -1,0 +1,60 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CompactTorusU1DefectAndExitTubeScopedWeld4D/CompactTorusU1DefectAndExitTubeScopedWeld4DForged1.lean:102:74: error: Application type mismatch: The argument
+  hwin_poinc_half
+has type
+  ∀ (M₀ : ℕ) [inst : NeZero M₀],
+    8 * 2 ≤ M₀ →
+      ∀ (T : GeneralRangeCoupledExitTheory (SUNGroup 3) 3 (sunFaithfulGaugeCarrier 3 ⋯) 2 B_Φ M₀),
+        InGeneralRangeCoupledExitTube (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯) 2 B_Φ β_floor β_target C_rect T →
+          InCorridor M₀ T →
+            ∀ τ ∈ Set.Icc 0 1,
+              ∀ u ∈ Set.Icc 0 1,
+                ∀ {f : (Link4D (boxHalf4D M₀) → SUNGroup 3) → ℝ} {Kf : ℝ},
+                  Measure.Obs f Kf →
+                    IsGaugeInvariantObs f →
+                      γ₀ *
+                          gibbsVar (probHaar (SUNGroup 3))
+                            (dressedCutMidBoltzmann4D M₀ (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq T.β_eff T.c_rect
+                              T.Φ_loc τ u)
+                            f ≤
+                        heatBathDirichlet (probHaar (SUNGroup 3))
+                          (dressedCutMidBoltzmann4D M₀ (sunFaithfulGaugeCarrier 3 ⋯).wilsonPlaq T.β_eff T.c_rect T.Φ_loc
+                            τ u)
+                          f
+but is expected to have type
+  ∀ (M₀ : ℕ) [inst : NeZero M₀],
+    8 * 2 ≤ M₀ →
+      ∀ (T : GeneralRangeCoupledExitTheory (SUNGroup 3) 3 (sunFaithfulGaugeCarrier 3 ?m.8153) 2 B_Φ M₀),
+        InGeneralRangeCoupledExitTube (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ?m.8153) 2 B_Φ β_floor β_target C_rect T →
+          InCorridor M₀ T →
+            (∀ τ ∈ Set.Icc 0 1,
+                ∀ u ∈ Set.Icc 0 1,
+                  ∀ {f : (Link4D (boxHalf4D M₀) → SUNGroup 3) → ℝ} {Kf : ℝ},
+                    Measure.Obs f Kf →
+                      IsGaugeInvariantObs f →
+                        γ₀ *
+                            gibbsVar (probHaar (SUNGroup 3))
+                              (dressedCutMidBoltzmann4D M₀ (sunFaithfulGaugeCarrier 3 ?m.8153).wilsonPlaq T.β_eff
+                                T.c_rect T.Φ_loc τ u)
+                              f ≤
+                          heatBathDirichlet (probHaar (SUNGroup 3))
+                            (dressedCutMidBoltzmann4D M₀ (sunFaithfulGaugeCarrier 3 ?m.8153).wilsonPlaq T.β_eff T.c_rect
+                              T.Φ_loc τ u)
+                            f) ∧
+              ∀ τ ∈ Set.Icc 0 1,
+                ∀ u ∈ Set.Icc 0 1,
+                  ∀ {f : (Link4D (boxFull4D M₀) → SUNGroup 3) → ℝ} {Kf : ℝ},
+                    Measure.Obs f Kf →
+                      IsGaugeInvariantObs f →
+                        γ₀ *
+                            gibbsVar (probHaar (SUNGroup 3))
+                              (dressedCutMidBoltzmann4D M₀ (sunFaithfulGaugeCarrier 3 ?m.8153).wilsonPlaq T.β_eff
+                                T.c_rect T.Φ_loc τ u)
+                              f ≤
+                          heatBathDirichlet (probHaar (SUNGroup 3))
+                            (dressedCutMidBoltzmann4D M₀ (sunFaithfulGaugeCarrier 3 ?m.8153).wilsonPlaq T.β_eff T.c_rect
+                              T.Φ_loc τ u)
+                            f
+in the application
+  exitTube_scoped_unboundedCold_of_firstCrossing (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ?m.8153) 2 le_rfl InCorridor
+    hBΦ hC_rect hfloor_nn hc_lo hcle hwin hγ₀ hinit hstep_tube hwin_poinc_half
+LEAN_RC=1

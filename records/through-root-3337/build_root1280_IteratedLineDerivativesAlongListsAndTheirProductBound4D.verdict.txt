@@ -1,0 +1,8 @@
+root 1280, IteratedLineDerivativesAlongListsAndTheirProductBound4D: the root build of 2026-12-13 07:57:30 at HEAD 554b897e8e plus the module and its root line
+CB_RC=0
+36988:✔ [10571/10573] Built Aperanton.IteratedLineDerivativesAlongListsAndTheirProductBound4D (17s)
+36989:✔ [10572/10573] Built Aperanton (16s)
+36990:Build completed successfully (10573 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 36 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

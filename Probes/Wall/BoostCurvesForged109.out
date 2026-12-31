@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/lanes2026-11-15/main/wall/BoostCurvesForged109.lean:14:30: error: Application type mismatch: The argument
+  hθy
+has type
+  |θ| ≤ y.δ
+but is expected to have type
+  |θ| ≤ x.δ
+in the application
+  inner_curveV_sum hS ho4 x y hθy
+LEAN_RC=1

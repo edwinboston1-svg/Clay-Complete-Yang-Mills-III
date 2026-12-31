@@ -1,0 +1,127 @@
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.moveOf' does not depend on any axioms
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.moveOf_one' does not depend on any axioms
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.moveOf_zero' does not depend on any axioms
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.moveOf_neg_one' does not depend on any axioms
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.fits_moveOf' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.Gentle' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.heightMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.heightMap_fit' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.heightMap_val' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.heightMap_dir' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.lowers_heightMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.Within' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.within_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.within_next' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.within_mono' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.LinkExchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.mixLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.mixLinks_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.mixLinks_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.mixLinks_clean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.abs_mixed_le_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.layerLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.mem_layerLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.heightValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.heightMap_congr' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.clean_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.layer_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.exists_lowerable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.gentle_lowered' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.sum_natAbs_lowered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.Admitted' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.height_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.runHeight' does not depend on any axioms
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.Follows' does not depend on any axioms
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.runHeight_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.runHeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.runs_line' depends on axioms: [propext]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.arc_length_pos' does not depend on any axioms
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.arc_getD_zero' depends on axioms: [propext]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.arc_getD_last' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.arc_getD_next' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.wordHeight' depends on axioms: [propext]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.wordHeight_next' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.ringHeight' depends on axioms: [propext]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.val_next' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.ringHeight_gentle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.ringHeight_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.wordHeight_append_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.wordHeight_append_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.ringHeight_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.ringHeight_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.ringHeight_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.coordMap_ext' does not depend on any axioms
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.heightValue_moved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.sum_natAbs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFunctionOfCleanFieldsWithFallingMixedDifferencesIsAClosedLawOfWords4D.closedLaw_of_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

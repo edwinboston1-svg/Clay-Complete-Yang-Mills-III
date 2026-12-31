@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CovariantKatoDiamagneticAndGaugeInvFriedrichs4D/CovariantKatoDiamagneticAndGaugeInvFriedrichs4DForged1.lean:34:39: error: Application type mismatch: The argument
+  hUf_weak
+has type
+  ∀ (x : Fin 4 → ℤ) (μ : Fin 4) (v : ℝ), ‖(U_f x μ) v‖ ≤ 2 * ‖v‖
+but is expected to have type
+  ∀ (x : Fin 4 → ℤ) (μ : Fin 4) (v : ℝ), ‖(U_f x μ) v‖ ≤ ‖v‖
+in the application
+  kato_covGreenTrunc_norm_le_scalarGreenTrunc hUf_weak
+LEAN_RC=1

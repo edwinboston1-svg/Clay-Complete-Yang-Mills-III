@@ -71,6 +71,8 @@ set_option autoImplicit false
 
 namespace Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 open Filter Set Topology MeasureTheory Finset
 open scoped InnerProductSpace ComplexConjugate
 open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
@@ -1317,7 +1319,7 @@ theorem siteZeroSupNorm_idcRawField_le_towerRawEnvelope
           · subst hμν
             simp only [↓reduceIte, sub_zero]
             refine (abs_add_le _ _).trans (add_le_add ?_ ?_)
-            · rw [abs_mul, mul_comm 8 |base.Z_2pp_diag m|]
+            · rw [abs_mul, abs_plaqStressTensorFieldCov, mul_comm 8 |base.Z_2pp_diag m|]
               exact mul_le_mul_of_nonneg_left ((hraw_L U).2.1 μ μ) (abs_nonneg _)
             · rw [abs_mul, abs_mul, abs_of_pos (by norm_num : (0 : ℝ) < 1 / 4)]
               calc (1 / 4 : ℝ) * (|base.Z_trace_mix m| * |φ_0pp m 0 U|)
@@ -1328,7 +1330,7 @@ theorem siteZeroSupNorm_idcRawField_le_towerRawEnvelope
                 _ = (1 / 2 : ℝ) * |base.Z_trace_mix m| * (killingRatio L)⁻¹ * a_m⁻¹ ^ 4 := by
                     ring
           · simp only [hμν, ↓reduceIte, add_zero]
-            rw [abs_mul, mul_comm 8 |base.Z_2pp_off m|]
+            rw [abs_mul, abs_plaqStressTensorFieldCov, mul_comm 8 |base.Z_2pp_off m|]
             exact mul_le_mul_of_nonneg_left ((hraw_L U).2.1 μ ν) (abs_nonneg _)
       | curvQuad i j k l =>
           dsimp only [towerRawEnvelope]

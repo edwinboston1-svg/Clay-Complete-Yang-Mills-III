@@ -1,0 +1,4 @@
+import Aperanton.TheFullSquareOfTheRepeatedFourBondWilsonLevels4D
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.pair_modes
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.repeated_square
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.high_square

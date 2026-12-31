@@ -1,0 +1,10 @@
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeldProbe.probe_sixteen_share_and_odd_thirteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeldProbe.probe_su2_wholeDialled_deriv_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeldProbe.probe_su2_twoLadder_zero_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,8 @@
+OneSidedAnalyticEstimateForTheSignedWilsonCurvature4D. start 2026-12-26 02:44:14 at 36e03c0964
+CB_RC=0 (lake build Aperanton.OneSidedAnalyticEstimateForTheSignedWilsonCurvature4D)
+✔ [10537/10537] Built Aperanton.OneSidedAnalyticEstimateForTheSignedWilsonCurvature4D (26s)
+Build completed successfully (10537 jobs).
+2732 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs29.out)
+Axiom probe LEAN_RC=0. 16 answers. 16 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs29.fg.lean.
+SHA256 a5f28479a5a4a44a85d62099e8bf917089d9e60d36f61aa17f7ce84a73a350c5

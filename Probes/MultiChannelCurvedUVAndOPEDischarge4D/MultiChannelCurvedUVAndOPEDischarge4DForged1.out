@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelCurvedUVAndOPEDischarge4D/MultiChannelCurvedUVAndOPEDischarge4DForged1.lean:45:41: error: Application type mismatch: The argument
+  hr_bad
+has type
+  r_loc ≤ r
+but is expected to have type
+  r_loc + 1 ≤ r
+in the application
+  mcBallCondExpect_sub_eq_duhamel_collarCov_of_radius SU2Group (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq C2)
+    β M r_loc r hr_bad
+LEAN_RC=1

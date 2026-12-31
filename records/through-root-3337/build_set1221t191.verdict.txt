@@ -1,0 +1,8 @@
+the set 1221t191: the root build of 2026-12-21 00:48:36 at HEAD 19b88f463a plus the module and its root line
+CB_RC=0
+37105:✔ [11226/11227] Built Aperanton (15s)
+37106:Build completed successfully (11227 jobs).
+error lines in the build: 0
+root 1934, SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D: 37104:✔ [11225/11227] Built Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 26 questions, 26 answers, 26 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

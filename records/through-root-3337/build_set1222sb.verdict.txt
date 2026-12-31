@@ -1,0 +1,7 @@
+the set 1222sb: built with 7 other module(s) by one lake build on 2026-12-28, landed at HEAD 8740843cc3 (build_vf_1228_0023.out); the root file is not rebuilt
+CB_RC=0 (lake build Aperanton.TwoPairsOfFieldAndFramesNearOneCoarseSiteInOneGaugeAndTheirTransitions4D Aperanton.TheCellsOfABlockStepArePaidByTheirFramedLinksLinesAndOwnFramesOverThreeFields4D Aperanton.TheFramesOfACoarseSiteAndTheLawOfACoarseLinkAreConvexUpToTheirDefects4D Aperanton.OneBlockStepWithItsNormalisersIsConvexInAllLinksAndFramesUpToItsDefects4D Aperanton.TheFramesAndTheLinkLawOfABlockStepWithTheirNormalisersFromAbove4D Aperanton.TheExponentialChartOfSU2InUnitQuaternionsOverThreePointsOfALine4D Aperanton.ThePotentialOfOneBlockStepHasAGapInChartsWhereItsCellsAreRegular4D Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D)
+18203:✔ [10631/10631] Built Aperanton.ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D (24s)
+18204:Build completed successfully (10631 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the root file of HEAD with the lines of all 8 built module(s) (3070 import lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.vf_1228_0023.out); roots of HEAD left out because they have no compiled file here: 0: 
+ThePotentialOfOneBlockStepIsSmoothInTheExponentialCharts4D: probe LEAN_RC=0, 27 questions, 27 answers, 27 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

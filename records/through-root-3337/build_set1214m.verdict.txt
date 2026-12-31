@@ -1,0 +1,8 @@
+the set 1214m: the root build of 2026-12-14 15:02:04 at HEAD 282c0f196a plus the modules and their root lines
+CB_RC=0
+37032:✔ [10610/10611] Built Aperanton (22s)
+37033:Build completed successfully (10611 jobs).
+error lines in the build: 0
+root 1318, CovariantQuarterSaddleActionAndNonlinearRelaxation4D: 37031:✔ [10284/10611] Built Aperanton.CovariantQuarterSaddleActionAndNonlinearRelaxation4D (118s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

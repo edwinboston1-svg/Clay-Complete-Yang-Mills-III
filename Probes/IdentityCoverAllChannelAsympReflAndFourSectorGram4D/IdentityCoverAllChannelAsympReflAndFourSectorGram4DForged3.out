@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverAllChannelAsympReflAndFourSectorGram4D/IdentityCoverAllChannelAsympReflAndFourSectorGram4DForged3.lean:50:54: error: Application type mismatch: The argument
+  hn_bad
+has type
+  1 ≤ n
+but is expected to have type
+  2 ≤ n
+in the application
+  sun_allCoupling_fourSector_strict_gram_dominance n hn_bad
+LEAN_RC=1

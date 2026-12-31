@@ -1,0 +1,73 @@
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.IsMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.bddMeas_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.bddMeas_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.IsMean.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.IsMean.const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.IsMean.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.IsMean.le_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.IsMean.abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.IsMean.cov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.IsMean.cov_le_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.IsMean.cov_cut_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.IsMean.cov_split_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.MeanChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.CutChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.CutChain.bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.CutChain.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.CutChain.mean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.upWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.downWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.bddMeas_upWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.bddMeas_downWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.CutChain.step_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.sum_steps_le_sum_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAlongAChainOfMeansWithACutoffAtEveryLevel4D.CutChain.pairing_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,5 @@
+import Aperanton.ThreeRootedTreesForTheGaugeDiagonalOfThePolynomialWilsonTransfer4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.Rooted.site_product
+#print axioms Aperanton.WilsonHaarContraction4D.Rooted.gauge
+#print axioms Aperanton.WilsonHaarContraction4D.Rooted.diagonal

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SectorBarOneFortyFifthAndBlockStepLargeFieldTail4D/SectorBarOneFortyFifthAndBlockStepLargeFieldTail4DForged3.lean:29:45: error: Application type mismatch: The argument
+  hN_bad
+has type
+  ∀ (μ : Fin 4), ∃ m, N μ = 2 * m ∧ 1 ≤ m
+but is expected to have type
+  ∀ (μ : Fin 4), ∃ m, N μ = 2 * m ∧ 2 ≤ m
+in the application
+  @su2_klineLargeField_coarseAverage_le_exp50 N M inst✝¹ inst✝ hN_bad
+LEAN_RC=1

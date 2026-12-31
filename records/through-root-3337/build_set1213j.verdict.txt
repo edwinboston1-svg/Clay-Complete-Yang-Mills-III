@@ -1,0 +1,9 @@
+the changed texts of 2 module(s): the root build of 2026-12-13 04:09:27 at HEAD f4552aa932 plus the changes, 1271 root lines
+modules: OutsideStatementOfTheContinuumLimitOfSU2AndItsLatticeMeasure4D ColdBoxesAlongTheOutsideCouplingsGiveTheGapOfTheOutsideLimit4D
+CB_RC=0
+36991:✔ [10563/10564] Built Aperanton (15s)
+36992:Build completed successfully (10564 jobs).
+modules built in this build: 3
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_OutsideStatementOfTheContinuumLimitOfSU2AndItsLatticeMeasure4D: LEAN_RC=0, 15 asked, 15 on axioms, 0 on none; Axioms_ColdBoxesAlongTheOutsideCouplingsGiveTheGapOfTheOutsideLimit4D: LEAN_RC=0, 49 asked, 49 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

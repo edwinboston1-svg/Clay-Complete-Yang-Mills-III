@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FarGeometryOneLemmaHmgfHoffB4D/FarGeometryOneLemmaHmgfHoffB4DForged3.lean:48:73: error: Application type mismatch: The argument
+  hbad
+has type
+  Tendsto β_sc atTop (𝓝 1)
+but is expected to have type
+  Tendsto β_sc atTop atTop
+in the application
+  h.right F hplaq hℓ hC₀ hM12 huv_pos huv_le1 hε₀ hδ_band hK hbad
+LEAN_RC=1

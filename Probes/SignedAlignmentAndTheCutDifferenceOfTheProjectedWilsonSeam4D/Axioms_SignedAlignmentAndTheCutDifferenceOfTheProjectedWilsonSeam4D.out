@@ -1,0 +1,85 @@
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.signed_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.changeOfCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.cut_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.cutGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.adjusted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.gain_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.adjusted_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.adjusted_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.optimal_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.slope_after_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.alignment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.radius_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.gain_le_alignment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.alignment_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.arc_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.recovery_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.saving_le_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.signed_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.cumulative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.drift_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.magnetic_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAlignmentAndTheCutDifferenceOfTheProjectedWilsonSeam4D.clock_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

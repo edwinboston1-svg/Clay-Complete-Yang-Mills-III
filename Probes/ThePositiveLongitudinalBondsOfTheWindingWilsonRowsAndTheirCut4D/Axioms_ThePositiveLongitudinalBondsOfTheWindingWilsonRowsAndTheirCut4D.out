@@ -1,0 +1,4 @@
+'Aperanton.WilsonHaarContraction4D.WindCut.flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindCut.parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindCut.longitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindCut.distance' depends on axioms: [propext, Classical.choice, Quot.sound]

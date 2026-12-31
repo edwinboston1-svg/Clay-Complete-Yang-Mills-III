@@ -1,0 +1,10 @@
+import Aperanton.HubbardStratonovichQuadShellMGF4D
+
+#print axioms Aperanton.HubbardStratonovichQuadShellMGF4D.hubbard_stratonovich_exp_sq_eq
+#print axioms Aperanton.HubbardStratonovichQuadShellMGF4D.indicator_subgaussian_sq_mgf_le
+#print axioms Aperanton.HubbardStratonovichQuadShellMGF4D.discrete_exp_weighted_sum_le
+#print axioms Aperanton.HubbardStratonovichQuadShellMGF4D.multiComp_indicator_subgaussian_sq_mgf_le
+#print axioms Aperanton.HubbardStratonovichQuadShellMGF4D.cubeChart_quadratic_response_mgf_le
+#print axioms Aperanton.HubbardStratonovichQuadShellMGF4D.coldPair_mgf_of_quadratic_harmonic_response
+
+-- DECLARATIONS LISTED 6

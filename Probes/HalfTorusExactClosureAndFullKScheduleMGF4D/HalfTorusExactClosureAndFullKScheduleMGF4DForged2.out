@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HalfTorusExactClosureAndFullKScheduleMGF4D/HalfTorusExactClosureAndFullKScheduleMGF4DForged2.lean:33:54: error: Application type mismatch: The argument
+  hr_bad
+has type
+  M / 2 - 1 ≤ r
+but is expected to have type
+  M / 2 ≤ r
+in the application
+  ballCondExpect_eq_ymExpect4D_of_half_side_le G hs β hr_bad
+LEAN_RC=1

@@ -1,0 +1,24 @@
+'Aperanton.StressRowOfTheTowerAtSecondOrder4D.row_signChanged_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowOfTheTowerAtSecondOrder4D.latticeChannelObs4D_stress_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowOfTheTowerAtSecondOrder4D.phi_chan_stress_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowOfTheTowerAtSecondOrder4D.rowOf_signChanged_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowOfTheTowerAtSecondOrder4D.towerTraceTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressRowOfTheTowerAtSecondOrder4D.towerStressRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressRowOfTheTowerAtSecondOrder4D.tendsto_towerStressRow_linConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowOfTheTowerAtSecondOrder4D.towerStressRow_turns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowOfTheTowerAtSecondOrder4D.towerStressRow_turn_entry_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

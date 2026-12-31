@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D/IdentityCoverShellCovWardLimitAndOPEDefectDischarge4DForged3.lean:35:88: error: Application type mismatch: The argument
+  hB
+has type
+  0 ≤ B₃ * a ^ 3
+but is expected to have type
+  ‖G_fn (x - a • Function.update 0 i₀ u) - (G_fn x + c₁ * -↑a + c₂ * (-↑a) ^ 2)‖ ≤ B₃ * a ^ 3
+in the application
+  symDiffSchwartz_quadratic_error_bound ha n i₀ u G_fn x c₁ c₂ hpos hB
+LEAN_RC=1

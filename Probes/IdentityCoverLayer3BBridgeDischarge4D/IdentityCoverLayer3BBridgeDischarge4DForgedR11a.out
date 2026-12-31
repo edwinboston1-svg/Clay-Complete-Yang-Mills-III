@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverLayer3BBridgeDischarge4D/IdentityCoverLayer3BBridgeDischarge4DForgedR11a.lean:139:16: error: Application type mismatch: The argument
+  hmatch
+has type
+  ∀ (m : ℕ), killingCouplingRatio F_sc L * twoLoopBetaSchedule G L β_cross δβ_G m + 0 = β_sc m
+but is expected to have type
+  ∀ (m : ℕ), m ≤ K m
+in the application
+  hpresent F_faith β_cross δβ_G β_sc K hC₀ S hlaws ho4 hreal ν₀ h1 h2 h3 h4 hmatch
+LEAN_RC=1

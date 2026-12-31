@@ -1,0 +1,150 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayCompleteJaffeWittenTarget4DProbe.lean:110:6: warning: `simp` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+Try this:
+  [apply] simp only [List.map_cons, List.map_nil, List.prod_cons, List.prod_nil, mul_one]
+`exact hU_odd`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 110!
+'Aperanton.ClayCompleteJaffeWittenTarget4D.displacedPlaqMonomial_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.displacedPlaqCombo_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.pathHolonomy4D_gaugeTransform' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.closedLoopTraceObs_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.closedLoopPolyCombo_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.latticeCurvQuadRaw_gauge_inv_and_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.su3_closedLoop_imTrace_nontrivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.latticeMixedSchwinger_const_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.minkowskiTrace_wickPhase_eq_neg_euclidSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.covarLorentz_mat_vs_invMat_refutation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.lieTangent_trace_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.killingRatio_su2_eq_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.oneLoopBetaSlope4D_su2_eq_su2OneLoopStep_div_log2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.integrable_offDiag2_mul_radial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.clayCompleteYangMills4D_toGrounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.clayYangMillsUniformCarrier_implies_statement4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.clayYangMillsStatement4D_implies_grounded_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.clayYangMillsUniformCarrier_implies_grounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.vacuum_and_mean_cluster_full_of_jw1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.jw2_c_beta_log_pos_and_twoLoop_eq_51_121' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.lambdaYM_unique_and_twoLoop_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.jw4_scalar_identity_af_implies_t7_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.zeroPseudoscalar_refused_by_jw1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.oneScalarCopy_refused_by_jw1_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.zeroWightmanMixed_refused_by_jw1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.deadPolyTower_refused_by_jw1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.finiteRankChannelTower_refused_by_jw1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.freePowerLaw_r_neg8_refused_by_jw2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.nonConservedStress_and_quantumTraceAnomaly_jw3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.poincare_diag_deriv_re_eq_zero_and_real_without_I_refused' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.gaussianWick_and_zeroIdentityOPE_refused' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.zeroOPECorrelator_refused_by_jw4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.discontinuousDegenerateTube_refused_by_cp10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.iii_already_proven_jaffe_witten_pillars_and_brute_force_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.clayComplete_to_faithful' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.clayFaithfulStatement_implies_statement4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.g2_classical_tier_and_spin4k_cp9_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.u2_refused_by_cp9_faithful' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.clayComplete_U_poincare_strong_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.clayComplete_wightmanFieldOp_covariant_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.clayComplete_equalTime_exponential_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.clayComplete_refutes_gff_by_ursell4_and_af_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.clayComplete_admits_wilsonCutoffOPE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4D.blueprint_2026_11_18_master_synthesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4DProbe.kat_jw_pillars_wick_trace_and_mixed_schwinger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4DProbe.kat_clayComplete_su3_projects_grounded_af_and_trace_anomaly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4DProbe.kat_all_twelve_jw_forgeries_mathematically_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteJaffeWittenTarget4DProbe.kat_phaseB_cp9_csk55_csk57_bpx3_bpk57_and_master_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

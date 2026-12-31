@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverBallCondOPETaylorAndWardAnomaly4D/IdentityCoverBallCondOPETaylorAndWardAnomaly4DForged1.lean:35:68: error: Application type mismatch: The argument
+  heven
+has type
+  Even (deg4D α)
+but is expected to have type
+  Odd (deg4D α)
+in the application
+  (monom4D_neg_and_symShell_odd_vanish S hS_sym K_sh hK_even a).left α heven
+LEAN_RC=1

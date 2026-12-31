@@ -1,0 +1,18 @@
+'Aperanton.EndTheoremOfSU2WithThreeTowerCarries4D.su2_killingCouplingRatio_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2WithThreeTowerCarries4D.su2_faithfulOneLoopSlope_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2WithThreeTowerCarries4D.su2_faithfulTwoLoopBetaSchedule_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2WithThreeTowerCarries4D.su2_twoLoopBetaSchedule_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2WithThreeTowerCarries4D.su2_twoLoopBetaSchedule_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2WithThreeTowerCarries4D.su2_complete_of_cold_schedule_and_three_tower_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

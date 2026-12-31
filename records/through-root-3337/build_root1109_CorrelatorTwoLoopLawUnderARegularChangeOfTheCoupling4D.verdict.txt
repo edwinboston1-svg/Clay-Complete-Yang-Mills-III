@@ -1,0 +1,8 @@
+root 1109, CorrelatorTwoLoopLawUnderARegularChangeOfTheCoupling4D: the root build of 2026-12-10 17:32:43 at HEAD 6b23824eac plus the module and its root line
+CB_RC=0
+37140:✔ [10400/10402] Built Aperanton.CorrelatorTwoLoopLawUnderARegularChangeOfTheCoupling4D (20s)
+37141:✔ [10401/10402] Built Aperanton (20s)
+37142:Build completed successfully (10402 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 7 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

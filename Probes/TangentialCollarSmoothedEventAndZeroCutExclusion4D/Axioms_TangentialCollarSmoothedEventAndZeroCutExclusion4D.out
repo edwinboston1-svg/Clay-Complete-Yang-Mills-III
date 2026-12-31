@@ -1,0 +1,41 @@
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.collarCutoffConfig4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.ballCondExpect_ballIncrement_eq_collarCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.outerDisjointEvent_shellBound_iff_unconditioned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.tangentialCollarSite4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.tangentialCollarPlaq4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.tangentialCollarPlaq_links_in_thinCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.smoothedTangentialCollarDeficit4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.smoothedTangentialCollarGoodEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.smoothedTangentialCollar_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.smoothedTangentialCollar_markov_compl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.piecewiseCollarShellEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.dyadicShellGoodEventMGF4D_of_tangentialCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.su2LandauCollarFoil4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TangentialCollarSmoothedEventAndZeroCutExclusion4D.su2LandauCollarFoil_cutoff_refused_by_tangentialCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

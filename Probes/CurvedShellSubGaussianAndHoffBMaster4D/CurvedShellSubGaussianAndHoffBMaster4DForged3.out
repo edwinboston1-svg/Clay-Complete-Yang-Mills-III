@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedShellSubGaussianAndHoffBMaster4D/CurvedShellSubGaussianAndHoffBMaster4DForged3.lean:23:55: error: Application type mismatch: The argument
+  hβ_weak
+has type
+  100 ≤ β_std
+but is expected to have type
+  164 ≤ β_std
+in the application
+  gd2_block96_complement_tail_at_164 hβ_weak
+LEAN_RC=1

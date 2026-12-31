@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BlockStepDensityRatioAndCrudeConditionalWeight4D/Forged_BlockStepDensityRatioAndCrudeConditionalWeight4D.lean:16:2: error: Type mismatch
+  pi_ball_mass_ge G R hM hMε c
+has type
+  (↑M ^ (d * (d * 2)))⁻¹ ^ Fintype.card ι ≤
+    ((Measure.pi fun x => probHaar G) {u | ∀ (i : ι), ↑d - charPlaq G R ((c i)⁻¹ * u i) < ε}).toReal
+but is expected to have type
+  ((Measure.pi fun x => probHaar G) {u | ∀ (i : ι), ↑d - charPlaq G R ((c i)⁻¹ * u i) < ε}).toReal ≤ 0
+LEAN_RC=1

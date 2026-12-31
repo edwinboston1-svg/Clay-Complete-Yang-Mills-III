@@ -1,0 +1,8 @@
+the set 1221t193: the root build of 2026-12-21 00:56:50 at HEAD 3daa1c51b9 plus the module and its root line
+CB_RC=0
+37105:✔ [11228/11229] Built Aperanton (18s)
+37106:Build completed successfully (11229 jobs).
+error lines in the build: 0
+root 1936, EquipartitionOfTheWilsonActionByVariationOfTheAdjointGreenSum4D: 37104:✔ [11227/11229] Built Aperanton.EquipartitionOfTheWilsonActionByVariationOfTheAdjointGreenSum4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 41 questions, 41 answers, 41 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

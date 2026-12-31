@@ -1,0 +1,46 @@
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.discSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.discSum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.sum_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.sum_discSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.sum_discSum_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.offOne_squareHol_le_discSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.level_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.corner_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.cone_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.excess_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.Calm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.cellEnergyAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.cellEnergyAt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.calm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConesThatMeetNoRepairAndTheDecayOfSquaresAroundASmallRegion4D.calm_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

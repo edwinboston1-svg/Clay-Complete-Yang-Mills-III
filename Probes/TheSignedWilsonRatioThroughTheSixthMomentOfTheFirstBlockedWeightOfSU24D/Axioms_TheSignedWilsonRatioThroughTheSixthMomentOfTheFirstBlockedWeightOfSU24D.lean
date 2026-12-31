@@ -1,0 +1,8 @@
+import Aperanton.TheSignedWilsonRatioThroughTheSixthMomentOfTheFirstBlockedWeightOfSU24D
+
+#print axioms Aperanton.WilsonInverseStep.spin_remainder
+#print axioms Aperanton.WilsonInverseStep.spin_sixth
+#print axioms Aperanton.WilsonInverseStep.first_unit
+#print axioms Aperanton.WilsonInverseStep.first_side_64
+#print axioms Aperanton.WilsonInverseStep.signed_window_moment
+#print axioms Aperanton.WilsonInverseStep.no_hot_level_moment

@@ -1,0 +1,22 @@
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.unitGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.unit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.quad_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.unit_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.profile_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.profile_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.base_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.profile_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DyadicCellAnglesOfSignedWilsonPairs4D.profile_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

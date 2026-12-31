@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D/Forged_CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.lean:19:2: error: Type mismatch
+  charged_weights M x₀
+has type
+  (den M x₀).recip * (denc M x₀ - cenM M x₀ + cenP M x₀) = 1
+but is expected to have type
+  (den M x₀).recip * (denc M x₀ - cenM M x₀ + cenP M x₀) = 2
+LEAN_RC=1

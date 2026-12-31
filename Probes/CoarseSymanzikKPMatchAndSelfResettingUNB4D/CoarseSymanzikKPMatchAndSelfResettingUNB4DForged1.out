@@ -1,0 +1,21 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoarseSymanzikKPMatchAndSelfResettingUNB4D/CoarseSymanzikKPMatchAndSelfResettingUNB4DForged1.lean:65:42: error: Application type mismatch: The argument
+  hper
+has type
+  ∀ t ∈ Set.Icc 0 (1 / 2),
+    |tiltedExpect4D (SUNGroup 2) (charPlaq (SUNGroup 2) (sunFundRep 2)) β
+            (symanzikPolymerTilt (charPlaq (SUNGroup 2) (sunFundRep 2)) c_rect K_half) t (r_h 0) -
+          tiltedExpect4D (SUNGroup 2) (charPlaq (SUNGroup 2) (sunFundRep 2)) β
+            (symanzikPolymerTilt (charPlaq (SUNGroup 2) (sunFundRep 2)) c_rect K_full) t (r_f 0)| ≤
+      ε_per
+but is expected to have type
+  ∀ t ∈ Set.Icc 0 1,
+    |tiltedExpect4D (SUNGroup 2) (charPlaq (SUNGroup 2) (sunFundRep 2)) β
+            (symanzikPolymerTilt (charPlaq (SUNGroup 2) (sunFundRep 2)) c_rect K_half) t (r_h 0) -
+          tiltedExpect4D (SUNGroup 2) (charPlaq (SUNGroup 2) (sunFundRep 2)) β
+            (symanzikPolymerTilt (charPlaq (SUNGroup 2) (sunFundRep 2)) c_rect K_full) t (r_f 0)| ≤
+      ε_per
+in the application
+  cskp_duhamel_singleCube_translation_cancel (SUNGroup 2) (continuous_charPlaq (SUNGroup 2) (sunFundRep 2)) hβ hKh hKf
+    hKh_inv hKf_inv r_h r_f R_wind_h R_wind_f hrh_cont hrf_cont hwh_cont hwf_cont hRh_decomp hRf_decomp hrh_cov hrf_cov
+    hper
+LEAN_RC=1

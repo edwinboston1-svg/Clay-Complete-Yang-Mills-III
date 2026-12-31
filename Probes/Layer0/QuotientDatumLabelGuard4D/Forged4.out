@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/QuotientDatumLabelGuard4D/Forged4.lean:29:4: error: Application type mismatch: The argument
+  so3_library_pi1Order
+has type
+  so3IsCompactConnectedSimpleLieGroup.quotientDatum.pi1Order = 2
+but is expected to have type
+  so3IsCompactConnectedSimpleLieGroup.quotientDatum.pi1Order = 1
+in the application
+  And.intro so3_library_pi1Order
+LEAN_RC=1

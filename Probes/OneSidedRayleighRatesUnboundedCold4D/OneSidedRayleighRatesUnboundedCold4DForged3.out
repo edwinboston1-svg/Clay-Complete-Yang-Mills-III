@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneSidedRayleighRatesUnboundedCold4D/OneSidedRayleighRatesUnboundedCold4DForged3.lean:33:2: error: Type mismatch
+  gramSliceOneSidedRates_of_generatorForm G M R β K i₀ htop hpos₀ W hW hdn
+has type
+  GramSliceOneSidedRates G M R β K γ
+but is expected to have type
+  GramSliceRayleighRates G M R β K γ γ
+LEAN_RC=1

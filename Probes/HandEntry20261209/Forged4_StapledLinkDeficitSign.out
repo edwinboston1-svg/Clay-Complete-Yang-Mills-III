@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HandEntry20261209/Forged4_StapledLinkDeficitSign.lean:22:2: error: Type mismatch
+  htrue
+has type
+  0 ≤ stapledLinkDeficit L U ℓ₀ v
+but is expected to have type
+  stapledLinkDeficit L U ℓ₀ v ≤ 0
+LEAN_RC=1

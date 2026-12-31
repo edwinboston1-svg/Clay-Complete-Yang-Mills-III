@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReflectionPlaneGaussianDominationAndBianchi4D/ReflectionPlaneGaussianDominationAndBianchi4DForged3.lean:17:65: error: Application type mismatch: The argument
+  hβ_weak
+has type
+  0 ≤ β
+but is expected to have type
+  0 < β
+in the application
+  su2_plaquette_deficit_mean_le_two_4D μ₀ hp_axis hN hm hβ_weak
+LEAN_RC=1

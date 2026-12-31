@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GlobalAllArityTubePolyBound4D/GlobalAllArityTubePolyBound4DForged4.lean:30:43: error: Application type mismatch: The argument
+  hM
+has type
+  1 ≤ M
+but is expected to have type
+  2 ≤ M
+in the application
+  su2_haar_ultralocal_global_tubePolyBound hM
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedWilsonMidpointConvexityAndPyrTailDischarge4D/CurvedWilsonMidpointConvexityAndPyrTailDischarge4DForged2.lean:53:42: error: Application type mismatch: The argument
+  hβ_ge
+has type
+  0 ≤ β
+but is expected to have type
+  β_0 ≤ β
+in the application
+  hmid hM z W_ext hβ_ge
+LEAN_RC=1

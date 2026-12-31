@@ -1,0 +1,10 @@
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBedProbe.probe_twoLink_cornerDecimated_rate_and_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBedProbe.probe_half_sharpness_nonMarkovian_and_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ElectricLatticeBlockStepAndHiddenMarkovNonMarkovianBedProbe.probe_su2_zeroSharpness_bed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

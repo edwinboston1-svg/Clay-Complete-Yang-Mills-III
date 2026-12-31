@@ -1,0 +1,36 @@
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.pullGeom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.pullGeom_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.pullGeom_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.pullGeom_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.pullGeom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.coarseCurlForm_potential_pull_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.potChain_value_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.iterBlockSchurForm4D_ge_curl_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.iterBlockSchurForm4D_ge_curl_sub_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.const_at_seventeen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.iterBlockSchurForm4D_real_ge_curl_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FormOfJBlockStepsFromBelowByTheCurlFormLessTheMaxwellCurrentAtEveryDepth4D.iterBlockSchurForm4D_euclidean_ge_curl_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

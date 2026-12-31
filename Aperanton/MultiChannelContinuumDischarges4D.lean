@@ -103,6 +103,8 @@ set_option autoImplicit false
 
 namespace Aperanton.MultiChannelContinuumDischarges4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 open Filter Set Topology MeasureTheory Matrix Finset
 open scoped InnerProductSpace ComplexConjugate
 open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
@@ -2004,10 +2006,10 @@ theorem hypercubeTag_cellRefl0_exact
         (V : Link4D (cube4 (N_lat m)) → G),
         latticeChannelObs4D C R_aux N_lat φ_0pp P (embedTag4D (.stress2pp μ' ν')) m y V =
           (if μ' = ν' then P.Z_2pp_diag m else P.Z_2pp_off m) *
-            plaqStressTensorField C.wilsonPlaq μ' ν' y V +
+            plaqStressTensorFieldCov C.wilsonPlaq μ' ν' y V +
           (if μ' = ν' then (1 / 4 : ℝ) * (P.Z_trace_mix m * φ_0pp m y V - P.c_trace_sub m)
             else 0) := fun _ _ _ _ ↦ rfl
-    have hst := plaqStressTensorField_actConfIso (L := N_lat m) (reflAxis 0)
+    have hst := plaqStressTensorFieldCov_actConfIso (L := N_lat m) (reflAxis 0)
       C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv μ ν (cellRefl0 x) U
     rw [actCellIso_reflAxis, cellReflAxis_zero, cellRefl0_involutive, hrefl_conf] at hst
     simp only [axisSign_reflAxis, reflAxis_perm, Equiv.Perm.one_apply] at hst
@@ -2016,7 +2018,7 @@ theorem hypercubeTag_cellRefl0_exact
       have hsq1 : (if μ = 0 then (-1 : ℝ) else 1) * (if μ = 0 then (-1 : ℝ) else 1) = 1 := by
         by_cases h0 : μ = 0 <;> simp [h0]
       change (if μ = μ then P.Z_2pp_diag m else P.Z_2pp_off m) *
-          plaqStressTensorField C.wilsonPlaq μ μ (cellRefl0 x) U +
+          plaqStressTensorFieldCov C.wilsonPlaq μ μ (cellRefl0 x) U +
           (if μ = μ then (1 / 4 : ℝ) * (P.Z_trace_mix m * φ_0pp m (cellRefl0 x) U -
             P.c_trace_sub m) else 0) = _
       simp only [↓reduceIte, hsq1, one_mul]
@@ -2024,7 +2026,7 @@ theorem hypercubeTag_cellRefl0_exact
       rw [hst.symm, hcell_0pp x, hobs_st]
       simp only [↓reduceIte]
     · change (if μ = ν then P.Z_2pp_diag m else P.Z_2pp_off m) *
-          plaqStressTensorField C.wilsonPlaq μ ν (cellRefl0 x) U +
+          plaqStressTensorFieldCov C.wilsonPlaq μ ν (cellRefl0 x) U +
           (if μ = ν then (1 / 4 : ℝ) * (P.Z_trace_mix m * φ_0pp m (cellRefl0 x) U -
             P.c_trace_sub m) else 0) = _
       simp only [hμν, ↓reduceIte, add_zero]
@@ -2032,18 +2034,19 @@ theorem hypercubeTag_cellRefl0_exact
           ((if μ = 0 then (-1 : ℝ) else 1) * (if ν = 0 then (-1 : ℝ) else 1)) *
             ((if μ = 0 then (-1 : ℝ) else 1) * (if ν = 0 then (-1 : ℝ) else 1)) = 1 := by
         by_cases hμ0 : μ = 0 <;> by_cases hν0 : ν = 0 <;> simp [hμ0, hν0]
-      calc P.Z_2pp_off m * plaqStressTensorField C.wilsonPlaq μ ν (cellRefl0 x) U
+      calc P.Z_2pp_off m * plaqStressTensorFieldCov C.wilsonPlaq μ ν (cellRefl0 x) U
           = P.Z_2pp_off m *
               (((if μ = 0 then (-1 : ℝ) else 1) * (if ν = 0 then (-1 : ℝ) else 1)) *
                 (((if μ = 0 then (-1 : ℝ) else 1) * (if ν = 0 then (-1 : ℝ) else 1)) *
-                  plaqStressTensorField C.wilsonPlaq μ ν (cellRefl0 x) U)) := by
+                  plaqStressTensorFieldCov C.wilsonPlaq μ ν (cellRefl0 x) U)) := by
               rw [← mul_assoc ((if μ = 0 then (-1 : ℝ) else 1) * _), hmul_sq, one_mul]
         _ = P.Z_2pp_off m *
               (((if μ = 0 then (-1 : ℝ) else 1) * (if ν = 0 then (-1 : ℝ) else 1)) *
-                plaqStressTensorField C.wilsonPlaq μ ν x (reflLinkConfig0 U)) := by
+                plaqStressTensorFieldCov C.wilsonPlaq μ ν x (reflLinkConfig0 U)) := by
               rw [← hst]
         _ = ((if μ = 0 then (-1 : ℝ) else 1) * (if ν = 0 then (-1 : ℝ) else 1)) *
-              (P.Z_2pp_off m * plaqStressTensorField C.wilsonPlaq μ ν x (reflLinkConfig0 U)) := by
+              (P.Z_2pp_off m *
+                plaqStressTensorFieldCov C.wilsonPlaq μ ν x (reflLinkConfig0 U)) := by
               ring
         _ = ((if μ = 0 then (-1 : ℝ) else 1) * (if ν = 0 then (-1 : ℝ) else 1)) *
               latticeChannelObs4D C R_aux N_lat φ_0pp P (embedTag4D (.stress2pp μ ν)) m x
@@ -2955,7 +2958,7 @@ theorem curvQuad_channelState_symmetries_of_renorm
     (`MCD3d`, `wightman_stress_symm_of_lattice_origin`):**
     Swapping `.stress2pp μ ν` with `.stress2pp ν μ` at any slot `i₀ : Fin n` leaves
     `boundaryDistOfTubeMixed tubeFn_mixed hHolo hPoly n` unchanged, proved directly from finite
-    lattice `plaqStressTensorField_symm` and
+    lattice `plaqStressTensorFieldCov_symm` and
     `eq_zero_on_forwardTubeSet_of_schwinger_bridge_zero`. -/
 theorem wightman_stress_symm_of_lattice_origin
     {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
@@ -2999,14 +3002,14 @@ theorem wightman_stress_symm_of_lattice_origin
       intro k
       funext x U
       change (if μ = ν then P.Z_2pp_diag k else P.Z_2pp_off k) *
-            plaqStressTensorField C.wilsonPlaq μ ν x U +
+            plaqStressTensorFieldCov C.wilsonPlaq μ ν x U +
           (if μ = ν then (1 / 4 : ℝ) * (P.Z_trace_mix k * φ_0pp k x U - P.c_trace_sub k)
             else 0) =
         (if ν = μ then P.Z_2pp_diag k else P.Z_2pp_off k) *
-            plaqStressTensorField C.wilsonPlaq ν μ x U +
+            plaqStressTensorFieldCov C.wilsonPlaq ν μ x U +
           (if ν = μ then (1 / 4 : ℝ) * (P.Z_trace_mix k * φ_0pp k x U - P.c_trace_sub k)
             else 0)
-      rw [plaqStressTensorField_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv μ ν x U]
+      rw [plaqStressTensorFieldCov_symm C.wilsonPlaq C.wilsonPlaq_conj C.wilsonPlaq_inv μ ν x U]
       by_cases h : μ = ν
       · subst h; rfl
       · have h' : ν ≠ μ := Ne.symm h
@@ -3180,7 +3183,7 @@ private lemma continuous_latticeChannelObs4D_of_cont
       exact continuous_const.mul (continuous_plaqDualPseudoscalarField C.continuous_wilsonPlaq x)
     | stress2pp μ ν =>
       refine (continuous_const.mul
-        (continuous_plaqStressTensorField C.continuous_wilsonPlaq μ ν x)).add ?_
+        (continuous_plaqStressTensorFieldCov C.continuous_wilsonPlaq μ ν x)).add ?_
       split_ifs
       · exact continuous_const.mul ((continuous_const.mul (hφ_0pp_cont m x)).sub continuous_const)
       · exact continuous_const

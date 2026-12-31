@@ -1,0 +1,8 @@
+the set 1214da: the root build of 2026-12-15 15:20:43 at HEAD 793739e7ba plus the modules and their root lines
+CB_RC=0
+37037:✔ [10638/10639] Built Aperanton (24s)
+37038:Build completed successfully (10639 jobs).
+error lines in the build: 0
+root 1346, WeitzenbockSplitAndHaarJacobian4D: 29027:✔ [9465/10639] Built Aperanton.WeitzenbockSplitAndHaarJacobian4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 30 questions, 30 answers, 30 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

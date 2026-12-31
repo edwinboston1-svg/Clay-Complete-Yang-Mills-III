@@ -1,0 +1,11 @@
+the set 1219bc: the root build of 2026-12-19 15:26:48 at HEAD f7240ec600 plus the modules and their root lines
+CB_RC=0
+37128:✔ [10828/10829] Built Aperanton (17s)
+37129:Build completed successfully (10829 jobs).
+error lines in the build: 0
+root 1535, BlockCentreOfSU2FromTheTransportsOfACell4D: 35509:✔ [9940/10829] Built Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 35 questions, 35 answers, 35 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1536, HaarIdentityOfTheCentredStapledKernel4D: 36005:✔ [9958/10829] Built Aperanton.HaarIdentityOfTheCentredStapledKernel4D (17s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

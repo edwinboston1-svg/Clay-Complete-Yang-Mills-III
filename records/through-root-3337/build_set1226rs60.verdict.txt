@@ -1,0 +1,8 @@
+TheConditionalVarianceInsideTheSignedWilsonArcExcess4D. start 2026-12-26 08:17:21 at 060d3f92e9
+CB_RC=0 (lake build Aperanton.TheConditionalVarianceInsideTheSignedWilsonArcExcess4D)
+✔ [10653/10653] Built Aperanton.TheConditionalVarianceInsideTheSignedWilsonArcExcess4D (26s)
+Build completed successfully (10653 jobs).
+2784 registered imports within combined check of 2784. LEAN_RC=0 (rootcheck.set1226rs60.out)
+Axiom probe LEAN_RC=0. 26 answers. 25 within [propext, Classical.choice, Quot.sound], 1 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs60.fg.lean in combined control file.
+SHA256 cb15f8e3a5d56cbd116589affce98c01fe77aabc6bec2d47eda4191eb1e5ce1e

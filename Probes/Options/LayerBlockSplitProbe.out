@@ -1,0 +1,4 @@
+'Aperanton.Probes.LayerBlockSplit.k68a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.LayerBlockSplit.k68b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.LayerBlockSplit.k68c' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

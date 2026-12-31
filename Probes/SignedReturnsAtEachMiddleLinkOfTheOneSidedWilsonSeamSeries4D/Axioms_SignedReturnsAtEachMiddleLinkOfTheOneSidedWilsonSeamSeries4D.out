@@ -1,0 +1,7 @@
+'Aperanton.WilsonSignedReturns.group_by_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSignedReturns.localized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSignedReturns.limit_through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSignedReturns.finite_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSignedReturns.finite_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSignedReturns.weightedMove_of_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

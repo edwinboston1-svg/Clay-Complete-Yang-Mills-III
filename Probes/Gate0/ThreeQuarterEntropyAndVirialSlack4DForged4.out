@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Gate0/ThreeQuarterEntropyAndVirialSlack4DForged4.lean:13:57: error: Application type mismatch: The argument
+  hη_forged
+has type
+  0 ≤ η
+but is expected to have type
+  0 < η
+in the application
+  powerLaw_transition_violates_linear_sublevel_slope hc₀ hη_forged
+LEAN_RC=1

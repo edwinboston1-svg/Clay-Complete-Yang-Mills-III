@@ -1,0 +1,8 @@
+SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D. start 2026-12-25 21:51:13 at 2dd375ef8d
+CB_RC=0 (lake build Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D)
+✔ [10521/10521] Built Aperanton.SignedRetainedEnergyBeyondTheReserveOfTheWilsonCrossings4D (24s)
+Build completed successfully (10521 jobs).
+2681 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs7v.out)
+Axiom probe LEAN_RC=0. 21 answers. 21 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs7v.fg.lean.
+SHA256 d63cb5ca065328b9363d457653a191736b0d7517adc8c727678078261920ca7a

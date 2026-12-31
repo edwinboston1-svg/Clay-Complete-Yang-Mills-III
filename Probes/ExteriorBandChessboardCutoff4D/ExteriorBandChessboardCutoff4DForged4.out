@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ExteriorBandChessboardCutoff4D/ExteriorBandChessboardCutoff4DForged4.lean:42:16: error: Application type mismatch: The argument
+  hη_bad
+has type
+  η₀ ≤ 0
+but is expected to have type
+  0 < η₀
+in the application
+  @extBandCutoff_eq_zero_of_rough_density SU2Group su2Subgroup.toGroup instTopologicalSpaceSubtype 2 F 1 η₀ zero_lt_one
+    hη_bad
+LEAN_RC=1

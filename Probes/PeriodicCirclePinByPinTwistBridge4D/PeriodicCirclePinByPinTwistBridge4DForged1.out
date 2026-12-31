@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PeriodicCirclePinByPinTwistBridge4D/PeriodicCirclePinByPinTwistBridge4DForged1.lean:33:69: error: Application type mismatch: The argument
+  hr_bad
+has type
+  ∀ (ω : (Link4D fun x ↦ 2) → SUNGroup 3), -1 ≤ r ω
+but is expected to have type
+  ∀ (ω : (Link4D fun x ↦ 2) → SUNGroup 3), 0 ≤ r ω
+in the application
+  @periodic_torus_twistDefect_le_of_pinByPin_goodWall ((Link4D fun x ↦ 2) → SUNGroup 3) MeasurableSpace.pi
+    (linkHaar4D (SUNGroup 3) fun x ↦ 2) ?m.178 G_wall hG r hr_int hr_bad
+LEAN_RC=1

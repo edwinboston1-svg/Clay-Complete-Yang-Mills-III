@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientTwoBridgeCorrelator4D/QuotientTwoBridgeCorrelator4DForged2.lean:36:45: error: Application type mismatch: The argument
+  hcl_bad
+has type
+  ∀ (c : Cube4D (cube4 M)), relBoxCubePred M L z₀ c → (torusD2 (cube4 M) A) ω c = (torusD2 (cube4 M) A) ω c
+but is expected to have type
+  ∀ (c : Cube4D (cube4 M)), relBoxCubePred M L z₀ c → (torusD2 (cube4 M) A) ω c = 0
+in the application
+  relBox_H2_exact hL hM z₀ ω hsupp hcl_bad
+LEAN_RC=1

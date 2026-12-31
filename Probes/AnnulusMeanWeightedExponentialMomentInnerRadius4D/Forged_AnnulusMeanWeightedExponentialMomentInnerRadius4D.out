@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AnnulusMeanWeightedExponentialMomentInnerRadius4D/Forged_AnnulusMeanWeightedExponentialMomentInnerRadius4D.lean:34:2: error: Type mismatch
+  ymExpect4D_indicator_exp_abs_annulusCondCentred_le_of_softCompl G hs β hR z hψ ha hB hχ hχ0 hχ1 hE hEsub
+has type
+  ymExpect4D G s β (cube4 M) (E.indicator fun U => Real.exp (a * |annulusCondCentred G s β M R ψ z U|)) ≤
+    Real.exp (a * B * t) *
+      ((ymExpect4D G s β (cube4 M) fun U =>
+          χ U * Real.exp (a * |ballCondExpect G s β M R z (ψ z) U - fieldMean s β (cube4 M) ψ|)) +
+        1)
+but is expected to have type
+  ymExpect4D G s β (cube4 M) (E.indicator fun U => Real.exp (a * |annulusCondCentred G s β M R ψ z U|)) ≤
+    Real.exp (a * B * t) *
+      ymExpect4D G s β (cube4 M) fun U =>
+        χ U * Real.exp (a * |ballCondExpect G s β M R z (ψ z) U - fieldMean s β (cube4 M) ψ|)
+LEAN_RC=1

@@ -1,0 +1,27 @@
+import Aperanton.WilsonStressBoxAndRetention4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.av
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.sq
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.av_mono
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.sq_sum
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.av_affine
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.box
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.box_mono
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.box_quadratic
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.tensor_loss
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.shift
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.shift_norm
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.shift_sq
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.early
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.displaced
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.point_lower
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.box_budget
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.one_time
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.earlyOf
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.displacedOf
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.stress_rows_of
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.stress_box
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.signed_box_price
+#print axioms Aperanton.WilsonStressBoxAndRetention4D.cap_strip

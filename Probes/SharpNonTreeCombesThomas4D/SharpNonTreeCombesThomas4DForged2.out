@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SharpNonTreeCombesThomas4D/SharpNonTreeCombesThomas4DForged2.lean:34:2: error: Type mismatch
+  quadFormMat_nonTreeHessMat_ge_sharpCoercivity ha φ
+has type
+  sharpNonTreeCoercivityConst aBlockUV * ∑ i, φ i ^ 2 ≤ quadFormMat (nonTreeHessMat (boxFull4D L_c) aBlockUV) φ
+but is expected to have type
+  3 * ∑ i, φ i ^ 2 ≤ quadFormMat (nonTreeHessMat (boxFull4D L_c) aBlockUV) φ
+LEAN_RC=1

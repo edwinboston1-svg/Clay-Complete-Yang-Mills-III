@@ -1,0 +1,14 @@
+the set 1214ev: the root build of 2026-12-16 15:35:03 at HEAD a06315f42c plus the modules and their root lines
+CB_RC=0
+37103:✔ [10708/10709] Built Aperanton (41s)
+37104:Build completed successfully (10709 jobs).
+error lines in the build: 0
+root 1414, MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D: 84:✔ [9080/10709] Built Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D (28s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 32 questions, 32 answers, 32 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1415, ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D: 36905:✔ [10045/10709] Built Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D (29s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 23 questions, 23 answers, 23 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1416, HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D: 36945:✔ [10068/10709] Built Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D (28s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 12 questions, 12 answers, 12 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

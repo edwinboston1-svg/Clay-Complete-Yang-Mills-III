@@ -1,0 +1,7 @@
+the set 1222qw: built with 2 other module(s) by one lake build on 2026-12-27, landed at HEAD cbbfeaa59e (build_vf_1227_1359.out); the root file is not rebuilt
+CB_RC=0 (lake build Aperanton.AGradedMeshWithAMiddleOfAnySizeAndNewProductsOnItsCoarseEdges4D Aperanton.ThePlaquettesOfAGradedMeshOnThePlanesThroughItsCornersInTheMeanOverItsPlaces4D Aperanton.TheFramesAndTheLinesOfAFieldReadFromOneSiteAlongTheCombPaths4D)
+18198:✔ [10591/10591] Built Aperanton.TheFramesAndTheLinesOfAFieldReadFromOneSiteAlongTheCombPaths4D (38s)
+18199:Build completed successfully (10591 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the root file of HEAD with the lines of all 3 built module(s) (2980 import lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.vf_1227_1359.out); roots of HEAD left out because they have no compiled file here: 0: 
+TheFramesAndTheLinesOfAFieldReadFromOneSiteAlongTheCombPaths4D: probe LEAN_RC=0, 24 questions, 24 answers, 24 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

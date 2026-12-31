@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer3BCenteredRenormWeld/Layer3BCenteredRenormWeldForged4.lean:334:74: error: Application type mismatch: The argument
+  hc_AF
+has type
+  0 ≤ c_AF
+but is expected to have type
+  0 < c_AF
+in the application
+  layer3B_clayComplete_of_mcFullyCenteredRenorm_and_ward_ope L F_faith hℓ hβc hδ_lo hδ_zero K hK_top hν hC₀ S hlaws
+    hconv_G ho4 hreal hEuclid hgap hSchw1_zero hUrs hc_AF
+LEAN_RC=1

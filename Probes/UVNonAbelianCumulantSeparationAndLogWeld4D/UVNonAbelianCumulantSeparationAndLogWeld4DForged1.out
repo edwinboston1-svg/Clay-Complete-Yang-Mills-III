@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVNonAbelianCumulantSeparationAndLogWeld4D/UVNonAbelianCumulantSeparationAndLogWeld4DForged1.lean:30:2: error: Type mismatch
+  multidim_gauss_linear_cumulant4_eq_zero 1 hQ zero_lt_one hcoerc fun x x_1 ↦ 1
+has type
+  (gaussFullCumulant4 1 fun r v ↦ (fun x ↦ 1) ⬝ᵥ v) = 0
+but is expected to have type
+  (gaussFullCumulant4 1 fun x v ↦ (fun x ↦ 1) ⬝ᵥ v) = 1
+LEAN_RC=1

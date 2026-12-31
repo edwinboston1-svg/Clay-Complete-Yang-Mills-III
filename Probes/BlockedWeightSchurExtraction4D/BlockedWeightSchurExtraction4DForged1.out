@@ -1,0 +1,20 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BlockedWeightSchurExtraction4D/BlockedWeightSchurExtraction4DForged1.lean:77:6: error: Application type mismatch: The argument
+  hElf_h_bad
+has type
+  |∫ (U : Link4D (boxHalf4D M₀) → G), T.E_lf_h U ∂linkHaar4D G (boxHalf4D M₀)| ≤
+    1 / 1280 *
+      (T.z_half *
+        dressedPartition4D G T.s_plaq 0 T.c_rect (boxHalf4D M₀) fun U' ↦
+          -T.β_orth * T.S_cl_h U' + localPatchAction4D T.Φ_loc U' + pinnedLongPolymerAction4D T.W_pin_h U' +
+            T.R_wrap_h U')
+but is expected to have type
+  |∫ (U : Link4D (boxHalf4D M₀) → G), T.E_lf_h U ∂linkHaar4D G (boxHalf4D M₀)| ≤
+    1 / 5120 *
+      (T.z_half *
+        dressedPartition4D G T.s_plaq 0 T.c_rect (boxHalf4D M₀) fun U' ↦
+          -T.β_orth * T.S_cl_h U' + localPatchAction4D T.Φ_loc U' + pinnedLongPolymerAction4D T.W_pin_h U' +
+            T.R_wrap_h U')
+in the application
+  InSchurDressedUVTube.mk hβ_lo hβ_hi htube_f htube_h hΦ_bd hΦ_osc hScl_h_ceil hScl_f_ceil hScl_h_osc hScl_f_osc
+    hRw_h_bd hRw_f_bd hElf_h_bad
+LEAN_RC=1

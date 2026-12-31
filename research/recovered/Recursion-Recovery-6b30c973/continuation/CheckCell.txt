@@ -1,0 +1,6 @@
+side 2 free 8 interior 1 112 and 123 [1.75, 0.0]
+64 projected and full Jacobian comparisons agree. Omitting the varying volume fails.
+side 3 free 96 interior 16 112 and 123 [2.48253968, 0.0]
+side 4 free 432 interior 81 112 and 123 [2.57361863, 0.0]
+side 5 free 1280 interior 256 112 and 123 [2.58325824, 0.0]
+Power checks passed. Log factors and arbitrarily small site loss as in the paper.

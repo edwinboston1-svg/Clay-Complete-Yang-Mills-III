@@ -1,0 +1,28 @@
+'Aperanton.ChartModulusOfAStepWithAnyLinkKernelFromTheBoundsOfItsFineWeightAndOfItsKernel4D.StepModulusUpToAnError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartModulusOfAStepWithAnyLinkKernelFromTheBoundsOfItsFineWeightAndOfItsKernel4D.stepModulusUpToAnError_of_kernelDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartModulusOfAStepWithAnyLinkKernelFromTheBoundsOfItsFineWeightAndOfItsKernel4D.stepChartPot_zero_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartModulusOfAStepWithAnyLinkKernelFromTheBoundsOfItsFineWeightAndOfItsKernel4D.nearUnitBounds_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartModulusOfAStepWithAnyLinkKernelFromTheBoundsOfItsFineWeightAndOfItsKernel4D.KernelAgainstStapled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartModulusOfAStepWithAnyLinkKernelFromTheBoundsOfItsFineWeightAndOfItsKernel4D.kernelAgainstStapled_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartModulusOfAStepWithAnyLinkKernelFromTheBoundsOfItsFineWeightAndOfItsKernel4D.ChartModulusOfLevelWeightsWithAnyKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartModulusOfAStepWithAnyLinkKernelFromTheBoundsOfItsFineWeightAndOfItsKernel4D.chartModulusOfLevelWeightsWithAnyKernel_of_kernelDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartModulusOfAStepWithAnyLinkKernelFromTheBoundsOfItsFineWeightAndOfItsKernel4D.su2_chartModulusOfLevelWeightsWithAnyKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

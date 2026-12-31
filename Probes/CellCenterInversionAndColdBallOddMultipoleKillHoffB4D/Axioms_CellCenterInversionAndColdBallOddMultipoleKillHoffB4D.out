@@ -1,0 +1,28 @@
+'Aperanton.CellCenterInversionAndColdBallOddMultipoleKillHoffB4D.cellInvLink4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.CellCenterInversionAndColdBallOddMultipoleKillHoffB4D.cellInvConfig4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CellCenterInversionAndColdBallOddMultipoleKillHoffB4D.cellInv_involutive_and_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CellCenterInversionAndColdBallOddMultipoleKillHoffB4D.cellInvInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CellCenterInversionAndColdBallOddMultipoleKillHoffB4D.cellEvenProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CellCenterInversionAndColdBallOddMultipoleKillHoffB4D.duhamelDomCov_zeroEndpoint_odd_eq_zero_and_even_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CellCenterInversionAndColdBallOddMultipoleKillHoffB4D.torusInfBall4D_origin_sym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CellCenterInversionAndColdBallOddMultipoleKillHoffB4D.coldBall_shift_at_combFixed_eq_evenProjectedZero_add_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CellCenterInversionAndColdBallOddMultipoleKillHoffB4D.hoffB_hlfFree_of_combFixed_ballBridge_and_evenColdBallShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CellCenterInversionAndColdBallOddMultipoleKillHoffB4D.ccio_su2_su3_odd_multipole_kill_and_invariance_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

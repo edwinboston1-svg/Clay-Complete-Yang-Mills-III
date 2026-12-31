@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Phase0/SmallFieldBrascampLiebFibre4DForged2.lean:11:5: error: Application type mismatch: The argument
+  cyclic_doubled_trace_pow_eq K hk
+has type
+  (cyclicLocalMat (2 * L_c) K ^ k).trace = 2 * (cyclicLocalMat L_c K ^ k).trace
+but is expected to have type
+  (cyclicLocalMat (2 * L_c) K ^ k).trace = (cyclicLocalMat L_c K ^ k).trace
+in the application
+  id (cyclic_doubled_trace_pow_eq K hk)
+LEAN_RC=1

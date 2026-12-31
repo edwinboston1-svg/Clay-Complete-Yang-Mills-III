@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetMomentLargeRadiiAndColdPairs4D/SpanningCutSetMomentLargeRadiiAndColdPairs4DForged3.lean:67:52: error: Application type mismatch: The argument
+  hlf_bad
+has type
+  ε_lf ≤ wilsonProb4D (SUNGroup N) (sunIsCompactConnectedSimpleLieGroup N hN).carrier.wilsonPlaq β (cube4 M) K_sfᶜ
+but is expected to have type
+  wilsonProb4D (SUNGroup N) (sunIsCompactConnectedSimpleLieGroup N hN).carrier.wilsonPlaq β (cube4 M) K_sfᶜ ≤ ε_lf
+in the application
+  sun_single_shell_mgf_of_cubeChartIdentity D hr_sf hκ hW_cont hf_cont hW_sc hf_lip N hN M β K_sf hK_meas hF_cont hBF_nn
+    hF_bd hμK_bd hlf_bad
+LEAN_RC=1

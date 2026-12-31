@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdScheduleGap4D/ColdScheduleGap4DForged1.lean:32:28: error: Application type mismatch: The argument
+  hVpos
+has type
+  ∀ (m : ℕ), 0 < V m
+but is expected to have type
+  ∀ (m : ℕ), c m ≤ V m
+in the application
+  decay_of_floor hρ0 hc hc1 hVpos
+LEAN_RC=1

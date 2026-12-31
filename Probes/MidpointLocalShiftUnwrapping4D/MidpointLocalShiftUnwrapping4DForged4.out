@@ -1,0 +1,23 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MidpointLocalShiftUnwrapping4D/MidpointLocalShiftUnwrapping4DForged4.lean:43:53: error: Application type mismatch: The argument
+  hcov_bad
+has type
+  ∀ (k m : ℕ) (hm : 0 < m) (β : ℝ),
+    m + 1 = 2 ^ k * 2 →
+      lastColdOf SU2Group L₀ (2 ^ k * 2) ≤ β →
+        swapDefect4D SU2Group L₀.carrier.wilsonPlaq β (2 ^ k * 2) ≤ 1 / 75 →
+          -ymCov4D SU2Group L₀.carrier.wilsonPlaq β (cons4 (m + 1) (spaceSides m))
+                (midpointPlaqSum SU2Group L₀.carrier.wilsonPlaq m hm)
+                (swapInner L₀.carrier.wilsonPlaq β (spaceSides m) m) ≤
+            C β * ↑(2 ^ k) / (32 * ↑(2 ^ k * 2) ^ 4)
+but is expected to have type
+  ∀ (k m : ℕ) (hm : 0 < m) (β : ℝ),
+    m + 1 = 2 ^ k * 2 →
+      lastColdOf SU2Group L₀ (2 ^ k * 2) ≤ β →
+        swapDefect4D SU2Group L₀.carrier.wilsonPlaq β (2 ^ k * 2) ≤ 1 / 75 →
+          -ymCov4D SU2Group L₀.carrier.wilsonPlaq β (cons4 (m + 1) (spaceSides m))
+                (midpointPlaqSum SU2Group L₀.carrier.wilsonPlaq m hm)
+                (swapInner L₀.carrier.wilsonPlaq β (spaceSides m) m) ≤
+            C β * (↑k + 1) / (32 * ↑(2 ^ k * 2) ^ 4)
+in the application
+  unboundedCold_of_continuous_midpoint_swapInner_cov SU2Group L₀ le_rfl hC_cont hC_nn hcov_bad
+LEAN_RC=1

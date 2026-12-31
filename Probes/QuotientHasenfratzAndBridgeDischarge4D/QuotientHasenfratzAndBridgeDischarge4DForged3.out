@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientHasenfratzAndBridgeDischarge4D/QuotientHasenfratzAndBridgeDischarge4DForged3.lean:41:28: error: Application type mismatch: The argument
+  hG_bad
+has type
+  ∀ (U₁ U₂ : Link4D (cube4 M) → G),
+    (∀ (e : Link4D (cube4 M)), relBoxLinkPred M L z₀ e → U₁ e = U₂ e) → G_ext U₁ = G_ext U₂
+but is expected to have type
+  ∀ (U₁ U₂ : Link4D (cube4 M) → G),
+    (∀ (e : Link4D (cube4 M)), ¬relBoxLinkPred M L z₀ e → U₁ e = U₂ e) → G_ext U₁ = G_ext U₂
+in the application
+  ymExpect4D_mul_relBoxCondExpect_eq G hs β z₀ hG_cont hΦ_cont hG_bad
+LEAN_RC=1

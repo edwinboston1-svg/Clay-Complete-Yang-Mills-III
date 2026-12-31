@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LogSlopeCouplingWindowUnboundedCold4D/LogSlopeCouplingWindowUnboundedCold4DForged1.lean:41:77: error: Application type mismatch: The argument
+  hC_bdd_bad
+has type
+  ∀ (B : ℝ), 0 ≤ B → ∃ c_B, 0 < c_B ∧ ∀ β ∈ Icc 0 B, c_B ≤ C β
+but is expected to have type
+  ∀ (B : ℝ), 0 ≤ B → ∃ c_B, 0 < c_B ∧ ∀ β ∈ Icc 0 B, C β ≤ c_B
+in the application
+  unboundedCold_of_compact_bounded_log_slopes G L hM ha haa ha' h68 hC_bdd_bad
+LEAN_RC=1

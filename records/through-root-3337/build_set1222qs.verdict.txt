@@ -1,0 +1,7 @@
+the set 1222qs: built with 4 other module(s) by one lake build on 2026-12-27, landed at HEAD b3542a4e6d (build_vf_1227_1218.out); the root file is not rebuilt
+CB_RC=0 (lake build Aperanton.ARoughPlaquetteIsRareOverEveryCoarseFieldOfAStepWithRandomFrames4D Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D Aperanton.ACoarsePlaquetteIsPaidByTheNoiseOfItsSidesAndTheFramesOfItsCorners4D Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D Aperanton.RoughPlaquettesOfSU2StayRareAtEveryOutsideAfterAnyNumberOfBlockSteps4D)
+18199:✔ [10591/10592] Built Aperanton.ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D (29s)
+18201:Build completed successfully (10592 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the root file of HEAD with the lines of all 5 built module(s) (2968 import lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.vf_1227_1218.out); roots of HEAD left out because they have no compiled file here: 0: 
+ChanceOfARoughCoarsePlaquetteOfAStepWithRandomFramesAtEveryOutside4D: probe LEAN_RC=0, 58 questions, 58 answers, 58 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

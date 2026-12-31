@@ -1,0 +1,15 @@
+'Aperanton.ChannelStatesFromLatticeFloors4D.identityCover_channel_excited_of_reflPair_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelStatesFromLatticeFloors4D.ChannelPairFloorOfTheTowerAtScheduleHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelStatesFromLatticeFloors4D.IndependentFamiliesAndChargeOfTheTowerAtScheduleLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelStatesFromLatticeFloors4D.reducedEveryLimitConjuncts_of_channel_floors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChannelStatesFromLatticeFloors4D.su2_complete_of_cold_schedule_frequent_steps_and_channel_floors_on_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

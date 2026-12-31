@@ -1,0 +1,27 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IntegratedSliceSecondVariationAtEveryFineWeight4D/Forged_IntegratedSliceSecondVariationAtEveryFineWeight4D.lean:49:2: error: Type mismatch
+  htrue
+has type
+  ∃ D,
+    HasDerivAt
+        (fun τ =>
+          -(a *
+              softFibreMean (↥(carrierRange L)) (matrixPlaq L) 0
+                (fun U =>
+                  firstRungWeight L Nff a₁ β U *
+                    stapledBlockKer (↥(carrierRange L)) (matrixPlaq L) a U (coarseCurve L ℓ₀ V X τ))
+                (stapledFibrePair L ℓ₀ V X (↑X * 1) τ)))
+        D t ∧
+      D ≤ a * entrySum (↑X * (↑X * 1))
+but is expected to have type
+  ∃ D,
+    HasDerivAt
+        (fun τ =>
+          -(a *
+              softFibreMean (↥(carrierRange L)) (matrixPlaq L) 0
+                (fun U =>
+                  firstRungWeight L Nff a₁ β U *
+                    stapledBlockKer (↥(carrierRange L)) (matrixPlaq L) a U (coarseCurve L ℓ₀ V X τ))
+                (stapledFibrePair L ℓ₀ V X (↑X * 1) τ)))
+        D t ∧
+      D ≤ 0
+LEAN_RC=1

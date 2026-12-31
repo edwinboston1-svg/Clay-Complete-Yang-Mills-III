@@ -1,0 +1,46 @@
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.intC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.portion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.correction_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.charge_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.both_currents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonSignedCurrentComparisonThroughOneLayer4D.signed_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

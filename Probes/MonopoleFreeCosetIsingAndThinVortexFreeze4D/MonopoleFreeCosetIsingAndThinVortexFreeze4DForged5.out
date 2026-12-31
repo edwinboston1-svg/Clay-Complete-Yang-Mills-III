@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MonopoleFreeCosetIsingAndThinVortexFreeze4D/MonopoleFreeCosetIsingAndThinVortexFreeze4DForged5.lean:21:49: error: Application type mismatch: The argument
+  hmatch_bent
+has type
+  ∀ (p : Plaquette4D N), realNegBit (K p) = isingD1 γ p
+but is expected to have type
+  ∀ (p : Plaquette4D N), realNegBit (K p) = ζ p + isingD1 γ p
+in the application
+  isingGaugePartition4D_thick_vortex_match K ζ γ hmatch_bent
+LEAN_RC=1

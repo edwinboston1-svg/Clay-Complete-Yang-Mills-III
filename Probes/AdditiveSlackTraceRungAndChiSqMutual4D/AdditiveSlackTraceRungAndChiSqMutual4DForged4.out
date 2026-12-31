@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AdditiveSlackTraceRungAndChiSqMutual4D/AdditiveSlackTraceRungAndChiSqMutual4DForged4.lean:39:78: error: Application type mismatch: The last
+  hβ'0
+argument has type
+  0 ≤ β'
+but is expected to have type
+  β' ≤ 1 / (430 * ↑2)
+in the application
+  unconditional_sideUniform_dyadic_defect_from_zero (SUNGroup 2)
+    (sunIsCompactConnectedSimpleLieGroup 2 (Nat.le_refl 2)).carrier hβ'0 hβ'0
+LEAN_RC=1

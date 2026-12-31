@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Phase0/TrajectoryWindowForged2.lean:17:44: error: Application type mismatch: The argument
+  h3_forged
+has type
+  ∀ (k : ℕ), ∀ x ∈ D bt Xmin (k + 2), a (k + 1) - ρ ≤ bt (k + 1) x ∧ bt (k + 1) x ≤ a (k + 1) + ρ
+but is expected to have type
+  ∀ (k : ℕ), ∀ x ∈ D bt Xmin (k + 1), a (k + 1) - ρ ≤ bt (k + 1) x ∧ bt (k + 1) x ≤ a (k + 1) + ρ
+in the application
+  trajectory_in_window bt a f Xmin c ρ F h1 h3_forged
+LEAN_RC=1

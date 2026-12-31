@@ -1,0 +1,3 @@
+'Aperanton.Probes.OptionEvaluation.k58_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.OptionEvaluation.k59_three_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

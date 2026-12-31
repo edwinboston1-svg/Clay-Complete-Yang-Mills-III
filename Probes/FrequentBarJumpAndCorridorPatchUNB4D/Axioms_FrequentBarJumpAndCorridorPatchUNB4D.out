@@ -1,0 +1,49 @@
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.lastColdOf_dyadic_tendsto_of_bar_steps_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.unboundedCold_of_bar_steps_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.unboundedCold_of_bar_step_frequently' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.lastColdOf_add_le_double_of_open_stretch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.unboundedCold_of_open_bar_steps_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.unboundedCold_of_slopes_on_factors_through_open_bar_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.eventually_bar_gt_seventy_five_of_not_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.bcStarOmittingCorridor4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.bcStarOmittingCorridor4D_of_zeroPatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.not_bcStarOmittingCorridor4D_of_bcStar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.largeSide_corridor_unboundedCold_of_firstCrossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.bcStarOmitting_largeSide_unboundedCold_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.taperedRoughSetGap4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.exists_mesoscopic_patch_side_for_positive_tb_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.tapered_roughSet_corridor_unboundedCold_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentBarJumpAndCorridorPatchUNB4D.fbjc_four_foil_separation_and_candor_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

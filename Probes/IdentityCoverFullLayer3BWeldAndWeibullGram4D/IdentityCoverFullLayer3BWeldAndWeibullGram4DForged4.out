@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverFullLayer3BWeldAndWeibullGram4D/IdentityCoverFullLayer3BWeldAndWeibullGram4DForged4.lean:55:4: error: Application type mismatch: The argument
+  h_bent
+has type
+  ∀ (x : Fin 1), True
+but is expected to have type
+  AllPrimary18Tuple4D ![embedTag4D (CurvatureChannelTag4D.curvQuad 0 1 2 3)]
+in the application
+  (hrefl_sc_asymp_primary18_zero su3IsCompactConnectedSimpleLieGroup F3 F3 rfl 1 2 6 (fun x ↦ 0) (fun x ↦ 1) id base
+        fullChanDim4D higherEmbed).left
+    1 ![embedTag4D (CurvatureChannelTag4D.curvQuad 0 1 2 3)] h_bent
+LEAN_RC=1

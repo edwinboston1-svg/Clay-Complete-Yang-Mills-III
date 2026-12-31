@@ -1,0 +1,8 @@
+root 1051, OneRungShieldForATwoBlockPickupAndCovarianceDecay4D: the root build of 2026-12-10 07:16:15 at HEAD 008198c7a9 plus the module and its root line
+CB_RC=0
+37140:✔ [10342/10344] Built Aperanton.OneRungShieldForATwoBlockPickupAndCovarianceDecay4D (21s)
+37141:✔ [10343/10344] Built Aperanton (20s)
+37142:Build completed successfully (10344 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 5 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

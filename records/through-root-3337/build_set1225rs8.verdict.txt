@@ -1,0 +1,8 @@
+TheReflectedMidpointPairInTheProjectedWilsonSeam4D. start 2026-12-25 22:08:50 at a8b0c7eaaf
+CB_RC=0 (lake build Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D)
+✔ [10524/10524] Built Aperanton.TheReflectedMidpointPairInTheProjectedWilsonSeam4D (27s)
+Build completed successfully (10524 jobs).
+2682 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs8.out)
+Axiom probe LEAN_RC=0. 13 answers. 13 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs8.fg.lean.
+SHA256 0b17e74db18365e1edd25cb5bb1bd10ada3c3c823a7a1b6f379dc755867c5cac

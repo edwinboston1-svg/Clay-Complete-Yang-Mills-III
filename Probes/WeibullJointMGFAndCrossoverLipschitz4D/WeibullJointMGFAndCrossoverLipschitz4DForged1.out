@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WeibullJointMGFAndCrossoverLipschitz4D/WeibullJointMGFAndCrossoverLipschitz4DForged1.lean:41:73: error: Application type mismatch: The argument
+  hG_bad
+has type
+  True
+but is expected to have type
+  MeasurableSet G
+in the application
+  @joint_weibull_mgf_product_moment_le (Link4D (cube4 2) → SU2Group) MeasurableSpace.pi (linkHaar4D SU2Group (cube4 2))
+    G hG_bad
+LEAN_RC=1

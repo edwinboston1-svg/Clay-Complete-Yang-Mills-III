@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MarginalFreeEnergySandwichAndMixedDifferenceBound4D/Forged_MarginalFreeEnergySandwichAndMixedDifferenceBound4D.lean:30:2: error: Type mismatch
+  boxFreeEnergy_abs_mixed_difference_le hlt hκ hℓ₁ hℓ₂ hc hsc h1 h2 h3
+has type
+  |boxFreeEnergy D a b (Φ 1 1) - boxFreeEnergy D a b (Φ 0 1) -
+        (boxFreeEnergy D a b (Φ 1 0) - boxFreeEnergy D a b (Φ 0 0))| ≤
+    m + ℓ₁ * ℓ₂ / κ
+but is expected to have type
+  |boxFreeEnergy D a b (Φ 1 1) - boxFreeEnergy D a b (Φ 0 1) -
+        (boxFreeEnergy D a b (Φ 1 0) - boxFreeEnergy D a b (Φ 0 0))| ≤
+    m
+LEAN_RC=1

@@ -1,0 +1,7 @@
+the set 1222pw, entered on the fast path: the build of the module of 2026-12-26 16:29:01 at HEAD 2228a5e113
+CB_RC=0 (lake build Aperanton.KernelsOfAChainOfBlockStepsInSquareNormsInTheTreeFormAndAtEveryFieldOfTheGroup4D)
+18182:✔ [10513/10513] Built Aperanton.KernelsOfAChainOfBlockStepsInSquareNormsInTheTreeFormAndAtEveryFieldOfTheGroup4D (35s)
+18183:Build completed successfully (10513 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2822 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222pw.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of KernelsOfAChainOfBlockStepsInSquareNormsInTheTreeFormAndAtEveryFieldOfTheGroup4D were not run (the user's order of 2026-12-22)

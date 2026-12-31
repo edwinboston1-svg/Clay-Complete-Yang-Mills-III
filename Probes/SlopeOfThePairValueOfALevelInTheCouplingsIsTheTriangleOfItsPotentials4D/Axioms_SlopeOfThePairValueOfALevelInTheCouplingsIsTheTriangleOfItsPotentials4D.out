@@ -1,0 +1,163 @@
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.paraLaw_map_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.paraLaw_map_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.polarOf_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.polarOf_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.polarOf_add_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.polarOf_smul_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.polar_eq_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.polar_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.abs_sum_weight_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.isPotential_of_polar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.paraLaw_weightedPlaqCurlForm4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.weightedPlaqCurlForm4D_smul_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.polarOf_weightedPlaqCurlForm4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.neg_mul_coarseCurlForm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialForm_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.paraLaw_dialForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialForm_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.polarOf_dialForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialForm_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.linkPair_potential_dial_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.inner_real_eq_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.PlaqPotentials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.plaqEntry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.polarOf_eq_linPlaqCurl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.plaqEntry_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.plaqEntry_dial_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.abs_plaqEntry_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.exists_plaqPotentials_dial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.DialFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.exists_dialFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialFamily_abs_entry_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialFamily_entry_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialWindow_mem_nhds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialFamily_continuousAt_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.entryFlow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.entryFlowSecond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialFamily_hasDerivAt_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialFamily_hasDerivAt_entryFlow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.pairValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.triangleValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.pairSecond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.neg_two_mul_triangleValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.abs_entryFlow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.abs_entryFlowSecond_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.abs_pairSecond_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialFamily_hasDerivAt_pairValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialFamily_hasDerivAt_triangleValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.sum_abs_couplings_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.abs_expCum3_add_triangle_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.exists_dial_third_cumulant_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.exists_plaqPotentials_iterBlockSchurForm4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.dialRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlopeOfThePairValueOfALevelInTheCouplingsIsTheTriangleOfItsPotentials4D.exists_dialFamily_iterBlockSchurForm4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

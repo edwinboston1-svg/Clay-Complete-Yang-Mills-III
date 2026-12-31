@@ -1,0 +1,19 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LocalizedCollarCenterBridge4D/LocalizedCollarCenterBridge4DForged2.lean:36:2: error: Type mismatch
+  localized_plaqByPlaq_twoPoint_telescope_eq_sum μ hA_m hA_b Δ B_Δ hΔ_m hΔ_b Z_G hO_m hO_b K
+has type
+  have H_K := localizedStepAction A_base Δ K;
+  have H_0 := localizedStepAction A_base Δ 0;
+  ((discreteGibbsExpect μ H_K fun ω ↦
+        discreteGibbsCentered μ H_K Z_G (O 0) ω * discreteGibbsCentered μ H_K Z_G (O 1) ω) -
+      discreteGibbsExpect μ H_0 fun ω ↦
+        discreteGibbsCentered μ H_0 Z_G (O 0) ω * discreteGibbsCentered μ H_0 Z_G (O 1) ω) =
+    ∑ r ∈ range K, localizedSinglePlaqStepTerm μ A_base Δ Z_G O r
+but is expected to have type
+  let H_K := localizedStepAction A_base Δ K;
+  let H_0 := localizedStepAction A_base Δ 0;
+  ((discreteGibbsExpect μ H_K fun ω ↦
+        discreteGibbsCentered μ H_K Z_G (O 0) ω * discreteGibbsCentered μ H_K Z_G (O 1) ω) -
+      discreteGibbsExpect μ H_0 fun ω ↦
+        discreteGibbsCentered μ H_0 Z_G (O 0) ω * discreteGibbsCentered μ H_0 Z_G (O 1) ω) =
+    ∑ r ∈ range (K + 1), localizedSinglePlaqStepTerm μ A_base Δ Z_G O r
+LEAN_RC=1

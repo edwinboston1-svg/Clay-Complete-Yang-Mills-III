@@ -1,0 +1,3 @@
+'Aperanton.WilsonBlockedHit.initial_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonBlockedHit.blocked_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

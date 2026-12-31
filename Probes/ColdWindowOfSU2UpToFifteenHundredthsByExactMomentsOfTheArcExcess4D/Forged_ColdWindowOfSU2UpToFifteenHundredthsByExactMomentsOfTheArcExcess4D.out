@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ColdWindowOfSU2UpToFifteenHundredthsByExactMomentsOfTheArcExcess4D/Forged_ColdWindowOfSU2UpToFifteenHundredthsByExactMomentsOfTheArcExcess4D.lean:43:2: error: Type mismatch
+  su2ColdWindowUpTo_fifteen_hundredths
+has type
+  SU2ColdWindowUpTo (15 / 100)
+but is expected to have type
+  SU2ColdWindowUpTo (16 / 100)
+LEAN_RC=1

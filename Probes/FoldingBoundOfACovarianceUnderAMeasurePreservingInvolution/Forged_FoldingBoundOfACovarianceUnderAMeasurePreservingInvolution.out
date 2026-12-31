@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution/Forged_FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution.lean:32:67: error: Application type mismatch: The argument
+  hrefl
+has type
+  ∀ (x : Ω), 0 ≤ s x → H x - 3 * s x ≤ H (R x)
+but is expected to have type
+  ∀ (x : Ω), 0 ≤ s x → H x - 2 * s x ≤ H (R x)
+in the application
+  fold_cov_le hRm hmap hRR hs hw hH ha hsR hwR haR hw0 hκ hE hNpos hrefl
+LEAN_RC=1

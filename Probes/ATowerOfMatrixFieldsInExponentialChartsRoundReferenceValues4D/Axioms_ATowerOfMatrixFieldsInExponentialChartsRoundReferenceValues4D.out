@@ -1,0 +1,27 @@
+'Aperanton.TowerInExponentialCharts4D.CellCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.fintypeCellCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.decEqCellCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.cellBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.turnDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.cellChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.cellChart_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.continuousOn_cellChart_v' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.turnLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.turnLog_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.Reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.cleanCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.measurableSet_cleanCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.readOff_cleanCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.cleanAt_cleanCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.cleanChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.ballCharts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.LawInBalls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.bowls_of_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerInExponentialCharts4D.effWeight_exchange_in_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

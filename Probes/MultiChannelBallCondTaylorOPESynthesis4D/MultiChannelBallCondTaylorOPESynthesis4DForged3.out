@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelBallCondTaylorOPESynthesis4D/MultiChannelBallCondTaylorOPESynthesis4DForged3.lean:40:67: error: Application type mismatch: The argument
+  hz
+has type
+  0 ≤ z_norm
+but is expected to have type
+  0 < z_norm
+in the application
+  pow_inv_twoLoopSpacing_mul_exp_pairBallRadius_tendsto_zero hℓ hγ hz
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StapledKernelSecondOrderTermForAUnitaryCarrier4D/Forged_StapledKernelSecondOrderTermForAUnitaryCarrier4D.lean:19:2: error: Type mismatch
+  htrue
+has type
+  frobNorm (R.ρ (w * g * w⁻¹ * g⁻¹) - 1) ≤ 2 * frobNorm (R.ρ w - 1) * frobNorm (R.ρ g - 1)
+but is expected to have type
+  frobNorm (R.ρ (w * g * w⁻¹ * g⁻¹) - 1) ≤ 0
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ZeroPotentialBernsteinPoincareAndColdTop4D/ZeroPotentialBernsteinPoincareAndColdTop4DForged3.lean:33:14: error: Application type mismatch: The argument
+  hK0
+has type
+  0 ≤ K m
+but is expected to have type
+  3 ≤ K m
+in the application
+  uvRadius_div_dyadicTopSixteenth_pow4_le one_pos zero_le_one 4 K m R hR1 hK0
+LEAN_RC=1

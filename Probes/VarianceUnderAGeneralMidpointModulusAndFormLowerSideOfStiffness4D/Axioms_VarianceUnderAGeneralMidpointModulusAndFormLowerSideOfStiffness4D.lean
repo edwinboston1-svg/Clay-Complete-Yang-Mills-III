@@ -1,0 +1,7 @@
+import Aperanton.VarianceUnderAGeneralMidpointModulusAndFormLowerSideOfStiffness4D
+
+open Aperanton.VarianceUnderAGeneralMidpointModulusAndFormLowerSideOfStiffness4D
+
+#print axioms maurey_box_product_of_general_modulus
+#print axioms boxProbExpect_variance_le_of_general_modulus
+#print axioms blockKernel_stiffness_lower_of_general_modulus

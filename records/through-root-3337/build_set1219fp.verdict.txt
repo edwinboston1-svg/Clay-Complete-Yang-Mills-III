@@ -1,0 +1,8 @@
+the set 1219fp: the root build of 2026-12-19 10:19:04 at HEAD 33bb262082 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10802/10803] Built Aperanton (16s)
+37106:Build completed successfully (10803 jobs).
+error lines in the build: 0
+root 1510, FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D: 37072:✔ [10333/10803] Built Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 13 questions, 13 answers, 13 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

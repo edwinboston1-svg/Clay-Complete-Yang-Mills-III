@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/ClassicalSpAndSpinGroups4D/Forged4.lean:26:53: error: Application type mismatch: The argument
+  hmdvd_bad
+has type
+  m ≤ r + 1
+but is expected to have type
+  m ∣ r + 1
+in the application
+  sunQuotIsCompactConnectedSimpleLieGroup r m hr hm2 hmdvd_bad
+LEAN_RC=1

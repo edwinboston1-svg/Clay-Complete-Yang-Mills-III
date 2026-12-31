@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSourceCarryingRGAndWeylO4Weld4D/UVSourceCarryingRGAndWeylO4Weld4DForged2.lean:24:18: error: Application type mismatch: The argument
+  hF_bad
+has type
+  Fᵀ = F
+but is expected to have type
+  Fᵀ = -F
+in the application
+  hf hF_bad
+LEAN_RC=1

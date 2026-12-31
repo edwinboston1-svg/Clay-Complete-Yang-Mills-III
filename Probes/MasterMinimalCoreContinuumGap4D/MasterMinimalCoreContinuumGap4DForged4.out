@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MasterMinimalCoreContinuumGap4D/MasterMinimalCoreContinuumGap4DForged4.lean:60:24: error: Application type mismatch: The argument
+  hcold_bad
+has type
+  swapDefect4D (SUNGroup 2) F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc 0) (dyadicConfBase M₀ 0) ≤
+    1 / 80
+but is expected to have type
+  ∀ (m : ℕ),
+    swapDefect4D (SUNGroup 2) F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤
+      1 / 80
+in the application
+  master_minimalCore_clayCompleteYangMills4D_of_cover F_sc L hℓ hβ_sc₀ hδ_sc_lo hδ_sc_zero hcold_bad
+LEAN_RC=1

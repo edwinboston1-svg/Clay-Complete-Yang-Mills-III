@@ -1,0 +1,120 @@
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.lintegral_triangular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.measurePreserving_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.blockOf_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.links_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.frames_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.frameDensity_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.frameDensity_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.towerDensity_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.coarseAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.coarseAt_seat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.holder_seat_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.siteTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.siteTurn_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.siteTurn_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.leftTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.rightTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.turnCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.spread_turnCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.seatHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.isProbabilityMeasure_seatHaar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.linkHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.measurable_onSeats' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.isProbabilityMeasure_linkHaar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.baseLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.isProbabilityMeasure_baseLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.measurable_siteTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.measurable_turns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.measurePreserving_seats' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.measurePreserving_onSeats' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.measurePreserving_turnCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.lintegral_baseLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.TurnWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.cellWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.cellLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.measurable_cellWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.lintegral_turnWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.isProbabilityMeasure_cellLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.lintegral_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.lintegral_cellLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.integral_cellLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.integral_siteDensity_cellLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.siteMean_cellLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.turnQuotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.turnWeight_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.seatExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TowerWithWeightsForTheTurnsOfItsSites4D.turnWeight_seatExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.WindOct.book_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindOct.degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WindOct.cost' depends on axioms: [propext, Classical.choice, Quot.sound]

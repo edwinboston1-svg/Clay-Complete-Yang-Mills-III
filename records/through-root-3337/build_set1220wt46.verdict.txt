@@ -1,0 +1,8 @@
+the set 1220wt46: the root build of 2026-12-20 02:53:13 at HEAD 8a2c21b3d3 plus the module and its root line
+CB_RC=0
+37105:✔ [10944/10945] Built Aperanton (20s)
+37106:Build completed successfully (10945 jobs).
+error lines in the build: 0
+root 1652, SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D: 37104:✔ [10943/10945] Built Aperanton.SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 6 questions, 6 answers, 6 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,13 @@
+'Aperanton.MinorizationConstantOfGibbsTiltsFromTheEnergyOscillation.integrable_tiltDensity_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MinorizationConstantOfGibbsTiltsFromTheEnergyOscillation.tilted_minorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MinorizationConstantOfGibbsTiltsFromTheEnergyOscillation.tilted_minorization_of_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MinorizationConstantOfGibbsTiltsFromTheEnergyOscillation.tilted_kernel_oscillation_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

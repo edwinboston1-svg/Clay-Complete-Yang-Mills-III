@@ -1,0 +1,47 @@
+the set 1219kr: the root build of 2026-12-19 15:07:00 at HEAD cd58a1fbf4 plus the modules and their root lines
+CB_RC=0
+37140:✔ [10826/10827] Built Aperanton (25s)
+37141:Build completed successfully (10827 jobs).
+error lines in the build: 0
+root 1521, KantorovichComparisonOfTwoGibbsWeightsOnAStar4D: 36536:✔ [10000/10827] Built Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 12 questions, 12 answers, 12 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1522, CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D: 37098:✔ [10747/10827] Built Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 17 questions, 17 answers, 17 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1523, OneLinkIntegralOfACoverLinkInTheCanonicalFormOfSU24D: 37097:✔ [10745/10827] Built Aperanton.OneLinkIntegralOfACoverLinkInTheCanonicalFormOfSU24D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 14 questions, 14 answers, 14 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1524, KantorovichInterdependenceOfTheDecimatedWeightOfSU2FromTheOneLinkStatement4D: 37099:✔ [10748/10827] Built Aperanton.KantorovichInterdependenceOfTheDecimatedWeightOfSU2FromTheOneLinkStatement4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1525, ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D: 37101:✔ [10751/10827] Built Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1526, TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds: 3137:✔ [9134/10827] Built Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 27 questions, 27 answers, 27 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1527, FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution: 8491:✔ [9205/10827] Built Aperanton.FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 2 questions, 2 answers, 2 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1528, DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D: 37100:✔ [10750/10827] Built Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 29 questions, 29 answers, 29 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1529, ClassAverageOnSU2AndTheCovarianceBoundInTheFrameOfTheTestDirection4D: 37102:✔ [10753/10827] Built Aperanton.ClassAverageOnSU2AndTheCovarianceBoundInTheFrameOfTheTestDirection4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 40 questions, 40 answers, 40 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1530, HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D: 37103:✔ [10755/10827] Built Aperanton.HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1531, CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D: 37104:✔ [10757/10827] Built Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 16 questions, 16 answers, 16 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1532, OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D: 37105:✔ [10760/10827] Built Aperanton.OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D (33s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1533, NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D: 37106:✔ [10764/10827] Built Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D (31s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 52 questions, 52 answers, 52 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1534, OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D: 37139:✔ [10825/10827] Built Aperanton.OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

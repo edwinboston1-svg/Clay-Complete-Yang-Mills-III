@@ -1,0 +1,7 @@
+the set 1224kj: the build of the module of 2026-12-27 10:01:28 at HEAD 2f341d46bc; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D)
+1:✔ [2698/2698] Built Aperanton.ExchangeAcrossACleanLayerThroughAllLevels4D (16s)
+2:Build completed successfully (2698 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2950 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224kj.out)
+ExchangeAcrossACleanLayerThroughAllLevels4D: probe LEAN_RC=0, 29 questions, 29 answers, 29 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

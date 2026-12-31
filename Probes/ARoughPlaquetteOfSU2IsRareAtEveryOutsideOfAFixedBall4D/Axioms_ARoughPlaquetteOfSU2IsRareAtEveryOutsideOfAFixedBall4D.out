@@ -1,0 +1,49 @@
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.exists_quat_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.quat_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.charPlaq_eq_two_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.norm_mul_inv_inv_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.norm_quat_fieldPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.boxEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.boxSum_charPlaq_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.boxEnergy_term_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.boxEnergy_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.boxEnergy_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.sq_defect_le_boxEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.exists_canSave_of_filling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.sum_planes_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.meshEnergy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.exists_filling_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ARoughPlaquetteOfSU2IsRareAtEveryOutsideOfAFixedBall4D.su2_rough_chance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

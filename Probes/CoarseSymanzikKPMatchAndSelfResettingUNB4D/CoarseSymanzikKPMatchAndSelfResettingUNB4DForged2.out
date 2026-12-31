@@ -1,0 +1,105 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoarseSymanzikKPMatchAndSelfResettingUNB4D/CoarseSymanzikKPMatchAndSelfResettingUNB4DForged2.lean:78:41: error: Application type mismatch: The argument
+  hstep
+has type
+  ∀ (B : ℝ),
+    0 < B →
+      ∃ L_half,
+        ∃ (x : NeZero L_half),
+          IsAdmissibleGradedKPHalfSide (C_kp + 1) (cskpCombRho C_kp c_KP) L_half ∧
+            ∃ β a c_bulk β_eff c_rect η_h η_f K_max r_sym w_peierls,
+              B ≤ β ∧
+                1 ≤ β ∧
+                  2 ≤ K_max ∧
+                    |β_eff| ≤ β_hi ∧
+                      |c_rect| ≤ C_rect ∧
+                        Continuous r_sym ∧
+                          (∀ (P : PatchLinkIdx 2 → SUNGroup 3), |r_sym P| ≤ C_sym / β ^ 2) ∧
+                            (∀ k ∈ Icc 1 K_max, Continuous (w_peierls k)) ∧
+                              (∀ k ∈ Icc 1 K_max,
+                                  ∀ (P : PatchLinkIdx k → SUNGroup 3),
+                                    |w_peierls k P| ≤ C_kp * Real.exp (-(c_KP * β * ↑k))) ∧
+                                2 * η_h + η_f ≤ 1 ∧
+                                  (∀ (V_h : Link4D (boxHalf4D (2 * L_half)) → SUNGroup 3),
+                                      |Real.log
+                                              (klineSmallFieldEffBoltzmann4D (SUNGroup 3)
+                                                (sunFaithfulGaugeCarrier 3 ⋯).rep β a (klineBalabanEpsilon4D 3 L_half β)
+                                                V_h) -
+                                            (c_bulk * ↑(Fintype.card (Site4D (boxHalf4D (2 * L_half)))) +
+                                                    wilsonAction4D
+                                                      (charPlaq (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).rep) β_eff
+                                                      V_h +
+                                                  c_rect *
+                                                    symanzikRectAction4D
+                                                      (charPlaq (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).rep) V_h +
+                                                localPatchAction4D r_sym V_h +
+                                              ∑ k ∈ Icc 1 K_max, ∑ x_1, w_peierls k (patchAt4D k V_h x_1))| ≤
+                                        η_h) ∧
+                                    ∀ (V_f : Link4D (boxFull4D (2 * L_half)) → SUNGroup 3),
+                                      |Real.log
+                                              (klineSmallFieldEffBoltzmann4D (SUNGroup 3)
+                                                (sunFaithfulGaugeCarrier 3 ⋯).rep β a (klineBalabanEpsilon4D 3 L_half β)
+                                                V_f) -
+                                            (c_bulk * ↑(Fintype.card (Site4D (boxFull4D (2 * L_half)))) +
+                                                    wilsonAction4D
+                                                      (charPlaq (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).rep) β_eff
+                                                      V_f +
+                                                  c_rect *
+                                                    symanzikRectAction4D
+                                                      (charPlaq (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).rep) V_f +
+                                                localPatchAction4D r_sym V_f +
+                                              ∑ k ∈ Icc 1 K_max, ∑ x_1, w_peierls k (patchAt4D k V_f x_1))| ≤
+                                        η_f
+but is expected to have type
+  ∀ (B : ℝ),
+    0 < B →
+      ∃ L_half,
+        ∃ (x : NeZero L_half),
+          IsAdmissibleGradedKPHalfSide (C_kp + 1) (cskpCombRho C_kp c_KP) L_half ∧
+            ∃ β a c_bulk β_eff c_rect η_h η_f K_max r_sym w_peierls,
+              B ≤ β ∧
+                1 ≤ β ∧
+                  2 ≤ K_max ∧
+                    |β_eff| ≤ β_hi ∧
+                      |c_rect| ≤ C_rect ∧
+                        Continuous r_sym ∧
+                          (∀ (P : PatchLinkIdx 2 → SUNGroup 3), |r_sym P| ≤ C_sym / β ^ 2) ∧
+                            (∀ k ∈ Icc 1 K_max, Continuous (w_peierls k)) ∧
+                              (∀ k ∈ Icc 1 K_max,
+                                  ∀ (P : PatchLinkIdx k → SUNGroup 3),
+                                    |w_peierls k P| ≤ C_kp * Real.exp (-(c_KP * β * ↑k))) ∧
+                                2 * η_h + η_f ≤ 7 / 480 ∧
+                                  (∀ (V_h : Link4D (boxHalf4D (2 * L_half)) → SUNGroup 3),
+                                      |Real.log
+                                              (klineSmallFieldEffBoltzmann4D (SUNGroup 3)
+                                                (sunFaithfulGaugeCarrier 3 ⋯).rep β a (klineBalabanEpsilon4D 3 L_half β)
+                                                V_h) -
+                                            (c_bulk * ↑(Fintype.card (Site4D (boxHalf4D (2 * L_half)))) +
+                                                    wilsonAction4D
+                                                      (charPlaq (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).rep) β_eff
+                                                      V_h +
+                                                  c_rect *
+                                                    symanzikRectAction4D
+                                                      (charPlaq (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).rep) V_h +
+                                                localPatchAction4D r_sym V_h +
+                                              ∑ k ∈ Icc 1 K_max, ∑ x_1, w_peierls k (patchAt4D k V_h x_1))| ≤
+                                        η_h) ∧
+                                    ∀ (V_f : Link4D (boxFull4D (2 * L_half)) → SUNGroup 3),
+                                      |Real.log
+                                              (klineSmallFieldEffBoltzmann4D (SUNGroup 3)
+                                                (sunFaithfulGaugeCarrier 3 ⋯).rep β a (klineBalabanEpsilon4D 3 L_half β)
+                                                V_f) -
+                                            (c_bulk * ↑(Fintype.card (Site4D (boxFull4D (2 * L_half)))) +
+                                                    wilsonAction4D
+                                                      (charPlaq (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).rep) β_eff
+                                                      V_f +
+                                                  c_rect *
+                                                    symanzikRectAction4D
+                                                      (charPlaq (SUNGroup 3) (sunFaithfulGaugeCarrier 3 ⋯).rep) V_f +
+                                                localPatchAction4D r_sym V_f +
+                                              ∑ k ∈ Icc 1 K_max, ∑ x_1, w_peierls k (patchAt4D k V_f x_1))| ≤
+                                        η_f
+in the application
+  (klineCoarseSymanzikKPMatch_sideAfter_of_localCubeVarianceAndPeierls
+        (sunFaithfulGaugeCarrier 3 (Nat.le_succ_of_le le_rfl))).left
+    hβ_hi hCr hCsym hCkp hc_KP halpha_wc hstep
+LEAN_RC=1

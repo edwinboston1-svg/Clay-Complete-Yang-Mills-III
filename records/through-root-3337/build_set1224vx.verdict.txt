@@ -1,0 +1,7 @@
+the set 1224vx: the build of the module of 2026-12-25 16:19:55 at HEAD a446f79194, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.EndTheoremOfSU2AtTheReducedSurfaceOnEveryBaseTowerOfTheClassWithTheTwoRows4D)
+18175:✔ [10449/10449] Built Aperanton.EndTheoremOfSU2AtTheReducedSurfaceOnEveryBaseTowerOfTheClassWithTheTwoRows4D (26s)
+18176:Build completed successfully (10449 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2639 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224vx.out)
+EndTheoremOfSU2AtTheReducedSurfaceOnEveryBaseTowerOfTheClassWithTheTwoRows4D: no probe and no forged claim were run.

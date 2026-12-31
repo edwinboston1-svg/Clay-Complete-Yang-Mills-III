@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedSchurSaddlePushforward4D/CurvedSchurSaddlePushforward4DForged2.lean:49:84: error: Application type mismatch: The argument
+  hr_bad
+has type
+  r ≤ 2 * haarChartRadius (carrierRange L) ⋯
+but is expected to have type
+  r ≤ haarChartRadius (carrierRange L) ⋯
+in the application
+  nonTreeHaar4D_saddle_expBall_integral_eq L hNf hr0 hr_bad
+LEAN_RC=1

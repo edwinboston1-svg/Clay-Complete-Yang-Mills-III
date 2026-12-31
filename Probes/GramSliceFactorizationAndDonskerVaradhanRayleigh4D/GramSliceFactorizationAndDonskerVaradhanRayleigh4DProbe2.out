@@ -1,0 +1,22 @@
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4DProbe2.unbent_forged1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4DProbe2.unbent_forged2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4DProbe2.unbent_forged3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4DProbe2.unbent_forged4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4DProbe2.unbent_forged5_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4DProbe2.k_gsfd3c_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4DProbe2.k_gsfd1a_gsfd3a_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

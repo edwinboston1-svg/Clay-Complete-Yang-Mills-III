@@ -1,0 +1,31 @@
+commit c46b3b85bd091c6070755359f3ba6c2245ba09e9
+Author:     Edwin Boston <266570876+edwinboston1-svg@users.noreply.github.com>
+AuthorDate: Sun Dec 27 04:31:00 2026 -0500
+Commit:     Edwin Boston <266570876+edwinboston1-svg@users.noreply.github.com>
+CommitDate: Sun Dec 27 04:31:00 2026 -0500
+
+    unify: root 2916 — the thirteen-vertex twins agree on linear pencils and separate at seven letters
+    
+    2026-12-27 04:30 EST, Codex faa749640a50. The input is the two original lists of 22 triangular faces in EXPORT/dioskouroi, catalog labels 35538 and 35630. The Lean adjacency and diagonal degrees are computed from the faces.
+    
+    A quadratic polynomial matrix transports each pencil to its mate. Its determinant is a nonzero polynomial, so it cancels before specialization. All linear pencil determinants agree over any commutative ring. The identity persists under arbitrary common attachments supported on new indices and vertices 0 through 5. Every single matrix simultaneously intertwining adjacency and degree is zero over a characteristic-zero domain. A degree-selected return and a basis of walks certify this.
+    
+    All ordered traces through length six agree. Exactly fourteen words of length seven separate them. The rotations of A^4 D A D differ by +2. The rotations of A^3 D A^2 D differ by -2. Weighting by letter counts cancels all fourteen discrepancies. This corrects the broader assertion recorded in T-364 and recovers the simultaneous obstruction of T-123.
+    
+    Five modules built with Lean 4.35.0 and the pinned Mathlib, 43 axiom queries, 10 free of axioms. The proposed first difference at length six failed by type mismatch. See the probe directory for the audit and build boundary. The two new root imports elaborated together. The previous aggregate was not rebuilt.
+
+commit 18723028bf3202ecf8558b3d3d32bb526f692f0b
+Author:     Edwin Boston <266570876+edwinboston1-svg@users.noreply.github.com>
+AuthorDate: Sun Dec 27 04:30:26 2026 -0500
+Commit:     Edwin Boston <266570876+edwinboston1-svg@users.noreply.github.com>
+CommitDate: Sun Dec 27 04:30:26 2026 -0500
+
+    unify: root 2915 — two vertex-disjoint Wilson loops have negative covariance at small positive coupling
+    
+    2026-12-27 04:30 EST, Codex faa749640a50. The disjoint-loop question at the end of DOCS/III-OMOSEMON-THE-SAME-SIGN-PREREGISTRATION.md has a counterexample. The two simple loops each have fourteen links and lie at opposite times in the free box [0,4] × [0,1]³. Their vertices and links are disjoint.
+    
+    WilsonStrip.Box.two_disjoint_loops and normalized_limit use ordinary fundamental traces and the exponential density at half the coupling times the sum of all 78 square traces. The link law is the product of 92 normalized Haar probabilities. Unit quaternions are identified with the two by two special unitary matrices, preserving trace and Haar probability.
+    
+    Split each face exponential into even and odd parts. Center changes erase every mismatched boundary. The individual insertions need at least eight faces apiece. At fifteen faces the joint insertion admits just two strips. The proof matches each oriented face word, integrates fourteen links, and obtains the same negative moment -1/65536 twice. The partition function equals one at zero. The covariance divided by the fifteenth power of the coupling tends to -1/2^30. This is a finite strong-coupling sign result. It makes no claim on a continuum mass gap.
+    
+    Seventeen modules built with Lean 4.35.0 and the pinned Mathlib, 309 axiom queries, 45 free of axioms. The reversed sign failed by type mismatch. See the probe directory for the audit and build boundary. Only the two new imports were checked together in isolation. The existing aggregate was not rebuilt.

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D/SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4DForged4.lean:82:44: error: Application type mismatch: The argument
+  hβ0
+has type
+  0 ≤ β_sc
+but is expected to have type
+  2 ≤ β_sc
+in the application
+  hbd hM hβ0
+LEAN_RC=1

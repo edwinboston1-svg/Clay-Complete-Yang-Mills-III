@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/IntraBlockFibreWeld4D/IntraBlockFibreWeld4DForged3.lean:34:45: error: Application type mismatch: The argument
+  hLc_bad
+has type
+  2 ≤ L_c
+but is expected to have type
+  3 ≤ L_c
+in the application
+  doubled_cover_nonTreeHess_log_det_diff_le hLc_bad
+LEAN_RC=1

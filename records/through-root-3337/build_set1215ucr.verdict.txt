@@ -1,0 +1,8 @@
+the set 1215ucr: the root build of 2026-12-15 19:11:22 at HEAD 4a17be176d plus the modules and their root lines
+CB_RC=0
+37044:✔ [10662/10663] Built Aperanton (24s)
+37045:Build completed successfully (10663 jobs).
+error lines in the build: 0
+root 1370, UnifiedColdRouteAtTheWilsonComparison4D: 37043:✔ [10661/10663] Built Aperanton.UnifiedColdRouteAtTheWilsonComparison4D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 16 questions, 16 answers, 16 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

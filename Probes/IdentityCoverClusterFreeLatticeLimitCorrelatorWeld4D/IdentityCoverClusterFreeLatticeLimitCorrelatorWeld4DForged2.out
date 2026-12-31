@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4D/IdentityCoverClusterFreeLatticeLimitCorrelatorWeld4DForged2.lean:134:4: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (m : ℕ), 0 ≤ twoLoopBetaSchedule G L β_cross δβ m
+but is expected to have type
+  ∀ (m : ℕ), 0 < twoLoopBetaSchedule G L ?m.779 ?m.780 m
+in the application
+  clayCompleteCorrelator_of_identityCover_clusterFree_at_latticeLimit L F_sc hplaq hcR F_faith hℓ hbad
+LEAN_RC=1

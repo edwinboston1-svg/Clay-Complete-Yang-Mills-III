@@ -1,0 +1,31 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetMomentLargeRadiiAndColdPairs4D/SpanningCutSetMomentLargeRadiiAndColdPairs4DForged1.lean:60:52: error: Application type mismatch: The argument
+  hlarge_bad
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        2 * ↑R ^ 4 ≤ F.c_R * C_ann₀ * Real.log M_mgf →
+          ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+            ymExpect4D G F.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                ((spanningCutSetGoodEvent4D F ε₀ (twoLoopTorusSide M₁ K m) R).indicator fun U ↦
+                  Real.exp
+                    ((F.c_R * C_ann₀)⁻¹ * ↑R ^ 4 *
+                      |annulusCondCentred G F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) R
+                          (plaqCubeCellField F.wilsonPlaq) 0 U|)) ≤
+              M_mgf
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        F.c_R * C_ann₀ * Real.log M_mgf < 2 * ↑R ^ 4 →
+          ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+            ymExpect4D G F.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                ((spanningCutSetGoodEvent4D F ε₀ (twoLoopTorusSide M₁ K m) R).indicator fun U ↦
+                  Real.exp
+                    ((F.c_R * C_ann₀)⁻¹ * ↑R ^ 4 *
+                      |annulusCondCentred G F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) R
+                          (plaqCubeCellField F.wilsonPlaq) 0 U|)) ≤
+              M_mgf
+in the application
+  spanningCutSet_hmgf_of_large_radii F hC₀ hM K β_sc hlarge_bad
+LEAN_RC=1

@@ -1,0 +1,8 @@
+CorrelationLossOfACompleteSixColourSweepOnThePeriodicSU2WilsonStrip4D. start 2026-12-26 18:44:57 526fa3f19c.
+CB_RC=0 (lake build Aperanton.CorrelationLossOfACompleteSixColourSweepOnThePeriodicSU2WilsonStrip4D)
+✔ [10314/10314] Built Aperanton.CorrelationLossOfACompleteSixColourSweepOnThePeriodicSU2WilsonStrip4D (32s)
+Build completed successfully (10314 jobs).
+2840 registered imports checked together at 526fa3f19c plus the new module. LEAN_RC=0. Import list SHA256 dd6143afbbe84125ae7103b7b0e1355755ccd11057da970c943fe6f7bb2f5c10
+Axiom probe LEAN_RC=0. 9 answers. 9 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when K minus one is replaced by K minus two in the periodic estimate.
+SHA256 5140f19e7d27ca8a6adee7783a541ff398c4b726d62f2098a191b35635b68b6d

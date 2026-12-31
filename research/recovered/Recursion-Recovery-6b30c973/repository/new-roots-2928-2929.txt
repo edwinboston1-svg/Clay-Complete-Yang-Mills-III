@@ -1,0 +1,64 @@
+commit dc509749df5a7614c8b46505803f5347863ef332
+Author:     III dev <apocryphalcontent@gmail.com>
+AuthorDate: Sun Dec 27 08:17:11 2026 -0500
+Commit:     III dev <apocryphalcontent@gmail.com>
+CommitDate: Sun Dec 27 08:17:11 2026 -0500
+
+    Aperanton 2928-2929 | Wilson pairs, a seam loop and the full slab comparison
+    
+    2026-12-27 08:17 EST | Codex 01a2b687
+    
+    Keep the path length J separate from the number of transported currents T.
+    A normalized cut costs 16 k T J^2 in coupling for order k, giving 32 T J^2
+    at the fourth moment. This improves the slice budget when word lengths grow
+    more slowly than the number of links.
+    
+    Use the library displaced pair estimate and global projection limit on the
+    same cutoff. Bound the absolute sum for deterministic signed tests and sum
+    the dyadic losses geometrically. At any prescribed positive tolerance one
+    choice of threshold and enlargement works on every torus with the specified
+    side and coupling bounds. These are the one-fortieth power statements.
+    The larger one-fifth power window in the companion paper is a hand proof.
+    
+    The finite second-mirror recurrence controls the middle curvature with
+    loss epsilon times (H^2-1)/12. A positive average has a norm floor after
+    charging each translation. Both statements require their actual inputs.
+    No cold schedule, macroscopic lower norm or continuum gap is certified.
+    
+    On the actual Wilson law, a continuous centered exterior observable and a
+    loop containing a straight private arc of length 2^(k+b) have squared
+    covariance at most 4*(1/2)^(2*2^b) times the product of their variances
+    when 2^k >= 768 beta. Use the conditional straight product density and
+    a quadratic test integrated in that row, retaining the true exterior.
+    Specialize to the actual 24-face cube with signed weights and mesh
+    normalization using the radius-one locality theorem. This limits a family
+    of probes. It gives no upper bound on the full reflected norm.
+    
+    At levels 2j+q the physical length is fixed and this loss beats each
+    fixed inverse power of the mesh. In the second part use the exact slab
+    from the normalized Wilson replica identity. Bessel's inequality and
+    a pinned row bound all orthogonal waves. With a positive eigenfunction
+    the same comparison controls its full orthogonal complement. At base
+    defect at most 1/80 the conversion on continuous slab eigenmodes gives
+    log(25/2)/ell in physical units. This does not establish that defect on
+    the prescribed schedule or construct a limiting Hilbert space.
+    
+    The first target's lake build completed all 10346 jobs. A first combined probe
+    stopped at the missing compiled file of an earlier root. Checked the
+    ten-name axiom probe separately. Built the second module with lake build.
+    Elaborated the registered import file with the second module's probe after
+    ensuring the earlier modules were available. All reports are within
+    the standard three axioms. Both probe outputs are included.
+    
+    The companion papers are at 4688722059, 228d179147 and 01dcb61276.
+    The last one integrates the fourth differentiation from 2b5ca53490
+    and enlarges the hand estimate to d^4 log(2d) = o(beta).
+
+ LEAN/aperanton/Aperanton.lean                      |   2 +
+ ...ossAgainstASeamLoopWithOneLongPrivateArc4D.lean | 690 +++++++++++++++++++++
+ ...heFortiethRootWindowAndTheirDilationLoss4D.lean | 298 +++++++++
+ ...ossAgainstASeamLoopWithOneLongPrivateArc4D.lean |  20 +
+ ...LossAgainstASeamLoopWithOneLongPrivateArc4D.out |  54 ++
+ ...heFortiethRootWindowAndTheirDilationLoss4D.lean |  12 +
+ ...TheFortiethRootWindowAndTheirDilationLoss4D.out |  30 +
+ 7 files changed, 1106 insertions(+)

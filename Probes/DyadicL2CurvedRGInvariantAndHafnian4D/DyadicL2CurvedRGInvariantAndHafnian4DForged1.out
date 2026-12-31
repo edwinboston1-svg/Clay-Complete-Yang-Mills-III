@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DyadicL2CurvedRGInvariantAndHafnian4D/DyadicL2CurvedRGInvariantAndHafnian4DForged1.lean:27:54: error: Application type mismatch: The argument
+  hn_weak
+has type
+  0 ≤ n
+but is expected to have type
+  1 ≤ n
+in the application
+  prod_one_add_log_pow_le_factorial_sq hn_weak
+LEAN_RC=1

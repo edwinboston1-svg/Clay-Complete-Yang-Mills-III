@@ -1,0 +1,8 @@
+root 1182, MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D: the root build of 2026-12-11 04:00:44 at HEAD 68951812b9 plus the module and its root line
+CB_RC=0
+37140:✔ [10473/10475] Built Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D (23s)
+37141:✔ [10474/10475] Built Aperanton (17s)
+37142:Build completed successfully (10475 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 24 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

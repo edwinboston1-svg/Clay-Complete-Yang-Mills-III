@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4D/IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4DForged3.lean:45:41: error: Application type mismatch: The argument
+  hcold_bad
+has type
+  ∀ (m : ℕ),
+    swapDefect4D (SUNGroup N) (sunFaithfulGaugeCarrier N hN).wilsonPlaq
+        (faithfulTwoLoopBetaSchedule (sunFaithfulGaugeCarrier N hN) β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤
+      1 / 40
+but is expected to have type
+  ∀ (m : ℕ),
+    swapDefect4D (SUNGroup N) (sunFaithfulGaugeCarrier N hN).wilsonPlaq
+        (faithfulTwoLoopBetaSchedule (sunFaithfulGaugeCarrier N hN) β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤
+      1 / 80
+in the application
+  spanningCutSet_clayComplete4D_of_simplyConnected (sunIsCompactConnectedSimpleLieGroup N hN)
+    (sunFaithfulGaugeCarrier N hN) rfl rfl hℓ hβ_sc₀ hδ_sc_lo hδ_sc_zero hcold_bad
+LEAN_RC=1

@@ -1,0 +1,141 @@
+@triple_gluingCost_integral_le_orp2b : ∀ {G : Type u_1} [inst : Group G] [inst_1 : TopologicalSpace G]
+  [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G] [inst_4 : T2Space G] [inst_5 : SecondCountableTopology G]
+  [inst_6 : MeasurableSpace G] [inst_7 : BorelSpace G] (L : ClayYangMillsDefs.IsCompactConnectedSimpleLieGroup G)
+  {a_ker r_sf r_ext_max T_c_max_0 c_gain η_loc C_eq C_bg : ℝ},
+  0 < a_ker →
+    a_ker ≤ 1 →
+      0 < r_sf →
+        √↑(SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D.blockFibreLieDim L) * r_sf <
+            LieExpHaarJacobian4D.haarChartRadius (SimpleLieMatrixReduction4D.carrierRange L) ⋯ →
+          0 < r_ext_max →
+            0 < c_gain →
+              0 < η_loc →
+                η_loc ≤ c_gain / 6000000 →
+                  ∀ {n_buf : ℕ},
+                    (∀ {Nc Nf : Fin 4 → ℕ} [inst_8 : ∀ (μ : Fin 4), NeZero (Nc μ)]
+                        [inst_9 : ∀ (μ : Fin 4), NeZero (Nf μ)] (hNf : ∀ (μ : Fin 4), Nf μ = 2 * Nc μ)
+                        (Λ H_d : Finset (LatticeGaugeModel4D.Site4D Nc))
+                        (W_bg : CovariantStapledBlockGauge4D.NonTreeLink4D Nc Nf → G)
+                        (Vc : LatticeGaugeModel4D.Link4D Nc → G) {r_ext T_c β : ℝ},
+                        0 ≤ r_ext →
+                          r_ext ≤ r_ext_max →
+                            0 ≤ T_c →
+                              T_c ≤ T_c_max_0 →
+                                1 ≤ β →
+                                  (∀ (P_c : LatticeGaugeModel4D.Plaquette4D Nc),
+                                      P_c.1 ∈
+                                          LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regCollarBlocks Nc 1
+                                            Λ →
+                                        BadCellSetPeierlsBoundAtReferencePatch4D.pairDeficit L.carrier.rep 1
+                                            (LatticeGaugeModel4D.plaquetteHolonomy4D Vc P_c) ≤
+                                          T_c) →
+                                    (∀ (w : CovariantStapledBlockGauge4D.NonTreeLink4D Nc Nf),
+                                        LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.fineBlock4D hNf
+                                              (↑w).1 ∈
+                                            Λ →
+                                          ¬TouchSplitPocketWeightByRemovalInequality4D.linkTouchesRegion hNf H_d ↑w →
+                                            W_bg w =
+                                              CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.canonicalCoarseBg
+                                                hNf Vc w) →
+                                      (∀ (w : CovariantStapledBlockGauge4D.NonTreeLink4D Nc Nf),
+                                          LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.fineBlock4D hNf
+                                                (↑w).1 ∈
+                                              LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regCollarBlocks
+                                                Nc 2 Λ →
+                                            ¬TouchSplitPocketWeightByRemovalInequality4D.linkTouchesRegion hNf H_d ↑w →
+                                              SimpleLieMatrixReduction4D.frobNorm
+                                                  (↑↑((SimpleLieMatrixReduction4D.carrierOnto L) (W_bg w)) -
+                                                    ↑↑((SimpleLieMatrixReduction4D.carrierOnto L)
+                                                          (CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.canonicalCoarseBg
+                                                            hNf Vc w))) ≤
+                                                2 * r_ext) →
+                                        Continuous
+                                            (freeHoleStapledChartNegLogDensity L hNf Λ H_d (a_ker * β) β W_bg Vc) ∧
+                                          ∀ (u : FreeHoleNonTreeIn4D Nc Nf hNf Λ H_d),
+                                            RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.concentricBlockBall4D
+                                                    (LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.fineBlock4D
+                                                      hNf (↑↑u).1)
+                                                    (n_buf + 3) \
+                                                  H_d ⊆
+                                                Λ →
+                                              (PrekopaLeindlerAndHaarJacobianLogConcavity4D.boxProbExpect
+                                                  (freeHoleBlockFibreDim L hNf Λ H_d) (-r_sf) r_sf
+                                                  (freeHoleStapledChartNegLogDensity L hNf Λ H_d (a_ker * β) β W_bg Vc)
+                                                  fun x_f =>
+                                                  BadCellSetPeierlsBoundAtReferencePatch4D.pairDeficit L.carrier.rep
+                                                    (CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.canonicalCoarseBg
+                                                      hNf Vc ↑u)
+                                                    (CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.liftFromCarrier
+                                                      L
+                                                      (SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D.blockFibreGroupField
+                                                        L Nc Nf
+                                                        (SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D.nonTreeBgToGroupField
+                                                          L W_bg)
+                                                        (embedFreeHoleToGlobalVec L hNf Λ H_d x_f) ↑↑u))) ≤
+                                                C_eq * (1 + Real.log β) / β + C_bg * T_c + η_loc / 3) →
+                      ∀ {Nc Nf : Fin 4 → ℕ} [inst_8 : ∀ (μ : Fin 4), NeZero (Nc μ)]
+                        [inst_9 : ∀ (μ : Fin 4), NeZero (Nf μ)] (hNf : ∀ (μ : Fin 4), Nf μ = 2 * Nc μ)
+                        (z_e : LatticeGaugeModel4D.Site4D Nc) (H_del Q B_sh : Finset (LatticeGaugeModel4D.Site4D Nc))
+                        {rad_m R_ind K_ratio : ℕ},
+                        Q ⊆ RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.concentricBlockBall4D z_e rad_m →
+                          rad_m + (n_buf + 6) ≤ R_ind - 1 →
+                            0 < R_ind →
+                              K_ratio * B_sh.card ≤ Q.card →
+                                1200000 * ↑L.repDim * ↑((2 * (n_buf + 5) + 1) ^ 4) ≤ c_gain / 10 * ↑K_ratio →
+                                  ∀ (S_nt : LatticeGaugeModel4D.Link4D Nf → Prop) [inst_10 : DecidablePred S_nt],
+                                    (∀ (e : LatticeGaugeModel4D.Link4D Nf),
+                                        S_nt e → e ∉ CovariantStapledBlockGauge4D.treeLinkFinset) →
+                                      (∀ e ∉ CovariantStapledBlockGauge4D.treeLinkFinset,
+                                          LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.fineBlock4D hNf e.1 ∈
+                                              RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.concentricBlockBall4D
+                                                z_e R_ind →
+                                            S_nt e) →
+                                        ∀ (Vc : LatticeGaugeModel4D.Link4D Nc → G)
+                                          (U_tg : LatticeGaugeModel4D.Link4D Nf → G),
+                                          (∀ t ∈ CovariantStapledBlockGauge4D.treeLinkFinset, U_tg t = 1) →
+                                            ∀ {T_c β : ℝ},
+                                              0 ≤ T_c →
+                                                T_c ≤ T_c_max_0 →
+                                                  T_c ≤ c_gain / 15360 →
+                                                    1 ≤ β →
+                                                      C_eq * (1 + Real.log β) / β + C_bg * T_c + η_loc / 3 ≤ η_loc →
+                                                        (∀ (P_c : LatticeGaugeModel4D.Plaquette4D Nc),
+                                                            P_c.1 ∈
+                                                                RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.concentricBlockBall4D
+                                                                  z_e (R_ind + 1) →
+                                                              BadCellSetPeierlsBoundAtReferencePatch4D.pairDeficit ⋯ 1
+                                                                  (LatticeGaugeModel4D.plaquetteHolonomy4D Vc P_c) ≤
+                                                                T_c) →
+                                                          have H_tot := H_del ∪ Q;
+                                                          have U_ref := canonicalCoarseRefField hNf Vc;
+                                                          have c_tot :=
+                                                            PocketMeanLeastGluingCostFromMeanLinkDistance4D.holeRestriction
+                                                              hNf H_tot S_nt U_ref;
+                                                          have Λ_chart := ⋯;
+                                                          ⋯
+@stoppingTriple_rate_rem_le_orp2b : ∀ {d M_net P_card A_card Q_card : ℕ},
+  0 < d →
+    0 < M_net →
+      1 ≤ Q_card →
+        ↑P_card ≤ 384 * ↑Q_card →
+          ↑A_card ≤ 8 * ↑Q_card →
+            ∀ {a_ker β c_gain : ℝ},
+              0 ≤ a_ker →
+                a_ker ≤ 1 →
+                  0 < β →
+                    0 < c_gain →
+                      (Real.exp 1 * (4 * ↑d ^ 3) ^ (d * (d * 2))) ^ 8 * (↑M_net ^ (d * (d * 2))) ^ 128 *
+                              (1 + a_ker * β) ^ (8 * (d * (d * 2))) *
+                            Real.exp (-(c_gain / 2 * β)) ≤
+                          Real.exp (-(c_gain / 2 * β / 2)) →
+                        have a := a_ker * β;
+                        have CK := Real.exp 1 * (4 * ↑d ^ 3 * (1 + a)) ^ (d * (d * 2));
+                        have m_gain := ↑Q_card * (c_gain * β) - ↑(8 * Q_card) * Real.log CK;
+                        have b_Q := 2 * ((16 * β * ↑P_card + 112 * a * ↑A_card) * (c_gain / 160000));
+                        have c_cost_Q := 4 / 10 * c_gain * β * ↑Q_card;
+                        Real.exp (-m_gain + b_Q + c_cost_Q) / (↑M_net ^ (d * (d * 2)))⁻¹ ^ (128 * Q_card) ≤
+                          Real.exp (-(c_gain * β / 4))
+'Aperanton.PuncturedRegionStoppingTripleBoundProbe.probe_quartic_lt_one_add_inv_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

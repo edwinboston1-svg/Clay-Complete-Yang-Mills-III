@@ -1,0 +1,4 @@
+import Aperanton.TheThreeCutCountsOfAllListedWilsonOctagons4D
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonAxis.colour_shift
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonAxis.census
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonAxis.count

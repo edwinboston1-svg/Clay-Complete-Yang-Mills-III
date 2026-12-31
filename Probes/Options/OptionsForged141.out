@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged141.lean:24:59: error: Application type mismatch: The argument
+  hξ0
+has type
+  ∀ (x : X), -1 ≤ ξ x
+but is expected to have type
+  ∀ (x : X), 0 ≤ ξ x
+in the application
+  shift_exp μ hφ hι lam hR hRsym hRpos hR0 hβ hy0 hy hu hξ hξ0
+LEAN_RC=1

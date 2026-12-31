@@ -1,0 +1,25 @@
+import Aperanton.PairOfTwoWordsOfCornerBilinearsOfSU2InOneChartWithItsKernel4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.lawCov_wsum
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.lawCov_smul
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.wCov_eq_lawCov
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.wordField
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.continuous_wordField
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.pairEntries
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.wordKernel
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.wordSize
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.wordSize_nonneg
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.wordSize_eq
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.word_pair
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.chi_one
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.pseudoWord
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.offWord
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.pseudo_field
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.off_field
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.pseudo_size
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.off_size
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.sq_wCov_eq
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.pseudoscalar_pair
+#print axioms Aperanton.PairOfTwoWordsOfCornerBilinears4D.offdiag_pair

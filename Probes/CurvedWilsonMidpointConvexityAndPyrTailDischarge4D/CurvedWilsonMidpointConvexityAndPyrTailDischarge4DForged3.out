@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedWilsonMidpointConvexityAndPyrTailDischarge4D/CurvedWilsonMidpointConvexityAndPyrTailDischarge4DForged3.lean:80:27: error: Application type mismatch: The argument
+  ht_pole
+has type
+  t * (256 * ballForestPoincareConst (2 * r) / (↑L.repDim * β)) ≤ 2
+but is expected to have type
+  t * (256 * ballForestPoincareConst (2 * r) / (↑L.repDim * β)) < 1
+in the application
+  hup z₀ ht ht_pole
+LEAN_RC=1

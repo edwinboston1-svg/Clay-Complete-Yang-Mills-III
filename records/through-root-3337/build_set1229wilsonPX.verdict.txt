@@ -1,0 +1,16 @@
+Roots 3224 through 3225 on dc844eb88de108fe319c496c56d2d6439b4eccde. WilsonLinkMoments.cell_eq and PrivateBond.improved_exchange are unconditional.
+The residual upper bound, full H12/F12 endpoint and mass gap remain open.
+TARGETS_RC=0 (lake build on the two Wilson Haar and private-bond modules)
+Build completed successfully (10340 jobs).
+COMBINED_RC=0 for 3225 imports, byte matched to the registered file.
+AGGREGATE_RC=0 (lake build Aperanton)
+Build completed successfully (12538 jobs).
+PROBE_RC=0 on 54 named declarations. Only propext, Classical.choice and Quot.sound allowed. Haar moment and rounding controls on the variance, discounted row and remaining budget.
+First control run produced seven type mismatches and a scope error. Qualified Haar control gave the last type mismatch (exit 1). Haar scale, product, denominator, loss argument, tilt intercept, variance, exchange, geometric sum.
+fff022b58ab4a4f09bac4506b7400e5b16112c0fbc8e93144d3d8970033305aa *Aperanton.lean
+023f5736f601f4095d82c876bbee591cd08d88435ee0f310261f3e7c44eddefb *Aperanton/AllOrdersOfTheSharedWilsonLinkInTheConditionalCovariance4D.lean
+ff00e26d448de29eb1283eac11cdbe63af1ae9c1048bc5fe70ecf7e7db6c3919 *Probes/AllOrdersOfTheSharedWilsonLinkInTheConditionalCovariance4D/Axioms_AllOrdersOfTheSharedWilsonLinkInTheConditionalCovariance4D.lean
+960189f07e5acfca530de9ceb74662e5b10e765cc29053a6b4f0e8bfa76fc2ca *Probes/AllOrdersOfTheSharedWilsonLinkInTheConditionalCovariance4D/Axioms_AllOrdersOfTheSharedWilsonLinkInTheConditionalCovariance4D.out
+04552729301c9f4765dee768f3f36d36e08eae42dedc9c6232e19e083e83ad93 *Aperanton/APrivateLinkVarianceFloorForTheSignedWilsonExchangeRows4D.lean
+79cc47678fe862c1fb7c357aa5b94a26bf47237122435c9e787d70e853781b11 *Probes/APrivateLinkVarianceFloorForTheSignedWilsonExchangeRows4D/Axioms_APrivateLinkVarianceFloorForTheSignedWilsonExchangeRows4D.lean
+9ac6c0af889d0958cc99800797adb99c5025919212b1a38af3605febed5c7fe1 *Probes/APrivateLinkVarianceFloorForTheSignedWilsonExchangeRows4D/Axioms_APrivateLinkVarianceFloorForTheSignedWilsonExchangeRows4D.out

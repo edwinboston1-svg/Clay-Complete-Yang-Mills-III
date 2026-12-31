@@ -1,0 +1,36 @@
+'Aperanton.ExponentialChartsOfCells4D.measurable_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.measurableEmbedding_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.expAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.continuous_expAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.expBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.SmallSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.box_eq_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.isCompact_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.measurableSet_expBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.norm_lt_of_mem_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.expDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.continuous_expDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.jacEucl_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.expDensity_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.restrict_expBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.restrict_expBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.expChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.continuousOn_expChart_v' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.expBoxAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.mem_expBoxAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.expChartAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.measurableSet_mem_expBoxAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.cleanBy' does not depend on any axioms
+'Aperanton.ExponentialChartsOfCells4D.cleanAt_cleanBy' depends on axioms: [propext, Quot.sound]
+'Aperanton.ExponentialChartsOfCells4D.readOff_cleanBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PureUVCurvedFibreBakryEmeryAndWeibull4D/PureUVCurvedFibreBakryEmeryAndWeibull4DForged2.lean:25:46: error: Application type mismatch: The argument
+  hκ_bad
+has type
+  0 ≤ κ
+but is expected to have type
+  0 < κ
+in the application
+  truncated_cube_anderson_subgaussian_mgf hr₀ hκ_bad
+LEAN_RC=1

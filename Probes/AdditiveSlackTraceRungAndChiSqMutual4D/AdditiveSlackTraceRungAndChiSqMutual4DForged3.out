@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AdditiveSlackTraceRungAndChiSqMutual4D/AdditiveSlackTraceRungAndChiSqMutual4DForged3.lean:41:18: error: Application type mismatch: The last
+  h0
+argument has type
+  βs 0 = 0
+but is expected to have type
+  Tendsto βs atTop atTop
+in the application
+  unboundedCold_of_sameTime_trace_slack_walk SU2Group C βs h0 hβs h0
+LEAN_RC=1

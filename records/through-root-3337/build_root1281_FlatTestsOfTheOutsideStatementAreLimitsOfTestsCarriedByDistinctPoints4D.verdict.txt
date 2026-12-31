@@ -1,0 +1,8 @@
+root 1281, FlatTestsOfTheOutsideStatementAreLimitsOfTestsCarriedByDistinctPoints4D: the root build of 2026-12-13 08:08:15 at HEAD 5dd9bc3f1d plus the module and its root line
+CB_RC=0
+36988:✔ [10572/10574] Built Aperanton.FlatTestsOfTheOutsideStatementAreLimitsOfTestsCarriedByDistinctPoints4D (22s)
+36989:✔ [10573/10574] Built Aperanton (15s)
+36990:Build completed successfully (10574 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 38 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

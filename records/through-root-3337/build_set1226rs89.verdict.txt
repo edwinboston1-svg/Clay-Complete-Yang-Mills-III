@@ -1,0 +1,8 @@
+DivergenceOfRepeatedWilsonMoveMomentsAtFixedCouplingOnTheFourCube4D. start 2026-12-26 19:52:25 d542e5d7ce.
+CB_RC=0 (lake build Aperanton.DivergenceOfRepeatedWilsonMoveMomentsAtFixedCouplingOnTheFourCube4D)
+✔ [10343/10344] Built Aperanton.DivergenceOfRepeatedWilsonMoveMomentsAtFixedCouplingOnTheFourCube4D (39s)
+Build completed successfully (10344 jobs).
+2865 imports through this entry. Checked in one joint file based on 3385500d70 with roots through the repeated moment result. LEAN_RC=0. Import prefix SHA256 59f51e983372082e784428509a6130c58138498f95c8ad15ea1cad6375ed7098
+Axiom probe LEAN_RC=0. 8 answers. 8 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the derivative witnessed on the side-four field is doubled from 4 beta to 8 beta.
+SHA256 a456b33f70f597981a9c37e72ef3f9d9af1cb02fb0448f8dc4a7279e834e2953

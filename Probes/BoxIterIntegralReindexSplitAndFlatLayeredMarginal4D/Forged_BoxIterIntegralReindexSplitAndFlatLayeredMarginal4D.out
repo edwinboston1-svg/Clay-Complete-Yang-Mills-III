@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D/Forged_BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.lean:19:2: error: Type mismatch
+  boxProbExpect_flatLayered_head_eq hlt hBc 1
+    (fun k hk =>
+      have hk0 := Decidable.byContradiction fun a => _example._proof_1 k hk a;
+      Eq.ndrec (motive := fun k => k < 1 → Continuous fun p => A k p.1 p.2) (fun hk => hA) (Eq.symm hk0) hk)
+    hA₀ hg
+has type
+  (boxProbExpect (flatDim D 1) a b (fun z => A₀ (flatHead D 1 z) + flatLayeredDensity D A B 1 t z) fun z =>
+      g (flatHead D 1 z)) =
+    boxProbExpect (D 1) a b (fun x => A₀ x + layeredExteriorV D a b A B 1 t x) g
+but is expected to have type
+  (boxProbExpect (flatDim D 1) a b (fun z => A₀ (flatHead D 1 z) + flatLayeredDensity D A B 1 t z) fun z =>
+      g (flatHead D 1 z)) =
+    boxProbExpect (D 1) a b (fun y => A₀ y) g
+LEAN_RC=1

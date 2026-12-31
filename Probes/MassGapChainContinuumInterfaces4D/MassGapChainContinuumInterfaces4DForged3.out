@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MassGapChainContinuumInterfaces4D/MassGapChainContinuumInterfaces4DForged3.lean:44:72: error: Application type mismatch: The argument
+  hB_bad
+has type
+  B ≤ 0
+but is expected to have type
+  0 ≤ B
+in the application
+  interfaceIE1_of_thermo_rungEv_bounded a_UV ev h evThermo Ksup
+    (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su2GaugeCarrier) N_vol a_vol β_vol φ_vol hcont hB_bad
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LevelsHalveAboveAColdCouplingAndOneSideWindow4D/LevelsHalveAboveAColdCouplingAndOneSideWindow4DForged1.lean:21:40: error: Application type mismatch: The argument
+  hA
+has type
+  swapDefect4D G C.wilsonPlaq b N ≤ 1 / 80
+but is expected to have type
+  swapDefect4D G C.wilsonPlaq b N ≤ W9Walk.aW 4
+in the application
+  cold_next_of_levelsHalve G C hb hb' N hA
+LEAN_RC=1

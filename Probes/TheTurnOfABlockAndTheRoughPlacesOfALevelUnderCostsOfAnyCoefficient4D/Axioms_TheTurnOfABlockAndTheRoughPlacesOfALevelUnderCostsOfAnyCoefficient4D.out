@@ -1,0 +1,75 @@
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.turned' depends on axioms: [propext, Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.turned_inv_turned' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.turned_turned_inv' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.linksAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.card_linksAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.gaugeTransform4D_single_inv_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.kerOf_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.kerStepMean_comp_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.exp_mul_kerStepMean_le_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.exp_mul_kerOf_le_of_linksAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.exp_mul_one_sub_le_of_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.ladFine_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.exp_mul_one_sub_le_of_box_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.exp_mul_stapledFactors_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.exp_mul_one_sub_le_of_stapled_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.price_le_of_stapled_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.turned_notMem_of_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.mul_notMem_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.withCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.ladderLaws_withCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.ladBack_withCost_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.kerOf_stapled_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.ladBlock_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.ladMean_ladBlock_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.ladMean_mul_ladBlock_withCost_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TurnOfABlockAndRoughPlacesUnderCostsOfAnyCoefficient4D.exists_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

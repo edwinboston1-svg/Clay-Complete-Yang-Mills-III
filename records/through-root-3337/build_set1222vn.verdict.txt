@@ -1,0 +1,7 @@
+the set 1222vn: the build of the module of 2026-12-22 03:35:13 at HEAD 8c39e1d2c4; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.CovarianceAndBracketUnderTheChartLawOfACleanRingGroup4D)
+18059:✔ [9860/9860] Built Aperanton.CovarianceAndBracketUnderTheChartLawOfACleanRingGroup4D (19s)
+18060:Build completed successfully (9860 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 1990 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222vn.out)
+CovarianceAndBracketUnderTheChartLawOfACleanRingGroup4D: probe LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

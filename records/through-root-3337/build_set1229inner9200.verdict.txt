@@ -1,0 +1,34 @@
+Set 1229inner9200. 2026-12-29T02:59:39-05:00, master 264830563d4c072849fe7d3428e50c41af6df738 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10718 jobs).
+LAKE_RC=0
+All 3204 imports together. LEAN_RC=0. Root base 264830563d4c072849fe7d3428e50c41af6df738.
+d704b95e2149abd752eae90e2ff5bf4e9db126b5531d91eaa2b0480b3ccc083c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group712/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group712/joined.out
+42b4f0c8cb71e159c61c4703f6158650066478a4f9274ce3c111201011714d7e */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group712/build.out
+Root 3204. TheSignedExteriorResponseAtTheInnerWilsonWallWithBothAssignments4D
+Expose the outside of the inner separating shell in the same mixed law. The normalized prediction of either signed head only needs that shell, with the mixed center and the true outer expectation retained. The boundary charge costs at most 41472 abs(beta) R^3 integrated from zero to any a in [0,1]. Its q^3 and q^4 contributions are uniformly negligible on the schedule. Three original wall prices and two inner prediction integrals remain. Their uniform O(n) estimate and the mass gap are open.
+✔ [10718/10718] Built Aperanton.TheSignedExteriorResponseAtTheInnerWilsonWallWithBothAssignments4D (22s)
+Built import. 28 public names and 22 inputs, 50 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 12 original signatures accepted and 12 altered conclusions rejected with type mismatches, LEAN_RC=1.
+Changed rim inclusion, pin preservation, edge price, shielding, centered record, signed squares, inner wall, time integral, integrated wall, surface weight, last two debits and scheduled bound.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:30:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:35:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:41:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:47:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:56:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:65:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:75:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:80:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:89:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:94:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:102:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean:129:2: error: Type mismatch
+0a23bec96298ac5d65fd6e0cafd05dee649a3611eacdf0c1907ca883df4ac931 *LEAN/aperanton/Aperanton/TheSignedExteriorResponseAtTheInnerWilsonWallWithBothAssignments4D.lean
+de4cb74313fd51577a33b80292060e11665c03ac790064a011bd0a1edd4ef584 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/good.out
+cdfca30e12095a02a4141400343ea042e8b075fac91dbcdfac9711a90294eecb */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.lean
+d52d79d88eb9e2928280e4eab135d1e5e2271f8cc89127117931c932c93567fb */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/inner710/forged.out
+64349c1d326a57bc9e5c20311e43d91c507ca2a35f0876566abb33c515d1fdf3 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheSignedExteriorResponseAtTheInnerWilsonWallWithBothAssignments4D.olean
+06a17615d2583f3bf363f78c3958746e9316cc274b44546f9eba1d6eba403279 *LEAN/aperanton/Probes/TheSignedExteriorResponseAtTheInnerWilsonWallWithBothAssignments4D/Axioms_TheSignedExteriorResponseAtTheInnerWilsonWallWithBothAssignments4D.lean
+010548d53c4d0b84d30302552b973bb98e1e914b2a8a1235a592b6b89db255eb *LEAN/aperanton/Probes/TheSignedExteriorResponseAtTheInnerWilsonWallWithBothAssignments4D/Axioms_TheSignedExteriorResponseAtTheInnerWilsonWallWithBothAssignments4D.out

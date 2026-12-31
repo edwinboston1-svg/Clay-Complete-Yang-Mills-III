@@ -1,0 +1,7 @@
+the set 1224lc: the build of the module of 2026-12-24 15:30:14 at HEAD 2b936028ad; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.PositiveSumsOfAKernelSummedAlongPathsAgainstAWeight4D)
+10002:✔ [9256/9256] Built Aperanton.PositiveSumsOfAKernelSummedAlongPathsAgainstAWeight4D (23s)
+10003:Build completed successfully (9256 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2535 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224lc.out)
+PositiveSumsOfAKernelSummedAlongPathsAgainstAWeight4D: probe LEAN_RC=0, 13 questions, 13 answers, 13 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

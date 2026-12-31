@@ -1,0 +1,50 @@
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.join_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.reassemble' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.W_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.W_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.face_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.factor_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.score_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.W_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.score_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.Internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.core_internal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.belt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.positive_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.avg_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.avg_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.force_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.belt_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.belt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.belt_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.belt_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.layer_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheJointSeparatingLayerAtAWilsonPivot4D.wilson_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

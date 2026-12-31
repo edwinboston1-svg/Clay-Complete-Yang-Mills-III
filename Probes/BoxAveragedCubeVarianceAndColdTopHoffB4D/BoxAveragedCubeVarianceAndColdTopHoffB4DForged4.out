@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxAveragedCubeVarianceAndColdTopHoffB4D/BoxAveragedCubeVarianceAndColdTopHoffB4DForged4.lean:45:20: error: Application type mismatch: The argument
+  hcold_bent
+has type
+  swapDefect4D SU2Group (charPlaq SU2Group R) β N₀ ≤ 1
+but is expected to have type
+  swapDefect4D SU2Group (charPlaq SU2Group R) β N₀ ≤ 1 / 80
+in the application
+  cold_boxAveragedCubeField_var_le_inv_card SU2Group R hβ hN₀ hcold_bent
+LEAN_RC=1

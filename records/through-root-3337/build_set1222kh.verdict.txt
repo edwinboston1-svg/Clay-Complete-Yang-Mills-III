@@ -1,0 +1,7 @@
+the set 1222kh, entered on the fast path: the build of the module of 2026-12-23 00:22:14 at HEAD c7ca35bae2
+CB_RC=0 (lake build Aperanton.SupremumOfTheDilationDefectOfTheRegionalChartPotentialAtAnExactFrameOnABox4D)
+18120:✔ [10294/10294] Built Aperanton.SupremumOfTheDilationDefectOfTheRegionalChartPotentialAtAnExactFrameOnABox4D (23s)
+18121:Build completed successfully (10294 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2141 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222kh.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of SupremumOfTheDilationDefectOfTheRegionalChartPotentialAtAnExactFrameOnABox4D were not run (the user's order of 2026-12-22)

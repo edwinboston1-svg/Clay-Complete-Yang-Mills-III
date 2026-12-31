@@ -1,0 +1,16 @@
+'Aperanton.TheWeightOfOneBlockStepOverWilsonsWeightSplitsAcrossACleanLayer4D.room_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWeightOfOneBlockStepOverWilsonsWeightSplitsAcrossACleanLayer4D.exists_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWeightOfOneBlockStepOverWilsonsWeightSplitsAcrossACleanLayer4D.smallOff_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWeightOfOneBlockStepOverWilsonsWeightSplitsAcrossACleanLayer4D.stepValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWeightOfOneBlockStepOverWilsonsWeightSplitsAcrossACleanLayer4D.stepValue_splits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

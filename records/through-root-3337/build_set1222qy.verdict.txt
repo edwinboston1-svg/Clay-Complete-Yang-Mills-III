@@ -1,0 +1,7 @@
+the set 1222qy: built with 3 other module(s) by one lake build on 2026-12-27, landed at HEAD 4d1f715dbb (build_vf_1227_1638.out); the root file is not rebuilt
+CB_RC=0 (lake build Aperanton.AnyFramesOfABlockStepAgainstTheCombPathsAndTheSpreadOfItsLines4D Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D Aperanton.TheEnergyOfANewPairOfFieldAndFramesInAWindowOfABlockStepIsPaidAtItsWall4D Aperanton.TheEnergyInsideAWindowOfABlockStepWithFramesThatCannotSaveDecaysFromItsWall4D)
+18197:✔ [10595/10597] Built Aperanton.ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D (26s)
+18200:Build completed successfully (10597 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the root file of HEAD with the lines of all 4 built module(s) (2999 import lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.vf_1227_1638.out); roots of HEAD left out because they have no compiled file here: 0: 
+ATorusFieldReadOnTheLatticeAndTheEnergyOfOneCoarseSiteOfABlockStep4D: probe LEAN_RC=0, 58 questions, 58 answers, 57 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

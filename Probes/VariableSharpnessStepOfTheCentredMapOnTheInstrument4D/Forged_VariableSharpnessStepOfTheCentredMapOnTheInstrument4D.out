@@ -1,0 +1,21 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/VariableSharpnessStepOfTheCentredMapOnTheInstrument4D/Forged_VariableSharpnessStepOfTheCentredMapOnTheInstrument4D.lean:30:2: error: Type mismatch
+  floor_centred_variable_rung M hM c s n2 n3 n4 ha w
+has type
+  min 1 (min a (6 / 37)) * nsq w ≤
+    reForm
+      (((blockDiagonal fun k =>
+              vecOp (complexPhases (2 * M)) (2 * M) c s (aliasTriple M n2 n3 n4 k).1 (aliasTriple M n2 n3 n4 k).2.1
+                (aliasTriple M n2 n3 n4 k).2.2) +
+            jetAdjoint (centredP M c n2 n3 n4) * penalty M a * centredP M c n2 n3 n4).map
+        Jet2.c0)
+      w
+but is expected to have type
+  min 1 (min a (7 / 37)) * nsq w ≤
+    reForm
+      (((blockDiagonal fun k =>
+              vecOp (complexPhases (2 * M)) (2 * M) c s (aliasTriple M n2 n3 n4 k).1 (aliasTriple M n2 n3 n4 k).2.1
+                (aliasTriple M n2 n3 n4 k).2.2) +
+            jetAdjoint (centredP M c n2 n3 n4) * penalty M a * centredP M c n2 n3 n4).map
+        Jet2.c0)
+      w
+LEAN_RC=1

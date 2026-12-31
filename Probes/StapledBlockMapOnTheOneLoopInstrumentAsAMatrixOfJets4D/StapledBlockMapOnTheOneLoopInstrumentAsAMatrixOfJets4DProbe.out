@@ -1,0 +1,8 @@
+'Aperanton.StapledBlockMapProbe.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StapledBlockMapProbe.ka2' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockMapProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StapledBlockMapProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StapledBlockMapProbe.ka5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StapledBlockMapProbe.ka6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StapledBlockMapProbe.ka7' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

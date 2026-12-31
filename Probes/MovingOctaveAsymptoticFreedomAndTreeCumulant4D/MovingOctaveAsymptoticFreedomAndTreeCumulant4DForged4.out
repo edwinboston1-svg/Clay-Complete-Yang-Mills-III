@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MovingOctaveAsymptoticFreedomAndTreeCumulant4D/MovingOctaveAsymptoticFreedomAndTreeCumulant4DForged4.lean:63:71: error: Application type mismatch: The argument
+  hF_bad
+has type
+  ∀ (U : Link4D (cube4 (2 * n)) → SUNGroup 2), F U = F U
+but is expected to have type
+  ∀ (U V : Link4D (cube4 (2 * n)) → SUNGroup 2),
+    (∀ (e : Link4D (cube4 (2 * n))), ¬isNegHalfLink n e → U e = V e) → F U = F V
+in the application
+  su2_ymConnCumulant4_refl_quadruple_lower_bound hn β hF hH hF_bad
+LEAN_RC=1

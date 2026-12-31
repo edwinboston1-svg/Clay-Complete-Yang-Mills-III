@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelGlaserBoostAndOPE4D/MultiChannelGlaserBoostAndOPE4DForged4.lean:83:17: error: Application type mismatch: The argument
+  hc_bad
+has type
+  0 ≤ c_trace_anom
+but is expected to have type
+  c_trace_anom ≠ 0
+in the application
+  buildConservedStressTensorClause4D_reehSchlieder jw1 cp10 hSchw1_zero hW_symm hW_div hc_bad
+LEAN_RC=1

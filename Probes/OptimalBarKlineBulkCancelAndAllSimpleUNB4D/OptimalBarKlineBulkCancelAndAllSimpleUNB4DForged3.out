@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OptimalBarKlineBulkCancelAndAllSimpleUNB4D/OptimalBarKlineBulkCancelAndAllSimpleUNB4DForged3.lean:66:15: error: Application type mismatch: The argument
+  hbar_bent
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    swapDefect4D G F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤ 1 / 40
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    swapDefect4D G F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) ≤ 1 / 45
+in the application
+  clayComplete4D_of_eventuallyBar45_twoLoop L F_sc hplaq hcR hℓ hβ_sc₀ hδ_sc_lo hδ_sc_zero hbar_bent
+LEAN_RC=1

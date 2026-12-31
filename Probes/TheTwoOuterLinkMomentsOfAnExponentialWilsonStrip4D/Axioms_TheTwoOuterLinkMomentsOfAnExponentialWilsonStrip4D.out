@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.OuterSpin.second_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OuterSpin.pair_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.OuterSpin.cross' depends on axioms: [propext, Classical.choice, Quot.sound]

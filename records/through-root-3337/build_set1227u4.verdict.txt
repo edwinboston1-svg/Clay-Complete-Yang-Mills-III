@@ -1,0 +1,8 @@
+the set 1227u4: built with 1 other module(s) by one lake build of 2026-12-27, landed at HEAD caeeace60e (build_turns_1735.out)
+CB_RC=0 (lake build of 5 targets)
+15193:✔ [9486/9490] Built Aperanton.MeansOverAFiniteGroupBoundTheIntegralsAtTheSitesOfATorus4D (29s)
+18178:Build completed successfully (10264 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim, on the built module: A4 OK forged_site_number_without_the_connected_parts: errors=1 type mismatches=1 other messages=0, LEAN_RC=1
+a root file with the lines of all 2 built modules (3004 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.turns_1735.out); roots of HEAD left out because they have no compiled file here: 0 
+MeansOverAFiniteGroupBoundTheIntegralsAtTheSitesOfATorus4D: probe LEAN_RC=0, 28 questions, 28 answers, 28 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,6 @@
+'Aperanton.InstrumentAtZeroAmplitudeProbe.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeProbe.ka2' depends on axioms: [propext]
+'Aperanton.InstrumentAtZeroAmplitudeProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeProbe.ka5' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

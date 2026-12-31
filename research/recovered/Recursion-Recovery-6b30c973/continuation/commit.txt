@@ -1,0 +1,35 @@
+commit ef1218c1b26ef04466f1ab8164f3877d2f7ac256
+Author:     III dev <apocryphalcontent@gmail.com>
+AuthorDate: Sun Dec 27 08:18:02 2026 -0500
+Commit:     III dev <apocryphalcontent@gmail.com>
+CommitDate: Sun Dec 27 08:18:02 2026 -0500
+
+    Aperanton. Five interior layers in the signed Wilson price and a single shell across separations
+    
+    2026-12-27 08:17 EST, manual continuation of the recursion work, seat rec973.
+    This is a paper proof on the finite SU(2) Wilson experiment. It uses the
+    one-link free-window probability of Grid Pressure (285) and (286) at
+    threshold 1/10. The numerical exponent exceeds four even at the rational
+    upper bound 22/7 on pi. A single shell has failure o(1/R).
+    
+    The posterior probability of failure is a martingale under the tilted
+    transition. A positive quadratic function of it bounds the change of
+    predictable entropy under ordinary sampling, spending per interval instead
+    of per bit. The omitted signed mean is a different martingale. A bounded
+    function of the slope of the capped tangent pays its conditional variation
+    at the true preceding scores. The empirical signs of a fresh link transfer
+    that bound back to its raw SU(2) integral. Five layers suffice for the
+    unconditional uncut price comparison where the count by absolute errors
+    used seventeen. The cut case has explicit extra stop and denominator
+    terms. At all fixed separations, conditioning down five successive quarter
+    scales makes the exterior site test equivalent up to slack to a single
+    retained shell. A direct pressure-weighted moment keeps all noisy bits.
+    
+    The rational constant checks and compensator inequalities on 9801 inputs,
+    38025 high precision slope comparisons including saturation, and nested
+    scale arithmetic through 239999 were checked separately. These are controls
+    on the calculation. The held pressure lower tail and the retained signed
+    site bound are still open. This commit claims no Lean build or mass gap.
+
+ ...InteriorLayersAndTheCappedWilsonPrediction4D.md | 310 +++++++++++++++++++++
+ 1 file changed, 310 insertions(+)

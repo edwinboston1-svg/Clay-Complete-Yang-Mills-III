@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MixCenteredCurvatureRenormTower4D/MixCenteredCurvatureRenormTower4DForged1.lean:74:4: error: Application type mismatch: The argument
+  hφ_mean_bad
+has type
+  ∀ (m : ℕ) (x : Site4D (cube4 (N_lat m))), ymExpect4D G C.wilsonPlaq (β_lat m) (cube4 (N_lat m)) (φ_0pp m x) = 1
+but is expected to have type
+  ∀ (m : ℕ) (x : Site4D (cube4 (N_lat m))), ymExpect4D G C.wilsonPlaq (β_lat m) (cube4 (N_lat m)) (φ_0pp m x) = 0
+in the application
+  mcMixCenteredRenormTower_primary_expect_eq_zero C R_aux N_lat β_lat base φ_0pp hφ_cont hφ_mean_bad
+LEAN_RC=1

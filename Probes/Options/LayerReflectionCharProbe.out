@@ -1,0 +1,4 @@
+'Aperanton.Probes.LayerReflectionChar.k72a_iiii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.LayerReflectionChar.k72b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Probes.LayerReflectionChar.k72c' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

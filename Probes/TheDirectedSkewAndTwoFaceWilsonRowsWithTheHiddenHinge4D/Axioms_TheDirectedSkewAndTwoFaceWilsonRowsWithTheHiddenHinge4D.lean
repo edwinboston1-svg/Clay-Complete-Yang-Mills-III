@@ -1,0 +1,8 @@
+import Aperanton.TheDirectedSkewAndTwoFaceWilsonRowsWithTheHiddenHinge4D
+#print axioms Aperanton.WilsonHaarContraction4D.HingeRows.distinct
+#print axioms Aperanton.WilsonHaarContraction4D.HingeRows.cutoffs
+#print axioms Aperanton.WilsonHaarContraction4D.HingeRows.both_orders
+#print axioms Aperanton.WilsonHaarContraction4D.HingeRows.no_duplicate
+#print axioms Aperanton.WilsonHaarContraction4D.HingeRows.included
+#print axioms Aperanton.WilsonHaarContraction4D.HingeRows.exact_split
+#print axioms Aperanton.WilsonHaarContraction4D.HingeRows.corrected

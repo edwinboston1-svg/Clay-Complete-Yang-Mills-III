@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSourceCarryingCumulantAndCoarseBox4D/UVSourceCarryingCumulantAndCoarseBox4DForged1.lean:60:45: error: Application type mismatch: The argument
+  hl1_bad
+has type
+  η_l1 ≤ 1
+but is expected to have type
+  η_l1 ≤ 1 / 2
+in the application
+  coupledCoarseDensity_expect_and_cumulant4_transfer_le G hs aSeq β₀ β_eff c_rect Nc r r₀ hΦ_loc_cont hR_cont hE_cont
+    hz_pos hwrap_nn hl1_nn hl1_bad
+LEAN_RC=1

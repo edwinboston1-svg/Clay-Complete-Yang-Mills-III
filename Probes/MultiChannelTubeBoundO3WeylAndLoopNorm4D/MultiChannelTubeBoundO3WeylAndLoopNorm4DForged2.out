@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelTubeBoundO3WeylAndLoopNorm4D/MultiChannelTubeBoundO3WeylAndLoopNorm4DForged2.lean:53:71: error: Application type mismatch: The argument
+  hφ_bad
+has type
+  ∀ (m : ℕ),
+    ymExpect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq ((fun x => 2) m) (cube4 ((fun x => 4) m))
+        (φ_0pp m 0) =
+      0
+but is expected to have type
+  ∀ (m : ℕ) (x : Site4D (cube4 4)),
+    ymExpect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq 2 (cube4 4) (φ_0pp m x) = 0
+in the application
+  mcLoopCenteredRenormTower_expect_eq_zero su2IsCompactConnectedSimpleLieGroup.carrier
+    su2IsCompactConnectedSimpleLieGroup.carrier.rep (fun x => 4) (fun x => 2) base φ_0pp hφ_cont hφ_bad
+LEAN_RC=1

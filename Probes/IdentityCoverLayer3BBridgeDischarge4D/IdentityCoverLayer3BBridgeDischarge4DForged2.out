@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverLayer3BBridgeDischarge4D/IdentityCoverLayer3BBridgeDischarge4DForged2.lean:96:49: error: Application type mismatch: The argument
+  hplaq_bad
+has type
+  ∀ (u : G), F_sc.wilsonPlaq u ≤ L.carrier.wilsonPlaq u
+but is expected to have type
+  F_sc.wilsonPlaq = L.carrier.wilsonPlaq
+in the application
+  layer3B_bundle_of_identityCover_reduced L F_sc hplaq_bad
+LEAN_RC=1

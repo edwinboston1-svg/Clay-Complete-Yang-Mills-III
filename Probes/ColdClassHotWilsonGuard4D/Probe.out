@@ -1,0 +1,11 @@
+'Aperanton.ColdClassHotWilsonGuard4D.exists_threshold_wilsonTheory_notMem_of_coldAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdClassHotWilsonGuard4D.not_coldAt_of_unbounded_wilsonTheory_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdClassHotWilsonGuard4D.not_coldAt_of_forall_wilsonTheory_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'su2_univ_not_coldAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,6 @@
+'Aperanton.WilsonHaarContraction4D.SkewFrame.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewFrame.picked' depends on axioms: [propext, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewFrame.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewFrame.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewFrame.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewFrame.realization' depends on axioms: [propext, Classical.choice, Quot.sound]

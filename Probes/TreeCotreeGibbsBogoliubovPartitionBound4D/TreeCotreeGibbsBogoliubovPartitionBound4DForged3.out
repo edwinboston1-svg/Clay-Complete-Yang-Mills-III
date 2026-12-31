@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TreeCotreeGibbsBogoliubovPartitionBound4D/TreeCotreeGibbsBogoliubovPartitionBound4DForged3.lean:19:48: error: Application type mismatch: The argument
+  hz_weak
+has type
+  0 ≤ z_6β
+but is expected to have type
+  0 < z_6β
+in the application
+  cotree_vmf_six_beta_exact_cancellation P k_p n_cot hdeg hβ hu0 hu1 hz_weak
+LEAN_RC=1

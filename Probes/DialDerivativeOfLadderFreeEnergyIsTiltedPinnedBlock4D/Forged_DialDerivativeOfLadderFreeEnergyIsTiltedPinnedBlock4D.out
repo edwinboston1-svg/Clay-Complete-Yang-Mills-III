@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D/Forged_DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.lean:37:2: error: Type mismatch
+  htrue
+has type
+  HasDerivAt (fun τ => Real.log (dialledCoarseWeight s aSeq β Nc r φ τ V))
+    (tiltedPinnedBlock s aSeq β Nc r (fun U => Real.exp (t * φ U)) φ V) t
+but is expected to have type
+  HasDerivAt (fun τ => Real.log (dialledCoarseWeight s aSeq β Nc r φ τ V)) (pinnedBlock s aSeq β Nc r φ V) t
+LEAN_RC=1

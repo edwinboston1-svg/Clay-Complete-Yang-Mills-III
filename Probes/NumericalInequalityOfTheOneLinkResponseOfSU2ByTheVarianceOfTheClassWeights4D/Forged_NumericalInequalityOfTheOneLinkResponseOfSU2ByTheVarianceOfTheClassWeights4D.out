@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D/Forged_NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D.lean:25:2: error: Type mismatch
+  ct_ge ht0 ht1 ha0 hb hab
+has type
+  t * (a * b ^ 3) ≤ (1 - t) * a ^ 2 + t * (a * (a - 3 / 2 * b * (a ^ 2 - b ^ 2)))
+but is expected to have type
+  2 * t * (a * b ^ 3) ≤ (1 - t) * a ^ 2 + t * (a * (a - 3 / 2 * b * (a ^ 2 - b ^ 2)))
+LEAN_RC=1

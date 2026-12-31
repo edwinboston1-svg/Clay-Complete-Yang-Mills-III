@@ -1,0 +1,237 @@
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.pairWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.pairVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.sum_pick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.response_of_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.integrable_mul_legs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.two_mul_responseSum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.abs_responseSum_mixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.measurePreserving_nearLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.integral_comp_of_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.centredOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.centredOn_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.centredOn_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.integral_centredOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.abs_integral_le_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.abs_centredOn_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.measurable_centredOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.centredOn_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rotMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.conj_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.frobNorm_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.norm_conj_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.co_eq_frobInner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.exp_conj_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.linkLog_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.co_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.eq_zero_of_rotMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.integral_mul_co_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.response_of_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rotLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rotLin_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rho_mul_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rho_inv_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rotLin_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rotLin_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rotField' depends on axioms: [propext]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rotField_apply' depends on axioms: [propext]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rho_rotField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.turnDir_pointOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.turnLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.turnDir_sum_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rotLin_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.turnDir_expMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.expMove_pointOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.rightDer_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.unitTurn_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.form_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.form_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.measurePreserving_rotField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.mem_nearOn_rotField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.setsNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.preimage_setsNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.TurnsWith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.RotFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.unitTurn_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.turnsWith_of_lifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.sum_co_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.sum_pairs_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.selfPot_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.setsLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.measurable_legs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.measurable_selfPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.measurableSet_setsNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.abs_leg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.isProbabilityMeasure_setsLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.measurePreserving_setsLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.setsLaw_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.response_sets_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.response_sets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.responseSum_sets_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.selfForm_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.oneLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.measurable_leg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.measurable_selfForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.abs_one_leg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.isProbabilityMeasure_oneLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.measurePreserving_oneLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.oneLaw_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.response_one_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.response_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryFunctionOfASetOfLinksThatConstantRotationsKeepHasAResponse4D.responseSum_one_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

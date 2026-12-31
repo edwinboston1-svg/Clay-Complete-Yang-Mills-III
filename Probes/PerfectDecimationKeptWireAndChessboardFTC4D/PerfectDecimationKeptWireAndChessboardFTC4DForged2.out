@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PerfectDecimationKeptWireAndChessboardFTC4D/PerfectDecimationKeptWireAndChessboardFTC4DForged2.lean:16:28: error: Application type mismatch: The argument
+  hE_weak
+has type
+  ∀ (μ : Fin 4), 1 ≤ N μ
+but is expected to have type
+  ∀ (μ : Fin 4), Even (N μ)
+in the application
+  isCover_shift_same_iff h2 hE_weak
+LEAN_RC=1

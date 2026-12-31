@@ -1,0 +1,7 @@
+import Aperanton.ContinuityOfTheDefectInTheCouplingAndBarHitting
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ContinuityOfTheDefectInTheCouplingAndBarHitting.partition_continuous
+#print axioms Aperanton.ContinuityOfTheDefectInTheCouplingAndBarHitting.defect_continuous
+#print axioms Aperanton.ContinuityOfTheDefectInTheCouplingAndBarHitting.defect_meets_bar

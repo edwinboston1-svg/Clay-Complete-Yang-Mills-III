@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulRescaledCubeField4D/FaithfulRescaledCubeField4DForged3.lean:53:2: error: Type mismatch
+  rfl
+has type
+  ?m.54 = ?m.54
+but is expected to have type
+  FaithfulRescaledCubeField4D.faithfulRescaledCubeFam F N_lat a_lat β_lat Z_lat m =
+    latS F.wilsonPlaq (β_lat m) (cube4 (N_lat m)) (a_lat (m + 1))
+      (FaithfulRescaledCubeField4D.faithfulRescaledCubeField F (Z_lat m) (β_lat m) (cube4 (N_lat m)))
+LEAN_RC=1

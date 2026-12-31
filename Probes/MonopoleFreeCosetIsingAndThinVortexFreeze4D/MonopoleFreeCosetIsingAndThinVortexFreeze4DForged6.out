@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MonopoleFreeCosetIsingAndThinVortexFreeze4D/MonopoleFreeCosetIsingAndThinVortexFreeze4DForged6.lean:24:50: error: Application type mismatch: The argument
+  hodd_bent
+has type
+  ∑ ty, ζ (site4DOf ty.1 ty.2 x₂ x₃, ⟨(0, 1), ⋯⟩) = 0
+but is expected to have type
+  ∑ ty, ζ (site4DOf ty.1 ty.2 x₂ x₃, ⟨(0, 1), ⋯⟩) = 1
+in the application
+  exists_frustrated_plaquette_on_twoTorus x₂ x₃ ζ hodd_bent
+LEAN_RC=1

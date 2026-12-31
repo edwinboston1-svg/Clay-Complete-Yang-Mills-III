@@ -1,0 +1,4 @@
+import Aperanton.SimultaneousFourLinkPredictionsForSixAndEightStepWilsonContacts4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindOct.book_good
+#print axioms Aperanton.WilsonHaarContraction4D.WindOct.degrees
+#print axioms Aperanton.WilsonHaarContraction4D.WindOct.cost

@@ -1,0 +1,133 @@
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.char_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.char_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.sum_entry_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.Idx' does not depend on any axioms
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.rot' depends on axioms: [propext, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.prod_char_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.sum_entries_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.integrable_of_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.continuous_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.twoCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.sum_sq_integral_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.norm_integral_four_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.parity_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.two_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.edge₁' does not depend on any axioms
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.edge₂' depends on axioms: [propext, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.edge₃' depends on axioms: [propext, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.edge₄' does not depend on any axioms
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.holonomy_edges' depends on axioms: [propext, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.corner₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.corner₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.corner₁_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.corner₁_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.corner₂_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.corner₂_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.glue_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.glue_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.oddFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.oddSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.char_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.char_corner₁' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.char_corner₂' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.continuous_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.continuous_corner₁' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.continuous_corner₂' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.continuous_oddFirst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.continuous_oddSecond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.integral_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.measurePreserving_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.measurePreserving_glue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.continuous_glue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.continuous_quotient_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.siteTraces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.siteIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.continuous_siteTraces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.integral_twoCopies_corners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.siteIntegral_eq_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.siteIntegral_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.siteIntegral_re_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.norm_integral_prod_char_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.norm_sum_integral_prod_char_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.spinSiteIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.siteIntegral_spinRep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.integral_prod_spinRep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.spinSiteIntegral_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.sq_integral_prod_spinChar_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TracesAroundPlaquettesAndTheirSites4D.sq_sum_integral_prod_spinChar_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

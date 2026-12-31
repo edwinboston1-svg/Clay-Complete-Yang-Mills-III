@@ -127,6 +127,8 @@ set_option autoImplicit false
 
 namespace Aperanton.OutrightZeroPremiseKinds12356AndHypercubicSectorTower4D
 
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
+
 open Filter Set Topology MeasureTheory Matrix Finset
 open scoped InnerProductSpace ComplexConjugate
 open Aperanton Aperanton.ClayYangMillsDefs Aperanton.ClayMillenniumSpec4D
@@ -557,7 +559,7 @@ theorem pempty_higher_refutes_toBasis_clause25_on_su2
             plaqStressTensorField su2GaugeCarrier.wilsonPlaq μ ν 0 U_flat := by
           unfold plaqStressTensorField cubePlanePlaqAvg curvBilinear
           simp_rw [hcorn]
-        dsimp only [latticeChannelObs4D]
+        dsimp only [latticeChannelObs4D, plaqStressTensorFieldCov]
         rw [hs_eq, hφ_loc U_far U_flat hU_near]
     | curvQuad i j k l =>
         simp only [latticeChannelObs4D, hφ_loc U_far U_flat hU_near]

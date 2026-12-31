@@ -1,0 +1,8 @@
+the set 1220wt44: the root build of 2026-12-20 02:45:02 at HEAD 60e4080e26 plus the module and its root line
+CB_RC=0
+37105:✔ [10939/10940] Built Aperanton (17s)
+37106:Build completed successfully (10940 jobs).
+error lines in the build: 0
+root 1647, TheCentredFourierMultiplierGainsTheParentDifference4D: 37104:✔ [10938/10940] Built Aperanton.TheCentredFourierMultiplierGainsTheParentDifference4D (17s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 8 questions, 8 answers, 8 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

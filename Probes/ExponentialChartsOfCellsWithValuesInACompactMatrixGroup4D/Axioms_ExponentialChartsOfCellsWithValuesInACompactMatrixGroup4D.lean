@@ -1,0 +1,33 @@
+import Aperanton.ExponentialChartsOfCellsWithValuesInACompactMatrixGroup4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ExponentialChartsOfCells4D.measurable_exp_neg
+#print axioms Aperanton.ExponentialChartsOfCells4D.copy
+#print axioms Aperanton.ExponentialChartsOfCells4D.image
+#print axioms Aperanton.ExponentialChartsOfCells4D.density
+#print axioms Aperanton.ExponentialChartsOfCells4D.product
+#print axioms Aperanton.ExponentialChartsOfCells4D.measurableEmbedding_const
+#print axioms Aperanton.ExponentialChartsOfCells4D.expAt
+#print axioms Aperanton.ExponentialChartsOfCells4D.continuous_expAt
+#print axioms Aperanton.ExponentialChartsOfCells4D.expBox
+#print axioms Aperanton.ExponentialChartsOfCells4D.SmallSide
+#print axioms Aperanton.ExponentialChartsOfCells4D.box_eq_pi
+#print axioms Aperanton.ExponentialChartsOfCells4D.isCompact_box
+#print axioms Aperanton.ExponentialChartsOfCells4D.measurableSet_expBox
+#print axioms Aperanton.ExponentialChartsOfCells4D.norm_lt_of_mem_box
+#print axioms Aperanton.ExponentialChartsOfCells4D.expDensity
+#print axioms Aperanton.ExponentialChartsOfCells4D.continuous_expDensity
+#print axioms Aperanton.ExponentialChartsOfCells4D.jacEucl_pos
+#print axioms Aperanton.ExponentialChartsOfCells4D.expDensity_pos
+#print axioms Aperanton.ExponentialChartsOfCells4D.restrict_expBall
+#print axioms Aperanton.ExponentialChartsOfCells4D.restrict_expBox
+#print axioms Aperanton.ExponentialChartsOfCells4D.expChart
+#print axioms Aperanton.ExponentialChartsOfCells4D.continuousOn_expChart_v
+#print axioms Aperanton.ExponentialChartsOfCells4D.expBoxAt
+#print axioms Aperanton.ExponentialChartsOfCells4D.mem_expBoxAt
+#print axioms Aperanton.ExponentialChartsOfCells4D.expChartAt
+#print axioms Aperanton.ExponentialChartsOfCells4D.measurableSet_mem_expBoxAt
+#print axioms Aperanton.ExponentialChartsOfCells4D.cleanBy
+#print axioms Aperanton.ExponentialChartsOfCells4D.cleanAt_cleanBy
+#print axioms Aperanton.ExponentialChartsOfCells4D.readOff_cleanBy

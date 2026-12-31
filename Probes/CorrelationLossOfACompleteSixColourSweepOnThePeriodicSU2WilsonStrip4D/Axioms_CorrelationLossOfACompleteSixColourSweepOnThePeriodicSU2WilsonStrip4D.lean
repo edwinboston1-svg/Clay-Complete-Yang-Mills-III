@@ -1,0 +1,11 @@
+import Aperanton.CorrelationLossOfACompleteSixColourSweepOnThePeriodicSU2WilsonStrip4D
+
+#print axioms Aperanton.WilsonSweepContraction.pass_le
+#print axioms Aperanton.WilsonSweepContraction.total_le
+#print axioms Aperanton.WilsonSweepContraction.drop_swap
+#print axioms Aperanton.WilsonSweepContraction.colours_length
+#print axioms Aperanton.WilsonSweepContraction.colours_cover
+#print axioms Aperanton.WilsonSweepContraction.colours_valid
+#print axioms Aperanton.WilsonSweepContraction.sweep_variance
+#print axioms Aperanton.WilsonSweepContraction.sweep_contraction
+#print axioms Aperanton.WilsonSweepContraction.periodic_sweep_contraction

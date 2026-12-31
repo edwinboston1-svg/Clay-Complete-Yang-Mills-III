@@ -1,0 +1,8 @@
+the set 1220w12: the root build of 2026-12-20 08:11:20 at HEAD 9ef32a5d0e plus the module and its root line
+CB_RC=0
+37105:✔ [10982/10983] Built Aperanton (19s)
+37106:Build completed successfully (10983 jobs).
+error lines in the build: 0
+root 1690, LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D: 37104:✔ [10981/10983] Built Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D (32s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 120 questions, 120 answers, 120 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

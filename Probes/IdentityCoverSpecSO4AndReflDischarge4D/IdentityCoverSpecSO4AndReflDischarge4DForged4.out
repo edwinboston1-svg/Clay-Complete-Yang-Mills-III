@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverSpecSO4AndReflDischarge4D/IdentityCoverSpecSO4AndReflDischarge4DForged4.lean:167:26: error: Application type mismatch: The argument
+  hv_w_bad
+has type
+  0 ≤ v_w
+but is expected to have type
+  0 < v_w
+in the application
+  identityCover_weyl_excited_of_reflPair_diff_pos L F_sc F_faith hplaq hℓ M₁ β_cross δβ β_sc K ν₀ hν₀ hβ_eq base_renorm
+    p_uv hZ_curv_symm hMix_symm θ_sign hR_w ht_w hv_w_bad
+LEAN_RC=1

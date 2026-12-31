@@ -1,0 +1,25 @@
+'Aperanton.EndTheoremOfSU2FromTheSignedTestAndNoStallAlongTheOrbitsOfTheTwoLoopStep4D.PremisesAlongSchedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromTheSignedTestAndNoStallAlongTheOrbitsOfTheTwoLoopStep4D.PremisesAlongSchedule.complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromTheSignedTestAndNoStallAlongTheOrbitsOfTheTwoLoopStep4D.PremisesAlongOrbits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromTheSignedTestAndNoStallAlongTheOrbitsOfTheTwoLoopStep4D.su2_complete_of_step_and_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromTheSignedTestAndNoStallAlongTheOrbitsOfTheTwoLoopStep4D.su2_complete_of_crossing_and_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromTheSignedTestAndNoStallAlongTheOrbitsOfTheTwoLoopStep4D.su2_complete_of_advances_and_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromTheSignedTestAndNoStallAlongTheOrbitsOfTheTwoLoopStep4D.su2_complete_of_advances_and_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromTheSignedTestAndNoStallAlongTheOrbitsOfTheTwoLoopStep4D.su2_complete_of_advances_and_dyadic_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

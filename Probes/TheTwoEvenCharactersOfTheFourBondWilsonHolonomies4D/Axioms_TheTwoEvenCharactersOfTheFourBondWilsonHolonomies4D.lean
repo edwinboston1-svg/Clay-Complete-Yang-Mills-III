@@ -1,0 +1,4 @@
+import Aperanton.TheTwoEvenCharactersOfTheFourBondWilsonHolonomies4D
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.conditional_even
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.adjoint_variance
+#print axioms Aperanton.WilsonHaarContraction4D.RepeatedRows.distinct_adjoint

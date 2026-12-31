@@ -1,0 +1,11 @@
+the set 1219w: the root build of 2026-12-19 05:35:40 at HEAD a22e9d3ca4 plus the modules and their root lines
+CB_RC=0
+37106:✔ [10800/10801] Built Aperanton (25s)
+37107:Build completed successfully (10801 jobs).
+error lines in the build: 0
+root 1507, SU2DecimatedInterval: 35214:✔ [9918/10801] Built Aperanton.SU2DecimatedInterval (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1508, SU2Interval2413: 35460:✔ [9928/10801] Built Aperanton.SU2Interval2413 (17s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 2 questions, 2 answers, 2 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

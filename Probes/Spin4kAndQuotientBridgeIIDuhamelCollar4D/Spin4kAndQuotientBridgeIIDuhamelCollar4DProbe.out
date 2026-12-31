@@ -1,0 +1,22 @@
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4DProbe.k1_spin8_pure_bridgeII_collapse_and_collar_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4DProbe.k2_su2_duhamelBridgePlaq_collarZero_and_singlePlaqVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4DProbe.k3_forged1_countermodel_su2_so3_sheetWeight_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4DProbe.k4_forged2_countermodel_radius_zero_edge_outside_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4DProbe.k5_forged3_countermodel_su2_so3_shift_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4DProbe.k6_forged4_countermodel_spin8_couplingRatio_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4DProbe.k7_su2_constField_mem_shiftedSpanningCutSet_with_uniform_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

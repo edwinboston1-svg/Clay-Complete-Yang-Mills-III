@@ -1,0 +1,6 @@
+import Aperanton.LogSlopeCouplingWindowUnboundedCold4D
+
+#print axioms Aperanton.LogSlopeCouplingWindowUnboundedCold4D.unboundedCold_of_log_slope
+#print axioms Aperanton.LogSlopeCouplingWindowUnboundedCold4D.unboundedCold_of_compact_bounded_log_slopes
+
+-- DECLARATIONS LISTED 2

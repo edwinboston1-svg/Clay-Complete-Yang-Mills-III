@@ -1,0 +1,9 @@
+import Aperanton.ConditionalCorrelationContractionOnWholeLayersOfTheSU2WilsonStrip4D
+
+#print axioms Aperanton.WilsonLayerContraction.centred_cut
+#print axioms Aperanton.WilsonLayerContraction.positive_time
+#print axioms Aperanton.WilsonLayerContraction.layer_contraction
+#print axioms Aperanton.WilsonLayerContraction.layer_variance
+#print axioms Aperanton.WilsonLayerContraction.layer_correlation_sq
+#print axioms Aperanton.WilsonLayerContraction.wilson_contraction
+#print axioms Aperanton.WilsonLayerContraction.averaged_variance

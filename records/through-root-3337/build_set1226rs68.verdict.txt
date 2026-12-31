@@ -1,0 +1,8 @@
+WidthOfPositivePeaksOfTheSignedWilsonCurvature4D. start 2026-12-26 15:28:40 at 570c220491
+CB_RC=0 (lake build Aperanton.WidthOfPositivePeaksOfTheSignedWilsonCurvature4D)
+✔ [10663/10663] Built Aperanton.WidthOfPositivePeaksOfTheSignedWilsonCurvature4D (30s)
+Build completed successfully (10663 jobs).
+2814 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs68.out)
+Axiom probe LEAN_RC=0. 23 answers. 23 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch when the positive-curvature square has the opposite sign.
+SHA256 a195c94edc1f65bbeb0a0b73143fe83c6c9ae3d5ad04125817397afa0be30eec

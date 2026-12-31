@@ -1,0 +1,5 @@
+'Aperanton.DisjointAnnulusJointWeibullMGF4DProbe.probe_K1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DisjointAnnulusJointWeibullMGF4DProbe.probe_K2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DisjointAnnulusJointWeibullMGF4DProbe.probe_K3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DisjointAnnulusJointWeibullMGF4DProbe.probe_K4' depends on axioms: [propext, Quot.sound]
+LEAN_RC=0

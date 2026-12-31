@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PeriodicTwistFluxColdAndSUNFrustratedBarrier4D/PeriodicTwistFluxColdAndSUNFrustratedBarrier4DForged1.lean:32:54: error: Application type mismatch: The argument
+  hD
+has type
+  fluxSum SU2Group (charPlaq SU2Group su2FundRep) β (boxHalf4D L) su2Twist ≤ 1 / 324
+but is expected to have type
+  fluxSum SU2Group (charPlaq SU2Group su2FundRep) β (boxHalf4D L) su2Twist ≤ 1 / 325
+in the application
+  su2_cold80_of_neutralCold160_and_fluxSum325 hβ L hB hD
+LEAN_RC=1

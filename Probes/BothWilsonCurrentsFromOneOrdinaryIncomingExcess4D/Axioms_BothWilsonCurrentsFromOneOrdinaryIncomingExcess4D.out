@@ -1,0 +1,52 @@
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.undo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.restore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.child' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.child_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.child_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.child_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.payment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.both_scores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.incoming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.oneSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.dominates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.terminal_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.ordinary_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.terminal_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.terminal_belt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BothWilsonCurrentsFromOneOrdinaryIncomingExcess4D.one_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

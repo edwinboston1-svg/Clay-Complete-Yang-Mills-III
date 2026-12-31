@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubExpMGFCoverCorrelatorScheduleWeld4D/SubExpMGFCoverCorrelatorScheduleWeld4DForged3.lean:134:58: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (m : ℕ), 0 ≤ twoLoopBetaSchedule G L β_cross δβ m
+but is expected to have type
+  ∀ (m : ℕ), 0 < twoLoopBetaSchedule G L ?m.587 ?m.588 m
+in the application
+  layer3B_multichannel_subseq_along_schedule L F_faith hℓ hbad
+LEAN_RC=1

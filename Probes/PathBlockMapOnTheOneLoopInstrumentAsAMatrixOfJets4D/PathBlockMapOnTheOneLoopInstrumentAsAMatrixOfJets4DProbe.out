@@ -1,0 +1,5 @@
+'Aperanton.PathBlockMapProbe.ka1' depends on axioms: [propext]
+'Aperanton.PathBlockMapProbe.ka2' depends on axioms: [propext]
+'Aperanton.PathBlockMapProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathBlockMapProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

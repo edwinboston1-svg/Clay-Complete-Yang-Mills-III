@@ -1,0 +1,152 @@
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.norm_sub_mul_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.norm_sub_le_offOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.offOne_inv_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.offOne_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.cell_eq_plaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.pt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.along_pt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.shift_pt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.wire' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.wire_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.seg' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.seg_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.norm_rung_succ_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.norm_ladder_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.mix' does not depend on any axioms
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.mix_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.mix_apply_self' depends on axioms: [propext]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.update_mix_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.mix_four' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.comb' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.comb_succ' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.comb_congr' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.strip_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.norm_loop_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.offOne_loop_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.price_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.planePrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.planePrice_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.planePrice_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.card_above_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.sq_loop_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.num' does not depend on any axioms
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.num_lt' does not depend on any axioms
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.num_injective' depends on axioms: [Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.num_update' depends on axioms: [Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.num_mix' depends on axioms: [Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.sum_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.sum_mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.sum_sweep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.inside_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.sum_strip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.sum_strips_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.sum_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.innerLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.innerPlaqs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.rel' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.rel_pt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.pt_num_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.sum_innerLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.sum_innerPlaqs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.exists_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.exists_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.quatHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.twoSided_quatHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.sq_offOne_quatHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FramesOfAnyFieldInACubeAtTheCostOfItsPlaquettesTimesTheSquareOfTheSide4D.su2_exists_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

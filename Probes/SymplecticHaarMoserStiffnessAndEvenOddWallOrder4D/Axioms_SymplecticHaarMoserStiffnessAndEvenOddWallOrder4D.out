@@ -1,0 +1,19 @@
+'Aperanton.SymplecticHaarMoserStiffnessAndEvenOddWallOrder4D.measurePreserving_rightShear_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymplecticHaarMoserStiffnessAndEvenOddWallOrder4D.measurePreserving_su2SymplecticMoserFlow4_and_gauge_equivariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymplecticHaarMoserStiffnessAndEvenOddWallOrder4D.measurePreserving_gibbs_reparam_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymplecticHaarMoserStiffnessAndEvenOddWallOrder4D.moser_stiffness_identity_and_opt_eta_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymplecticHaarMoserStiffnessAndEvenOddWallOrder4D.su2_bch_dipole_moser_notch_eq_one_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymplecticHaarMoserStiffnessAndEvenOddWallOrder4D.even_odd_wall_order_iff_and_wilson_plaq_discharge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

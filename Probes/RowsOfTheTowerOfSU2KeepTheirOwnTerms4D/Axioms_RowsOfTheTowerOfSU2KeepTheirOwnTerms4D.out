@@ -1,0 +1,230 @@
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.actCellPlaqWord_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.actCellClosedLoopPoly_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.properCount_act' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.mem_expandPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.mem_expandLoop_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.sum_map_images' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.sum_map_expandPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.sum_map_expandLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.turn_neg' depends on axioms: [Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.turn_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.turnStep' depends on axioms: [Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.netLoopDisp_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.stepLinkElem_flip' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.turnSite' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.turnSite_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.turnLinks' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.stepLinkElem_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.pathHolonomy_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.trace_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.monomial_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.turnPoint' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.loopFn_turnPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.loopOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.loopOrbit_act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.sum_loopFn_turnPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.SumOfMultiples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.SumOfMultiples.of_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.SumOfMultiples.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.SumOfMultiples.le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.SumOfMultiples.mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.SumOfMultiples.exists_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.entryFns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.OwnSumNotCancelled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.loop_row_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.ownSumNotCancelled_of_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.OwnSumNotCancelled.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.char_im_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.pathHolonomy_one' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.abs_trace_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.loopFn_le_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.ownSumNotCancelled_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.tetPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.plaqLoops' does not depend on any axioms
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.netLoopDisp_plaq' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.char_commutator_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.tetTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.char_tetTurn_plaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.turnLinks_tet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.plaqLoops_image_at_tet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.plaqLoops_orbit_at_tet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.ownSumNotCancelled_of_plaqLoops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.properCount_famWord' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.famLoop_eq_plaqLoops' depends on axioms: [propext]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.lapLoops_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.properCount_eq_of_plaqLoops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.famLoop_ownSumNotCancelled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.plaqLoops_not_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.famLoop_not_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.word_eq_of_properCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.word_row_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.properPart' does not depend on any axioms
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.length_properPart' depends on axioms: [propext]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.properCount_eq_length' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.centredSubs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.centredSubs_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.tunedPlaqSubValid_centredSubs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.sum_abs_centredSubs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.prod_eq_properPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.centredSubs_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.singlePlaqObs_of_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.wordFn_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.centred_word_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.lapCoefficient_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.lapCoefficient_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.abs_lapCoefficient_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.wordOrder_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.loopOrder_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.sum_abs_wordRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.sum_abs_loopRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.KeepsOwnTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.tower_words_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.tower_loops_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.keepsOwnTerms_of_subtractions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.centredRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.centredRows_loopSub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.centredRows_loopSub_of_not' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.sum_abs_centredRows_loopSub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.centredRows_polyBounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.keepsOwnTerms_centredRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.keepsOwnTerms_of_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowsOfTheTowerOfSU2KeepTheirOwnTerms4D.wired_row_refused' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

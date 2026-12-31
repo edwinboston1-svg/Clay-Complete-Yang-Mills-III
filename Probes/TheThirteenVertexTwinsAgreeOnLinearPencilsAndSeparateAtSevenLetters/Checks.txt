@@ -1,0 +1,34 @@
+Lean 4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+5 new modules compiled from source into a separate build directory.
+The Lean CLI used the options from LEAN/aperanton/lakefile.toml.
+Each module completed with exit code zero and no diagnostics.
+The two new root imports also elaborated together in one file.
+The pre-existing aggregate was outside this build.
+
+43 matching probe answers, including 10 without axioms.
+All dependencies fall within propext, Classical.choice and Quot.sound.
+
+Negative control compiled separately as WrongLength.lean
+
+import Aperanton.TheThirteenVertexTwinsAgreeOnLinearPencilsAndSeparateAtSevenLetters
+open ThirteenVertexTwins
+theorem forged_first_difference_at_six :
+    IsLeast {n | ∃ w : List Letter, w.length = n ∧
+      orderedTrace firstFaces w ≠ orderedTrace secondFaces w} 6 :=
+  firstDifferenceAtSeven
+
+WrongLength.lean:6:2: error: Type mismatch
+  firstDifferenceAtSeven
+has type
+  IsLeast {n | ∃ w, w.length = n ∧ orderedTrace firstFaces w ≠ orderedTrace secondFaces w} 7
+but is expected to have type
+  IsLeast {n | ∃ w, w.length = n ∧ orderedTrace firstFaces w ≠ orderedTrace secondFaces w} 6
+LEAN_RC=1
+
+Checked modules in dependency order
+
+TwoThirteenVertexTriangulationsFirstDifferAtSevenLetters
+AllLinearPencilsOfTheThirteenVertexTwinsHaveEqualDeterminants
+ArbitraryAttachmentsToTheSixCoreVerticesPreservePencilEquality
+EveryCommonIntertwinerOfTheThirteenVertexTwinsVanishes
+TheThirteenVertexTwinsAgreeOnLinearPencilsAndSeparateAtSevenLetters

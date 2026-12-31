@@ -1,0 +1,7 @@
+the set 1222st: built with 6 other module(s) by one lake build on 2026-12-28, landed at HEAD 587f5de4c7 (build_vf_1228_0647.out); the root file is not rebuilt
+CB_RC=0 (lake build Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D Aperanton.TheExchangeOfTwoNearPairsAtTheCoarseSitesOfAWindowOfABlockStep4D Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D Aperanton.LiftsThroughATowerOfFramedBlockStepsWhoseInnerStepsCarryNoNoise4D Aperanton.TheLinearFormOfAFramedBlockStepIsCoerciveWithANumberFreeOfTheSide4D Aperanton.TheScaleInvariantNormOfAFramedBlockStepIsBelowItsLinearForm4D Aperanton.TheValueOfAWordThroughManyCellsIsASumOverTilesOnOneAndTwoCells4D)
+18196:✔ [10594/10602] Built Aperanton.RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D (41s)
+18203:Build completed successfully (10621 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the root file of HEAD with the lines of all 7 built module(s) (3137 import lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.vf_1228_0647.out); roots of HEAD left out because they have no compiled file here: 0: 
+RealLinkFieldsOnACubeHaveAPotentialAtTheCostOfTheirCurls4D: probe LEAN_RC=0, 16 questions, 16 answers, 16 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

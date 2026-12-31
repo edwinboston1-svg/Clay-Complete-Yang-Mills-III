@@ -1,0 +1,46 @@
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.nonlinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.insert_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.nonlinear_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.excess_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.scalar_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.likelihood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.current_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.add_current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.evidence_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.likelihood_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalSignedEvidenceInTheNormalizedWilsonChild4D.ordinary_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

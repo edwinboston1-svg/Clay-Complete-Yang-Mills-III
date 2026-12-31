@@ -1,0 +1,8 @@
+root 1090, LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D: the root build of 2026-12-10 15:34:29 at HEAD eaf92d0883 plus the module and its root line
+CB_RC=0
+37140:✔ [10381/10383] Built Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D (17s)
+37141:✔ [10382/10383] Built Aperanton (16s)
+37142:Build completed successfully (10383 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 14 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

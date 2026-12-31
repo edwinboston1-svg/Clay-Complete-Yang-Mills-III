@@ -1,0 +1,8 @@
+the set 1214fo: the root build of 2026-12-17 03:59:02 at HEAD 5133b9dd6c plus the modules and their root lines
+CB_RC=0
+37105:✔ [10746/10747] Built Aperanton (22s)
+37106:Build completed successfully (10747 jobs).
+error lines in the build: 0
+root 1454, SquaresOfThePathBlockMapAndTheCutOffPartOfTheBlockedLattice4D: 37104:✔ [10745/10747] Built Aperanton.SquaresOfThePathBlockMapAndTheCutOffPartOfTheBlockedLattice4D (84s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 18 questions, 18 answers, 18 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

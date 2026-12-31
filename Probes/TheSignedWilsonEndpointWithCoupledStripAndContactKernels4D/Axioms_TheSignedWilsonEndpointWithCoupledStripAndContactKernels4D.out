@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.WilsonBlockLedger.masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WilsonBlockLedger.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.WilsonBlockLedger.signed_image' depends on axioms: [propext, Classical.choice, Quot.sound]

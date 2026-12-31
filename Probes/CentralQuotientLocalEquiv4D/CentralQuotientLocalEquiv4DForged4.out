@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CentralQuotientLocalEquiv4D/CentralQuotientLocalEquiv4DForged4.lean:42:6: error: Type mismatch
+  rfl
+has type
+  ?m.249 = ?m.249
+but is expected to have type
+  1 ≠ 1
+LEAN_RC=1

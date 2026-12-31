@@ -1,0 +1,19 @@
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.wickEdgeProdKernelN_o4Invariant_and_contDiffAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.sixBySix_fourCycle_trace_perturb_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.smallField_midpoint_propagator_and_beta_rate_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.centralDiff24Face_vs_oneSided_symbol_parity_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.spanningCutSetFiniteModeO4Midpoint_of_smallFieldWick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSmallFieldMidpointO4Discharge4D.hmid_faithfulTwoLoop_twoLoop_and_lastCold_of_smallFieldWick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

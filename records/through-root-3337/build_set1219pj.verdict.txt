@@ -1,0 +1,8 @@
+the set 1219pj: the root build of 2026-12-19 11:15:37 at HEAD f1b4d81ec6 plus the modules and their root lines
+CB_RC=0
+37105:✔ [10806/10807] Built Aperanton (19s)
+37106:Build completed successfully (10807 jobs).
+error lines in the build: 0
+root 1514, PathBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D: 37072:✔ [10282/10807] Built Aperanton.PathBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

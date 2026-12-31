@@ -1,0 +1,8 @@
+the set 1220sca: the root build of 2026-12-20 16:25:57 -05:00 at HEAD c0dac66143 plus the module and its root line
+CB_RC=0
+✔ [11094/11095] Built Aperanton (24s)
+Build completed successfully (11095 jobs).
+error lines in the build: 0
+root 1802, OneIntegratedWilsonCutComparisonControlsTheRetainedTrace4D: ✔ [10315/10315] Built Aperanton.OneIntegratedWilsonCutComparisonControlsTheRetainedTrace4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 14 questions, 14 answers, 14 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,9 @@
+'Aperanton.ColdSeedSchedule4DProbe.ss1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdSeedSchedule4DProbe.ss2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdSeedSchedule4DProbe.ss3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdSeedSchedule4DProbe.ss4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdSeedSchedule4DProbe.ss5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdSeedSchedule4DProbe.ss6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdSeedSchedule4DProbe.k_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdSeedSchedule4DProbe.g_3_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

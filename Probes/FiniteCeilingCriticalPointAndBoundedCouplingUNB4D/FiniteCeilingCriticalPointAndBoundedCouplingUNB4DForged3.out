@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FiniteCeilingCriticalPointAndBoundedCouplingUNB4D/FiniteCeilingCriticalPointAndBoundedCouplingUNB4DForged3.lean:46:44: error: Application type mismatch: The argument
+  hslope_bad
+has type
+  ∀ (k : ℕ) (β : ℝ),
+    lastColdOf G L (2 ^ k * M) ≤ β →
+      swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 80 →
+        defectSlope L.carrier.wilsonPlaq β (2 ^ k * M) ≤ F_env β * (↑k + 1)
+but is expected to have type
+  ∀ (k : ℕ) (β : ℝ),
+    lastColdOf G L (2 ^ k * M) ≤ β →
+      swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 75 →
+        defectSlope L.carrier.wilsonPlaq β (2 ^ k * M) ≤ F_env β * (↑k + 1)
+in the application
+  unboundedCold_of_continuous_envelope_linear_slopes G L hM hF hslope_bad
+LEAN_RC=1

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Layer0/ExceptionalCompactLieGroups4D/Forged4.lean:44:55: error: Type mismatch
+  rfl
+has type
+  ?m.414 = ?m.414
+but is expected to have type
+  N x✝ = 2 * n x✝
+LEAN_RC=1

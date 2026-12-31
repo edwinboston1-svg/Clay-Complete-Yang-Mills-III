@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BallConditionalMeanOntoLadderPyramidByBoxTransport4D/Forged_BallConditionalMeanOntoLadderPyramidByBoxTransport4D.lean:13:2: error: Type mismatch
+  torusCoordDist_le_two_mul_half_add_one u v
+has type
+  torusCoordDist (2 * M) u v ≤ 2 * torusCoordDist M ↑(u.val / 2) ↑(v.val / 2) + 1
+but is expected to have type
+  torusCoordDist (2 * M) u v ≤ 2 * torusCoordDist M ↑(u.val / 2) ↑(v.val / 2)
+LEAN_RC=1

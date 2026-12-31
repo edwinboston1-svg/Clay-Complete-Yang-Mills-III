@@ -1,0 +1,8 @@
+CancellationOfTheFullSusceptibilityBeforeTheWilsonDerivative4D. start 2026-12-26 06:30:25 at be3e25edda
+CB_RC=0 (lake build Aperanton.CancellationOfTheFullSusceptibilityBeforeTheWilsonDerivative4D)
+✔ [10572/10572] Built Aperanton.CancellationOfTheFullSusceptibilityBeforeTheWilsonDerivative4D (34s)
+Build completed successfully (10572 jobs).
+2772 registered imports within combined check of 2772. LEAN_RC=0 (rootcheck.set1226rs55.out)
+Axiom probe LEAN_RC=0. 15 answers. 15 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs55.fg.lean in combined control file.
+SHA256 773462bd867100601bdea7e0e7a3465095f37a7568f9174d7968068bbdb32818

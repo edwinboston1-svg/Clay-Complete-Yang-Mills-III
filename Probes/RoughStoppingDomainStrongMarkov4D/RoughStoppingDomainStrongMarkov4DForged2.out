@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RoughStoppingDomainStrongMarkov4D/RoughStoppingDomainStrongMarkov4DForged2.lean:45:62: error: Application type mismatch: The argument
+  hsep_weak
+has type
+  ∀ (i j : Fin k), i ≠ j → 2 * R ≤ torusInfDist M (x i) (x j)
+but is expected to have type
+  ∀ (i j : Fin k), i ≠ j → 4 * R + 4 ≤ torusInfDist M (x i) (x j)
+in the application
+  ymExpect4D_kPoint_stoppingDom_factorization hs β δ₀ hR hM x hsep_weak
+LEAN_RC=1

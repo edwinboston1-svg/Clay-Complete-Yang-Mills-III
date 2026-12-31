@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KlineBlockStepToGradedKPDressedEntrance4D/KlineBlockStepToGradedKPDressedEntrance4DForged3.lean:33:51: error: Application type mismatch: The argument
+  hL_bad
+has type
+  6 * K_s ≤ L
+but is expected to have type
+  128 * K_s ^ 2 ≤ L
+in the application
+  @gradedKP_dressedSwapDefect_cold_of_sq_margin (SUNGroup 2) (instGroupSUNGroup 2) instTopologicalSpaceSubtype
+    (instIsTopologicalGroupSUNGroup 2) (instCompactSpaceSUNGroup 2) (instT2SpaceSUNGroup 2)
+    (instSecondCountableSUNGroup 2) (instMeasurableSpaceSUNGroup 2) (instBorelSpaceSUNGroup 2) K_s L inst✝ hK2 hL_bad
+LEAN_RC=1

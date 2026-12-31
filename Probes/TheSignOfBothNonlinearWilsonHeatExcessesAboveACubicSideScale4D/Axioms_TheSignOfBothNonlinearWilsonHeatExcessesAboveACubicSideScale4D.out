@@ -1,0 +1,28 @@
+'Aperanton.TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D.rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D.nonlinear_work' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D.gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D.lower_cooling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D.joint_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D.eventual_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D.threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D.threshold_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignOfBothNonlinearWilsonHeatExcessesAboveACubicSideScale4D.both_heat_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

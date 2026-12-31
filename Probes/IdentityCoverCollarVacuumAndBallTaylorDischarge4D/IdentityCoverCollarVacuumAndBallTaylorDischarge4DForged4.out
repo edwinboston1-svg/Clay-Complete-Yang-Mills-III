@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverCollarVacuumAndBallTaylorDischarge4D/IdentityCoverCollarVacuumAndBallTaylorDischarge4DForged4.lean:86:7: error: Application type mismatch: The argument
+  hγ_nn
+has type
+  0 ≤ γ_lf
+but is expected to have type
+  0 < γ_lf
+in the application
+  coldVacuum_shift_of_collarDiff_mgf_and_tail F_sc L F_faith hℓ hγ_nn
+LEAN_RC=1

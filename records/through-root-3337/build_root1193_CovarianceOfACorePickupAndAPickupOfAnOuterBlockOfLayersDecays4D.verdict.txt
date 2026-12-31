@@ -1,0 +1,8 @@
+root 1193, CovarianceOfACorePickupAndAPickupOfAnOuterBlockOfLayersDecays4D: the root build of 2026-12-11 08:39:45 at HEAD dc2835d6ff plus the module and its root line
+CB_RC=0
+37140:✔ [10484/10486] Built Aperanton.CovarianceOfACorePickupAndAPickupOfAnOuterBlockOfLayersDecays4D (16s)
+37141:✔ [10485/10486] Built Aperanton (15s)
+37142:Build completed successfully (10486 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 16 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

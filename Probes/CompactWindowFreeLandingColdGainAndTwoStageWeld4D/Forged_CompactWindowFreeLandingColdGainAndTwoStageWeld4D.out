@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CompactWindowFreeLandingColdGainAndTwoStageWeld4D/Forged_CompactWindowFreeLandingColdGainAndTwoStageWeld4D.lean:15:2: error: Type mismatch
+  compactWindowColdGain_of_window_empty L ?m.46
+has type
+  CompactWindowColdGainHyp L 1 0
+but is expected to have type
+  ¬CompactWindowColdGainHyp L 1 0
+LEAN_RC=1

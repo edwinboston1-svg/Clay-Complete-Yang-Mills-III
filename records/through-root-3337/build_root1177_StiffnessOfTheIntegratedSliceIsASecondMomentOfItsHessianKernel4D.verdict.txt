@@ -1,0 +1,8 @@
+root 1177, StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D: the root build of 2026-12-11 01:55:22 at HEAD 80b263d140 plus the module and its root line
+CB_RC=0
+37140:✔ [10468/10470] Built Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D (23s)
+37141:✔ [10469/10470] Built Aperanton (22s)
+37142:Build completed successfully (10470 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 13 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

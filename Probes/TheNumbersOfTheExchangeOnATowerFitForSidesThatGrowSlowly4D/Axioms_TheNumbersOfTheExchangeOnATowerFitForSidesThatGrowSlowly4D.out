@@ -1,0 +1,29 @@
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides' depends on axioms: [propext]
+'Aperanton.NumbersOfTheStepsFit4D.radii' does not depend on any axioms
+'Aperanton.NumbersOfTheStepsFit4D.strides' does not depend on any axioms
+'Aperanton.NumbersOfTheStepsFit4D.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.gapError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.seven_le' depends on axioms: [propext, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.siteFits' depends on axioms: [propext, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.middleFits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.four_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.radii_le' depends on axioms: [propext]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.const_mul_pow_le' depends on axioms: [propext]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.eight_mates_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.eight_start_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.radii_mul_le' depends on axioms: [propext]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.two_kids_le' depends on axioms: [propext, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.eight_inner_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.one_le_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.rate_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.rate_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.loss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.gapError_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.error_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.ballNumbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.siteBound_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.SlowSides.stride_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheStepsFit4D.effWeight_exchange_of_slow_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

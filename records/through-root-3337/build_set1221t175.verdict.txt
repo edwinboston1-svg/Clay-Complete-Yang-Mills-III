@@ -1,0 +1,8 @@
+the set 1221t175: the root build of 2026-12-20 23:42:10 at HEAD e3b2235d32 plus the module and its root line
+CB_RC=0
+37105:✔ [11207/11208] Built Aperanton (17s)
+37106:Build completed successfully (11208 jobs).
+error lines in the build: 0
+root 1915, TheCovariantCurlEquationForTheActualWilsonPlaquette4D: 37104:✔ [11206/11208] Built Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 41 questions, 41 answers, 41 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulCurvedBCHAndIteratedPolymerFlow4D/FaithfulCurvedBCHAndIteratedPolymerFlow4DForged1.lean:72:33: error: Application type mismatch: The argument
+  hE_l1_bad
+has type
+  ∀ s < m,
+    ∫ (V : Link4D (dyadicTorusSeq (boxFull4D L_c) s) → SUNGroup 3),
+        |E_step s V| ∂linkHaar4D (SUNGroup 3) (dyadicTorusSeq (boxFull4D L_c) s) ≤
+      2 * C_lf * Real.exp (-γ_lf * (↑s + β_floor))
+but is expected to have type
+  ∀ s < m,
+    ∫ (V : Link4D (dyadicTorusSeq (boxFull4D L_c) s) → SUNGroup 3),
+        |E_step s V| ∂linkHaar4D (SUNGroup 3) (dyadicTorusSeq (boxFull4D L_c) s) ≤
+      C_lf * Real.exp (-γ_lf * (↑s + β_floor))
+in the application
+  faithful_multiscale_polymer_and_l1_flow_bound (SUNGroup 3) m hδ hClf hγ K_step ΔK hK_top hstep_pt hΔ_bd R_step E_step
+    hR_top hR_step hE_l1_bad
+LEAN_RC=1

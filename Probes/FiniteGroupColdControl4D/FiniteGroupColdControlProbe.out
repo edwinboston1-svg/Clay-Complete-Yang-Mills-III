@@ -1,0 +1,21 @@
+'Aperanton.FiniteGroupColdControlProbe.kfg1_no_plaq_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteGroupColdControlProbe.kfg2_finite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteGroupColdControlProbe.kfg3_q8_side_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteGroupColdControlProbe.kfg4_forged_statement_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteGroupColdControl4D.nontrivial_of_simpleLie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteGroupColdControl4D.simpleLie_no_plaq_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteGroupColdControl4D.finiteGroup_has_strict_plaq_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteGroupColdControl4D.log_eight_and_log_ninetyTwo_gt_cold_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteGroupColdControl4D.q8_flat_deconfinement_eventually_gt_log8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteGroupColdControl4D.q8_and_z2_flat_deconfinement_above_cold_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

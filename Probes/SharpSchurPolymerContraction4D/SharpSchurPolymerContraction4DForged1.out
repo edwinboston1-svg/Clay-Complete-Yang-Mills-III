@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SharpSchurPolymerContraction4D/SharpSchurPolymerContraction4DForged1.lean:36:48: error: Application type mismatch: The argument
+  hbar_bad
+has type
+  swapDefect4D (SUNGroup 3) (sunFaithfulGaugeCarrier 3 h3).wilsonPlaq β N ≤ 1
+but is expected to have type
+  swapDefect4D (SUNGroup 3) (sunFaithfulGaugeCarrier 3 h3).wilsonPlaq β N ≤ 1 / 80
+in the application
+  simplyConnected_faithful_cubic_and_schurBall_weld (SUNGroup 3) (sunIsCompactConnectedSimpleLieGroup 3 h3)
+    (sunFaithfulGaugeCarrier 3 h3) hβt M₀ hβ hN hbar_bad
+LEAN_RC=1

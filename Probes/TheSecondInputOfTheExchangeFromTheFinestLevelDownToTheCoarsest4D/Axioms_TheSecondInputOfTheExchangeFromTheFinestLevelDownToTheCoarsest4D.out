@@ -1,0 +1,24 @@
+'Aperanton.SecondInputFromTheFinestLevelDown4D.TwistedGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.TwistedGap.four_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.Good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.good_of_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.coreOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.rimOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.Bowl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.Bowls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.continuousOn_finerLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.fourValuesHere_of_bowl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.BallNumbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.forgetsHere_of_bowls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondInputFromTheFinestLevelDown4D.exchange_of_bowls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

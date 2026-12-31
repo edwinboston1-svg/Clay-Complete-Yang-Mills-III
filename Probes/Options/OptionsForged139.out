@@ -1,0 +1,15 @@
+Probes/Options/OptionsForged139.lean:21:43: error: Application type mismatch: The argument
+  hslope'
+has type
+  ∀ (k : ℕ) (β : ℝ),
+    lastColdOf G L (2 ^ k * M') ≤ β →
+      swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M') ≤ 1 / 75 →
+        Klitys.defectSlope L.carrier.wilsonPlaq β (2 ^ k * M') ≤ c * (↑k + 1)
+but is expected to have type
+  ∀ (k : ℕ) (β : ℝ),
+    lastColdOf G L (2 ^ k * M) ≤ β →
+      swapDefect4D G L.carrier.wilsonPlaq β (2 ^ k * M) ≤ 1 / 75 →
+        Klitys.defectSlope L.carrier.wilsonPlaq β (2 ^ k * M) ≤ c * (↑k + 1)
+in the application
+  unboundedCold_of_linear_slopes G L hM hc hslope'
+LEAN_RC=1

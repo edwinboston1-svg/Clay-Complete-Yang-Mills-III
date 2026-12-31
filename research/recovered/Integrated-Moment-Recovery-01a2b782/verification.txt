@@ -1,0 +1,4 @@
+WilsonChecks manifest 20 blob 304444803dbc0091c5af6d8208565789972279be imports 2913 to 2914 archive axiom lists 10 forward, byte comparison and reverse OK 6 paths
+WilsonSignedShellChecks manifest 25 blob 65d4ca08acaf8b5dbdd671bdc612523d2fcabb50 imports 2916 to 2918 archive axiom lists 15 forward, byte comparison and reverse OK 10 paths
+WilsonClosingChecks manifest 31 blob ada4d6bf04ca40bec2970da93121464d8a5f8447 imports 2917 to 2920 archive axiom lists 22 forward, byte comparison and reverse OK 14 paths
+Archive checks only. No Lean compilation or live repository writes.

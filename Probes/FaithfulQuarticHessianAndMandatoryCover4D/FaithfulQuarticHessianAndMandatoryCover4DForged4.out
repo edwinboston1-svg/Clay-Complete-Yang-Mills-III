@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulQuarticHessianAndMandatoryCover4D/FaithfulQuarticHessianAndMandatoryCover4DForged4.lean:142:28: error: Application type mismatch: The argument
+  hM₀_bad
+has type
+  2 * 2 + 1 ≤ 6
+but is expected to have type
+  3 * 2 + 1 ≤ 6
+in the application
+  nonWrappingPolymer_to_generalRangeExitTube (SUNGroup 3) F₃ 2 6 hr2 hM₀_bad
+LEAN_RC=1

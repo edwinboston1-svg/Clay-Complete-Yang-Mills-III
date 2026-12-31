@@ -1,0 +1,47 @@
+'Aperanton.ScalarLoopRows4D.RotationConjunctAtRanksHyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.ChargeRelationAtSignsHyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.EveryLimitConjunctsAtSignsHyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.everyLimitConjuncts_of_lattice_overlaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScalarLoopRows4D.scaledChannel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.ReflectionAsymptoticsHyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.ReflectedPairFloorHyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.reducedTowerBounds_of_statements_at_ranks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScalarLoopRows4D.wiredExponent_wireChannel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.kroneckerThetaSign_wireChannel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.withCurvExponent_wiredExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.annulusBound_of_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.reflectionAsymptotics_of_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.reducedTowerBounds_of_scalar_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScalarLoopRows4D.pathHolonomy_degenerate_append' depends on axioms: [propext, Quot.sound]
+'Aperanton.ScalarLoopRows4D.oneLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.holonomy_oneLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.exists_char_re_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.figEightHead_repeated_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.figEight_row_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.latticeMixedSchwinger_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.no_overlap_floor_of_zero_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.no_overlap_floor_at_every_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.withEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.wordLapEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.loopLapEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.polyBounds_withLapEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.RowData.withLap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.polyBounded_withLap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.su2ScalarTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.su2WiredTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.su2_word_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.su2_loop_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.su2_states_of_scalar_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ScalarLoopRows4D.su2_complete_of_cold_schedule_on_scalar_loop_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ScalarLoopRows4D.su2_complete_of_cold_schedule_on_scalar_loop_rows_and_tensor_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

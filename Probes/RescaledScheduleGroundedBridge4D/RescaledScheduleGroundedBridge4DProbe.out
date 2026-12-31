@@ -1,0 +1,7 @@
+'k1_rescaled_zero_and_variance_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k2_canonicalCubeScale_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k3_e8_rescaled_meshContraction_lastCold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k4_rescaled_onePoint_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k5_zeroLoop_mirage_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k6_forged2_bent_statement_is_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

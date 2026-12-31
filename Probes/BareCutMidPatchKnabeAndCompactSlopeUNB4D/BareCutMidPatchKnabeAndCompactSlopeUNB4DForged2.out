@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BareCutMidPatchKnabeAndCompactSlopeUNB4D/BareCutMidPatchKnabeAndCompactSlopeUNB4DForged2.lean:73:24: error: Application type mismatch: The argument
+  hΓ_forged
+has type
+  18 / ↑36 ≤ Γ_m
+but is expected to have type
+  36 / ↑36 ≤ Γ_m
+in the application
+  @knabe_gaugeInv_bareCutMidSlab_poincare_thirtySix_div_m SU3Group i1 i2 i3 i4 i6 i7 i8 N iN L 36 hm36 hmN s0 hs hs_conj
+    (↑3) hb β τ u Γ_m hpatch_gi hΓ_forged
+LEAN_RC=1

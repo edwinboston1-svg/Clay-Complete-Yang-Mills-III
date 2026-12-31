@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CubicColdBoxCriterion4D/CubicColdBoxCriterion4DForged4.lean:16:2: error: Type mismatch
+  cubicDefect_eq_logZBox SU2Group su2FundRep β N
+has type
+  cubicDefect SU2Group su2FundRep β N =
+    16 * logZBox SU2Group su2FundRep β N (box4 0 0 0 0) - logZBox SU2Group su2FundRep β N (box4 1 1 1 1)
+but is expected to have type
+  cubicDefect SU2Group su2FundRep β N =
+    15 * logZBox SU2Group su2FundRep β N (box4 0 0 0 0) - logZBox SU2Group su2FundRep β N (box4 1 1 1 1)
+LEAN_RC=1

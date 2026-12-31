@@ -1,0 +1,9 @@
+the changed texts of 2 module(s): the root build of 2026-12-15 03:29:27 at HEAD 76b95728dc plus the changes, 1332 root lines
+modules: ComplexCouplingStripTwoConstants4D ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D
+CB_RC=0
+37027:✔ [10624/10625] Built Aperanton (18s)
+37028:Build completed successfully (10625 jobs).
+modules built in this build: 3
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_ComplexCouplingStripTwoConstants4D: LEAN_RC=0, 24 asked, 24 on axioms, 0 on none; ComplexCouplingStripTwoConstants4DProbe: LEAN_RC=0, 0 asked, 0 on axioms, 0 on none; Axioms_ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D: LEAN_RC=0, 6 asked, 6 on axioms, 0 on none; ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4DProbe: LEAN_RC=0, 0 asked, 0 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

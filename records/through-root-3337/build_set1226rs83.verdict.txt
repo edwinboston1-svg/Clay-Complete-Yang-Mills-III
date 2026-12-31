@@ -1,0 +1,8 @@
+UniformDecayOfTheFullSignedSU2WilsonMoveDerivativeOnSetsOfLinks4D. start 2026-12-26 19:18:23 7f2bfdbafb.
+CB_RC=0 (lake build Aperanton.UniformDecayOfTheFullSignedSU2WilsonMoveDerivativeOnSetsOfLinks4D)
+✔ [10257/10257] Built Aperanton.UniformDecayOfTheFullSignedSU2WilsonMoveDerivativeOnSetsOfLinks4D (32s)
+Build completed successfully (10257 jobs).
+2851 registered imports checked together at 7f2bfdbafb plus the new module. LEAN_RC=0. Import list SHA256 7d8112b4be46ecbabd6d7bc7246fe3ad9b0cb2e7d3345d17ed1e3d7b0551d447
+Axiom probe LEAN_RC=0. 5 answers. 5 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the coefficient in the second moment rate is divided by 2304.
+SHA256 c3e074c1febcdba337993338b7012098790b50d8df53708f8291824bcfc4f1b2

@@ -1,0 +1,9 @@
+import Aperanton.BothRestoredFacesOfTheSignedWilsonStripAgainstTheFreeSkewWalk4D
+#print axioms Aperanton.WilsonHaarContraction4D.HingePrediction.paired
+#print axioms Aperanton.WilsonHaarContraction4D.HingePrediction.full_price
+#print axioms Aperanton.WilsonHaarContraction4D.HingePrediction.simultaneous_cost
+#print axioms Aperanton.WilsonHaarContraction4D.HingePrediction.bill
+#print axioms Aperanton.WilsonHaarContraction4D.HingePrediction.either_direction
+#print axioms Aperanton.WilsonHaarContraction4D.HingePrediction.both_available
+#print axioms Aperanton.WilsonHaarContraction4D.HingePrediction.directed_sum
+#print axioms Aperanton.WilsonHaarContraction4D.HingePrediction.cheaper_direction

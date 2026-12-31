@@ -1,0 +1,96 @@
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.Move' does not depend on any axioms
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.backMove' does not depend on any axioms
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.Fits' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.CoordMap' does not depend on any axioms
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.FitMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.Goes' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.onSites' does not depend on any axioms
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.shift_self_apply' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.shift_apply_of_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.onSites_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.goes_onSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.dir_shift_of_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.compMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.onSites_comp' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.moveBy' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.moveBy_fit' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.moveVal' depends on axioms: [propext]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.pullBack' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.moveVal_gauge' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.pullBack_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.moveVal_back' depends on axioms: [propext]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.pullBack_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.pullBack_moveBy' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.CleanOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.cleanOn_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.cleanOn_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.moveLoop' depends on axioms: [propext]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.moveLoop_stay_left' depends on axioms: [propext]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.moveLoop_stay_right' depends on axioms: [propext]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.length_moveLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.cleanOn_pullBack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.pullBack_eq_of_eq_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.pullBack_congr' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.onAxis' does not depend on any axioms
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.onAxis_val_self' does not depend on any axioms
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.onAxis_dir_self' does not depend on any axioms
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.onAxis_val_of_ne' does not depend on any axioms
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.onAxis_dir_of_ne' does not depend on any axioms
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.onAxis_fit' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.Lowers' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.shift_inj' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.onSites_of_lowers' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.onSites_at_layer' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.layerGauge' depends on axioms: [propext]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.layerGauge_at' depends on axioms: [propext]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.layerGauge_off' depends on axioms: [propext]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.lowered_eq_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.lowered_eq_off' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.length_lowered_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ALinkFieldPulledBackByAMapOfTheCoordinatesIsAsCleanAsTheField4D.length_lowered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,10 @@
+'Aperanton.FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4DProbe3.summed_seam_bound_bounds_the_conditional_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4DProbe3.termwise_seam_bounds_give_the_summed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4DProbe3.termwise_seam_bounds_bound_the_conditional_shift_by_the_seam_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TorusH2ExactClassification4D/TorusH2ExactClassification4DForged2.lean:24:2: error: Type mismatch
+  torus4D_H2_card_zmod_two (cube4 2)
+has type
+  Nat.card (TorusH2 (cube4 2) (ZMod 2)) = 64
+but is expected to have type
+  Nat.card (TorusH2 (cube4 2) (ZMod 2)) = 32
+LEAN_RC=1

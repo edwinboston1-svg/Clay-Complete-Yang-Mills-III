@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CollarSurfaceDQDZZeroBlowup4D/CollarSurfaceDQDZZeroBlowup4DForged4.lean:63:53: error: Application type mismatch: The argument
+  hK_top
+has type
+  Tendsto K atTop (𝓝 0)
+but is expected to have type
+  Tendsto K atTop atTop
+in the application
+  @uvCollarRadius_tendsto_and_rate_zero G inst✝⁸ inst✝⁷ inst✝⁶ inst✝⁵ inst✝⁴ inst✝³ inst✝² inst✝¹ L ℓ_conf δ_s r_UV hℓ
+    hδ hr_UV M₁ inst✝ K hK_top
+LEAN_RC=1

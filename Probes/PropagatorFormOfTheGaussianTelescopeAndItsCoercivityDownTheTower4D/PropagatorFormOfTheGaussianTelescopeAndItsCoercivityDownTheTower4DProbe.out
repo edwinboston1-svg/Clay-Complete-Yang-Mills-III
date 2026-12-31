@@ -1,0 +1,6 @@
+'Aperanton.PropagatorFormProbe.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PropagatorFormProbe.ka2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PropagatorFormProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PropagatorFormProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PropagatorFormProbe.ka5' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

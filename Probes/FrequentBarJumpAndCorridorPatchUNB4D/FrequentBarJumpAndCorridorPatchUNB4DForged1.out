@@ -1,0 +1,16 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FrequentBarJumpAndCorridorPatchUNB4D/FrequentBarJumpAndCorridorPatchUNB4DForged1.lean:46:62: error: Application type mismatch: The argument
+  hfreq_bad
+has type
+  ∃ᶠ (k : ℕ) in atTop,
+    swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+        (lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * 4) + 1 / 10) (2 ^ k * 4) ≤
+      1 / 60
+but is expected to have type
+  ∃ᶠ (k : ℕ) in atTop,
+    swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+        (lastColdOf SU2Group su2IsCompactConnectedSimpleLieGroup (2 ^ k * 4) + 1 / 10) (2 ^ k * 4) ≤
+      1 / 75
+in the application
+  unboundedCold_of_bar_step_frequently SU2Group su2IsCompactConnectedSimpleLieGroup (Nat.zero_lt_succ 3)
+    (one_div_pos.mpr (Nat.cast_pos.mpr (Nat.zero_lt_succ 9))) hfreq_bad
+LEAN_RC=1

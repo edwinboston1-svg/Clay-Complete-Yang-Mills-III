@@ -1,0 +1,9 @@
+Probes/HandEntry20261209/Forged19_OneLinkConditionalWithoutTheInverse.lean:28:2: error: Type mismatch
+  htrue
+has type
+  Measure.cond (probHaar G) (stepStapledWeight G s a ω) ℓ V (V ℓ) =
+    (stepFibreMean G s a ω V fun U => (stapledLinkKer G s a U ℓ (V ℓ))⁻¹)⁻¹
+but is expected to have type
+  Measure.cond (probHaar G) (stepStapledWeight G s a ω) ℓ V (V ℓ) =
+    stepFibreMean G s a ω V fun U => (stapledLinkKer G s a U ℓ (V ℓ))⁻¹
+LEAN_RC=1

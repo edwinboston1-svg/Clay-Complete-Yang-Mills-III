@@ -1,0 +1,8 @@
+the set 1224nk: built with 8 other module(s) by one lake build of 2026-12-28, landed at HEAD 97f168ad25 (build_b21c.out)
+CB_RC=0 (lake build of 9 targets)
+18203:✔ [10606/10607] Built Aperanton.TheEffectiveWeightOfATowerIsAnIntegralOverCellsWithAWeightForTheTurnsOfEverySite4D (35s)
+18205:Build completed successfully (10607 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (proofplan_1219/ro/mg/zg.fg.lean): LEAN_RC=1, one error, a type mismatch, no warning
+HEAD's root file with the lines of all 9 built modules (3093 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.b21c.out)
+TheEffectiveWeightOfATowerIsAnIntegralOverCellsWithAWeightForTheTurnsOfEverySite4D: probe LEAN_RC=0, 47 questions, 47 answers, 47 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

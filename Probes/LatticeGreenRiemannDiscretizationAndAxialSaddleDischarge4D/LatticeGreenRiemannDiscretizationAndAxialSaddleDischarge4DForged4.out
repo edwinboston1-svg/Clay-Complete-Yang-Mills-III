@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D/LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4DForged4.lean:142:45: error: Application type mismatch: The argument
+  hγ_weak
+has type
+  1 ≤ γ_ir
+but is expected to have type
+  1 < γ_ir
+in the application
+  lgas_paddedOctave_master_hLat_af_sc_and_hv_floor_weld su2L su2F su2L rfl one_pos id hK_top le_rfl le_rfl hlo habs
+    zero_le_one zero_le_one zero_le_one zero_le_one hosc_cutoff hsaddle_joint hγ_weak
+LEAN_RC=1

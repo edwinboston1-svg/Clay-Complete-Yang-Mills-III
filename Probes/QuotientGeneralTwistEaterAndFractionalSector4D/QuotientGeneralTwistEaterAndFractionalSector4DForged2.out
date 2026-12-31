@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientGeneralTwistEaterAndFractionalSector4D/QuotientGeneralTwistEaterAndFractionalSector4DForged2.lean:30:12: error: Application type mismatch: The argument
+  hmax_bad
+has type
+  s 1 ≤ s 1
+but is expected to have type
+  ∀ (g : SU3Group), s g ≤ s 1
+in the application
+  hfn hmax_bad
+LEAN_RC=1

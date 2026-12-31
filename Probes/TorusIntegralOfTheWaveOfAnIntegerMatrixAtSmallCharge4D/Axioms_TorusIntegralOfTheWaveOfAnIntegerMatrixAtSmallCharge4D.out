@@ -1,0 +1,55 @@
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.ang' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.Whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.ang_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.ang_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.continuous_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.energy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.eq_zero_of_ang_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.gram_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.quadFormMat_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.exists_coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.abs_ang_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.exists_energy_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.measurableSet_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.tendsto_mul_one_sub_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.integrable_exp_neg_mul_sum_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.tendsto_cube_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.continuous_re_circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.turnOnce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.continuous_turnOnce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.map_turnOnce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.integral_torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.torusHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.zpow_finsetSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.continuous_torusHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.torusHom_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.torusHom_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.map_torusHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.re_torusHom_turnOnce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TorusIntegralOfAnIntegerMatrix4D.tendsto_torus_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

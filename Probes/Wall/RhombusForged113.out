@@ -1,0 +1,14 @@
+RhombusForged113.lean:15:44: error: Application type mismatch: The argument
+  hs
+has type
+  |3| < 5
+but is expected to have type
+  |3| < 2
+in the application
+  rhombus_exp_moment measurable_id
+    (Mathlib.Meta.NormNum.isNat_lt_true (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero)
+      (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2)) (Eq.refl false))
+    (Mathlib.Meta.NormNum.isNat_lt_true (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero)
+      (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one) (Eq.refl false))
+    hg hC hreal hs
+LEAN_RC=1

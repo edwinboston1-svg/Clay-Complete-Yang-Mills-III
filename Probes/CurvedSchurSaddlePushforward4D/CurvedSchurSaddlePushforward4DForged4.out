@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedSchurSaddlePushforward4D/CurvedSchurSaddlePushforward4DForged4.lean:29:64: error: Application type mismatch: The argument
+  ha_bad
+has type
+  0 ≤ a
+but is expected to have type
+  0 < a
+in the application
+  multicomp_schurCoarseMat_gaussian_pushforward d ha_bad
+LEAN_RC=1

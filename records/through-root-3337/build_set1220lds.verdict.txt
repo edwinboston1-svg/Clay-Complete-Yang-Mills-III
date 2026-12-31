@@ -1,0 +1,8 @@
+the set 1220lds: the root build of 2026-12-20 14:38:29 -05:00 at HEAD e875d49e9c plus the module and its root line
+CB_RC=0
+✔ [11055/11056] Built Aperanton (29s)
+Build completed successfully (11056 jobs).
+error lines in the build: 0
+root 1763, LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D: ✔ [10294/10294] Built Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 32 questions, 32 answers, 32 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

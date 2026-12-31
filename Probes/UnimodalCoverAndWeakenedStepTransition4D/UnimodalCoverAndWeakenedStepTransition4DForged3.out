@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UnimodalCoverAndWeakenedStepTransition4D/UnimodalCoverAndWeakenedStepTransition4DForged3.lean:63:12: error: Application type mismatch: The argument
+  hc₁_bad
+has type
+  0 ≤ c₁
+but is expected to have type
+  0 < c₁
+in the application
+  weakenedInterface_firstCrossing_into_exitTube G F hr₀ hBΦ hCr hc₁_bad
+LEAN_RC=1

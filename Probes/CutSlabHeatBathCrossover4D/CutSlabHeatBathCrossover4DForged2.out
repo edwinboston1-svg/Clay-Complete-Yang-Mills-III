@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CutSlabHeatBathCrossover4D/CutSlabHeatBathCrossover4DForged2.lean:30:2: error: Type mismatch
+  heatBathDirichlet_ge_of_interdep (probHaar G) hW C hC0 hCW hα0 hα1 hrow hh
+has type
+  (1 - α) * gibbsVar (probHaar G) W h ≤ heatBathDirichlet (probHaar G) W h
+but is expected to have type
+  2 * (1 - α) * gibbsVar (probHaar G) W h ≤ heatBathDirichlet (probHaar G) W h
+LEAN_RC=1

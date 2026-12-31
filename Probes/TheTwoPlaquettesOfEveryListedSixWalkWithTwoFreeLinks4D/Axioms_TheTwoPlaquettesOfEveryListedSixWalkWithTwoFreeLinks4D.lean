@@ -1,0 +1,22 @@
+import Aperanton.TheTwoPlaquettesOfEveryListedSixWalkWithTwoFreeLinks4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.first
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.second
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.index
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.covered
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.two_links
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.expensive
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.retained
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.retained_count
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.obstruction
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.signed_obstruction
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.misses
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.partners
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.paid
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.leftover
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.unpaid
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.account
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.strip_price
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.residual
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.signed_residual
+#print axioms Aperanton.WilsonHaarContraction4D.StripCover.endpoint_of_unpaid

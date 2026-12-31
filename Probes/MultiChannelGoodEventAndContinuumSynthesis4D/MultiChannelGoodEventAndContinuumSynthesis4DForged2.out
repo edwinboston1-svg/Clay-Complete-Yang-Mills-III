@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelGoodEventAndContinuumSynthesis4D/MultiChannelGoodEventAndContinuumSynthesis4DForged2.lean:92:19: error: Application type mismatch: The argument
+  hv_bad
+has type
+  0 ≤ v₀
+but is expected to have type
+  0 < v₀
+in the application
+  gns_channel_excited_of_cover_reflPair_twoPoint_pos su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+    su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq (fun x => 4) a_lat β_G β_sc φ_G hφ_shift φ_sc sys hTimeRefl
+    hLat_mix hmixed_diff α hmean0 hR ht₀ hv_bad
+LEAN_RC=1

@@ -1,0 +1,25 @@
+'Aperanton.HexagonsAndSteps4D.scode' depends on axioms: [propext]
+'Aperanton.HexagonsAndSteps4D.scode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.startCodes' does not depend on any axioms
+'Aperanton.HexagonsAndSteps4D.start_of_stepAt' depends on axioms: [propext, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.map_scode_walkOf' depends on axioms: [propext, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.startsD' does not depend on any axioms
+'Aperanton.HexagonsAndSteps4D.nodup_sites_walkD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.descsH_sites' does not depend on any axioms
+'Aperanton.HexagonsAndSteps4D.descChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.length_of_mem_descsH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.descChoice_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.descsHex' does not depend on any axioms
+'Aperanton.HexagonsAndSteps4D.descsStep' does not depend on any axioms
+'Aperanton.HexagonsAndSteps4D.hexFam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.stepFam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.sum_toFinset_le_length_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.sum_hexFam_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.sum_stepFam_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.sixFam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.sum_compl_le_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HexagonsAndSteps4D.sum_means_le_six_link_walks_add_rest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HexagonsAndSteps4D.parts_of_six_link_walks_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

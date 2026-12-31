@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OptimalBarKlineBulkCancelAndAllSimpleUNB4D/OptimalBarKlineBulkCancelAndAllSimpleUNB4DForged4.lean:54:20: error: Application type mismatch: The argument
+  hβ_bent
+has type
+  Tendsto β_seq atTop (𝓝 0)
+but is expected to have type
+  Tendsto β_seq atTop atTop
+in the application
+  @kline_iterated_fortyEight_unboundedCold SU2Group inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance 2 R β_seq hβ_nn hβ_bent
+LEAN_RC=1

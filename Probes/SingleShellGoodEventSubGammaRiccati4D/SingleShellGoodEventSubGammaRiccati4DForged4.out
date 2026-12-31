@@ -1,0 +1,51 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SingleShellGoodEventSubGammaRiccati4D/SingleShellGoodEventSubGammaRiccati4DForged4.lean:106:11: error: Application type mismatch: The argument
+  hmodes_bad
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        F.c_R * C_ann₀ * ↑L.repDim * β_sc m < 4 * ⋯.choose * (1 + Real.log (β_sc m)) * ↑R ^ 4 →
+          ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+            ∀ (r : ℕ),
+              R ≤ r →
+                r < mesoConfCutoff 18 18 M₁ m →
+                  ∀ W ∈ E_col m r,
+                    ∃ c_ref μ_mode,
+                      (∀ (j : Fin M_mode), Continuous (μ_mode j)) ∧
+                        (∀ (u_in : Subtype (ballLinkPred (twoLoopTorusSide M₁ K m) (2 * r) 0) → G),
+                            |ballCondExpect G F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) r 0
+                                    (plaqCubeCellField F.wilsonPlaq 0)
+                                    (patchBallLinks (twoLoopTorusSide M₁ K m) (2 * r) 0 u_in W) -
+                                  c_ref| ≤
+                              ∑ j, μ_mode j (patchBallLinks (twoLoopTorusSide M₁ K m) (2 * r) 0 u_in W) ^ 2 +
+                                C_rem / (β_sc m * ↑r ^ 4)) ∧
+                          ∀ (α : Fin M_mode → ℝ),
+                            ballCondExpect G F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) (2 * r) 0
+                                (fun U ↦ Real.exp (∑ j, α j * μ_mode j U)) W ≤
+                              Real.exp (1 / 2 * (C_harm / (β_sc m * ↑r ^ 3)) * ∑ j, α j ^ 2)
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        F.c_R * C_ann₀ * ↑L.repDim * β_sc m < 4 * ⋯.choose * (1 + Real.log (β_sc m)) * ↑R ^ 4 →
+          ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+            ∀ (r : ℕ),
+              R ≤ r →
+                r < mesoConfCutoff 18 18 M₁ m →
+                  ∀ W ∈ E_col m r,
+                    ∃ c_ref μ_mode,
+                      (∀ (j : Fin M_mode), Continuous (μ_mode j)) ∧
+                        (∀ (u_in : Subtype (ballLinkPred (twoLoopTorusSide M₁ K m) (2 * r) 0) → G),
+                            |ballCondExpect G F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) r 0
+                                    (plaqCubeCellField F.wilsonPlaq 0)
+                                    (patchBallLinks (twoLoopTorusSide M₁ K m) (2 * r) 0 u_in W) -
+                                  c_ref| ≤
+                              ∑ j, μ_mode j (patchBallLinks (twoLoopTorusSide M₁ K m) (2 * r) 0 u_in W) ^ 2 +
+                                C_rem / (β_sc m * ↑r ^ 4)) ∧
+                          ∀ (α : Fin M_mode → ℝ),
+                            ballCondExpect G F.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m) (2 * r) 0
+                                (fun U ↦ Real.exp (∑ j, α j * μ_mode j U)) W ≤
+                              Real.exp (1 / 2 * (C_harm / (β_sc m * ↑r ^ 4)) * ∑ j, α j ^ 2)
+in the application
+  h hmodes_bad
+LEAN_RC=1

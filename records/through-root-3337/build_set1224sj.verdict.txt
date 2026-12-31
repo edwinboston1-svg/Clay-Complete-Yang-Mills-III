@@ -1,0 +1,7 @@
+the set 1224sj: the build of the module of 2026-12-26 16:00:07 at HEAD 0e4b3c6362; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.SecondRungOfSU2AtTheBarSevenFiftiethsWithThePairsOfSquaresWithACommonLinkPaid4D)
+18175:✔ [10301/10301] Built Aperanton.SecondRungOfSU2AtTheBarSevenFiftiethsWithThePairsOfSquaresWithACommonLinkPaid4D (45s)
+18176:Build completed successfully (10301 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2817 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224sj.out)
+SecondRungOfSU2AtTheBarSevenFiftiethsWithThePairsOfSquaresWithACommonLinkPaid4D: probe LEAN_RC=0, 13 questions, 13 answers, 13 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

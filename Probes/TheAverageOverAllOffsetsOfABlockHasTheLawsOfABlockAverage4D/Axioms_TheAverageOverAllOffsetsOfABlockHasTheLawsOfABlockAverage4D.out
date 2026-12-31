@@ -1,0 +1,122 @@
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.allOffsetsAvg_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.offsetLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.offsetLin_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.offsetLin_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.avgDecimation_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.card_offsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.abs_offsetLin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.wNormSq_avgDecimation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.near_offsetLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.back_of_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.linkPair_avgDecimation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.pullOf_offsetLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.sum_fineBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.wNormSq_pullOf_offsetLin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.fineBlock_shift_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.fineBlock_back_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.backDiff_pullOf_offsetLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.wLongSq_pullOf_offsetLin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.pullSize_pullOf_offsetLin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.avgCoeff_offsetLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.linFwdTrans_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.avgConnector_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.avgConnector_single_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.abs_single_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.row_offsetLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.sum_avgDecimation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.col_offsetLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.range_offsetLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.stepLaws_offsetLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.stepLaws_offsetLin_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.lineSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.lineSum_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.lineSum_avgDecimation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.iterOffset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.blockSeq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.blockLines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.blockLines_avgDecimation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.iterOffset_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.iterOffset_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.coarseOf_eq_blockSeq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheAverageOverAllOffsetsOfABlockHasTheLawsOfABlockAverage4D.iterOffset_eq_blockWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

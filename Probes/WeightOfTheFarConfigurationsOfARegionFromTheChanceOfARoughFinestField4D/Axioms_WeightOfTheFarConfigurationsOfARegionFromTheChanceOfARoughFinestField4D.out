@@ -1,0 +1,334 @@
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.gd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.gd_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.gd_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.gd_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.gd_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.deficit_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.deficit_one_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.PlaqsWithin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.PlaqsWithin.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.PlaqsWithin.deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.PlaqsWithin.wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.PlaqsWithin.of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.sqrt_two_mul_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.cornerField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.blockLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.blockLift_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.blockLift_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.gd_blockLift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.blockLift_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.plaqs_blockLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.extendTreeOne_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.near_blockLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.plaqs_of_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.linkCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.peakLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.one_le_repDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.one_le_peakArg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.peakLog_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.peakLog_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.log_peak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.stapledLinkKer_pos'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.neg_peakLog_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.linkCost_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.stapledPathDeficit_le_of_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.linkCost_near_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.linkCost_of_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.linkCost_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.card_readers_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.sum_ge_of_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.sum_ge_of_agree_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.diffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.mem_diffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.stepDiffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.card_stepDiffs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.linkCost_eq_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.stepCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.linkCost_lift_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.stepCost_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.stepCost_ge_of_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.stepCost_le_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.chainLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.chainCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.TreesOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.liftDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.liftDist_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.gd_last_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.card_diffs_last_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.card_diffs_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.count_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.chainCost_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.near_or_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.chainCost_le_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.plaqs_last_chainLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.gd_chainLift_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.jointPotential_zero_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.lastField_chainPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.chainKernel_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.heldPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.heldMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.heldLast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.cleanSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.heldPot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.bddMeas_heldPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.treesOne_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.continuous_heldField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.continuous_heldLast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.measurableSet_cleanSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.heldMean_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.heldMean_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.heldMean_union_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.CleanBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.LiftSetting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.linkPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.LiftSetting.card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.LiftSetting.count_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.weight_le_of_potential_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.cleanFar_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.far_le_rough_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.rough_le_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.lastLift_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.chainLift_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.chainLift_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.liftSetting_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.peakSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.roughNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.peakLog_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.peakSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.price_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.exp_le_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.backDir_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.two_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.contDiff_slicePot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.regionFar_le_rough_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.exists_third_step_of_rough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.wilsonLow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.wilson_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.gd_plaq_of_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.cleanBounds_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.gap_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.card_diffs_heldLast_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightOfTheFarConfigurationsOfARegionFromTheChanceOfARoughFinestField4D.wilson_regionFar_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

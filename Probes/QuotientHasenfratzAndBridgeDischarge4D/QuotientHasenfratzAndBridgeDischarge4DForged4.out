@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientHasenfratzAndBridgeDischarge4D/QuotientHasenfratzAndBridgeDischarge4DForged4.lean:31:2: error: Type mismatch
+  coverTadpoleScalar_su2_so3_eq_three_eighths_and_shift_eq_neg_five_eighths.right.right.right.right.left
+has type
+  hasenfratzOneLoopShift (sunFaithfulGaugeCarrier 2 ⋯) so3IsCompactConnectedSimpleLieGroup sun2ToSO3Carrier ⋯ ⋯ ⋯ =
+    -5 / 8
+but is expected to have type
+  hasenfratzOneLoopShift (sunFaithfulGaugeCarrier 2 ⋯) so3IsCompactConnectedSimpleLieGroup sun2ToSO3Carrier ⋯ ⋯ ⋯ = 0
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FarGeometryOneLemmaHmgfHoffB4D/FarGeometryOneLemmaHmgfHoffB4DForged5.lean:67:61: error: Application type mismatch: The argument
+  hbad
+has type
+  θ R = 1
+but is expected to have type
+  θ R = 0
+in the application
+  riccati_mgf_of_affine_potential G hs β hR hR_lt C_sh t θ κ hbad
+LEAN_RC=1

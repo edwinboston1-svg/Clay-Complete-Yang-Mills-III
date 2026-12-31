@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubExpMGFFourLayerMasterWeld4D/SubExpMGFFourLayerMasterWeld4DForged4.lean:21:77: error: Application type mismatch: The argument
+  hc0_bad
+has type
+  0 ≤ c₀
+but is expected to have type
+  0 < c₀
+in the application
+  gaussian_subExpMGF_vs_supNorm_goodEvent_refutation_4d hc0_bad
+LEAN_RC=1

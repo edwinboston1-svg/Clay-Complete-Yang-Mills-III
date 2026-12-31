@@ -1,0 +1,19 @@
+'Aperanton.CurvedConvexExtensionHerbstDipoleAndSeamWeld4D.convexCosExt_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedConvexExtensionHerbstDipoleAndSeamWeld4D.one_sub_cos_le_convexCosExt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedConvexExtensionHerbstDipoleAndSeamWeld4D.exp_neg_convexCosExt_le_wilson_and_eq_on_smallField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedConvexExtensionHerbstDipoleAndSeamWeld4D.probGibbs_smallField_mgf_le_of_majorized_herbst_lsi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedConvexExtensionHerbstDipoleAndSeamWeld4D.pureUV_tentAnnulus_herbst_dipole_linear_and_quad_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedConvexExtensionHerbstDipoleAndSeamWeld4D.convexCosExt_gt_pi_div_two_fails_majorization_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

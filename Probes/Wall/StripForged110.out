@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/lanes2026-11-15/main/wall/StripForged110.lean:13:38: error: Application type mismatch: The argument
+  hθ₁
+has type
+  r + |θ₁.re| < δ x
+but is expected to have type
+  r + |θ₀.re| < δ x
+in the application
+  stripF_eq_series hS x hk hθ₁
+LEAN_RC=1

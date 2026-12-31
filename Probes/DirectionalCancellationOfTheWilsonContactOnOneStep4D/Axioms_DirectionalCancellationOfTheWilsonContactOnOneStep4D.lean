@@ -1,0 +1,14 @@
+import Aperanton.DirectionalCancellationOfTheWilsonContactOnOneStep4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DirectionalWilsonContact4D.shortLaw
+#print axioms Aperanton.DirectionalWilsonContact4D.longLaw
+#print axioms Aperanton.DirectionalWilsonContact4D.det
+#print axioms Aperanton.DirectionalWilsonContact4D.weight
+#print axioms Aperanton.DirectionalWilsonContact4D.Joint
+#print axioms Aperanton.DirectionalWilsonContact4D.joint_of_local
+#print axioms Aperanton.DirectionalWilsonContact4D.joint_rows
+#print axioms Aperanton.DirectionalWilsonContact4D.joint_slope
+#print axioms Aperanton.DirectionalWilsonContact4D.step_exchange
+#print axioms Aperanton.DirectionalWilsonContact4D.constant_exchange

@@ -1,0 +1,26 @@
+Set 1227flat9200, root 3019. 2026-12-27T19:42:45-05:00. Initial build tree 548c2b1005b6431cb6758cfc5eb68cc930922fdc.
+Module OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D
+Original fine-field cube with unrestricted signed sources off its designated links. No bound for a held coarse law.
+CB_RC=0
+✔ [10712/10713] Built Aperanton.OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D (30s)
+Build completed successfully (10713 jobs).
+LAKE_RC=0
+Joined entire candidate root with no omissions plus all three additions, LEAN_RC=0, base d419f19f1828de4b9bad1df74913f1f435a5903f.
+Axioms on the built module, 36 replies restricted to propext, Classical.choice, Quot.sound, or none. LEAN_RC=0.
+Negative controls against the imports, LEAN_RC=1. Seven type mismatches. Smaller price, improved rotation, doubled toll, half energy, wrong volume, larger frame threshold and missing denominator.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/flat/forged.lean:44:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/flat/forged.lean:50:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/flat/forged.lean:57:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/flat/forged.lean:62:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/flat/forged.lean:72:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/flat/forged.lean:80:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/flat/forged.lean:93:2: error: Type mismatch
+71546ec5183a94efa627630344a718f4209d6f0e9bfcba0cf473e246f082c61f *LEAN/aperanton/Aperanton/OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.lean
+7e03bc632e9dc9c1eda6a71251c6d8028637d86b6d07500bef234ac28c1dd2ef *LEAN/aperanton/Probes/OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D/Axioms_OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.lean
+f081d3b3f79e212e81bf382642fb7b65610832210efb572899aa7a3bac3eceac *LEAN/aperanton/Probes/OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D/Axioms_OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.out
+ecf9fbb4d6e7e21a3d738fad36b52fcb4cea8d9a24b59662d404b8b16ab78d33 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/pair/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/pair/joined.out
+f0d399136fcb54acf7a8e477287b1eb1cff7f6376f6c685dec06d70ee746386e */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/flat/forged.lean
+dafd1f926061c7ade8aa673152614d32191d5ec5fc40ee2a028909e94b282196 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/flat/forged.out
+926c00dfffd22bef82f51a049bf46182ff019f4e61a6eaaf7aa5a2992880df5a */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_9200_1227/pair/build.out
+44c80d60fb9edc79b8bc266540121bb4e2a5ec4896803dd5bb705647928cee14 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/OppositeLinkRotationsAndTheCostOfFlatWilsonCubes4D.olean

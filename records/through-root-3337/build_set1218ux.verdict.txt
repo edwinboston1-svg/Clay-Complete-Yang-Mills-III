@@ -1,0 +1,8 @@
+the set 1218ux: the root build of 2026-12-18 21:41:35 at HEAD 6b480a9ccf plus the modules and their root lines
+CB_RC=0
+37105:✔ [10792/10793] Built Aperanton (29s)
+37106:Build completed successfully (10793 jobs).
+error lines in the build: 0
+root 1500, CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D: 37104:✔ [10791/10793] Built Aperanton.CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D (96s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

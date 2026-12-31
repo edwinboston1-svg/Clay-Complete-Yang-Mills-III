@@ -1,0 +1,136 @@
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.cell_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.cellEnergyAt_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.cell_le_of_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.cellEnergyAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.linkSum_le_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.radius' depends on axioms: [propext]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.radius_small' depends on axioms: [propext]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.radius_top' depends on axioms: [propext]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.radius_pow_le' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.two_le_pow' depends on axioms: [propext]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.far_of_far' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.far_or_rim' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.inside_of_inside' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.inside_rim' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.region_pow' depends on axioms: [propext]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.sum_shift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.offBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.mem_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.mem_offBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.sum_split_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.dbl_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.cone_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.NoiseWhereClean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.calm_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.cell_le_of_offBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.off_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.below_clean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.calm_level_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.last_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.RepairRule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.coneNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.HealingNumbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.NoiseNeeded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.healed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.exists_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.exists_energy_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.exists_last_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.healing_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.healing_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.healing_clean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.healing_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.healing_noise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.healing_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.le_one_of_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.exists_healingNumbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.conjLength_offOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.cell_le_of_plaquettes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.plaquette_le_of_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnyFieldInABallIsForgottenByAChainOfStepsThatRepairFirst4D.repairRule_of_draw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

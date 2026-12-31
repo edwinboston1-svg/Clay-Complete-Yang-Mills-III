@@ -1,0 +1,8 @@
+root 1102, NestedMeansHaveOrthogonalIncrements4D: the root build of 2026-12-10 16:43:11 at HEAD 6fe1ac9464 plus the module and its root line
+CB_RC=0
+37140:✔ [10393/10395] Built Aperanton.NestedMeansHaveOrthogonalIncrements4D (20s)
+37141:✔ [10394/10395] Built Aperanton (20s)
+37142:Build completed successfully (10395 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 7 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

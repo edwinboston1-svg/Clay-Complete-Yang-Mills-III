@@ -1,0 +1,39 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelGoodEventAndContinuumSynthesis4D/MultiChannelGoodEventAndContinuumSynthesis4DForged4.lean:157:4: error: Application type mismatch: The argument
+  hrot_bad
+has type
+  ∀ (n : ℕ) (us : Fin n → (s : SectorIdx) × Fin (secDim s)) (R : ↥(specialOrthogonalGroup (Fin 4) ℝ))
+    (F : ↥(OffDiagSchwartzSubmodule n)),
+    Tendsto
+      (fun k =>
+        (latticeMixedSchwinger su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq (β_sc k) (cube4 4) (a_lat k) n
+              fun i => φ_sc (basisChan (us i)) k)
+            ↑(offDiagO4N n ⟨↑R, ⋯⟩ F) -
+          ∑ js,
+            ↑(∏ i, D_so4 (us i).fst R (js i) (us i).snd) *
+              (latticeMixedSchwinger su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq (β_sc k) (cube4 4) (a_lat k)
+                  n fun i => φ_sc (basisChan ⟨(us i).fst, js i⟩) k)
+                ↑F)
+      atTop (𝓝 1)
+but is expected to have type
+  ∀ (n : ℕ) (us : Fin n → (s : SectorIdx) × Fin (secDim s)) (R : ↥(specialOrthogonalGroup (Fin 4) ℝ))
+    (F : ↥(OffDiagSchwartzSubmodule n)),
+    Tendsto
+      (fun k =>
+        (latticeMixedSchwinger su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq (β_sc k) (cube4 4) (a_lat k) n
+              fun i => φ_sc (basisChan (us i)) k)
+            ↑(offDiagO4N n ⟨↑R, ⋯⟩ F) -
+          ∑ js,
+            ↑(∏ i, D_so4 (us i).fst R (js i) (us i).snd) *
+              (latticeMixedSchwinger su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq (β_sc k) (cube4 4) (a_lat k)
+                  n fun i => φ_sc (basisChan ⟨(us i).fst, js i⟩) k)
+                ↑F)
+      atTop (𝓝 0)
+in the application
+  buildMCTensorSO4System_from_cover_so4_defect su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq
+    su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq (fun x => 4) a_lat β_G β_sc φ_G φ_sc S S_mix θ_sign hmc_os
+    hθ_tag hθ_dichot hScalar_eq hReal_mix hPerm_mix C_chan hC_chan_ge_one p_chan hShell_growth hLat_mix hmixed_diff
+    SectorIdx secDim basisChan secScalar idxScalar hSecScalar_dim hBasis_scalar secPseudo idxPseudo hSecPseudo_dim
+    hBasis_pseudo secStress equivStress hBasis_stress secCurv equivCurv hBasis_curv toBasis hToBasis_basis
+    hToBasis_theta hToBasis_schwinger D_so4 hD_one hD_mul hD_cont hD_scalar hD_pseudo hD_rot01_theta hD_so3_theta M_cso4
+    hM_holo_rot01 hM_scalar hM_pseudo hM_stress hM_curv hM_embedSO4 hrot_bad
+LEAN_RC=1

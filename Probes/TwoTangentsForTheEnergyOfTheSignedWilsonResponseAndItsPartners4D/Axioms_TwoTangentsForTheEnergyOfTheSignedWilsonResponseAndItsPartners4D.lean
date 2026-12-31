@@ -1,0 +1,6 @@
+import Aperanton.TwoTangentsForTheEnergyOfTheSignedWilsonResponseAndItsPartners4D
+#print axioms Aperanton.WilsonHaarContraction4D.StarEnergy.tangents
+#print axioms Aperanton.WilsonHaarContraction4D.StarEnergy.mean_square
+#print axioms Aperanton.WilsonHaarContraction4D.StarEnergy.fourth_price
+#print axioms Aperanton.WilsonHaarContraction4D.StarEnergy.new_powers
+#print axioms Aperanton.WilsonHaarContraction4D.StarEnergy.walk_price

@@ -1,0 +1,8 @@
+the set 1220nrp: the root build of 2026-12-20 05:19:23 -05:00 at HEAD 0e63303c72 plus the module and its root line
+CB_RC=0
+✔ [10966/10967] Built Aperanton (20s)
+Build completed successfully (10967 jobs).
+error lines in the build: 0
+root 1674, NormalizedReplicaIdentityForTheWilsonMeasure4D: ✔ [9123/9123] Built Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 36 questions, 36 answers, 33 with every axiom inside [propext, Classical.choice, Quot.sound], 3 with no axiom

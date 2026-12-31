@@ -1,0 +1,8 @@
+the set 1220geo: the root build of 2026-12-20 12:53:22 -05:00 at HEAD 9934bb2228 plus the module and its root line
+CB_RC=0
+✔ [11029/11030] Built Aperanton (26s)
+Build completed successfully (11030 jobs).
+error lines in the build: 0
+root 1737, GeometricLinkRotationsAndTheWilsonTransferEnergy4D: ✔ [10284/10284] Built Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 104 questions, 104 answers, 104 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

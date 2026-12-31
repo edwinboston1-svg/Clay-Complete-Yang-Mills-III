@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVCompositeOperatorLocalization4D/UVCompositeOperatorLocalization4DForged3.lean:44:71: error: Application type mismatch: The argument
+  hsep_bad
+has type
+  ∀ (i j : Fin k), i ≠ j → 2 * R ≤ torusInfDist M (σ i) (σ j)
+but is expected to have type
+  ∀ (i j : Fin k), i ≠ j → 4 * R + 3 ≤ torusInfDist M (σ i) (σ j)
+in the application
+  ymExpect4D_centred_prod_eq_annulusCondCentred_prod G hs β hR hr_le σ hsep_bad
+LEAN_RC=1

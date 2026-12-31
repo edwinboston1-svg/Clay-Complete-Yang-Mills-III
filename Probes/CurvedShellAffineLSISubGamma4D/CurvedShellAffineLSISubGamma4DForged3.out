@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedShellAffineLSISubGamma4D/CurvedShellAffineLSISubGamma4DForged3.lean:58:41: error: Application type mismatch: The argument
+  hη_bad
+has type
+  η_ext ≤ 9 / 10
+but is expected to have type
+  η_ext ≤ 1 / 2
+in the application
+  smallField_indicator_mgf_of_extended_subgamma μ w_true w_ext X G_sf hG hZt_pos hZe_pos hZt_eq hZe_eq hw_true_nn
+    hw_ext_nn hint_t hint_e hint_mgf_e hint_mgf_t hagree hlf_ext hη_bad
+LEAN_RC=1

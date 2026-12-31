@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KantorovichComparisonOfTwoGibbsWeightsOnAStar4D/Forged_KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.lean:23:2: error: Type mismatch
+  star_removed_le hγ hΛ L
+has type
+  removed (starC γ) L centreVec none ≤ 1 / (1 - ∑ a, γ a ^ 2) ∧
+    ∀ (a : ι), removed (starC γ) L centreVec (some a) ≤ γ a / (1 - ∑ a, γ a ^ 2)
+but is expected to have type
+  removed (starC γ) L centreVec none ≤ 1 / (1 - ∑ a, γ a ^ 3) ∧
+    ∀ (a : ι), removed (starC γ) L centreVec (some a) ≤ γ a / (1 - ∑ a, γ a ^ 2)
+LEAN_RC=1

@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedShellSubGaussianAndHoffBMaster4D/CurvedShellSubGaussianAndHoffBMaster4DForged4.lean:55:37: error: Application type mismatch: The argument
+  hC₀_weak
+has type
+  0 ≤ C₀
+but is expected to have type
+  1 ≤ C₀
+in the application
+  @curved_uvCapped_hoffB_twoLoopSchedule_master SU2Group su2Subgroup.toGroup instTopologicalSpaceSubtype
+    (Subgroup.instIsTopologicalGroupSubtypeMem su2Subgroup) instCompactSpaceSU2Group instT2SpaceSubtype
+    instSecondCountableSU2Group instMeasurableSpaceSU2Group instBorelSpaceSU2Group su2IsCompactConnectedSimpleLieGroup 1
+    C₀ one_pos hC₀_weak
+LEAN_RC=1

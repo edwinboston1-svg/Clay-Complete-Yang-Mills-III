@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ExteriorBandChessboardCutoff4D/ExteriorBandChessboardCutoff4DForged3.lean:34:61: error: Application type mismatch: The argument
+  hU_bad
+has type
+  ∀ (e : Link4D (cube4 12)), ¬ballLinkPred 12 4 0 e → U₁ e = U₂ e
+but is expected to have type
+  ∀ (e : Link4D (cube4 12)), ¬ballLinkPred 12 2 0 e → U₁ e = U₂ e
+in the application
+  extBandCutoff_congr_exterior F (1 / 10) (1 / 10) hU_bad
+LEAN_RC=1

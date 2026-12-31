@@ -1,0 +1,4 @@
+import Aperanton.GeometricCardinalityOfTheOrderedWindingMaskOnTheWilsonSlice4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindCount.counting
+#print axioms Aperanton.WilsonHaarContraction4D.WindCount.row
+#print axioms Aperanton.WilsonHaarContraction4D.WindCount.total

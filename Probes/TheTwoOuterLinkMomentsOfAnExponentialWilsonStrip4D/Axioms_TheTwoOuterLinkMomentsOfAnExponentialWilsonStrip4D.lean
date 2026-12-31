@@ -1,0 +1,4 @@
+import Aperanton.TheTwoOuterLinkMomentsOfAnExponentialWilsonStrip4D
+#print axioms Aperanton.WilsonHaarContraction4D.OuterSpin.second_two
+#print axioms Aperanton.WilsonHaarContraction4D.OuterSpin.pair_bounds
+#print axioms Aperanton.WilsonHaarContraction4D.OuterSpin.cross

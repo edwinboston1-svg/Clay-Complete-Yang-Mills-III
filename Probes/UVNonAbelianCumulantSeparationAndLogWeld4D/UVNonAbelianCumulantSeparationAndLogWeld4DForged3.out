@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVNonAbelianCumulantSeparationAndLogWeld4D/UVNonAbelianCumulantSeparationAndLogWeld4DForged3.lean:35:53: error: Application type mismatch: The argument
+  hRM_bad
+has type
+  R_b + 1 ≤ M
+but is expected to have type
+  R_b + 1 < M
+in the application
+  boxAxialGauge4D_smallField_frob_ball_of_plaq_bound hRM_bad
+LEAN_RC=1

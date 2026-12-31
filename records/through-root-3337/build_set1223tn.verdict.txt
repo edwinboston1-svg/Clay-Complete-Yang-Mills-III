@@ -1,0 +1,7 @@
+the set 1223tn: the build of the module of 2026-12-23 16:43:26 at HEAD fb92cf58eb, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore)
+17669:✔ [9612/9612] Built Aperanton.CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore (24s)
+17670:Build completed successfully (9612 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2338 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1223tn.out)
+CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore: no probe and no forged claim were run.

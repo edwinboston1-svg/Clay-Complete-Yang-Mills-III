@@ -1,0 +1,4 @@
+import Aperanton.TheFourthMomentOfTheStapleNormFromAllSignedPairsOnTheWilsonSlice4D
+#print axioms Aperanton.WilsonHaarContraction4D.StarFour.second
+#print axioms Aperanton.WilsonHaarContraction4D.StarFour.different
+#print axioms Aperanton.WilsonHaarContraction4D.StarFour.fourth

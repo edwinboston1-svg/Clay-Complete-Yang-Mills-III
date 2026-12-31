@@ -1,0 +1,8 @@
+the set 1219ds: the root build of 2026-12-19 11:03:10 at HEAD 322e354afe plus the modules and their root lines
+CB_RC=0
+37105:✔ [10805/10806] Built Aperanton (15s)
+37106:Build completed successfully (10806 jobs).
+error lines in the build: 0
+root 1513, TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D: 37072:✔ [10380/10806] Built Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D (18s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 13 questions, 13 answers, 13 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

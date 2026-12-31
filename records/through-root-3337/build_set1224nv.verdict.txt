@@ -1,0 +1,8 @@
+the set 1224nv: built with 0 other module(s) by one lake build of 2026-12-28, landed at HEAD 58508faaf4 (build_b24a.out)
+CB_RC=0 (lake build of 1 targets)
+18196:✔ [10616/10616] Built Aperanton.TheEffectiveWeightOfATowerSplitsFromAGapAndTheFallOfTheSecondDerivatives4D (31s)
+18197:Build completed successfully (10616 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (proofplan_1219/ro/mg/tg.fg.lean): LEAN_RC=1, one error, a type mismatch, no warning
+HEAD's root file with the lines of all 1 built modules (3130 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.b24a.out)
+TheEffectiveWeightOfATowerSplitsFromAGapAndTheFallOfTheSecondDerivatives4D: probe LEAN_RC=0, 21 questions, 21 answers, 21 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

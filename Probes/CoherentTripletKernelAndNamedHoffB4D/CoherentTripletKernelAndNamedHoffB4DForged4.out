@@ -1,0 +1,30 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoherentTripletKernelAndNamedHoffB4D/CoherentTripletKernelAndNamedHoffB4DForged4.lean:124:47: error: Application type mismatch: The argument
+  hcw_retyped
+has type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      max R₀ 1 < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ∀ W ∈ roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R,
+            |domCondExpect SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                    (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W)
+                    (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq 0) 1 -
+                  fieldMean su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                    (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq)| ≤
+              C_cw / ↑R ^ 3
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      max R₀ 1 < R →
+        ↑R * twoLoopSpacing ℓ_conf M₁ m ≤ δ_uv / 16 →
+          ∀ W ∈ roughSpanGoodEvent su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R,
+            |domCondExpect SU2Group su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (twoLoopTorusSide M₁ K m)
+                    (roughStopDom su2FaithfulCarrierRSGT.wilsonPlaq δ₀ (twoLoopTorusSide M₁ K m) 0 R W)
+                    (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq 0) 1 -
+                  fieldMean su2FaithfulCarrierRSGT.wilsonPlaq (β_sc m) (cube4 (twoLoopTorusSide M₁ K m))
+                    (plaqCubeCellField su2FaithfulCarrierRSGT.wilsonPlaq)| ≤
+              C_cw / ↑R ^ 4
+in the application
+  hoffB_hlfFree_of_namedCoherentTripletInduced su2FaithfulCarrierRSGT R₀ hℓ hC_mgf hC_ind hC_cw hM_trip hδ₀ huv_pos
+    huv_le1 hK_top hβ_top hzero_gf hrem_trip htrip_mgf hcw_retyped
+LEAN_RC=1

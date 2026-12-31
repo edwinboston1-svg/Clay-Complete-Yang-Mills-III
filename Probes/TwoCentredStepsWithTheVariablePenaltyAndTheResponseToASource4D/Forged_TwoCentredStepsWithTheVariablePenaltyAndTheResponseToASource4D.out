@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D/Forged_TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.lean:22:2: error: Type mismatch
+  opNorm_normQ_c0_mul_normQd_c0_le M c n2 n3 n4
+has type
+  ‖(normQ M c n2 n3 n4).map Jet2.c0‖ * ‖(normQd M c n2 n3 n4).map Jet2.c0‖ ≤ 17 / 36
+but is expected to have type
+  ‖(normQ M c n2 n3 n4).map Jet2.c0‖ * ‖(normQd M c n2 n3 n4).map Jet2.c0‖ ≤ 16 / 36
+LEAN_RC=1

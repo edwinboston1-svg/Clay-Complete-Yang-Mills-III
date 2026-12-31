@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D/Forged_OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.lean:39:2: error: Type mismatch
+  su2ColdWindowUpTo_thirteen_hundredths
+has type
+  SU2ColdWindowUpTo (13 / 100)
+but is expected to have type
+  SU2ColdWindowUpTo (14 / 100)
+LEAN_RC=1

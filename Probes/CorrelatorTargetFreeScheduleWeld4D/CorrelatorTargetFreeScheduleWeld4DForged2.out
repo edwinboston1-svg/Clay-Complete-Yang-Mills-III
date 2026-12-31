@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorTargetFreeScheduleWeld4D/CorrelatorTargetFreeScheduleWeld4DForged2.lean:333:13: error: Application type mismatch: The argument
+  hbad
+has type
+  Tendsto a_sub atTop (𝓝 1)
+but is expected to have type
+  Tendsto a_sub atTop (𝓝 0)
+in the application
+  clayCompleteCorrelator_of_freeSchedule_centeredRenorm_and_ward_ope L F_faith N_sub a_sub ha_pos hbad
+LEAN_RC=1

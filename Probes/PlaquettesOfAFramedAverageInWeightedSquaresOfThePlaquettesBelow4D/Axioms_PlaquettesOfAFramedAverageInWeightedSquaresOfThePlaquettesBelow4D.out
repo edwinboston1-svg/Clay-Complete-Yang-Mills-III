@@ -1,0 +1,220 @@
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.dev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.dev_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sq_sum_wt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sum_wt_sub_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.dev_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.star_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.dev_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.mean_mul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_mean_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.dev_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_mean_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_mean_sub_real_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.direction_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_direction_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.avg_eq_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.run_ahead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_square_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.loop_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_loop_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.unitAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.unit_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.inv_four_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.dev_le_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.step_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_term_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.dev_term_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sum_wt_size_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.four_sub_one_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.rim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.patch2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.rim_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.flux_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.patch_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.patch2_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sq_patch_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.near_le_load' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.bulk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sum_wt_bulk_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.loop_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_unitAvg_loop_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_face_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.face_le_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.top_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.top_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sqrt_sum_sq_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sum_four_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sum_wt_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sq_flux_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sum_patch2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.defect_le_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.flux_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.patch_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.patch2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.pay_le_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.load_le_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.calmness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.calmness_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.load_le_calmness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.mass_face_le_act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.patch2_le_calmness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.rim_le_calmness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sq_calmness_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.calm_of_calmness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.norm_face_le_calmness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.top_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sum_rim_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquettesOfAFramedAverageInWeightedSquaresOfThePlaquettesBelow4D.sqrt_act_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

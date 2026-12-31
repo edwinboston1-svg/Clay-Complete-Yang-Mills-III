@@ -1,0 +1,7 @@
+import Aperanton.TheThreeLinkPredictionFromTheConditionalSpinTwoMomentOfTheFourExteriorLinks4D
+#print axioms Aperanton.WilsonHaarContraction4D.OuterThree.sixth
+#print axioms Aperanton.WilsonHaarContraction4D.OuterThree.free_three
+#print axioms Aperanton.WilsonHaarContraction4D.OuterThree.walk_price
+#print axioms Aperanton.WilsonHaarContraction4D.OuterThree.full_price
+#print axioms Aperanton.WilsonHaarContraction4D.OuterThree.simultaneous_cost
+#print axioms Aperanton.WilsonHaarContraction4D.OuterThree.either_direction

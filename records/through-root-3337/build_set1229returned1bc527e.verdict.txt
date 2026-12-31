@@ -1,0 +1,22 @@
+Root 3253 on 372d3ba28b7513ab668c006aa95dd7064ffd77a4, one new import after 3252 landed roots.
+FIFO 1798555082422895.P26847.codex-retstrip-1bc527e-last4-26847.t via leanslot and quiet_cc. Artifacts STDLIB/build/aperanton/returned_strip_01a2c1bc_527e/last4.*
+Sole direct import of the main module TheTwoFaceDiagonalAndItsActualMeanInTheUnshiftedWilsonSquare4D pinned at 3c748ecf07858da3d94a543a6dd0a26a1568fd71.
+Probe imports registered root 3246 at 17cbee0e8fc540b84d30e9bfc3810c43d0d53c9d and 3249 at fb186c03c813ed81a392b04f88ce01c95b0049e4.
+The 1300 project source files in the textual import traversal matched the recorded blobs before and after the build.
+GRAPH_SHA256 767f3757b9a1baa4d1c4c6716175ba6c9604ee6af62ce8a16a7d862311a7687d
+Main source preflight round2-4 RC=0, FIFO 1798549579258961.P15671.codex-retstrip-1bc527e-round2-15671.t
+TARGETS_RC=0 (lake build Aperanton.TheReversedStripAndSmallWeightsInTheOrderedWilsonRemainder4D)
+Build completed successfully (10347 jobs).
+PROBE_RC=0 for 52 public declarations, 27 dependency and consumer declarations, 11 original signatures and five arithmetic checks.
+Only propext, Classical.choice and Quot.sound allowed.
+CONTROL_RC=1. The 11 changed signatures produced 11 type mismatches.
+COMBINED_RC=0 on 3253 imports byte matched to the registered file.
+AGGREGATE_RC=0 (lake build Aperanton)
+Build completed successfully (12566 jobs).
+The small-weight debit is at most 0.00000041. The reversed charge retains its heavy square.
+The residual inequality, full unshifted endpoint and mass gap remain open.
+d95a80b79c6ca8d5e9eef9476b4fa2ab3fde078c78ddb2d49f54e91714207973 *Aperanton.lean
+2b87498ceb84aa92a7a3e5b6a22c9cfc5c34a91d0ece1e4a8c3eebb916967090 *Aperanton/TheReversedStripAndSmallWeightsInTheOrderedWilsonRemainder4D.lean
+e33899920da873aeac0bffbc8f13730790fe5b77f063259b72f5130238409e50 *Probes/TheReversedStripAndSmallWeightsInTheOrderedWilsonRemainder4D/Axioms_TheReversedStripAndSmallWeightsInTheOrderedWilsonRemainder4D.lean
+576bce11c6eaf3e5fb5786621a754332309c4a7451a760c8b4ad94b9e8a1e7c1 *Probes/TheReversedStripAndSmallWeightsInTheOrderedWilsonRemainder4D/Axioms_TheReversedStripAndSmallWeightsInTheOrderedWilsonRemainder4D.out
+60c4ba238de1cfedce85538b34e93be8618c3dc4836b9c1d2d1ad45c6335750e *Probes/TheReversedStripAndSmallWeightsInTheOrderedWilsonRemainder4D/Altered_TheReversedStripAndSmallWeightsInTheOrderedWilsonRemainder4D.lean.txt

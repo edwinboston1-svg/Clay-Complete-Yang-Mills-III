@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4D/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4DForged1.lean:27:31: error: Application type mismatch: The argument
+  h_bent
+has type
+  2 * r ≤ M
+but is expected to have type
+  4 * r + 5 ≤ M
+in the application
+  card_evenThinCollarPlaqSet4D h_bent
+LEAN_RC=1

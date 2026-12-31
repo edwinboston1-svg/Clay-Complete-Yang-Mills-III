@@ -1,0 +1,33 @@
+Set 1229late9200. 2026-12-29T02:47:34-05:00, master 7aa47dfa681d28d75b2d2283e3feb8b0cc76f97a at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10717 jobs).
+LAKE_RC=0
+All 3203 imports together. LEAN_RC=0. Root base 7aa47dfa681d28d75b2d2283e3feb8b0cc76f97a.
+6f985aeea2c3c535fb963b811e1e868b71af61b4ab53a9287328665e7538d631 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group690/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group690/joined.out
+88c538eb3ab16e128c287c196d6bb806392a56f637ce10c31fe138478a59f453 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group690/build.out
+Root 3203. TheFifthWilsonWallAfterAShrinkingInitialTiltForBothSignedElectricHeads4D
+For both electric heads and both signs on the prescribed two-loop schedule, the q^4-weighted fifth wall from exp(-beta/1000) to one and the corresponding weighted two-copy excess cost at most epsilon per insertion eventually. Onset precedes tuple length, placements, exterior values and orders. The other four full walls and the initial part of the fifth remain in openPrice. No uniform O(n) bound on that sum, common-event estimate or mass gap follows here.
+✔ [10717/10717] Built Aperanton.TheFifthWilsonWallAfterAShrinkingInitialTiltForBothSignedElectricHeads4D (25s)
+Built import. 47 public names and 23 inputs, 70 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Controls. 11 unchanged signatures accepted. The 11 replacements by equality below had type mismatches, LEAN_RC=1.
+Free cardinality, action, signed head and mixed variations, ordinary and tilted tube masses, pressure change, normalized excess, last wall, its late excess and the scheduled wall.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean:30:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean:36:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean:43:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean:52:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean:58:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean:69:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean:77:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean:82:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean:92:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean:101:2: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean:131:2: error: Type mismatch
+1dc33d7da3577e8043a1aededfe59bcca87f6af3e117fdadcd5a93dd5f1dc330 *LEAN/aperanton/Aperanton/TheFifthWilsonWallAfterAShrinkingInitialTiltForBothSignedElectricHeads4D.lean
+80e4b36debb05d57de1b906456d470b56ed9d18068e8b0031b11637025932938 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/good.out
+94ad89e7226639351f484ffb210ef7f9d8b7a5415e9ef31e0f8f5780c5e1dbb3 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.lean
+ab2ba5faa4ac932698e108c4200cb4faaaea8c93522e459916eca81a6548bf2e */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/late690/forged.out
+2ff3f90bcac4edda887817181cab4ccc112e7ca2074e74ed6e30fbffc6f127d0 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/TheFifthWilsonWallAfterAShrinkingInitialTiltForBothSignedElectricHeads4D.olean
+269aa5d543f3c01e53ab420732e1e3b700067ee9c03e7365cfbba277c8c54380 *LEAN/aperanton/Probes/TheFifthWilsonWallAfterAShrinkingInitialTiltForBothSignedElectricHeads4D/Axioms_TheFifthWilsonWallAfterAShrinkingInitialTiltForBothSignedElectricHeads4D.lean
+72d4be1349b0932f7bdcdab62154bd7be84c6b14069701056d8a5ec0a2cbdfcc *LEAN/aperanton/Probes/TheFifthWilsonWallAfterAShrinkingInitialTiltForBothSignedElectricHeads4D/Axioms_TheFifthWilsonWallAfterAShrinkingInitialTiltForBothSignedElectricHeads4D.out

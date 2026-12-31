@@ -1,0 +1,8 @@
+'Aperanton.WilsonThreeCircle.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonThreeCircle.reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonThreeCircle.diagonalPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonThreeCircle.otherPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonThreeCircle.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonThreeCircle.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonThreeCircle.at_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

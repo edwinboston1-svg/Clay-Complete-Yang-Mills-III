@@ -1,0 +1,13 @@
+'Aperanton.IntegratedSliceStiffnessDialShareProbe.probe_gaussian_mode_dialShare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShareProbe.probe_faceWeight_exp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShareProbe.probe_box1D_dialShare_and_multiRung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShareProbe.probe_su2_lattice_dialShare_and_sixteenCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

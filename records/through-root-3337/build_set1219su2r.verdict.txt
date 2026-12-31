@@ -1,0 +1,8 @@
+the set 1219su2r: the root build of 2026-12-19 14:58:23 at HEAD 5a11f6c96e plus the module and its root line
+CB_RC=0
+37126:✔ [10812/10813] Built Aperanton (25s)
+37127:Build completed successfully (10813 jobs).
+error lines in the build: 0
+root 1520, SU2StapledNormalizer4D: 34703:⚠ [9884/10813] Built Aperanton.SU2StapledNormalizer4D (22s)
+  warning lines in the build that name the module: 5
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

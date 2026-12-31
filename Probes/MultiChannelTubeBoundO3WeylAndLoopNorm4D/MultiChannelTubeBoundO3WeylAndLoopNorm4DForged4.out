@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelTubeBoundO3WeylAndLoopNorm4D/MultiChannelTubeBoundO3WeylAndLoopNorm4DForged4.lean:34:36: error: Application type mismatch: The argument
+  hdom_bad
+has type
+  ∀ (i : Fin 1), v i ≠ 0 → ∑ j ∈ Finset.univ.erase i, ‖⟪v i, v j⟫_ℂ‖ < ‖v i‖ ^ 2
+but is expected to have type
+  ∀ (i : Fin 1), ∑ j ∈ Finset.univ.erase i, ‖⟪v i, v j⟫_ℂ‖ < ‖v i‖ ^ 2
+in the application
+  linearIndependent_of_strictly_diag_dominant_gram v hdom_bad
+LEAN_RC=1

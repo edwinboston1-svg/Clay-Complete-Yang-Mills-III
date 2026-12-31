@@ -1,0 +1,9 @@
+the changed texts of 1 module(s): the root build of 2026-12-14 19:00:45 at HEAD 291a3bc435 plus the changes, 1323 root lines
+modules: AdjointRPAndPfaffianTwistDeletion4D
+CB_RC=0
+37032:✔ [10615/10616] Built Aperanton (17s)
+37033:Build completed successfully (10616 jobs).
+modules built in this build: 1
+warning lines in the build: 7149
+error lines in the build: 0
+probes: Axioms_AdjointRPAndPfaffianTwistDeletion4D: LEAN_RC=0, 11 asked, 11 on axioms, 0 on none; every axiom set inside [propext, Classical.choice, Quot.sound]

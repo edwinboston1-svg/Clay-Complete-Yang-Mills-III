@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PocketMeanLeastGluingCostFromMeanLinkDistance4D/Forged_PocketMeanLeastGluingCostFromMeanLinkDistance4D.lean:28:2: error: Type mismatch
+  touchCost_nonneg G R hNf ha hβ Λ Vc U
+has type
+  0 ≤ touchCost R hNf a β Λ Vc U
+but is expected to have type
+  1 ≤ touchCost R hNf a β Λ Vc U
+LEAN_RC=1

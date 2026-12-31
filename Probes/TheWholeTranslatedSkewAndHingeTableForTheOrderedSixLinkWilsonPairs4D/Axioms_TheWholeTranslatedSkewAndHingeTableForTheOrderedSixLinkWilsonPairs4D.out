@@ -1,0 +1,7 @@
+'Aperanton.WilsonHaarContraction4D.SkewTable.pack_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewTable.move_inj' depends on axioms: [propext, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewTable.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewTable.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewTable.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewTable.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.SkewTable.funded' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+the set 1224qe: built with 7 other module(s) by one lake build of 2026-12-27, landed at HEAD 255bca024d (build_1227c.out)
+CB_RC=0 (lake build of 8 targets)
+18201:✔ [10600/10654] Built Aperanton.ACoarseFieldIsFilledOnTheWholeGrid4D (27s)
+18208:Build completed successfully (10654 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim (joined run): k5a OK errors=1 type mismatches=1 in the forged theorem=true warnings=0 notes=0, LEAN_RC=1
+a root file with the lines of all 8 built modules (2991 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.1227c.out); roots of HEAD left out because they have no compiled file here: 0 
+ACoarseFieldIsFilledOnTheWholeGrid4D: probe LEAN_RC=0, 22 questions, 22 answers, 22 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

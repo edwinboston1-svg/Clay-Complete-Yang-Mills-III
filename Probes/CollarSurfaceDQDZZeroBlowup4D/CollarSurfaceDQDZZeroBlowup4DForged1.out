@@ -1,0 +1,87 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CollarSurfaceDQDZZeroBlowup4D/CollarSurfaceDQDZZeroBlowup4DForged1.lean:142:15: error: Type mismatch
+  hcollar_dqdz
+has type
+  0 < ?m.1776 →
+    ?m.1776 ≤ r_UV →
+      ∃ δ_step p_max C_tri C_1pt C_span κ ε_op,
+        0 ≤ δ_step ∧
+          p_max < 1 ∧
+            0 ≤ C_tri ∧
+              0 ≤ C_1pt ∧
+                0 ≤ C_span ∧
+                  0 < κ ∧
+                    Tendsto ε_op atTop (𝓝 0) ∧
+                      ∀ᶠ (m : ℕ) in atTop,
+                        ∀ y ∈ offDiagShell4D 2 ?m.1776,
+                          (∀ (i : Fin 2), euclidNormSq4 (y i) ≤ r_UV ^ 2) →
+                            let M_m := twoLoopTorusSide M₁ K m;
+                            let a_m := twoLoopSpacing ℓ_conf M₁ m;
+                            let β_m := twoLoopBetaSchedule G L β_cross δβ m;
+                            let Z_G := canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₁) m;
+                            let R_m := uvCollarRadius ℓ_conf M₁ ?m.1776 m;
+                            let μ := linkHaar4D G_sc (cube4 M_m);
+                            let σ := fun i ↦ idxSite (cube4 M_m) (cellIdx a_m 2 y i);
+                            ∃ K_col A_base Δ G_p O B_A B_O B_Δ,
+                              K_col ≤ #(plaqDistShell M_m σ R_m) ∧
+                                AEStronglyMeasurable A_base μ ∧
+                                  (∀ (U : Link4D (cube4 M_m) → G_sc), |A_base U| ≤ B_A) ∧
+                                    (∀ r < K_col, AEStronglyMeasurable (Δ r) μ) ∧
+                                      (∀ r < K_col, ∀ (U : Link4D (cube4 M_m) → G_sc), |Δ r U| ≤ B_Δ r) ∧
+                                        (∀ r < K_col, ∀ (U : Link4D (cube4 M_m) → G_sc), Δ r U ≤ 0) ∧
+                                          (∀ r < K_col, MeasurableSet (G_p r)) ∧
+                                            (∀ r < K_col, ∀ U ∈ G_p r, -δ_step ≤ Δ r U) ∧
+                                              (∀ r < K_col,
+                                                  csdzGibbsExpect μ (csdzStepAction A_base Δ r)
+                                                      ((G_p r)ᶜ.indicator fun x ↦ 1) ≤
+                                                    p_max) ∧
+                                                (∀ (i : Fin 2), AEStronglyMeasurable (O i) μ) ∧
+                                                  (∀ (i : Fin 2) (U : Link4D (cube4 M_m) → G_sc), |O i U| ≤ B_O) ∧
+                                                    (∀ r < K_col,
+                                                        let H_r := csdzStepAction A_base Δ r;
+                                                        let Φ₀ := csdzGibbsCentered μ H_r Z_G (O 0);
+                                                        ⋯) ∧
+                                                      (∀ r < K_col, ∀ (i : Fin 2), ⋯) ∧
+                                                        |⋯| + |⋯| ≤ C_span * Real.exp (-(κ * ↑R_m)) + ε_op m + 1
+but is expected to have type
+  0 < δ_s✝ →
+    δ_s✝ ≤ r_UV →
+      ∃ δ_step p_max C_tri C_1pt C_span κ ε_op,
+        0 ≤ δ_step ∧
+          p_max < 1 ∧
+            0 ≤ C_tri ∧
+              0 ≤ C_1pt ∧
+                0 ≤ C_span ∧
+                  0 < κ ∧
+                    Tendsto ε_op atTop (𝓝 0) ∧
+                      ∀ᶠ (m : ℕ) in atTop,
+                        ∀ y ∈ offDiagShell4D 2 δ_s✝,
+                          (∀ (i : Fin 2), euclidNormSq4 (y i) ≤ r_UV ^ 2) →
+                            let M_m := twoLoopTorusSide M₁ K m;
+                            have a_m := twoLoopSpacing ℓ_conf M₁ m;
+                            have β_m := twoLoopBetaSchedule G L β_cross δβ m;
+                            have Z_G := canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₁) m;
+                            have R_m := uvCollarRadius ℓ_conf M₁ δ_s✝ m;
+                            have μ := linkHaar4D G_sc (cube4 M_m);
+                            have σ := fun i ↦ idxSite (cube4 M_m) (cellIdx a_m 2 y i);
+                            ∃ K_col A_base Δ G_p O B_A B_O B_Δ,
+                              K_col ≤ #(plaqDistShell M_m σ R_m) ∧
+                                AEStronglyMeasurable A_base μ ∧
+                                  (∀ (U : Link4D (cube4 M_m) → G_sc), |A_base U| ≤ B_A) ∧
+                                    (∀ r < K_col, AEStronglyMeasurable (Δ r) μ) ∧
+                                      (∀ r < K_col, ∀ (U : Link4D (cube4 M_m) → G_sc), |Δ r U| ≤ B_Δ r) ∧
+                                        (∀ r < K_col, ∀ (U : Link4D (cube4 M_m) → G_sc), Δ r U ≤ 0) ∧
+                                          (∀ r < K_col, MeasurableSet (G_p r)) ∧
+                                            (∀ r < K_col, ∀ U ∈ G_p r, -δ_step ≤ Δ r U) ∧
+                                              (∀ r < K_col,
+                                                  csdzGibbsExpect μ (csdzStepAction A_base Δ r)
+                                                      ((G_p r)ᶜ.indicator fun x ↦ 1) ≤
+                                                    p_max) ∧
+                                                (∀ (i : Fin 2), AEStronglyMeasurable (O i) μ) ∧
+                                                  (∀ (i : Fin 2) (U : Link4D (cube4 M_m) → G_sc), |O i U| ≤ B_O) ∧
+                                                    (∀ r < K_col,
+                                                        have H_r := csdzStepAction A_base Δ r;
+                                                        have Φ₀ := csdzGibbsCentered μ H_r Z_G (O 0);
+                                                        ⋯) ∧
+                                                      (∀ r < K_col, ∀ (i : Fin 2), ⋯) ∧
+                                                        |⋯| + |⋯| ≤ C_span * Real.exp (-(κ * ↑R_m)) + ε_op m
+LEAN_RC=1

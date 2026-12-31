@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4DForged2.lean:35:31: error: Application type mismatch: The argument
+  hdn_bent
+has type
+  ∀ (i : Fin 1), γ_dn * m_gap i β ≤ m' i
+but is expected to have type
+  ∀ (i : Fin 1), -m' i ≤ γ_dn * m_gap i β
+in the application
+  hasDerivAt_renyiGapDefect_and_slope_le hL hγ_dn hγ_up hm_pos hder hdn_bent
+LEAN_RC=1

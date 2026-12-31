@@ -1,0 +1,9 @@
+import Aperanton.ThePriceOfAllDisjointSkewHexagonsAgainstBothWilsonStripOrientations4D
+#print axioms Aperanton.WilsonHaarContraction4D.DisjointSkew.injective
+#print axioms Aperanton.WilsonHaarContraction4D.DisjointSkew.per_entry
+#print axioms Aperanton.WilsonHaarContraction4D.DisjointSkew.per_row
+#print axioms Aperanton.WilsonHaarContraction4D.DisjointSkew.size_bound
+#print axioms Aperanton.WilsonHaarContraction4D.DisjointSkew.ordered
+#print axioms Aperanton.WilsonHaarContraction4D.DisjointSkew.directed_upper
+#print axioms Aperanton.WilsonHaarContraction4D.DisjointSkew.with_square
+#print axioms Aperanton.WilsonHaarContraction4D.DisjointSkew.endpoint_of_remaining

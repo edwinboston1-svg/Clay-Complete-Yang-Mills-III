@@ -1,0 +1,4 @@
+import Aperanton.TheJointThreeAndFourLinkBlocksOfTheWilsonOctagonRemainder4D
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonLedger.mask
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonLedger.cover
+#print axioms Aperanton.WilsonHaarContraction4D.OctagonLedger.ledger

@@ -1,0 +1,7 @@
+the set 1224vw: the build of the module of 2026-12-25 15:51:19 at HEAD f497f1566e, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.TowerStatementAtTheReducedSurfaceOfTheSpectralLineAndItsEndTheorem4D)
+18145:✔ [10124/10124] Built Aperanton.TowerStatementAtTheReducedSurfaceOfTheSpectralLineAndItsEndTheorem4D (37s)
+18146:Build completed successfully (10124 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2634 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224vw.out)
+TowerStatementAtTheReducedSurfaceOfTheSpectralLineAndItsEndTheorem4D: no probe and no forged claim were run.

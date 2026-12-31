@@ -42,7 +42,7 @@
         symmetric, distributionally conserved (`∂^μ T_{μν} = 0`) covariant continuum stress-energy
         tensor `T_{μν}` acting on `jw1.H_full` and grounded on multi-channel Borchers states in
         `jw1.wightman_mixed`, exhibiting a non-zero continuum quantum trace anomaly while bare
-        `plaqStressTensorField` is traceless at every lattice rung, and generating covariant Poincaré
+        `plaqStressTensorFieldCov` is traceless at every lattice rung, and generating covariant Poincaré
         four-momentum on `jw1.H_full` with `Complex.I * p_val` via spatial-plateau `spatialCutoffSeq`;
       - **JW-4 (`ShortDistanceWilsonOPEClause4D` — `CP-8`, §83.1):**
         short-distance Wilson Operator Product Expansion stated **directly on `jw1.schwinger_mixed (n + 2)`**
@@ -56,6 +56,14 @@
       - **CP-1 (`ClayYangMillsStatement4D` & `ClayYangMillsUniformCarrierStatement4D` — §70.4c):**
         Jaffe–Witten's exact group-level proposition (`∃ L`) alongside the stronger uniform-carrier
         proposition (`∀ L`), with the implication proved in the kernel.
+
+  The stress pin since 2026-12-26: `hPin_stress2pp` reads `plaqStressTensorFieldCov`
+    (`LatticeStressFieldWithTheSignOfItsDiagonalComponentsChanged4D`, root 2577), the lattice stress field with the
+    sign of its four diagonal components changed, with two positive multipliers. Until that day it read
+    `plaqStressTensorField` (root 383), whose diagonal and off-diagonal components carry opposite signs against one
+    symmetric tensor at the second order: on constant fields of one colour of `SU(2)` a row typed on that field with
+    two positive multipliers does not turn as a tensor (`rowSecondOrder_turn_ne_of_pos`, root 2580), and a row typed
+    on the field of root 2577 with one multiplier does (`signChanged_row_turns`, root 2580).
 
   Exact Lean theorem declarations proved unconditionally in this file (`0` open hypotheses, `0` `sorryAx`):
     1. Helpers, closed-loop & `Tr F_{ij} F_{kl}` algebra, Lorentz covariance, Lie-algebra / `killingRatio`,
@@ -138,6 +146,7 @@ import Aperanton.ColdBoxHighDimFibreAndSlope4D
 import Aperanton.UniqueCauchyLimitAndFlow4D
 import Aperanton.OSReconstructionAndJost4D
 import Aperanton.SuzukiEMTAndNonTrivial4D
+import Aperanton.LatticeStressFieldWithTheSignOfItsDiagonalComponentsChanged4D
 
 set_option linter.style.header false
 set_option linter.style.setOption false
@@ -175,6 +184,7 @@ open Aperanton.SU2HaarBesselEnclosure4D
 open Aperanton.SU2HigherSpinHaarEnclosures4D
 open Aperanton.TemperedDistributionConeBridge4D
 open Aperanton.GaugeCurvatureDualAndStress4D
+open Aperanton.LatticeStressFieldDiagonalSignChanged4D
 open Aperanton.SUNCompactSimpleLieGroup4D
 open Aperanton.DekastylonClaySynthesis
 open Aperanton.ClaySpecVacuumUnique4D
@@ -185,7 +195,7 @@ open Aperanton.ClaySpecMeanCluster4D
 /-- Canonical physical tags in Jaffe–Witten's local gauge-invariant curvature algebra (`CP-6`):
     - `scalar0pp`: scalar action / trace-anomaly density `0^{++}` (`Tr(F_{μν} F^{μν})`, lattice `plaqCubeCellField`),
     - `pseudoscalar0mp`: topological density `0^{-+}` (`Tr(F_{μν} F̃^{μν})`, lattice `plaqDualPseudoscalarField`),
-    - `stress2pp μ ν`: rank-2 symmetric covariant stress tensor `2^{++}` (`T_{μν}`, lattice `plaqStressTensorField μ ν` + `H(4)` singlet mixing),
+    - `stress2pp μ ν`: rank-2 symmetric covariant stress tensor `2^{++}` (`T_{μν}`, lattice `plaqStressTensorFieldCov μ ν` + `H(4)` singlet mixing),
     - `curvQuad i j k l`: Jaffe–Witten's named rank-4 curvature-product tensor `Tr(F_{ij} F_{kl})` (`21` independent components in `Sym²(Λ² ℝ⁴)`, spanning `0^{++} ⊕ 0^{-+} ⊕ 2^{++} ⊕ 10_Weyl`). -/
 inductive CurvatureChannelTag4D : Type
   | scalar0pp : CurvatureChannelTag4D
@@ -1032,7 +1042,7 @@ structure MultiChannelCurvatureFieldSystem4D
     (U : Link4D (cube4 (core.N_lat m)) → G),
     φ_chan (embedTag (.stress2pp μ ν)) m x U =
       (if μ = ν then Z_2pp_diag m else Z_2pp_off m) *
-        plaqStressTensorField L.carrier.wilsonPlaq μ ν x U +
+        plaqStressTensorFieldCov L.carrier.wilsonPlaq μ ν x U +
       (if μ = ν then (1 / 4 : ℝ) * (Z_trace_mix m * core.φ_lat m x U - c_trace_sub m) else 0)
   hPin_curvQuad : ∀ (i j k l : Fin 4) (m : ℕ) (x : Site4D (cube4 (core.N_lat m)))
     (U : Link4D (cube4 (core.N_lat m)) → G),
@@ -2093,7 +2103,7 @@ theorem freePowerLaw_r_neg8_refused_by_jw2
 
 /-- **REFUTATION 7 (`nonConservedStress_and_quantumTraceAnomaly_jw3`):**
     1. No stress tensor with non-zero directional divergence can inhabit `ConservedContinuumStressTensorClause4D`;
-    2. At every lattice rung `m`, bare `plaqStressTensorField` is strictly traceless while the
+    2. At every lattice rung `m`, bare `plaqStressTensorFieldCov` is strictly traceless while the
        renormalized diagonal sum equals `Z_trace_mix m * core.φ_lat m x U - c_trace_sub m`, AND the
        continuum quantum trace anomaly `∑_μ η^{μμ} T_{μμ}(f)|Ω_full⟩` is non-identically-zero. -/
 theorem nonConservedStress_and_quantumTraceAnomaly_jw3
@@ -2122,7 +2132,7 @@ theorem nonConservedStress_and_quantumTraceAnomaly_jw3
   · intro m x U
     simp_rw [jw1.hPin_stress2pp, ite_true]
     rw [Finset.sum_add_distrib, ← Finset.mul_sum,
-      sum_diag_plaqStressTensorField_eq_zero L.carrier.wilsonPlaq x U, mul_zero, zero_add,
+      sum_diag_plaqStressTensorFieldCov_eq_zero L.carrier.wilsonPlaq x U, mul_zero, zero_add,
       Finset.sum_const, Finset.card_fin]
     ring
   · obtain ⟨_, _, f, _, _, hf_ne⟩ := jw1.hExcited_scalar0pp
@@ -3019,7 +3029,7 @@ theorem clayComplete_admits_wilsonCutoffOPE
     `CompactSimpleGaugeData4D`, `MonopoleFreeOpenCylinder4D`, `BalabanMultiscaleDescent4D`,
     `ColdBoxHighDimFibreAndSlope4D`, `UniqueCauchyLimitAndFlow4D`, `OSReconstructionAndJost4D`,
     `SuzukiEMTAndNonTrivial4D`) on strictly flat `ℝ⁴` (`G_Newton = 0`).
-    Explicitly separates `JW-1`/`JW-3`'s local lattice `plaqStressTensorField` channel from
+    Explicitly separates `JW-1`/`JW-3`'s local lattice `plaqStressTensorFieldCov` channel from
     Suzuki's continuum small-flow-time `t → 0⁺` EMT route (`zero_family_not_suzukiEMT`) and
     maintains strict Law-51 candor: conditional inputs (`InterfaceIRung3`, `C_slope * ln(2N)`,
     `StepI3ContinuumInput4D`, `SuzukiSmallFlowTimeEMT4D`, `ClayCompleteYangMills4D`) remain
@@ -3104,7 +3114,7 @@ theorem blueprint_2026_11_18_master_synthesis
         Aperanton.OSReconstructionAndJost4D.IsRealJostTuple m ξ)) ∧
     -- 5. Module 7 (`SuzukiEMTAndNonTrivial4D`):
     --    Suzuki small-flow-time order-of-limits & non-vacuity (`zero_family_not_suzukiEMT`, separate
-    --    from `JW-1`/`JW-3`'s local `plaqStressTensorField` channel), 1/2-loop CDJ UV law across
+    --    from `JW-1`/`JW-3`'s local `plaqStressTensorFieldCov` channel), 1/2-loop CDJ UV law across
     --    `CentralQuotientDatum`, `BP-X3` square/tetrahedron GFF exclusion, and `BP-K57'` hard-cutoff OPE.
     ((9 / Real.pi ^ 4 ≤ Aperanton.SuzukiEMTAndNonTrivial4D.cdjUVConst Q_grp.root ∧
         Aperanton.SuzukiEMTAndNonTrivial4D.ymFreeUrsell4 Q_grp.root.lieDim

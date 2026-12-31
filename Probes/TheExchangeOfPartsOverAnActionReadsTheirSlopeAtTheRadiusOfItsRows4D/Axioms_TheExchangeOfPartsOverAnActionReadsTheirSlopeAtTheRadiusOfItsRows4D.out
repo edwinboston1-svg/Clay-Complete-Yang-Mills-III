@@ -1,0 +1,16 @@
+'Aperanton.TheExchangeOfPartsOverAnActionReadsTheirSlopeAtTheRadiusOfItsRows4D.sum_onSet_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOfPartsOverAnActionReadsTheirSlopeAtTheRadiusOfItsRows4D.two_radii_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOfPartsOverAnActionReadsTheirSlopeAtTheRadiusOfItsRows4D.exchanged_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOfPartsOverAnActionReadsTheirSlopeAtTheRadiusOfItsRows4D.ExchangesPartsTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExchangeOfPartsOverAnActionReadsTheirSlopeAtTheRadiusOfItsRows4D.exchangesPartsTwo_of_levelAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

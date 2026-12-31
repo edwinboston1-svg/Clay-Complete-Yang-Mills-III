@@ -1,0 +1,4 @@
+'kat_gammaTrunc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'kat_es0_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'kat_es0_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

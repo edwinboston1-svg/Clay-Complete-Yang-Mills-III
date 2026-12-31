@@ -1,0 +1,8 @@
+root 1141, ExponentialMomentsOfNestedMeansFromIncrementBounds4D: the root build of 2026-12-10 19:44:31 at HEAD 44f3d24d10 plus the module and its root line
+CB_RC=0
+37140:✔ [10432/10434] Built Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D (18s)
+37141:✔ [10433/10434] Built Aperanton (17s)
+37142:Build completed successfully (10434 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 15 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+the set 1220csw: the root build of 2026-12-20 18:10:46 -05:00 at HEAD b2f22690f8 plus the module and its root line
+CB_RC=0
+✔ [11124/11125] Built Aperanton (26s)
+Build completed successfully (11125 jobs).
+error lines in the build: 0
+root 1832, CancellationOfTheSignedWilsonDensityUnderPartialObservation4D: ✔ [10366/10366] Built Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D (23s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 15 questions, 15 answers, 15 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

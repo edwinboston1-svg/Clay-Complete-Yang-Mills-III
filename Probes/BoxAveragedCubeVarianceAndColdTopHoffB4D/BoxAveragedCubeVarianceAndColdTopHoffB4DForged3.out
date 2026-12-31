@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoxAveragedCubeVarianceAndColdTopHoffB4D/BoxAveragedCubeVarianceAndColdTopHoffB4DForged3.lean:50:59: error: Application type mismatch: The argument
+  hK_bent
+has type
+  ∀ (m : ℕ), 1 ≤ K m
+but is expected to have type
+  Tendsto K atTop atTop
+in the application
+  @cold_macroTop_boxAveraged_var_tendsto_zero (SUNGroup 2) inferInstance inferInstance inferInstance inferInstance
+    inferInstance inferInstance inferInstance inferInstance 2 (sunFaithfulGaugeCarrier 2 le_rfl) 8 inferInstance K
+    hK_bent
+LEAN_RC=1

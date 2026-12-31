@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PyramidFinestSliceIntegratedWeight4D/Forged_PyramidFinestSliceIntegratedWeight4D.lean:27:2: error: Type mismatch
+  trajCondPartition_finestLevel_eq G s aSeq β₀ Nc r P hP V ω
+has type
+  trajCondPartition G s aSeq β₀ Nc (r + 1) P V ω =
+    coarserKerProd G s aSeq Nc r V ω *
+      stepSetPartition G s (aSeq r) β₀ (finestLinkSet P) (trajLevelConfig V ω r ⋯) (trajTopConfig V ω)
+but is expected to have type
+  trajCondPartition G s aSeq β₀ Nc (r + 1) P V ω =
+    stepSetPartition G s (aSeq r) β₀ (finestLinkSet P) (trajLevelConfig V ω r ⋯) (trajTopConfig V ω)
+LEAN_RC=1

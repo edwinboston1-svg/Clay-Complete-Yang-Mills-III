@@ -1,0 +1,22 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSmallFieldGaussianPlanarSquareDischarge4D/UVSmallFieldGaussianPlanarSquareDischarge4DForged1.lean:36:2: error: Type mismatch
+  (faithfulTwoLoop_rg_telescope_to_octave_and_superlog_foil (sunFaithfulGaugeCarrier 2 le_rfl) le_rfl le_rfl
+            (fun x => ?m.134) 3).right.right.right.right
+has type
+  Tendsto
+    (fun m =>
+      (faithfulOneLoopSlope (sunFaithfulGaugeCarrier 2 ⋯) /
+          (2 ^ m -
+            (fun m =>
+                ∑ k ∈ Finset.Ico 3 m,
+                  faithfulTwoLoopStep (sunFaithfulGaugeCarrier 2 ⋯)
+                    (2 * faithfulOneLoopSlope (sunFaithfulGaugeCarrier 2 ⋯)) (fun x => 0) k)
+              m)) ^
+        2)
+    atTop (𝓝 0)
+but is expected to have type
+  let F₂ := sunFaithfulGaugeCarrier 2 ⋯;
+  let c₁ := faithfulOneLoopSlope F₂;
+  let β_c := 2 * c₁;
+  let Δ₂ := fun m => ∑ k ∈ Finset.Ico 3 m, faithfulTwoLoopStep F₂ β_c (fun x => 0) k;
+  Tendsto (fun m => (c₁ / (2 ^ m - Δ₂ m)) ^ 2) atTop (𝓝 1)
+LEAN_RC=1

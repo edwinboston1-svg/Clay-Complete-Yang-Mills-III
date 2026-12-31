@@ -1,0 +1,8 @@
+import Aperanton.TheSignedWilsonCovarianceFromTheDefectOnASusceptibilityInterval4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonSignedWindow.width
+#print axioms Aperanton.WilsonSignedWindow.maximum
+#print axioms Aperanton.WilsonSignedWindow.covariance
+#print axioms Aperanton.WilsonSignedWindow.weighted

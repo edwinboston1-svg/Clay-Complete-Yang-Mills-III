@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KovacsTomboulisCosetTwistIdentity4D/KovacsTomboulisCosetTwistIdentity4DForged3.lean:31:25: error: Application type mismatch: The argument
+  hblind_bad
+has type
+  ∀ (p : Plaquette4D (boxHalf4D 2)), s (ζ p) = s 1
+but is expected to have type
+  ∀ (p : Plaquette4D (boxHalf4D 2)) (u : SU2Group), s (ζ p * u) = s u
+in the application
+  cosetTwistRatio_eq_one_of_blind SU2Group ⊥ s 1 ζ hblind_bad
+LEAN_RC=1

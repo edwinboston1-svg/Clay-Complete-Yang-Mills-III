@@ -1,0 +1,97 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConcentricBallOneRungTwoSidedRatioAtEveryConfiguration4D/Forged_ConcentricBallOneRungTwoSidedRatioAtEveryConfiguration4D.lean:144:2: error: Type mismatch
+  h hNf z₀ n W_bg_Λ Λ_buf Λ_rest K Vc Ψ_in hdisj hK_m ha_pos ha_max hβ hrsf_pos hrplaq hralign hrm_le hr_cap hcollar_cap
+    hK_plaq hK_align hΨ_c hΨ_nn hΨ_bd (fun {U₁ U₂} => hΨ_loc) hdisj2 hΨ_inv U₀ hpos U
+has type
+  stepSetCondExpect G L.carrier.wilsonPlaq (a_ker * β) β
+        (regNonTreeLinkSet hNf (concentricBlockAnnulus4D z₀ 0 (n + 1) ∪ Λ_buf ∪ Λ_rest))
+        (fun U =>
+          (regNonTreeChartEvent4D L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ r_sf).indicator
+                (fun U' => Ψ_in fun e => (carrierOnto L) (U' e)) U *
+              K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U) *
+            1)
+        Vc U ≤
+      Real.exp
+            (2 *
+              (chainSlopeConst (kappaStapledChart L a_ker β) (annulusCleanCrossConst L (a_ker * β) β)
+                  ((72 * √↑L.repDim * β + 480 * √↑L.repDim * (a_ker * β)) * √↑(annulusShellDim4D L hNf z₀ 0 (n + 1) 0))
+                  n *
+                (√↑(annulusShellDim4D L hNf z₀ 0 (n + 1) (n + 1)) * (2 * r_sf)))) *
+          (stepSetIntegral G L.carrier.wilsonPlaq (a_ker * β) β
+              (regNonTreeLinkSet hNf (concentricBlockAnnulus4D z₀ 0 (n + 1) ∪ Λ_buf ∪ Λ_rest))
+              (fun U =>
+                (regNonTreeChartEvent4D L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ r_sf).indicator
+                      (fun U' => Ψ_in fun e => (carrierOnto L) (U' e)) U *
+                    K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U) *
+                  1)
+              Vc U₀ /
+            stepSetIntegral G L.carrier.wilsonPlaq (a_ker * β) β
+              (regNonTreeLinkSet hNf (concentricBlockAnnulus4D z₀ 0 (n + 1) ∪ Λ_buf ∪ Λ_rest))
+              (fun U =>
+                (regNonTreeChartEvent4D L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ r_sf).indicator
+                      (fun x => 1) U *
+                    K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U) *
+                  1)
+              Vc U₀) *
+        stepSetCondExpect G L.carrier.wilsonPlaq (a_ker * β) β
+          (regNonTreeLinkSet hNf (concentricBlockAnnulus4D z₀ 0 (n + 1) ∪ Λ_buf ∪ Λ_rest))
+          (fun U =>
+            (regNonTreeChartEvent4D L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ r_sf).indicator (fun x => 1)
+                  U *
+                K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U) *
+              1)
+          Vc U ∧
+    stepSetIntegral G L.carrier.wilsonPlaq (a_ker * β) β
+            (regNonTreeLinkSet hNf (concentricBlockAnnulus4D z₀ 0 (n + 1) ∪ Λ_buf ∪ Λ_rest))
+            (fun U =>
+              (regNonTreeChartEvent4D L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ r_sf).indicator
+                    (fun U' => Ψ_in fun e => (carrierOnto L) (U' e)) U *
+                  K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U) *
+                1)
+            Vc U₀ /
+          stepSetIntegral G L.carrier.wilsonPlaq (a_ker * β) β
+            (regNonTreeLinkSet hNf (concentricBlockAnnulus4D z₀ 0 (n + 1) ∪ Λ_buf ∪ Λ_rest))
+            (fun U =>
+              (regNonTreeChartEvent4D L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ r_sf).indicator (fun x => 1)
+                    U *
+                  K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U) *
+                1)
+            Vc U₀ *
+        stepSetCondExpect G L.carrier.wilsonPlaq (a_ker * β) β
+          (regNonTreeLinkSet hNf (concentricBlockAnnulus4D z₀ 0 (n + 1) ∪ Λ_buf ∪ Λ_rest))
+          (fun U =>
+            (regNonTreeChartEvent4D L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ r_sf).indicator (fun x => 1)
+                  U *
+                K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U) *
+              1)
+          Vc U ≤
+      Real.exp
+          (2 *
+            (chainSlopeConst (kappaStapledChart L a_ker β) (annulusCleanCrossConst L (a_ker * β) β)
+                ((72 * √↑L.repDim * β + 480 * √↑L.repDim * (a_ker * β)) * √↑(annulusShellDim4D L hNf z₀ 0 (n + 1) 0))
+                n *
+              (√↑(annulusShellDim4D L hNf z₀ 0 (n + 1) (n + 1)) * (2 * r_sf)))) *
+        stepSetCondExpect G L.carrier.wilsonPlaq (a_ker * β) β
+          (regNonTreeLinkSet hNf (concentricBlockAnnulus4D z₀ 0 (n + 1) ∪ Λ_buf ∪ Λ_rest))
+          (fun U =>
+            (regNonTreeChartEvent4D L hNf (concentricBlockAnnulus4D z₀ 0 (n + 1)) W_bg_Λ r_sf).indicator
+                  (fun U' => Ψ_in fun e => (carrierOnto L) (U' e)) U *
+                K.indicator (fun x => 1) (bufferValuesOf hNf Λ_buf U) *
+              1)
+          Vc U
+but is expected to have type
+  stepSetCondExpect G L.carrier.wilsonPlaq (a_ker * β) β (regNonTreeLinkSet hNf (Λ_ann ∪ Λ_buf ∪ Λ_rest)) F₁ Vc U ≤
+      1 *
+          (stepSetIntegral G L.carrier.wilsonPlaq (a_ker * β) β (regNonTreeLinkSet hNf (Λ_ann ∪ Λ_buf ∪ Λ_rest)) F₁ Vc
+              U₀ /
+            stepSetIntegral G L.carrier.wilsonPlaq (a_ker * β) β (regNonTreeLinkSet hNf (Λ_ann ∪ Λ_buf ∪ Λ_rest)) G₁ Vc
+              U₀) *
+        stepSetCondExpect G L.carrier.wilsonPlaq (a_ker * β) β (regNonTreeLinkSet hNf (Λ_ann ∪ Λ_buf ∪ Λ_rest)) G₁ Vc
+          U ∧
+    stepSetIntegral G L.carrier.wilsonPlaq (a_ker * β) β (regNonTreeLinkSet hNf (Λ_ann ∪ Λ_buf ∪ Λ_rest)) F₁ Vc U₀ /
+          stepSetIntegral G L.carrier.wilsonPlaq (a_ker * β) β (regNonTreeLinkSet hNf (Λ_ann ∪ Λ_buf ∪ Λ_rest)) G₁ Vc
+            U₀ *
+        stepSetCondExpect G L.carrier.wilsonPlaq (a_ker * β) β (regNonTreeLinkSet hNf (Λ_ann ∪ Λ_buf ∪ Λ_rest)) G₁ Vc
+          U ≤
+      1 *
+        stepSetCondExpect G L.carrier.wilsonPlaq (a_ker * β) β (regNonTreeLinkSet hNf (Λ_ann ∪ Λ_buf ∪ Λ_rest)) F₁ Vc U
+LEAN_RC=1

@@ -1,0 +1,8 @@
+ProductsOfConditionalTraceResponsesAcrossAnInteractingSU2WilsonCut4D. start 2026-12-26 18:45:45 526fa3f19c.
+CB_RC=0 (lake build Aperanton.ProductsOfConditionalTraceResponsesAcrossAnInteractingSU2WilsonCut4D)
+✔ [10249/10249] Built Aperanton.ProductsOfConditionalTraceResponsesAcrossAnInteractingSU2WilsonCut4D (31s)
+Build completed successfully (10249 jobs).
+2842 registered imports checked together at a0d1aaf601 plus the new module. LEAN_RC=0. Import list SHA256 bfadc8eabb6b5571d236ba410fb8e127f144bc0fc848626fa17a18c2df78c638
+Axiom probe LEAN_RC=0. 10 answers. 10 within [propext, Classical.choice, Quot.sound].
+Negative control LEAN_RC=1. One type mismatch when the all-coupling square coefficient 3/5 is replaced with 1/2.
+SHA256 1ea1ee6e7b47f77829bc6bfa183f5e476f415d5379aa56e26512273775576422

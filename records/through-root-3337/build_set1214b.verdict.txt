@@ -1,0 +1,20 @@
+the set 1214b: the root build of 2026-12-14 02:13:01 at HEAD abf5485537 plus the modules and their root lines
+CB_RC=0
+36993:✔ [10580/10581] Built Aperanton (26s)
+36994:Build completed successfully (10581 jobs).
+error lines in the build: 0
+root 1284, UVAveragedDobrushinAndWeylAnisotropy4D: 29720:✔ [9482/10581] Built Aperanton.UVAveragedDobrushinAndWeylAnisotropy4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1285, FreeLandingColdCrossoverAndBulkCoexistenceFoil4D: 36992:✔ [10364/10581] Built Aperanton.FreeLandingColdCrossoverAndBulkCoexistenceFoil4D (25s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 17 questions, 17 answers, 17 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1286, DynamicCenteredDuhamelFTC4D: 36901:✔ [10099/10581] Built Aperanton.DynamicCenteredDuhamelFTC4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1287, PureUVCellAveragedSymanzikIsotropyAndUrsell4D: 36879:✔ [10035/10581] Built Aperanton.PureUVCellAveragedSymanzikIsotropyAndUrsell4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 10 questions, 10 answers, 10 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1288, S3MeridianW1AndKeptDobrushinRow4D: 35203:✔ [9873/10581] Built Aperanton.S3MeridianW1AndKeptDobrushinRow4D (30s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 12 questions, 12 answers, 12 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

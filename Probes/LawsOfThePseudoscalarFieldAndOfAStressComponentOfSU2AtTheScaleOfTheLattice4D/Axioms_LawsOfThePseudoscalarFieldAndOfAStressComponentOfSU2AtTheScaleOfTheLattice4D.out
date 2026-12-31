@@ -1,0 +1,111 @@
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.tendsto_entry_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.cornerFace_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.pairPim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.angWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.tendsto_pairEntries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.sum_pairPim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.tendsto_wordKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.pseudo_fst_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.pseudo_fst_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.pseudo_fst_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.pseudo_snd_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.pseudo_snd_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.pseudo_snd_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.pseudo_wt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.pseudo_wt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.pseudo_wt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.off_fst_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.off_fst_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.off_snd_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.off_snd_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.off_wt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.off_wt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.angWord_pseudo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.angWord_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.tendsto_pseudoKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.offLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.tendsto_offKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.offLimit_ax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.two_sq_le_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.off_angle_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.offLimit_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.law_of_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.wCov_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.su2_pseudoscalar_pair_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.su2_offdiag_pair_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.su2_pseudoscalar_pair_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfThePseudoscalarFieldAndOfAStressComponent4D.su2_offdiag_pair_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

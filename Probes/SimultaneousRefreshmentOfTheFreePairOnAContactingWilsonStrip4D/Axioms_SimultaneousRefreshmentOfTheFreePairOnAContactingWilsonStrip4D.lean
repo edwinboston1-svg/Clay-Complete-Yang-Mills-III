@@ -1,0 +1,3 @@
+import Aperanton.SimultaneousRefreshmentOfTheFreePairOnAContactingWilsonStrip4D
+#print axioms Aperanton.WilsonHaarContraction4D.ContactPrefix.pair
+#print axioms Aperanton.WilsonHaarContraction4D.ContactPrefix.charge_at

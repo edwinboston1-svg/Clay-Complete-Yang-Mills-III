@@ -1,0 +1,71 @@
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.legal_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal.progress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal.stopped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.apart_of_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.failed_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal.plan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal.stop_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.sum_certificates_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal.adaptive_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal.uniform_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.ratio_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal.adaptive_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.depth_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.half_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.pow_depth_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal.layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal.tower_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal.distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.constant_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.distance_of_tower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveRevealsAndSeparateChainLengths4D.Legal.normalized_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

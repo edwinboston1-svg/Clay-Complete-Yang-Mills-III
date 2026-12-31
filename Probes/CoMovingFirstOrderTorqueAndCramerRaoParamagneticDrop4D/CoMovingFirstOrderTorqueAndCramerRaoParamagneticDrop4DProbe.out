@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4D/CoMovingFirstOrderTorqueAndCramerRaoParamagneticDrop4DProbe.lean:35:8: warning: Variable name `hNf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hNf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDropProbe.probe_lie_sideWall_covariant_torque_and_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstOrderTorqueAndCramerRaoParamagneticDropProbe.probe_lie_twoWall_softening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

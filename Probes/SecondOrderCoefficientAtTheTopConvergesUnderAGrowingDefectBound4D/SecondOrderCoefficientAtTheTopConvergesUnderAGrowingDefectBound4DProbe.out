@@ -1,0 +1,6 @@
+'Aperanton.GrowingDefectBoundProbe.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GrowingDefectBoundProbe.ka2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GrowingDefectBoundProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GrowingDefectBoundProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GrowingDefectBoundProbe.ka5' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

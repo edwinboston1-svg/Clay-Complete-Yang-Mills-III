@@ -1,0 +1,20 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KnabeHeatBathBlockAndInnerZoneCrossover4D/KnabeHeatBathBlockAndInnerZoneCrossover4DForged1.lean:107:4: error: Application type mismatch: The argument
+  hElf_h_bad
+has type
+  ∀ (m : ℕ),
+    ∫ (U : Link4D (boxHalf4D M₀) → G), |(T_exit m).E_lf_h U| ∂linkHaar4D G (boxHalf4D M₀) ≤
+      1 / 1280 *
+        ((T_exit m).z_half *
+          dressedPartition4D G (T_exit m).s_plaq (T_exit m).β_eff (T_exit m).c_rect (boxHalf4D M₀) fun U' ↦
+            localPatchAction4D (T_exit m).Φ_loc U' + (T_exit m).R_wrap_h U')
+but is expected to have type
+  ∀ (m : ℕ),
+    ∫ (U : Link4D (boxHalf4D M₀) → G), |(T_exit m).E_lf_h U| ∂linkHaar4D G (boxHalf4D M₀) ≤
+      1 / 5120 *
+        ((T_exit m).z_half *
+          dressedPartition4D G (T_exit m).s_plaq (T_exit m).β_eff (T_exit m).c_rect (boxHalf4D M₀) fun U' ↦
+            localPatchAction4D (T_exit m).Φ_loc U' + (T_exit m).R_wrap_h U')
+in the application
+  faithfulFormB_of_generalRangeExit_and_knabe_gap G L F hr₀ hrm hmM₀ hBΦ hγ₀_pos hβc hδ_lo hδ_zero as has_len T_exit
+    hT_side hT_splaq hΦ_bd hRw_h_bd hRw_f_bd hElf_h_bad
+LEAN_RC=1

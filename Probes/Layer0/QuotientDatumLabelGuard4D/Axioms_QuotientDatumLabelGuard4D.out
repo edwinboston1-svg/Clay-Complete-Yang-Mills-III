@@ -1,0 +1,23 @@
+'Aperanton.QuotientDatumLabelGuard4D.so3Relabelled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.QuotientDatumLabelGuard4D.so3Relabelled_pi1Order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.QuotientDatumLabelGuard4D.so3_library_pi1Order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.QuotientDatumLabelGuard4D.so3Relabelled_wilsonPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientDatumLabelGuard4D.so3Relabelled_swapDefect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientDatumLabelGuard4D.so3Relabelled_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientDatumLabelGuard4D.pi1Order_not_determined_by_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientDatumLabelGuard4D.root_not_determined_by_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientDatumLabelGuard4D.labelOnly_reaches_so3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.QuotientDatumLabelGuard4D.labelOnly_unboundedCold_reaches_so3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

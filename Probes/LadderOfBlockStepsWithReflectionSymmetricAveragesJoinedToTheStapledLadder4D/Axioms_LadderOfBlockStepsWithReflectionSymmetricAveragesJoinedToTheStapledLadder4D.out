@@ -1,0 +1,356 @@
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove' does not depend on any axioms
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove.act' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove.comp' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove.act_comp' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove.turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove.turn_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove.turn_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove.turn_sum_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove.turn_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.linkEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.linkEquiv_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.measurePreserving_linkEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove.actEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove.actEquiv_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.LinkMove.measurePreserving_act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.lpair_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.linkMass_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.linkLog_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.sum_linkLog_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.CarriesMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.MoveInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.CarriesMove.turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.CarriesMove.sum_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.CarriesMove.between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.moveInvariant_stepPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.shiftMove' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.shiftMove_act' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.shiftMove_act_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.gaugeMove' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.gaugeMove_act' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.signedMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.signedMove_act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.signedMove_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.signedMove_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flipSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flipSite_flipSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flipSite_sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flipSite_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.backSite_sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.shiftSite4D_sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flipLink' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.pullLink_signElem' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flipMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flip_comp_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flip_comp_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flip_comp_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.permMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flip_comp_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.signedMove_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flipField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.turn_flipMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.dblSite4D_flipSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.stapledMean_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.condStepSite_sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.fwdTransPath_shiftMove' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.stapledPathHolonomy_shiftMove' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.carriesMove_stapledMean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.carriesMove_stapledMean_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mem_pathTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.stapledMean_push' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.carriesMove_stapledMean_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flipMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.symMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixMean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixMean_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flipMean_eq_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.carriesMove_symMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.carriesMove_symMean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.carriesMove_symMean_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.carriesMove_symMean_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flipShuffle' depends on axioms: [Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.carriesMove_symMean_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.carriesMove_mixMean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.carriesMove_mixMean_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.carriesMove_mixMean_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.contDiff_flipField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.flipField_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.frameMap_symMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.frameAverage_mixMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.climbPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.climbMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.climbFlux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.climbMove_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.climbPot_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.contDiff_stepPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.contDiff_climbPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.climb_carriesChange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.climbPot_sub_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.MoveInvariant.comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.wilson_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.wilson_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.wilson_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixFlux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPath_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixFlux_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPath_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPot_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPot_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPot_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPot_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPot_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPath_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.contDiff_mixPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.towerLevelWeight_eq_exp_neg_mixPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPot_sub_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.mixPath_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.tower_joined_to_symmetric_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.su2_trace_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.su2_trace_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.su2_tower_joined_to_symmetric_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.hom_inv_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.gaugeFun_of_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.permMove_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.shift_of_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.perm_of_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.signed_of_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.castLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.onBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.fluxOnBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.JoinedOnCube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.joinedOnCube_of_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.su2_mixPath_joinedOnCube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderOfBlockStepsWithReflectionSymmetricAveragesJoinedToTheStapledLadder4D.su2_towerLevelWeight_onCube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Phase0/SmallFieldBrascampLiebFibre4DForged3.lean:10:5: error: Application type mismatch: The argument
+  (k2_cyclic_wrap_at_length_ne L_c).right.right
+has type
+  (cyclicLocalMat (2 * L_c) (fwdStepBlock Unit) ^ L_c).trace = 0
+but is expected to have type
+  (cyclicLocalMat (2 * L_c) (fwdStepBlock Unit) ^ L_c).trace = ↑L_c
+in the application
+  id (k2_cyclic_wrap_at_length_ne L_c).right.right
+LEAN_RC=1

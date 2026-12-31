@@ -1,0 +1,25 @@
+'Aperanton.LargestPlaquettesOfAllLevelsOfAChainFromOneStepInequalities4D.geom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestPlaquettesOfAllLevelsOfAChainFromOneStepInequalities4D.growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestPlaquettesOfAllLevelsOfAChainFromOneStepInequalities4D.growth_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestPlaquettesOfAllLevelsOfAChainFromOneStepInequalities4D.window_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestPlaquettesOfAllLevelsOfAChainFromOneStepInequalities4D.window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestPlaquettesOfAllLevelsOfAChainFromOneStepInequalities4D.Ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestPlaquettesOfAllLevelsOfAChainFromOneStepInequalities4D.Ladder.of_calm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestPlaquettesOfAllLevelsOfAChainFromOneStepInequalities4D.Ladder.plaquettes_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

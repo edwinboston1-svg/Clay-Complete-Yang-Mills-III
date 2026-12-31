@@ -1,0 +1,7 @@
+the set 1224ls: the build of the module of 2026-12-25 17:35:07 at HEAD 765eeae94a; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChainFromTheTopCurrentAndTheNormsOfThePotentials4D)
+18120:✔ [10340/10340] Built Aperanton.FaceTermsOfTheLocalEnergyIdentityOfAChainFromTheTopCurrentAndTheNormsOfThePotentials4D (23s)
+18121:Build completed successfully (10340 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2653 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1224ls.out)
+FaceTermsOfTheLocalEnergyIdentityOfAChainFromTheTopCurrentAndTheNormsOfThePotentials4D: probe LEAN_RC=0, 21 questions, 21 answers, 21 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

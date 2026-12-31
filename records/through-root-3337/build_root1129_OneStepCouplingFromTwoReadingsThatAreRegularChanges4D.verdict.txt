@@ -1,0 +1,8 @@
+root 1129, OneStepCouplingFromTwoReadingsThatAreRegularChanges4D: the root build of 2026-12-10 18:51:24 at HEAD aed00de3a8 plus the module and its root line
+CB_RC=0
+37140:✔ [10420/10422] Built Aperanton.OneStepCouplingFromTwoReadingsThatAreRegularChanges4D (21s)
+37141:✔ [10421/10422] Built Aperanton (22s)
+37142:Build completed successfully (10422 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 3 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

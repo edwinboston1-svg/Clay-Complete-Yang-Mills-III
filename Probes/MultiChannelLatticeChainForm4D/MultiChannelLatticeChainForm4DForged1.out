@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelLatticeChainForm4D/MultiChannelLatticeChainForm4DForged1.lean:43:53: error: Application type mismatch: The argument
+  hcell_bad
+has type
+  ∀ (α : ι) (x : Site4D N) (U : Link4D N → G), φ α (cellRefl0 x) U = θ α₀ * φ α x (reflLinkConfig0 U)
+but is expected to have type
+  ∀ (α : ι) (x : Site4D N) (U : Link4D N → G), φ α (cellRefl0 x) U = θ α * φ α x (reflLinkConfig0 U)
+in the application
+  mcForm_latMixS hs hs_conj hs_inv β ha φ hcont θ hθ hcell_bad
+LEAN_RC=1

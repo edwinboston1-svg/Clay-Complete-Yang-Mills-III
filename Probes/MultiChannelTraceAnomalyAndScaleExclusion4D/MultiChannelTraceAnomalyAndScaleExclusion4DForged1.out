@@ -1,0 +1,15 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelTraceAnomalyAndScaleExclusion4D/MultiChannelTraceAnomalyAndScaleExclusion4DForged1.lean:62:18: error: Application type mismatch: The argument
+  hO_bad
+has type
+  ∃ U, O U = 0
+but is expected to have type
+  Continuous O
+in the application
+  mcFullyCenteredRenormTower_stress_trace_div_and_aniso_response su2IsCompactConnectedSimpleLieGroup.carrier
+    su2IsCompactConnectedSimpleLieGroup.carrier.rep (fun x => 4) (fun x => 2) base
+    (fun x x_1 U => plaqCubeCellField su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq x_1 U)
+    (fun x x_1 =>
+      continuous_plaqCubeCellField
+        (CompactNonAbelianGaugeCarrier.continuous_wilsonPlaq su2IsCompactConnectedSimpleLieGroup.carrier) x_1)
+    0 2 (1 / 4) hO_bad
+LEAN_RC=1

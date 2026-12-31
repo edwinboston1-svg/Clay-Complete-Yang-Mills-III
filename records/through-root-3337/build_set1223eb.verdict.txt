@@ -1,0 +1,7 @@
+the set 1223eb: the build of the module of 2026-12-23 08:59:46 at HEAD 069739d738, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions)
+1343:✔ [9057/9057] Built Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions (19s)
+1344:Build completed successfully (9057 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2232 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1223eb.out)
+FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions: no probe and no forged claim were run.

@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Spin4kAndQuotientBridgeIIDuhamelCollar4D/Spin4kAndQuotientBridgeIIDuhamelCollar4DForged5.lean:96:7: error: Application type mismatch: The argument
+  hpure
+has type
+  1 ≤ ℓ_conf → PureRepChangeBridgeIIHyp F_sc su2IsCompactConnectedSimpleLieGroup ℓ_conf
+but is expected to have type
+  PureRepChangeBridgeIIHyp F_sc su2IsCompactConnectedSimpleLieGroup ℓ_conf
+in the application
+  @hlayer3A_transfer_of_pureRepChangeBridgeII SU2Group su2Subgroup.toGroup instTopologicalSpaceSubtype
+    (Subgroup.instIsTopologicalGroupSubtypeMem su2Subgroup) instCompactSpaceSU2Group instT2SpaceSubtype
+    instSecondCountableSU2Group instMeasurableSpaceSU2Group instBorelSpaceSU2Group d_sc F_sc
+    su2IsCompactConnectedSimpleLieGroup ℓ_conf hℓ hpure
+LEAN_RC=1

@@ -1,0 +1,18 @@
+import Aperanton.TheFlaggedEnergyOfASingleSharedWilsonReading4D
+#print axioms Aperanton.PredictiveAngular4D.scale
+#print axioms Aperanton.PredictiveAngular4D.scale_error
+#print axioms Aperanton.PredictiveAngular4D.joint_error
+#print axioms Aperanton.PredictiveAngular4D.posterior_square
+#print axioms Aperanton.PredictiveAngular4D.localRow
+#print axioms Aperanton.PredictiveAngular4D.local_error
+#print axioms Aperanton.PredictiveAngular4D.three_terms
+#print axioms Aperanton.PredictiveAngular4D.star_lipschitz
+#print axioms Aperanton.PredictiveAngular4D.cell_scale
+#print axioms Aperanton.PredictiveAngular4D.finite_quotient
+#print axioms Aperanton.PredictiveAngular4D.flagged_mean
+#print axioms Aperanton.PredictiveAngular4D.dual_test
+#print axioms Aperanton.PredictiveAngular4D.readout
+#print axioms Aperanton.PredictiveAngular4D.finiteTest
+#print axioms Aperanton.PredictiveAngular4D.retained
+#print axioms Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.staple_pole
+#print axioms Aperanton.ACoarsePlaquetteIsPaidByTheNoiseOfItsSidesAndTheFramesOfItsCorners4D.charPlaq_mul_inv

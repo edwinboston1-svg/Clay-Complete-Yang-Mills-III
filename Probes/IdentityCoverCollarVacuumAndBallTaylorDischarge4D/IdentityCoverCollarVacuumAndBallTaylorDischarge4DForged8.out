@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/IdentityCoverCollarVacuumAndBallTaylorDischarge4D/IdentityCoverCollarVacuumAndBallTaylorDischarge4DForged8.lean:80:47: error: Application type mismatch: The argument
+  hlayer3B_mwk
+has type
+  1 ≤ ℓ_conf → Layer3BIdentityCoverMinimalWardKernelAtLatticeLimitHyp su2IsCompactConnectedSimpleLieGroup F_sc ℓ_conf
+but is expected to have type
+  Layer3BIdentityCoverMinimalWardKernelAtLatticeLimitHyp su2IsCompactConnectedSimpleLieGroup F_sc ℓ_conf
+in the application
+  spanningCutSet_clayComplete4D_of_simplyConnected_minimalWardKernel su2IsCompactConnectedSimpleLieGroup F_sc hplaq hcR
+    hℓ hβ_sc₀ hδ_sc_lo hδ_sc_zero hcold_sc (fun {M₁} [NeZero M₁] ↦ hlayer2A_span) hlayer3B_mwk
+LEAN_RC=1

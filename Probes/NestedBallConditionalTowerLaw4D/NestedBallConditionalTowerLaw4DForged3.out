@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NestedBallConditionalTowerLaw4D/NestedBallConditionalTowerLaw4DForged3.lean:33:51: error: Application type mismatch: The argument
+  hW_bad
+has type
+  ∀ (e : Link4D (cube4 M)), ballLinkPred M r z e → W₁ e = W₂ e
+but is expected to have type
+  ∀ (e : Link4D (cube4 M)), ¬ballLinkPred M r z e → W₁ e = W₂ e
+in the application
+  ballCondExpect_congr_exterior G s β z Φ hW_bad
+LEAN_RC=1

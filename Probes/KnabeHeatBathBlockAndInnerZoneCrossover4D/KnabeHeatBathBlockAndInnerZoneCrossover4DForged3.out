@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/KnabeHeatBathBlockAndInnerZoneCrossover4D/KnabeHeatBathBlockAndInnerZoneCrossover4DForged3.lean:33:15: error: Application type mismatch: The argument
+  hγ_bad
+has type
+  0 ≤ γ
+but is expected to have type
+  0 < γ
+in the application
+  knabe_heatBath_poincare_of_operatorSq μ hW hγ_bad
+LEAN_RC=1

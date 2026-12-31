@@ -1,0 +1,12 @@
+import Aperanton.IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D
+
+open Aperanton.IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D
+
+#print axioms continuous_linBlock
+#print axioms linBlock_update
+#print axioms continuous_fibreForceCoordLin
+#print axioms hasDerivAt_blockKernelPotential_coordLin
+#print axioms sum_mul_fibreForceCoordLin
+#print axioms linBlock_boxMarginal_first_variation_along_lift
+#print axioms hasDerivAt_linBlock_fineForce_mean_along_lift
+#print axioms linBlock_fineForce_mean_response_sandwich

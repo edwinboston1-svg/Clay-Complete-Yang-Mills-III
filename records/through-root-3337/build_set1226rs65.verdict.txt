@@ -1,0 +1,8 @@
+ASingleOpenWilsonSlabForTheMixedMeanAndTheSignedConditionalVariance4D. start 2026-12-26 09:30:26 at e8de40e60f
+CB_RC=0 (lake build Aperanton.ASingleOpenWilsonSlabForTheMixedMeanAndTheSignedConditionalVariance4D)
+✔ [10658/10658] Built Aperanton.ASingleOpenWilsonSlabForTheMixedMeanAndTheSignedConditionalVariance4D (36s)
+Build completed successfully (10658 jobs).
+2791 registered imports within combined check of 2791. LEAN_RC=0 (rootcheck.set1226rs65.out)
+Axiom probe LEAN_RC=0. 21 answers. 21 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs65.fg.lean in combined control file.
+SHA256 1d63dd791947ce8415810db47545ec1a19b05c6fd47ec5938e4b75ea090168fa

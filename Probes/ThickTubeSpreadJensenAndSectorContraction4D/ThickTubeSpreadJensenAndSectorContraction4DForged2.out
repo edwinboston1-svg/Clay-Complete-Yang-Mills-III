@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ThickTubeSpreadJensenAndSectorContraction4D/ThickTubeSpreadJensenAndSectorContraction4DForged2.lean:26:58: error: Application type mismatch: The argument
+  hn_bad
+has type
+  1 ≤ n
+but is expected to have type
+  2 ≤ n
+in the application
+  sun_unboundedCold_of_finiteWindowNeutralTwist hn_bad
+LEAN_RC=1

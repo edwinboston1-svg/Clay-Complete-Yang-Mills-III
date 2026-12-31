@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVSourceCarryingCumulantAndCoarseBox4D/UVSourceCarryingCumulantAndCoarseBox4DForged4.lean:25:2: error: Type mismatch
+  su2_semicircle_haar_fourth_cumulant_eq_neg_one
+has type
+  (∫ (θ : ℝ) in 0..Real.pi, su2HaarClassDensity θ * su2CharClass θ ^ 4) -
+      3 * (∫ (θ : ℝ) in 0..Real.pi, su2HaarClassDensity θ * su2CharClass θ ^ 2) ^ 2 =
+    -1
+but is expected to have type
+  (∫ (θ : ℝ) in 0..Real.pi, su2HaarClassDensity θ * su2CharClass θ ^ 4) -
+      3 * (∫ (θ : ℝ) in 0..Real.pi, su2HaarClassDensity θ * su2CharClass θ ^ 2) ^ 2 =
+    0
+LEAN_RC=1

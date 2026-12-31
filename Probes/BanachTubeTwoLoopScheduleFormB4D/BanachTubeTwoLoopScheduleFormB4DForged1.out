@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BanachTubeTwoLoopScheduleFormB4D/BanachTubeTwoLoopScheduleFormB4DForged1.lean:42:66: error: Application type mismatch: The argument
+  hY_weak
+has type
+  ∀ (i : Fin k), ∀ ω ∈ G, -1 ≤ Y i ω
+but is expected to have type
+  ∀ (i : Fin k), ∀ ω ∈ G, 0 ≤ Y i ω
+in the application
+  casimirOffset_joint_weibull_product_moment_le (linkHaar4D SU2Group (cube4 2)) G hG L c hc hM X Y hX_meas hY_weak
+LEAN_RC=1

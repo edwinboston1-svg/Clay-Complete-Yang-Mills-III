@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReflectedMassMeasure4D/ReflectedMassMeasure4DForged2.lean:18:2: error: Type mismatch
+  atoms_of_hankel h J hH
+has type
+  ∃ m pts w, (∀ (a : Fin m), 0 ≤ w a) ∧ ∀ (k : ℕ), k + 1 ≤ 2 * J → h k = ∑ a, w a * pts a ^ k
+but is expected to have type
+  ∃ m pts w, (∀ (a : Fin m), 0 ≤ w a) ∧ ∀ k ≤ 2 * J, h k = ∑ a, w a * pts a ^ k
+LEAN_RC=1

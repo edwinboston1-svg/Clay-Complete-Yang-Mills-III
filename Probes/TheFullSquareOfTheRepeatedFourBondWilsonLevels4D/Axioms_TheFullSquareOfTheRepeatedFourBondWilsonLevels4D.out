@@ -1,0 +1,3 @@
+'Aperanton.WilsonHaarContraction4D.RepeatedRows.pair_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.RepeatedRows.repeated_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.RepeatedRows.high_square' depends on axioms: [propext, Classical.choice, Quot.sound]

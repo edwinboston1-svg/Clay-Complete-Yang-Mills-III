@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/PrekopaLeindlerAndHaarJacobianLogConcavity4D/PrekopaLeindlerAndHaarJacobianLogConcavity4DForged2.lean:24:54: error: Application type mismatch: The argument
+  hab
+has type
+  a ≤ b
+but is expected to have type
+  a < b
+in the application
+  prekopa_leindler_box_pos_midpoint hab
+LEAN_RC=1

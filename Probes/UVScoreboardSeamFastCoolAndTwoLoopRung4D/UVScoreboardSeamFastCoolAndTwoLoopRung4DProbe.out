@@ -1,0 +1,4 @@
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRungProbe.su2_wave3_fastCool_wrap_and_rungPartD_probe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

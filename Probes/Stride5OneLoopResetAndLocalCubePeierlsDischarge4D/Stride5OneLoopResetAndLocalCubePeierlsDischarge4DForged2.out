@@ -1,0 +1,23 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/Stride5OneLoopResetAndLocalCubePeierlsDischarge4D/Stride5OneLoopResetAndLocalCubePeierlsDischarge4DForged2.lean:34:56: error: Application type mismatch: The argument
+  hstep
+has type
+  ∀ (β_f : ℝ) (N : ℕ),
+    32 * M₀ ≤ N →
+      max 1 β_reset ≤ β_f →
+        ∃ β_c,
+          β_f - 2 * Δ ≤ β_c ∧
+            β_c ≤ β_f - Δ ∧
+              swapDefect4D (SUNGroup 3) L.carrier.wilsonPlaq β_f (b_step * N) ≤
+                swapDefect4D (SUNGroup 3) L.carrier.wilsonPlaq β_c N + C_stride
+but is expected to have type
+  ∀ (β_f : ℝ) (N : ℕ),
+    32 * M₀ ≤ N →
+      max 1 β_reset ≤ β_f →
+        ∃ β_c,
+          β_f - 2 * Δ ≤ β_c ∧
+            β_c ≤ β_f - Δ ∧
+              swapDefect4D (SUNGroup 3) L.carrier.wilsonPlaq β_f (b_step * N) ≤
+                swapDefect4D (SUNGroup 3) L.carrier.wilsonPlaq β_c N + C_stride / β_f
+in the application
+  selfResettingSystem_and_unboundedCold_of_oneLoopStep.left (SUNGroup 3) L hM₀ hb hΔ hCs hbase hstep
+LEAN_RC=1

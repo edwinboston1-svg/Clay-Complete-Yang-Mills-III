@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/StapledLinkKernelUniformSupBound4D/Forged_StapledLinkKernelUniformSupBound4D.lean:15:2: error: Type mismatch
+  stapledLinkKer_le_poly_const G R hd a U ℓ v
+has type
+  stapledLinkKer G (charPlaq G R) a U ℓ v ≤ Real.exp 1 * (4 * ↑d ^ 3 * (1 + |a|)) ^ (d * (d * 2))
+but is expected to have type
+  stapledLinkKer G (charPlaq G R) a U ℓ v ≤ 1 / 2
+LEAN_RC=1

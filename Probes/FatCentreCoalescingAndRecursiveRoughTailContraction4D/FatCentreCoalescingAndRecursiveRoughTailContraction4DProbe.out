@@ -1,0 +1,5 @@
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContractionProbe.kat1_coreBlockDim_and_coalesceFatDim' does not depend on any axioms
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContractionProbe.kat2_closedForm_zero_rough_and_su2_embedFatCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

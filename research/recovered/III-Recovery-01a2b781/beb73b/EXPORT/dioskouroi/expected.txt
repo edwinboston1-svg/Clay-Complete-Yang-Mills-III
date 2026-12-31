@@ -1,0 +1,18 @@
+# ΔΙΟΣΚΟΥΡΟΙ expected values -- each from a committed record of the tree, named on its line; verify.sh recomputes every one
+# from the two face lists alone and prints met/missed.
+# The Laplacian's characteristic polynomial det(xI - L), coefficients c0..c13 of x^0..x^13 (ΠΡΟΣΗΓΟΡΙΑ, PROS-COSPECTRAL topo=0 V=13 members=35538,35630, STDLIB/build/prosegoria/firstlight_nullname_0925.run; c1 = 13 * 8,482,752 and c12 = -2E = -66 identify it as L's)
+CHARPOLY-L 0 110275776 -338770176 459952176 -365275472 189190552 -67408700 16962222 -3040620 385755 -33810 1945 -66 1
+# the spanning-tree count of both twins (ΜΙΤΟΣ, MIT-FOREST c=1 t1=8482752 t2=8482752, STDLIB/build/mitos/run1.txt)
+TAU 8482752
+# the entanglement census of the graph state: for every k-window W, rank over F_p of the crossing matrix A[W, W^c]; the two
+# histograms by rank r = 0..k and the number of histogram CELLS (rank values) whose counts differ (ΔΙΔΥΜΟΨΙΣ's parting-cells, DDP census lines,
+# STDLIB/build/didymopsis/run.txt): a tie at k = 4 at both primes, a parting at k = 5 at both
+CENSUS 4 2 0,0,0,60,655 0,0,0,60,655 0
+CENSUS 5 2 0,0,0,10,329,948 0,0,0,11,326,950 3
+CENSUS 4 3 0,0,0,60,655 0,0,0,60,655 0
+CENSUS 5 3 0,0,0,10,328,949 0,0,0,11,325,951 3
+# ADDENDUM I (ΕΠΙΝΕΜΗΣΙΣ Ε12, 2026-10-26): the branched name of each twin -- the sorted multiset of det L_1^(u,w) over the 45 non-adjacent
+# pairs (ΠΕΡΙΕΛΙΞΙΣ T-750/T-752; ΕΠΙΚΛΗΣΙΣ ekl_bname_twin, modular road, STDLIB/build/epiklesis/g_run.txt EKG BRANCH lines; here Bareiss in gawk -M,
+# a road sharing no line): the twins part at their second entry, 3950328 against 3933624, every entry 2 tau(cover) / (2 tau)
+BRANCH a 3533420,3950328,3979424,4219448,4309920,4419500,4562348,4682768,4733012,4769568,5104628,5142320,5369112,5406488,5467040,5489432,5558400,5891900,5893856,6007800,6010232,6278040,6948800,7032240,7103756,7117136,7132100,7132896,7308380,7361660,7909424,8008964,8091648,8575640,8625560,8859168,8929892,9536576,9648504,9650300,9683424,9799128,11484092,11821112,12728060
+BRANCH b 3533420,3933624,3999608,4215968,4309920,4419500,4576628,4650188,4751312,4769568,5061968,5201720,5389748,5411232,5447000,5467352,5558400,5891900,5898296,5984480,6029112,6255072,7032384,7040420,7072280,7084656,7143020,7202000,7268636,7316540,7929504,7975184,8105348,8457380,8527040,9027864,9076172,9466400,9622280,9657144,9672984,9800928,11279060,12349772,12404432

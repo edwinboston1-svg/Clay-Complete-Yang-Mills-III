@@ -1,0 +1,6 @@
+'Aperanton.StapledReadingProbe.ka1' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledReadingProbe.ka2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StapledReadingProbe.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StapledReadingProbe.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StapledReadingProbe.ka5' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

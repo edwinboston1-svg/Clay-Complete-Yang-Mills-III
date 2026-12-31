@@ -1,0 +1,11 @@
+import Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.schedule_step
+#print axioms Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.schedule_drift
+#print axioms Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.small_loss
+#print axioms Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.paid_masks
+#print axioms Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.physical_scale
+#print axioms Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.both_boundaries
+#print axioms Aperanton.SignedWilsonMasksOnTheTwoLoopSchedule4D.patch_margin

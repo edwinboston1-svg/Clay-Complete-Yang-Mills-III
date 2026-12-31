@@ -1,0 +1,15 @@
+roots 1115 to 1125: the root build of 2026-12-10 18:28:49 at HEAD 2f1ca5f6e3 plus the fixed texts and their root lines
+CB_RC=0
+37151:Build completed successfully (10418 jobs).
+error lines in the build: 0
+root 1115 BucketIdentityAndTheClassicalPlateau: clean mark (this build), warnings naming it 0; probe LEAN_RC=0, asked 14, with axioms 8 of which standard 8, axiom-free 6, errors 0
+root 1116 CommutingTuplesAndFlatSectorsOfTheQuaternionGroup: clean mark (this build), warnings naming it 0; probe LEAN_RC=0, asked 6, with axioms 6 of which standard 6, axiom-free 0, errors 0
+root 1117 ContinuityOfTheDefectInTheCouplingAndBarHitting: clean mark (this build), warnings naming it 0; probe LEAN_RC=0, asked 3, with axioms 3 of which standard 3, axiom-free 0, errors 0
+root 1118 CubicPhaseCollapsesAtThreeAndCoherenceIsNotTheResource: clean mark (this build), warnings naming it 0; probe LEAN_RC=0, asked 9, with axioms 9 of which standard 9, axiom-free 0, errors 0
+root 1119 ExactAreaLawOfParityGaugeTheory: clean mark (this build), warnings naming it 0; probe LEAN_RC=0, asked 7, with axioms 5 of which standard 5, axiom-free 2, errors 0
+root 1120 HeatKernelSemigroupAndCayleyGapOfParityGaugeTheory: clean mark (this build), warnings naming it 0; probe LEAN_RC=0, asked 14, with axioms 14 of which standard 14, axiom-free 0, errors 0
+root 1121 MeasurementDividesTheBondAndPrimeDimension: clean mark (this build), warnings naming it 0; probe LEAN_RC=0, asked 7, with axioms 5 of which standard 5, axiom-free 2, errors 0
+root 1122 NonGaussianFourPointOfTheTwoDimensionalCylinder: clean mark (this build), warnings naming it 0; probe LEAN_RC=0, asked 3, with axioms 3 of which standard 3, axiom-free 0, errors 0
+root 1123 RealReadingsAreBlindToTorsionAndAPlaceSeesIt: clean mark (this build), warnings naming it 0; probe LEAN_RC=0, asked 4, with axioms 4 of which standard 4, axiom-free 0, errors 0
+root 1124 SU2AsACosetIsingGaugeTheoryAndGriffithsInequalities: clean mark (this build), warnings naming it 0; probe LEAN_RC=0, asked 3, with axioms 3 of which standard 3, axiom-free 0, errors 0
+root 1125 UncertaintyAsTheResidueOfTwoReadings: clean mark (this build), warnings naming it 0; probe LEAN_RC=0, asked 10, with axioms 10 of which standard 10, axiom-free 0, errors 0

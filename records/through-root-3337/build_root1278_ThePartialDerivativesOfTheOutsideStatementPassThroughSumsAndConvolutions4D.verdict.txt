@@ -1,0 +1,8 @@
+root 1278, ThePartialDerivativesOfTheOutsideStatementPassThroughSumsAndConvolutions4D: the root build of 2026-12-13 07:29:58 at HEAD e34b86f9fa plus the module and its root line
+CB_RC=0
+36988:✔ [10569/10571] Built Aperanton.ThePartialDerivativesOfTheOutsideStatementPassThroughSumsAndConvolutions4D (16s)
+36989:✔ [10570/10571] Built Aperanton (15s)
+36990:Build completed successfully (10571 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 28 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

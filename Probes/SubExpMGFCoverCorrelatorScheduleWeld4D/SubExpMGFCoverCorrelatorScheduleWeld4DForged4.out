@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubExpMGFCoverCorrelatorScheduleWeld4D/SubExpMGFCoverCorrelatorScheduleWeld4DForged4.lean:337:41: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (α : FullChannelIdx4D), θ_sign α * θ_sign α = 2
+but is expected to have type
+  ∀ (α : FullChannelIdx4D), θ_sign α * θ_sign α = 1
+in the application
+  subExpMGF_cover_to_quotient_along_schedule F_sc π_G L F_faith hℓ hβ_pos hβ_top K hK_top hν₀ S hconv_G P_full β_sc
+    r_max_sc hr_sc_zero hγ_lf hM_mgf hr_uv L_weib p_uv c_amp c_weib B_raw hc_weib hB_nn hB_sub ψ_sc hψ_cont hψ_shift
+    hψ_bdd hψ_loc hweib_joint hδ_Z L_box q_ord C_mon φ_tamed hbridge1_loc hbridge2 θ_sign hbad
+LEAN_RC=1

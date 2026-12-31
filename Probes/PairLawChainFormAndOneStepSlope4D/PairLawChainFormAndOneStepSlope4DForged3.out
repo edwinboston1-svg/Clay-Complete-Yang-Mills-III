@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/exothen2/unify/pcf/probes/PairLawChainFormAndOneStepSlope4DForged3.lean:15:2: error: Type mismatch
+  pairLaw_quadratic_form S f₀ g hS
+has type
+  (∀ (i : I), ∑ j, S i j * f₀ j = 0) →
+    ∑ i, ∑ j, g i * f₀ i * S i j * (g j * f₀ j) = -(1 / 2) * ∑ i, ∑ j, (g i - g j) ^ 2 * (f₀ i * S i j * f₀ j)
+but is expected to have type
+  ∑ i, ∑ j, g i * f₀ i * S i j * (g j * f₀ j) = -(1 / 2) * ∑ i, ∑ j, (g i - g j) ^ 2 * (f₀ i * S i j * f₀ j)
+LEAN_RC=1

@@ -1,0 +1,6 @@
+'Aperanton.WilsonCurvature.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCurvature.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCurvature.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCurvature.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCurvature.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/QuotientUrsell4AndMovingOctaveAFWeld4D/QuotientUrsell4AndMovingOctaveAFWeld4DForged2.lean:31:72: error: Application type mismatch: The argument
+  h1_F_bad
+has type
+  ∀ (m : ℕ) (F₁ : ↥(OffDiagSchwartzSubmodule 1)), (S_F m 1) F₁ = 1
+but is expected to have type
+  ∀ (m : ℕ) (F₁ : ↥(OffDiagSchwartzSubmodule 1)), (S_F m 1) F₁ = 0
+in the application
+  ursellCumulant4_diff_tendsto_zero_of_schwinger_diff_24 S_G S_F T h1_G h1_F_bad
+LEAN_RC=1

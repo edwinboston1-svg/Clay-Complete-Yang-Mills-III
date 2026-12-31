@@ -1,0 +1,9 @@
+Probes/Options/OptionsForged124.lean:17:46: error: Application type mismatch: The argument
+  hW
+has type
+  WeightedCold h f ε
+but is expected to have type
+  SectorwiseCold h f ε
+in the application
+  defect_le_of_sectorwiseCold hh hf hfh hH hF hW
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LogFreePlaquetteMomentsAndCouplingRadii4D/LogFreePlaquetteMomentsAndCouplingRadii4DForged1.lean:26:32: error: Application type mismatch: The argument
+  hy_bad
+has type
+  -3 ≤ y
+but is expected to have type
+  0 ≤ y
+in the application
+  monomial_div_factorial_le_exp hy_bad
+LEAN_RC=1

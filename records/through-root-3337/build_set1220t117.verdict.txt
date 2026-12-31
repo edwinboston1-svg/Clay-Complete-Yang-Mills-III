@@ -1,0 +1,8 @@
+the set 1220t117: the root build of 2026-12-20 18:17:44 at HEAD 12b9ce0bd9 plus the module and its root line
+CB_RC=0
+37105:✔ [11126/11127] Built Aperanton (22s)
+37106:Build completed successfully (11127 jobs).
+error lines in the build: 0
+root 1834, TheAxialFrameOnATransportedWilsonSlice4D: 37104:✔ [11125/11127] Built Aperanton.TheAxialFrameOnATransportedWilsonSlice4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

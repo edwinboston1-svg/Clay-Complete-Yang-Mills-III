@@ -1,0 +1,8 @@
+the set 1220scv: the root build of 2026-12-20 17:34:15 -05:00 at HEAD 18f50a2ae4 plus the module and its root line
+CB_RC=0
+✔ [11114/11115] Built Aperanton (26s)
+Build completed successfully (11115 jobs).
+error lines in the build: 0
+root 1822, SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D: ✔ [10358/10358] Built Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 41 questions, 41 answers, 41 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

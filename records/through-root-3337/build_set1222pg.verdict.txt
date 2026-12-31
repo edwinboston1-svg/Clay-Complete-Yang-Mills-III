@@ -1,0 +1,7 @@
+the set 1222pg, entered on the fast path: the build of the module of 2026-12-26 05:18:18 at HEAD d5e5ef37ca
+CB_RC=0 (lake build Aperanton.NearlyCriticalPointsAndExactLiftsFromAModelOfTheSecondDerivativeOfAPotential4D)
+18120:✔ [10335/10335] Built Aperanton.NearlyCriticalPointsAndExactLiftsFromAModelOfTheSecondDerivativeOfAPotential4D (31s)
+18121:Build completed successfully (10335 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2760 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222pg.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of NearlyCriticalPointsAndExactLiftsFromAModelOfTheSecondDerivativeOfAPotential4D were not run (the user's order of 2026-12-22)

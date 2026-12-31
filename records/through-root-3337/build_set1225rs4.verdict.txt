@@ -1,0 +1,8 @@
+SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D. start 2026-12-25 20:59:27 at c5f134ab34
+CB_RC=0 (lake build Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D)
+✔ [10517/10517] Built Aperanton.SquaredMagneticDifferencesInTheSignedAngularPairingOfTheWilsonBoxes4D (23s)
+Build completed successfully (10517 jobs).
+2676 registered imports checked together. LEAN_RC=0 (rootcheck.set1225rs4.out)
+Axiom probe LEAN_RC=0. 30 answers. 30 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1225rs4.fg.lean.
+SHA256 2cd4039ada8542d08770eff40ecca9b9c68a9eb9a53d83030c380bae3b49fdf7

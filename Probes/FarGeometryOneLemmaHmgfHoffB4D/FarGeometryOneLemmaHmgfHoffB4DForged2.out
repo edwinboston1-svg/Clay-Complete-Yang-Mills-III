@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FarGeometryOneLemmaHmgfHoffB4D/FarGeometryOneLemmaHmgfHoffB4DForged2.lean:47:83: error: Application type mismatch: The argument
+  hbad
+has type
+  ballCondExpect G s β M (2 * r) z (fun U ↦ Real.exp ((t + θ₁) * ballIncrement G s β M r (2 * r) z ψ U)) W ≤
+    Real.exp (B + (θ₂ + θ₁) * (ballCondExpect G s β M (2 * r) z ψ W - c) + (κ₂ - κ₁))
+but is expected to have type
+  ballCondExpect G s β M (2 * r) z (fun U ↦ Real.exp ((t + θ₁) * ballIncrement G s β M r (2 * r) z ψ U)) W ≤
+    Real.exp (B + (θ₂ - θ₁) * (ballCondExpect G s β M (2 * r) z ψ W - c) + (κ₂ - κ₁))
+in the application
+  shell_clause_of_stateDependent_increment_bound G hs β r z hψ c B t θ₁ θ₂ κ₁ κ₂ W hbad
+LEAN_RC=1

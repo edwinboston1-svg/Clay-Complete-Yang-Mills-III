@@ -1,0 +1,8 @@
+the set 1220slr: the root build of 2026-12-20 12:24:53 -05:00 at HEAD 3d862396a6 plus the module and its root line
+CB_RC=0
+✔ [11024/11025] Built Aperanton (19s)
+Build completed successfully (11025 jobs).
+error lines in the build: 0
+root 1732, SimultaneousLocalRotationResponsesOfTheWilsonTransition4D: ✔ [10282/10282] Built Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D (36s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 72 questions, 72 answers, 72 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

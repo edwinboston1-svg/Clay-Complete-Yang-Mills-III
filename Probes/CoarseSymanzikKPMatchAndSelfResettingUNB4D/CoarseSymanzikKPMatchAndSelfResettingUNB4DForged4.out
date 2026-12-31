@@ -1,0 +1,14 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CoarseSymanzikKPMatchAndSelfResettingUNB4D/CoarseSymanzikKPMatchAndSelfResettingUNB4DForged4.lean:73:42: error: Application type mismatch: The argument
+  hstep5
+has type
+  ∀ (m : ℕ),
+    swapDefect4D G_sc F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc (m + 5)) (2 * dyadicConfBase M₀ m) ≤
+      swapDefect4D G_sc F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) + 1 / 40
+but is expected to have type
+  ∀ (m : ℕ),
+    swapDefect4D G_sc F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc (m + 5)) (2 * dyadicConfBase M₀ m) ≤
+      swapDefect4D G_sc F_sc.wilsonPlaq (faithfulTwoLoopBetaSchedule F_sc β_sc₀ δβ_sc m) (dyadicConfBase M₀ m) + 7 / 720
+in the application
+  grounded_and_clayComplete_of_localCubePeierls_or_selfResetting.right.left L_sc F_sc L π_G hπG_ker_fin hℓ hβ_sc₀ hδ_lo
+    hδ_zero hbase5 hstep5
+LEAN_RC=1

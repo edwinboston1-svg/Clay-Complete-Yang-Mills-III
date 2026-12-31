@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BoundaryDuhamelSingletDipoleAndHoffBSynthesis4D/BoundaryDuhamelSingletDipoleAndHoffBSynthesis4DForged1.lean:39:19: error: Application type mismatch: The argument
+  hm₀_weak
+has type
+  0 ≤ m₀
+but is expected to have type
+  0 < m₀
+in the application
+  duhamelExpect_diff_eq_cov_at_mid ν hB₀ hS₀ hS₁ hψ hm₀_weak
+LEAN_RC=1

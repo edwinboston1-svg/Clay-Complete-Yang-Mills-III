@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D/ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4DForged4.lean:38:77: error: Application type mismatch: The argument
+  hy_bad
+has type
+  ε_thick + ε_thin ≤ 1 / 240
+but is expected to have type
+  ε_thick + ε_thin ≤ 1 / 281
+in the application
+  su2_cold80_at_sixteen_of_thickTwistEquilibration hβ L R_thick hε_tk hε_tn hy_bad
+LEAN_RC=1

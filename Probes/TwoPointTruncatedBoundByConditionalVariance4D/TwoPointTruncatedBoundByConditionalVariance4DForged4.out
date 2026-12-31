@@ -1,0 +1,24 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TwoPointTruncatedBoundByConditionalVariance4D/TwoPointTruncatedBoundByConditionalVariance4DForged4.lean:49:75: error: Application type mismatch: The argument
+  hv_bad
+has type
+  ∀ (R : ℕ),
+    1 ≤ R →
+      ↑R * a_lat m₀ ≤ δ_uv / 16 →
+        (ymExpect4D G s (β_lat m₀) (cube4 (N_lat m₀)) fun U ↦
+            (ballCondExpect G s (β_lat m₀) (N_lat m₀) R 0 (plaqCubeCellField s 0) U -
+                fieldMean s (β_lat m₀) (cube4 (N_lat m₀)) (plaqCubeCellField s)) ^
+              2) ≤
+          (c_R * C_ann) ^ 2 * ↑(Nat.factorial 2) * (↑R)⁻¹ ^ (4 * 2) + C_span * Real.exp (-(κ * ↑R))
+but is expected to have type
+  ∀ᶠ (m : ℕ) in atTop,
+    ∀ (R : ℕ),
+      1 ≤ R →
+        ↑R * a_lat m ≤ δ_uv / 16 →
+          (ymExpect4D G s (β_lat m) (cube4 (N_lat m)) fun U ↦
+              (ballCondExpect G s (β_lat m) (N_lat m) R 0 (plaqCubeCellField s 0) U -
+                  fieldMean s (β_lat m) (cube4 (N_lat m)) (plaqCubeCellField s)) ^
+                2) ≤
+            (c_R * C_ann) ^ 2 * ↑(Nat.factorial 2) * (↑R)⁻¹ ^ (4 * 2) + C_span * Real.exp (-(κ * ↑R))
+in the application
+  annulusMoment_order_two_of_condSecondMoment_decay G hs N_lat a_lat β_lat hv_bad
+LEAN_RC=1

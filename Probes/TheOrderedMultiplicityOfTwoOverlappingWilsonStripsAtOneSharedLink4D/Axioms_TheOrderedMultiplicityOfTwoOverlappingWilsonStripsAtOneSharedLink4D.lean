@@ -1,0 +1,5 @@
+import Aperanton.TheOrderedMultiplicityOfTwoOverlappingWilsonStripsAtOneSharedLink4D
+
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.census
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.directed_price
+#print axioms Aperanton.WilsonHaarContraction4D.TwoReturns.signed_census

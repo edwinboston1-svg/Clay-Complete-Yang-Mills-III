@@ -1,0 +1,8 @@
+the set 1221t185: the root build of 2026-12-21 00:17:46 at HEAD b4e52b328c plus the module and its root line
+CB_RC=0
+37105:✔ [11219/11220] Built Aperanton (18s)
+37106:Build completed successfully (11220 jobs).
+error lines in the build: 0
+root 1927, TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D: 37104:✔ [11218/11220] Built Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 28 questions, 28 answers, 28 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

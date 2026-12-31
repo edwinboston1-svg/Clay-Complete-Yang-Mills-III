@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D/Forged_CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.lean:31:59: error: Application type mismatch: The argument
+  hpq
+has type
+  p = q
+but is expected to have type
+  p ≠ q
+in the application
+  integral_hol_mul_hol_mul_comp_pathBlockConf hNf hf hg hF hpq
+LEAN_RC=1

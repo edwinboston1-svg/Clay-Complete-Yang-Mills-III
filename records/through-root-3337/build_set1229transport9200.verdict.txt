@@ -1,0 +1,45 @@
+Set 1229transport9200. 2026-12-29T07:08:38-05:00, master 1036053496754b5c161304141bd177c1e66501e0 at build.
+Shared leanslot codex-phase9200. One Lake build. CB_RC=0
+Build completed successfully (10729 jobs).
+LAKE_RC=0
+All 3239 imports together. LEAN_RC=0. Root base 1036053496754b5c161304141bd177c1e66501e0.
+b894c53aa5c01dd81544eecc8cc6bc72e60c94d9c900fb02eca03d4c00d27ee3 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7890/joined.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7890/joined.out
+1c04813fa5d78bea6f3cb10778b49cac33719d0da516e50696664040b12b6ac7 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/group7890/build.out
+Root 3239. ContractionOfTheCompensatedCostAcrossTwoWilsonShells4D
+Compare the compensated price at two Wilson shells, keeping a square of the difference of two normalized predictions. At fixed assignments, transport the two endpoint deficits and the variance excess under the actual tilted law. A direct comparison of incident action terms pays both partition functions. Iterate across the inner and outer shells for the full five passes. The explicit multiplier survives with at least 1 - 1/(P^2 R^7) on the physical schedule. The uniform linear bound on the signed responses remains open.
+✔ [10729/10729] Built Aperanton.ContractionOfTheCompensatedCostAcrossTwoWilsonShells4D (25s)
+Built import. 36 public names and 197 inputs, 233 replies restricted to propext, Classical.choice, Quot.sound or none, LEAN_RC=0.
+Explicit printing and reducible transparency for signature tests.
+Controls. 22 original signatures accepted and 22 altered conclusions rejected with type mismatches, LEAN_RC=1.
+Altered clocks, shells, sign of the comparison, power, gain and physical constants.
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:49:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:56:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:64:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:70:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:80:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:84:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:91:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:99:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:102:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:109:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:114:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:119:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:125:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:139:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:143:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:147:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:154:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:158:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:164:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:171:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:185:20: error: Type mismatch
+C:/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean:221:20: error: Type mismatch
+87b487afc92f25f2cae265c8f6c5a2c6aa4f73c88880520830d2125ac767e61e *LEAN/aperanton/Aperanton/ContractionOfTheCompensatedCostAcrossTwoWilsonShells4D.lean
+62c26292f4e2bb478d5f8ec54d7e09296a8152269ffc3cad053afda892e2d587 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/good.lean
+550271f974dc93bb6b1a44998f0e29797c628f227e0d141abfe46f1bec7f823c */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/good.out
+7dd5d4ccc0d6f803d42bce9c32ec53072cb62efe6959875369e31bfe28b0eeb8 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.lean
+70711ed74defd404ffb70f7ced137f606c49d9a0c8c69544bf204506401dd533 */c/Users/Edwin Boston/OneDrive/Desktop/III/STDLIB/build/aperanton/ring_goal9200_1227a/length7890/forged.out
+56a8676ce3d08bf0a47d555aca410cf789983d2d2788d6220df92603db6b4a64 *LEAN/aperanton/.lake/build/lib/lean/Aperanton/ContractionOfTheCompensatedCostAcrossTwoWilsonShells4D.olean
+5193ea3187eba9c878d68e7f5751d135596921085214b1b1572b3f4c7a52fe67 *LEAN/aperanton/Probes/ContractionOfTheCompensatedCostAcrossTwoWilsonShells4D/Axioms_ContractionOfTheCompensatedCostAcrossTwoWilsonShells4D.lean
+96495426e26214cab50bb0f4313e2835a01af050891dab14bda64931c1b664a9 *LEAN/aperanton/Probes/ContractionOfTheCompensatedCostAcrossTwoWilsonShells4D/Axioms_ContractionOfTheCompensatedCostAcrossTwoWilsonShells4D.out

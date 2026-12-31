@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D/Forged_SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.lean:19:2: error: Type mismatch
+  turan_lower_sharp hκ
+has type
+  3 * hbJ 2 κ ≤ (3 / 2 + √(25 / 4 + κ ^ 2)) * hbJ 4 κ
+but is expected to have type
+  3 * hbJ 2 κ ≤ (4 / 3 + √(25 / 4 + κ ^ 2)) * hbJ 4 κ
+LEAN_RC=1

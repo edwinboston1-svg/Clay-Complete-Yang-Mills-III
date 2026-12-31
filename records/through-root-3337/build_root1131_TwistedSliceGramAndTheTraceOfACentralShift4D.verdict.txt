@@ -1,0 +1,8 @@
+root 1131, TwistedSliceGramAndTheTraceOfACentralShift4D: the root build of 2026-12-10 18:58:16 at HEAD f5637ce7a2 plus the module and its root line
+CB_RC=0
+37140:✔ [10422/10424] Built Aperanton.TwistedSliceGramAndTheTraceOfACentralShift4D (25s)
+37141:✔ [10423/10424] Built Aperanton (24s)
+37142:Build completed successfully (10424 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 9 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

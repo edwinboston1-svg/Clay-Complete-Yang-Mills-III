@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ReflectedMassMeasure4D/ReflectedMassMeasure4DForged3.lean:16:22: error: Application type mismatch: The argument
+  hd
+has type
+  ∀ i ≤ J, 0 ≤ h (2 * i)
+but is expected to have type
+  ∀ (c : ℕ → ℝ), 0 ≤ ∑ i ∈ range (J + 1), ∑ j ∈ range (J + 1), c i * c j * h (i + j)
+in the application
+  atoms_of_hankel h J hd
+LEAN_RC=1

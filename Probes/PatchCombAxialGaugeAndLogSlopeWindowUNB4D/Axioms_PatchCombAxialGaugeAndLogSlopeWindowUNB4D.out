@@ -1,0 +1,62 @@
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.instDecidablePredIsInteriorPatchSite4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.patchInteriorSiteMap' depends on axioms: [propext, Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.combRaySite' depends on axioms: [propext, Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.patchCombLinkMap' depends on axioms: [propext, Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.patchCombTree4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.PatchNonTreeLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.extendPatchNonTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.combRayProd' depends on axioms: [propext, Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.patchCombGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.patchCombGaugedCfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.patchCombTree_card_and_interior_gauge_fixing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.patchCombGauge_haar_jacobian_one_gibbsVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.patchHolleyStroockGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.cutMidSlab_patch_holleyStroock_gap_pos_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.unboundedCold_of_threshold_seed_and_weakCoupling_logSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.twoRegime_patchKnabe_and_logSlope_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.twoRegime_bar45_seed_and_logSlope_groundedYangMills4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.unconditional_dobrushin37_and_weakCoupling_logSlope_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.gramRayleigh_subgaussian_young_rate_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.twoRegime_patchKnabe_and_gramRayleigh_logSlope_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.polyakovWalkProd' depends on axioms: [propext, Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.torusPolyakovLoop4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.flatPolyakovCfg' depends on axioms: [propext, Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.torusPolyakovLoop_conj_and_flat_winding_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PatchCombAxialGaugeAndLogSlopeWindowUNB4D.su2_su3_combGauge_crossover37_and_polyakov_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

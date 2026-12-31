@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4D/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4DForged2.lean:30:65: error: Application type mismatch: The argument
+  hδ_bent
+has type
+  4 < δ_col
+but is expected to have type
+  δ_col ≤ 4
+in the application
+  (su2EvenCollarCutoffFoil_refused_by_evenThinCollar hr1 hM).right.right hδ_bent
+LEAN_RC=1

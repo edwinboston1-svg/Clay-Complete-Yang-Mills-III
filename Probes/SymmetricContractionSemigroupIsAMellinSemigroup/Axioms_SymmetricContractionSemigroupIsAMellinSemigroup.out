@@ -1,0 +1,22 @@
+'Aperanton.SymmetricContractionSemigroupIsAMellinSemigroup.isSymm_of_isSymContrSemigroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymmetricContractionSemigroupIsAMellinSemigroup.continuousOn_of_isSymContrSemigroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymmetricContractionSemigroupIsAMellinSemigroup.isContrSemi_of_isSymContrSemigroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymmetricContractionSemigroupIsAMellinSemigroup.isSymm_hpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymmetricContractionSemigroupIsAMellinSemigroup.isContrSemi_hpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymmetricContractionSemigroupIsAMellinSemigroup.isSymm_osSemigroupC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymmetricContractionSemigroupIsAMellinSemigroup.isContrSemi_osSemigroupC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

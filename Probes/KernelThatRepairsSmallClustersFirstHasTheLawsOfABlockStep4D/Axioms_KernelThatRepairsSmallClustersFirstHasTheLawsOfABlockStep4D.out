@@ -1,0 +1,136 @@
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.fieldStepWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.costKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.compKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.integral_pos_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.integral_gauge_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel.continuous_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel.continuous_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.fieldKernel_of_stepKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel.cost_mass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel.withCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel.comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel.continuous_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel.weight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel.transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel.integral_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel.weight_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.fieldStepWeight_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.RepairFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.mixKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.RepairFamily.exists_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.mixKernel_of_sure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.mixKernel_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.mixKernel_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.FieldKernel.mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.repairList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.repairList_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.continuous_repairList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.markWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.markWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.sum_markWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.markWeight_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.continuous_markWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.markWeight_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.markWeight_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.repairFamily_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.repairedKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.fieldLadWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.fieldLadWeight_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.fieldLadWeight_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.fieldKernel_repairedKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.repairedKernel_of_clean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.fieldLadWeight_props' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.integral_fieldLadWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelThatRepairsSmallClustersFirstHasTheLawsOfABlockStep4D.fieldLadWeight_two_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

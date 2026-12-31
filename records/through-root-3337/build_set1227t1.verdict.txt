@@ -1,0 +1,8 @@
+the set 1227t1: built with 3 other module(s) by one lake build of 2026-12-27, landed at HEAD f93c3d63b3 (build_tie_0822.out)
+CB_RC=0 (lake build of 4 targets)
+14074:✔ [9419/9472] Built Aperanton.RowsOfWordsAndLoopsTiedToTheirOwnTermsInTheTarget4D (26s)
+18230:Build completed successfully (10466 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the forged claim, on the built module: M1 OK forged_zero_row_kept: errors=1 type mismatches=1 other messages=0, LEAN_RC=1
+a root file with the lines of all 4 built modules (2935 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.tie_0822.out); roots of HEAD left out because they have no compiled file here: 0 
+RowsOfWordsAndLoopsTiedToTheirOwnTermsInTheTarget4D: probe LEAN_RC=0, 64 questions, 64 answers, 62 with every axiom inside [propext, Classical.choice, Quot.sound], 2 with no axiom

@@ -1,0 +1,55 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FinishLineFromEndpointBoundsAndOneColdBox4D/Forged2_FinishLineFromEndpointBoundsAndOneColdBox4D.lean:91:2: error: Type mismatch
+  clayComplete4D_of_endpointBounds_oneColdBox_rungTerms_and_named_statements L hfaith hℓ hM₀_ge hN₁
+has type
+  uvTwoLoopEntranceThreshold (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) L.repDim 0 ≤ lastColdOf G L N₁ →
+    (∀ (N : ℕ) [NeZero N],
+        uvTwoLoopEntranceThreshold (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) L.repDim 0 ≤ lastColdOf G L N →
+          have b := lastColdOf G L N;
+          have Δ₂ := caswellJonesDyadicIncrement (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) b;
+          swapDefect4D G L.carrier.wilsonPlaq (b + Δ₂ - 0 / b ^ 2) (2 * N) ≤ 1 / 80 ∧
+            ∀ (β' : ℝ), b + Δ₂ + 0 / b ^ 2 < β' → 1 / 80 < swapDefect4D G L.carrier.wilsonPlaq β' (2 * N)) →
+      RungTermsAlongReadSchedulesHyp L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ℓ_conf M₀ →
+        (∀ {M₁ : ℕ} [inst : NeZero M₁] (K : ℕ → ℕ) (β_sc : ℕ → ℝ),
+            Tendsto K atTop atTop →
+              ColdReadSchedule L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) M₀ M₁ β_sc →
+                SpanningCutSetCondPlanarSquareBoxHyp L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) hℓ M₁ K β_sc) →
+          (∀ {M₁ : ℕ} [inst : NeZero M₁] (K : ℕ → ℕ) (β_sc : ℕ → ℝ),
+              Tendsto K atTop atTop →
+                ColdReadSchedule L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) M₀ M₁ β_sc →
+                  SpanningCutSetFiniteModeO4MidpointHyp (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ℓ_conf M₁ K
+                    β_sc) →
+            (∀ {M₁ : ℕ} [inst : NeZero M₁] (K : ℕ → ℕ) (β_sc : ℕ → ℝ),
+                Tendsto K atTop atTop →
+                  ColdReadSchedule L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) M₀ M₁ β_sc →
+                    SpanningCutSetLogSubgridTwoLoopCoarseHyp L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ℓ_conf
+                      M₁ K β_sc) →
+              (∀ {d_F : ℕ} (F_faith : FaithfulGaugeCarrier G d_F) {M₁ : ℕ} [inst : NeZero M₁] (K : ℕ → ℕ),
+                  Tendsto K atTop atTop →
+                    (∀ (m : ℕ), m ≤ K m) →
+                      ∀ (β_cross : ℝ) (δβ_G : ℕ → ℝ),
+                        2 * oneLoopBetaSlope4D G L ≤ β_cross →
+                          (∀ (m : ℕ), -oneLoopBetaSlope4D G L ≤ δβ_G m) →
+                            Tendsto δβ_G atTop (𝓝 0) →
+                              (∀ (m : ℕ),
+                                  swapDefect4D G (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith).wilsonPlaq
+                                      (twoLoopBetaSchedule G L β_cross δβ_G m) (dyadicConfBase M₁ m) ≤
+                                    1 / 80) →
+                                FreeBaseTowerClassLayer3BAtLatticeLimitHyp L
+                                  (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) F_faith ℓ_conf M₁ K
+                                  (twoLoopBetaSchedule G L β_cross δβ_G)) →
+                (∀ (K : ℕ → ℕ),
+                    Tendsto K atTop atTop →
+                      (∀ (m : ℕ), m ≤ K m) →
+                        FreeBaseTowerClassLayer3BAtLatticeLimitHyp L (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith)
+                          (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ℓ_conf M₀ K
+                          (dyadicLastColdSchedule G L M₀)) →
+                  Nonempty (GroundedYangMills4D G L) ∧
+                    Nonempty (ClayCompleteYangMills4D G L) ∧
+                      (∃ d_F F_faith, Nonempty (ClayCompleteFaithfulYangMills4D G F_faith)) ∧
+                        Nonempty (ClayCompleteCorrelatorYangMills4D G L)
+but is expected to have type
+  Nonempty (GroundedYangMills4D G L) ∧
+    Nonempty (ClayCompleteYangMills4D G L) ∧
+      (∃ d_F F_faith, Nonempty (ClayCompleteFaithfulYangMills4D G F_faith)) ∧
+        Nonempty (ClayCompleteCorrelatorYangMills4D G L)
+LEAN_RC=1

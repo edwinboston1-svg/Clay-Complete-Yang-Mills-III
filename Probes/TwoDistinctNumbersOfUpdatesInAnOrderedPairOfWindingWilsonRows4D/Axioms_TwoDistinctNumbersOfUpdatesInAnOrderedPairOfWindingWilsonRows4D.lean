@@ -1,0 +1,5 @@
+import Aperanton.TwoDistinctNumbersOfUpdatesInAnOrderedPairOfWindingWilsonRows4D
+#print axioms Aperanton.WilsonHaarContraction4D.WindJoint.free_card
+#print axioms Aperanton.WilsonHaarContraction4D.WindJoint.all_four
+#print axioms Aperanton.WilsonHaarContraction4D.WindJoint.predict
+#print axioms Aperanton.WilsonHaarContraction4D.WindJoint.pair

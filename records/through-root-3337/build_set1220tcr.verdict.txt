@@ -1,0 +1,8 @@
+the set 1220tcr: the root build of 2026-12-20 14:34:11 -05:00 at HEAD 145ed445f4 plus the module and its root line
+CB_RC=0
+✔ [11054/11055] Built Aperanton (25s)
+Build completed successfully (11055 jobs).
+error lines in the build: 0
+root 1762, FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D: ✔ [9275/9275] Built Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D (26s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 71 questions, 71 answers, 71 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

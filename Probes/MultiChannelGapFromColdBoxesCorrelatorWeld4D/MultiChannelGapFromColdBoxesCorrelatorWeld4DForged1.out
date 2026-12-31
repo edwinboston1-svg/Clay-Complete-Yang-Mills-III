@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelGapFromColdBoxesCorrelatorWeld4D/MultiChannelGapFromColdBoxesCorrelatorWeld4DForged1.lean:80:75: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (m : ℕ), swapDefect4D G (charPlaq G R) (β m) (dyadicConfBase M₁ m) ≤ 1 / 40
+but is expected to have type
+  ∀ (m : ℕ), swapDefect4D G (charPlaq G R) (β m) (dyadicConfBase M₁ m) ≤ 1 / 80
+in the application
+  @mcOffDiag_hasMassGap_of_cold_dyadic_rungFamily G inst✝⁸ inst✝⁷ ?m.102 ?m.103 ?m.104 ?m.105 ?m.106 ?m.107 d R ℓ hℓ M₁
+    ?m.110 K hK_top hKm β hβ hbad
+LEAN_RC=1

@@ -1,0 +1,8 @@
+the set 1221t182: the root build of 2026-12-21 00:11:26 at HEAD a730d6e447 plus the module and its root line
+CB_RC=0
+37105:✔ [11216/11217] Built Aperanton (22s)
+37106:Build completed successfully (11217 jobs).
+error lines in the build: 0
+root 1924, TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D: 37104:✔ [11215/11217] Built Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 23 questions, 23 answers, 22 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

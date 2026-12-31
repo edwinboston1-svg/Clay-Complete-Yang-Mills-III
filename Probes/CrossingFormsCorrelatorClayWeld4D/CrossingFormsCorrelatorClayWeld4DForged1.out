@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossingFormsCorrelatorClayWeld4D/CrossingFormsCorrelatorClayWeld4DForged1.lean:96:15: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (m : ℕ), swapDefect4D G L.carrier.wilsonPlaq (β_lat m) (dyadicConfBase M₁ m) ≤ 1 / 40
+but is expected to have type
+  ∀ (m : ℕ), swapDefect4D G L.carrier.wilsonPlaq (β_lat m) (dyadicConfBase M₁ m) ≤ 1 / 80
+in the application
+  latticeLimitTarget_of_kernel_or_spectralAtLatticeLimit L F_sc hplaq hcR F_faith hℓ hβ_pos hβ_top hK_top hKm hbad
+LEAN_RC=1

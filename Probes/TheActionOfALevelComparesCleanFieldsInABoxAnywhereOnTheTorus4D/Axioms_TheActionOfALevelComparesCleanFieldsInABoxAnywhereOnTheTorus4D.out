@@ -1,0 +1,65 @@
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.placeBox' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.placeBox_mono' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.place_of_within' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.mem_of_within' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.within_around' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.within_moved' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.movedLink_place' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.shift_add_site' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.movedBy' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.hol_movedBy' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.loop_movedBy' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.mem_placeBox_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.boxPlaqs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.mem_boxPlaqs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.energyIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.energyIn_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.energyIn_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.energyIn_movedBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.Compares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.LevelAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.cleanOn_movedBy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.inner_of_place' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.around_subset' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.smallShare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.newShare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActionOfALevelComparesCleanFieldsInABoxAnywhereOnTheTorus4D.compares_of_levelAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

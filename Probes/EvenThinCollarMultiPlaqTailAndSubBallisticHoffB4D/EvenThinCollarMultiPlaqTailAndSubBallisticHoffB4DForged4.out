@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4D/EvenThinCollarMultiPlaqTailAndSubBallisticHoffB4DForged4.lean:51:11: error: Application type mismatch: The argument
+  hβ_bent
+has type
+  Tendsto β_sc atTop (𝓝 1)
+but is expected to have type
+  Tendsto β_sc atTop atTop
+in the application
+  evenThinCollar_subBallistic_badTail_eventually_le_one su2FaithfulCarrierETCM hC_sh hδ hK_top hβ_bent
+LEAN_RC=1

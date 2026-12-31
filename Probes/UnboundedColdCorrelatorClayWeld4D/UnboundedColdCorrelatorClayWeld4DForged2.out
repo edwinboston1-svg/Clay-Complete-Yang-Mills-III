@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UnboundedColdCorrelatorClayWeld4D/UnboundedColdCorrelatorClayWeld4DForged2.lean:89:19: error: Application type mismatch: The argument
+  hbad
+has type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      FreeScheduleLayer3BAtLatticeLimitHyp E_ope L F_faith (twoLoopTorusSide M₀ K) (twoLoopSpacing ℓ_conf M₀)
+        (dyadicLastColdSchedule G L M₀) (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀))
+        (Real.log (20 / 19) / ℓ_conf)
+but is expected to have type
+  ∀ (K : ℕ → ℕ),
+    Tendsto K atTop atTop →
+      FreeScheduleLayer3BAtLatticeLimitHyp ?m.150 L F_faith (twoLoopTorusSide M₀ K) (twoLoopSpacing ℓ_conf M₀)
+        (dyadicLastColdSchedule G L M₀) (canonicalCubeScale (killingRatio L) (twoLoopSpacing ℓ_conf M₀))
+        (Real.log (20 / 17) / ℓ_conf)
+in the application
+  clayCompleteCorrelator_of_unboundedCold_spanningCutSet_and_layer3B_atLatticeLimit L hfaith F_faith hℓ hU hlayer2A hbad
+LEAN_RC=1

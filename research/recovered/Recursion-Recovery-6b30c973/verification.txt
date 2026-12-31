@@ -1,0 +1,58 @@
+III-192-Path-Wilson-Checks-20261227.zip
+  CRC OK
+  LeanChecks.txt   control rejected 7   axiom lines 7
+  ProjectedWilson.md matches ['III-192-Path-Wilson-Proofs-20261227.md']
+  WeightedCurl4D.lean   lemma/theorem lines 7
+III-Form-Lean-Checks.zip
+  CRC OK
+  FormBudget4D.lean   lemma/theorem lines 9
+III-Projected-Wilson-Checks-20261227.zip
+  CRC OK
+  Matching included SHA256 entries 8
+  ProjectedComparisons/LeanChecks.txt   control rejected 8   axiom lines 8
+  ProjectedComparisons/ProjectedComparisons.md matches ['III-Projected-Wilson-Comparisons-20261227.md']
+  ProjectedComparisons/ProjectedInterface4D.lean   lemma/theorem lines 8
+III-Wilson-Exterior-and-Prediction-Checks-20261227.zip
+  CRC OK
+  Matching included SHA256 entries 18
+  bridge/Lean.txt   control rejected 11   axiom lines 11
+  bridge/WilsonExteriorAndPrediction.md matches ['III-Wilson-Exterior-and-Prediction-20261227.md']
+  bridge/WilsonExteriorAndPrediction4D.lean   lemma/theorem lines 11
+III-Wilson-Free-Interior-Checks-20261227.zip
+  CRC OK
+  Matching included SHA256 entries 18
+  FreeInterior/Lean.txt   control rejected 17   axiom lines 17
+  FreeInterior/WilsonFreeInterior.md matches ['III-Wilson-Free-Interior-20261227.md']
+  FreeInterior/WilsonFreeInterior4D.lean   lemma/theorem lines 17
+III-Wilson-Grid-Pressure-Checks-20261227.zip
+  CRC OK
+  Matching included SHA256 entries 16
+  GridPressure/Lean.txt   control rejected 18   axiom lines 36
+  GridPressure/WilsonGridPressure.md matches ['III-Wilson-Grid-Pressure-20261227.md']
+  GridPressure/WilsonGridPressure4D.lean   lemma/theorem lines 18
+III-Wilson-Mirror-and-Signed-Scores-Checks-20261227.zip
+  CRC OK
+  Matching included SHA256 entries 15
+  common/Lean.txt   control rejected 12   axiom lines 12
+  common/WilsonMirrorAndScores.md matches ['III-Wilson-Mirror-and-Signed-Scores-20261227.md']
+  common/WilsonMirrorAndScores4D.lean   lemma/theorem lines 12
+III-Wilson-Posterior-Checks-20261227.zip
+  CRC OK
+  WilsonPosterior.md matches ['III-Wilson-Posterior-Pins-20261227.md']
+  WilsonPosteriorPrice.lean   lemma/theorem lines 3
+  MutationChecks.txt   control rejected 0   axiom lines 0
+III-Wilson-Prediction-and-Corridors-Checks-20261227.zip
+  CRC OK
+  PredictionAndCorridors/Lean.txt   control rejected 12   axiom lines 12
+  PredictionAndCorridors/WilsonPredictionAndCorridors.md matches ['III-Wilson-Prediction-and-Corridors-20261227.md']
+  PredictionAndCorridors/WilsonPredictionAndCorridors4D.lean   lemma/theorem lines 12
+III-Wilson-Threshold-Checks-20261227.zip
+  CRC OK
+  Matching included SHA256 entries 11
+  threshold/FixedThreshold.md matches ['III-Wilson-Fixed-Threshold-20261227.md']
+  threshold/FixedThreshold4D.lean   lemma/theorem lines 9
+  threshold/Lean.txt   control rejected 9   axiom lines 9
+WilsonVolume-9bd135b0b4.zip
+  CRC OK
+  DOCS/WilsonVolume20261227/WilsonFaceBudget.lean   lemma/theorem lines 5
+  DOCS/WilsonVolume20261227/WilsonVolume.md matches []

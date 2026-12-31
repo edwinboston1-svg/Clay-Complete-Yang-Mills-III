@@ -1,0 +1,7 @@
+the set 1224jt: built with 0 other module(s) by one lake build on 2026-12-27, landed at HEAD 268e92bdc5 (build_vf_1227_1108.out); the root file is not rebuilt
+CB_RC=0 (lake build Aperanton.BackgroundOfACleanCoarseFieldHasPlaquettesBelowAnyFractionOfItsOwn4D)
+18182:✔ [10520/10520] Built Aperanton.BackgroundOfACleanCoarseFieldHasPlaquettesBelowAnyFractionOfItsOwn4D (77s)
+18183:Build completed successfully (10520 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the root file of HEAD with the lines of all 1 built module(s) (2958 import lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.vf_1227_1108.out); roots of HEAD left out because they have no compiled file here: 0: 
+BackgroundOfACleanCoarseFieldHasPlaquettesBelowAnyFractionOfItsOwn4D: probe LEAN_RC=0, 52 questions, 52 answers, 52 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

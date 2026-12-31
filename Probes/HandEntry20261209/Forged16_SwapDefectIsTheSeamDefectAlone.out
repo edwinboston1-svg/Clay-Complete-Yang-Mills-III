@@ -1,0 +1,7 @@
+Probes/HandEntry20261209/Forged16_SwapDefectIsTheSeamDefectAlone.lean:24:2: error: Type mismatch
+  htrue
+has type
+  swapDefect4D G s β₀ (2 ^ r * L_c) = seamDefect G s aSeq β₀ L_c r V_h V_f + marginalDefect G s aSeq β₀ L_c r V_h V_f
+but is expected to have type
+  swapDefect4D G s β₀ (2 ^ r * L_c) = seamDefect G s aSeq β₀ L_c r V_h V_f
+LEAN_RC=1

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AllSUNConvexCubeEvenBrascampLiebMGF4D/AllSUNConvexCubeEvenBrascampLiebMGF4DForged2.lean:40:39: error: Application type mismatch: The argument
+  hf_bad
+has type
+  ∀ (x : Ω₀), f x = f x
+but is expected to have type
+  ∀ (x : Ω₀), f (neg x) = f x
+in the application
+  even_cube_rotation_variance_and_mgf_half_constant.right.right.left μ one_pos hmeas hinv hmp hf_L2 hg_L2 hf_bad
+LEAN_RC=1

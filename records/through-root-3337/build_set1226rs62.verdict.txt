@@ -1,0 +1,8 @@
+SignedSecondCutVariationOfTheInteractingWilsonTail4D. start 2026-12-26 08:39:21 at a7964b635f
+CB_RC=0 (lake build Aperanton.SignedSecondCutVariationOfTheInteractingWilsonTail4D)
+✔ [10655/10655] Built Aperanton.SignedSecondCutVariationOfTheInteractingWilsonTail4D (24s)
+Build completed successfully (10655 jobs).
+2787 registered imports within combined check of 2787. LEAN_RC=0 (rootcheck.set1226rs62.out)
+Axiom probe LEAN_RC=0. 23 answers. 23 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs62.fg.lean in combined control file.
+SHA256 2ed10b4c8bc8f91f7afc4a2a31a30bcf500c7cee1542ce6f8e6f6b6497c43443

@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ConditionalVarianceShellDecomposition4D/ConditionalVarianceShellDecomposition4DForged3.lean:39:74: error: Application type mismatch: The argument
+  hcov_bad
+has type
+  M ≤ R + n + 1
+but is expected to have type
+  M ≤ R + n
+in the application
+  ymExpect4D_sq_ballCondExpect_sub_mean_eq_sum_increments G hs β z hΦ R n hcov_bad
+LEAN_RC=1

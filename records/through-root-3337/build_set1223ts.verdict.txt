@@ -1,0 +1,7 @@
+the set 1223ts: the build of the module of 2026-12-23 17:44:49 at HEAD 7a3b339382, entered WITHOUT its probe and its forged claim (the order of 2026-12-22 23:55; both are owed).
+CB_RC=0 (lake build Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D)
+18182:✔ [10322/10322] Built Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D (245s)
+18183:Build completed successfully (10322 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2353 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1223ts.out)
+VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D: no probe and no forged claim were run.

@@ -1,0 +1,9 @@
+Probes/Target/GeneratorForged123.lean:26:8: error: Application type mismatch: The argument
+  h
+has type
+  HasDerivAt (fun t => ⟪φ, (Q.U_poincare { a := t • e, Λ := 1 }) ψ⟫_ℂ) p 0
+but is expected to have type
+  HasDerivAt (fun t => ⟪ψ, (Q.U_poincare { a := t • e, Λ := 1 }) ψ⟫_ℂ) p 0
+in the application
+  T ψ e h
+LEAN_RC=1

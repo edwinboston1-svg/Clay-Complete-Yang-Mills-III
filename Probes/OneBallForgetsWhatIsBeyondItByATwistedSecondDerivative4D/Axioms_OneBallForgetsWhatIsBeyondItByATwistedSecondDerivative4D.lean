@@ -1,0 +1,43 @@
+import Aperanton.OneBallForgetsWhatIsBeyondItByATwistedSecondDerivative4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TwistedSecondDerivative4D.part
+#print axioms Aperanton.TwistedSecondDerivative4D.width
+#print axioms Aperanton.TwistedSecondDerivative4D.two_cosh_pos
+#print axioms Aperanton.TwistedSecondDerivative4D.two_cosh_eq
+#print axioms Aperanton.TwistedSecondDerivative4D.part_eq
+#print axioms Aperanton.TwistedSecondDerivative4D.one_sub_part
+#print axioms Aperanton.TwistedSecondDerivative4D.part_neg
+#print axioms Aperanton.TwistedSecondDerivative4D.part_pos
+#print axioms Aperanton.TwistedSecondDerivative4D.part_le_one
+#print axioms Aperanton.TwistedSecondDerivative4D.part_le_exp
+#print axioms Aperanton.TwistedSecondDerivative4D.one_sub_part_le_exp
+#print axioms Aperanton.TwistedSecondDerivative4D.sum_exp_eq_cosh
+#print axioms Aperanton.TwistedSecondDerivative4D.sum_mul_le_of_rows
+#print axioms Aperanton.TwistedSecondDerivative4D.abs_sum_sub_sum_le
+#print axioms Aperanton.TwistedSecondDerivative4D.twisted_ge_of_gap
+#print axioms Aperanton.TwistedSecondDerivative4D.cut
+#print axioms Aperanton.TwistedSecondDerivative4D.offRim
+#print axioms Aperanton.TwistedSecondDerivative4D.cut_core
+#print axioms Aperanton.TwistedSecondDerivative4D.cut_rim
+#print axioms Aperanton.TwistedSecondDerivative4D.cut_mid
+#print axioms Aperanton.TwistedSecondDerivative4D.cut_mem
+#print axioms Aperanton.TwistedSecondDerivative4D.abs_cut_sub_part_le
+#print axioms Aperanton.TwistedSecondDerivative4D.cut_close
+#print axioms Aperanton.TwistedSecondDerivative4D.cut_form_ge
+#print axioms Aperanton.TwistedSecondDerivative4D.cut_table_le
+#print axioms Aperanton.TwistedSecondDerivative4D.exists_deriv_eq_sub
+#print axioms Aperanton.TwistedSecondDerivative4D.hasDerivAt_along
+#print axioms Aperanton.TwistedSecondDerivative4D.hasDerivAt_fderiv_along
+#print axioms Aperanton.TwistedSecondDerivative4D.exists_mixed_difference
+#print axioms Aperanton.TwistedSecondDerivative4D.hess
+#print axioms Aperanton.TwistedSecondDerivative4D.hess_symm
+#print axioms Aperanton.TwistedSecondDerivative4D.bilin_eq_sum
+#print axioms Aperanton.TwistedSecondDerivative4D.move_mem
+#print axioms Aperanton.TwistedSecondDerivative4D.exists_four_values
+#print axioms Aperanton.TwistedSecondDerivative4D.MixedLe
+#print axioms Aperanton.TwistedSecondDerivative4D.abs_mixed_le
+#print axioms Aperanton.TwistedSecondDerivative4D.four_values_le
+#print axioms Aperanton.TwistedSecondDerivative4D.four_values_of_two
+#print axioms Aperanton.TwistedSecondDerivative4D.ball_forgets

@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UVNonAbelianCumulantSeparationAndLogWeld4D/UVNonAbelianCumulantSeparationAndLogWeld4DForged2.lean:29:2: error: Type mismatch
+  oneillCurvForm4D_eq_zero_of_comm X Y hcomm ζ
+has type
+  oneillCurvForm4D (oneillVertBracket4D X Y) ζ = 0
+but is expected to have type
+  oneillCurvForm4D (oneillVertBracket4D X Y) ζ = 1
+LEAN_RC=1

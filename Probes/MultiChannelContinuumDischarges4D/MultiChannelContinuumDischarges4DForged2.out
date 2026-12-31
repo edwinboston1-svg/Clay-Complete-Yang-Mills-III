@@ -1,0 +1,19 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/MultiChannelContinuumDischarges4D/MultiChannelContinuumDischarges4DForged2.lean:41:2: error: Type mismatch
+  hps
+has type
+  latticeChannelObs4D su2GaugeCarrier su2GaugeCarrier.rep N_lat
+      (fun j => rescaledCubeField su2GaugeCarrier (Z_lat j) (β_lat j) (cube4 (N_lat j))) P
+      (embedTag4D CurvatureChannelTag4D.pseudoscalar0mp) m (cellRefl0 x) U =
+    -1 *
+      latticeChannelObs4D su2GaugeCarrier su2GaugeCarrier.rep N_lat
+        (fun j => rescaledCubeField su2GaugeCarrier (Z_lat j) (β_lat j) (cube4 (N_lat j))) P
+        (embedTag4D CurvatureChannelTag4D.pseudoscalar0mp) m x (reflLinkConfig0 U)
+but is expected to have type
+  latticeChannelObs4D su2GaugeCarrier su2GaugeCarrier.rep N_lat
+      (fun j => rescaledCubeField su2GaugeCarrier (Z_lat j) (β_lat j) (cube4 (N_lat j))) P
+      (embedTag4D CurvatureChannelTag4D.pseudoscalar0mp) m (cellRefl0 x) U =
+    1 *
+      latticeChannelObs4D su2GaugeCarrier su2GaugeCarrier.rep N_lat
+        (fun j => rescaledCubeField su2GaugeCarrier (Z_lat j) (β_lat j) (cube4 (N_lat j))) P
+        (embedTag4D CurvatureChannelTag4D.pseudoscalar0mp) m x (reflLinkConfig0 U)
+LEAN_RC=1

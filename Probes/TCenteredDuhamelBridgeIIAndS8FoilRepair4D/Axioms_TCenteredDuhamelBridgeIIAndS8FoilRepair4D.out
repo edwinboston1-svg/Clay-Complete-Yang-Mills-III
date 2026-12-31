@@ -1,0 +1,28 @@
+'Aperanton.TCenteredDuhamelBridgeIIAndS8FoilRepair4D.uncentered_bridgeII_twoPoint_shift_tendsto_atTop_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TCenteredDuhamelBridgeIIAndS8FoilRepair4D.poly_meanShift_refutes_separatedShell_and_combesThomas_s8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TCenteredDuhamelBridgeIIAndS8FoilRepair4D.tCenteredActionField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TCenteredDuhamelBridgeIIAndS8FoilRepair4D.tCenteredBridgeCellField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TCenteredDuhamelBridgeIIAndS8FoilRepair4D.hasDerivAt_tCenteredActionExpect_prod_and_ftc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TCenteredDuhamelBridgeIIAndS8FoilRepair4D.siteCorr_sheetTamed_sub_faithful_eq_tCentered_plaqCov_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TCenteredDuhamelBridgeIIAndS8FoilRepair4D.hlayer3A_transfer_of_tCentered_dyadic_combesThomas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TCenteredDuhamelBridgeIIAndS8FoilRepair4D.spin4k_hlayer3A_transfer_of_tCentered_dyadic_combesThomas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TCenteredDuhamelBridgeIIAndS8FoilRepair4D.clayComplete4D_of_tCentered_dyadic_combesThomas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

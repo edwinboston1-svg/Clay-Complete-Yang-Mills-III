@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D/Forged_LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.lean:21:2: error: Type mismatch
+  boxProbExpect_exp_sq_le_exp_two_mul_secondMoment hlt hκ hL hW hg hW_sc hg_lip ht htκ
+has type
+  (boxProbExpect D a b W fun x => Real.exp (t * g x ^ 2)) ≤ Real.exp (2 * t * boxProbExpect D a b W fun x => g x ^ 2)
+but is expected to have type
+  (boxProbExpect D a b W fun x => Real.exp (t * g x ^ 2)) ≤ Real.exp (t * boxProbExpect D a b W fun x => g x ^ 2)
+LEAN_RC=1

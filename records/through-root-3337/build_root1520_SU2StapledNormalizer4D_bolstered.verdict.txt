@@ -1,0 +1,8 @@
+root 1520, SU2StapledNormalizer4D, bolstered: the root build of 2026-12-19 17:07:51 at HEAD a80e0bac45 with the new text of the module
+CB_RC=0
+35214:✔ [9927/10835] Built Aperanton.SU2StapledNormalizer4D (177s)
+37105:✔ [10834/10835] Built Aperanton (33s)
+37106:Build completed successfully (10835 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 14 statements asked, 14 on axioms (every set inside [propext, Classical.choice, Quot.sound]), 0 on none

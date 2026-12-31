@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OptimalBarKlineBulkCancelAndAllSimpleUNB4D/OptimalBarKlineBulkCancelAndAllSimpleUNB4DForged1.lean:51:75: error: Application type mismatch: The argument
+  hslack_bent
+has type
+  2 * δ_half + δ_full ≤ 1 / 10
+but is expected to have type
+  2 * δ_half + δ_full ≤ 7 / 720
+in the application
+  kline_fortyEight_step_cold_of_slack_seven_sevenTwentieths SU2Group R hβ hβ_eff a c_bulk δ_half δ_full L hcold_eff
+    hslack_bent
+LEAN_RC=1

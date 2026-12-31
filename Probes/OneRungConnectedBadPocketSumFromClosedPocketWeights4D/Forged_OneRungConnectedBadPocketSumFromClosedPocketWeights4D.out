@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneRungConnectedBadPocketSumFromClosedPocketWeights4D/Forged_OneRungConnectedBadPocketSumFromClosedPocketWeights4D.lean:18:2: error: Type mismatch
+  exists_closedBadPocket_of_connectedBadPocket bad K Ω_seed k hω
+has type
+  ∃ P, IsStepConnected4D K P ∧ k ≤ P.card ∧ (P ∩ Ω_seed).Nonempty ∧ ω ∈ closedBadPocketEvent bad K P
+but is expected to have type
+  ∃ P, IsStepConnected4D K P ∧ k + 1 ≤ P.card ∧ (P ∩ Ω_seed).Nonempty ∧ ω ∈ closedBadPocketEvent bad K P
+LEAN_RC=1

@@ -1,0 +1,5 @@
+'DeltaWall1Probe2.k_dw1_uv_and_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaWall1Probe2.k_dw2_crossover_and_gdw1_refuted_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaWall1Probe2.k_dw3_seam_and_finite_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaWall1Probe2.k_dw4_cartan_bion_and_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

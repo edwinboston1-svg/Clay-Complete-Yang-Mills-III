@@ -1,0 +1,7 @@
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionProbe.su2_oneCell_endpointHole_counts_and_split_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionProbe.harmonic_equipartition_and_pocket_geom_kat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

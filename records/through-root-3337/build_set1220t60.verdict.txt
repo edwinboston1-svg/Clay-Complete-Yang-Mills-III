@@ -1,0 +1,8 @@
+the set 1220t60: the root build of 2026-12-20 16:04:24 at HEAD 41831cb6eb plus the module and its root line
+CB_RC=0
+37105:✔ [11087/11088] Built Aperanton (21s)
+37106:Build completed successfully (11088 jobs).
+error lines in the build: 0
+root 1795, UniformApproximationOfTheWilsonShellEnergyByTheHarmonicKernel4D: 37104:✔ [11086/11088] Built Aperanton.UniformApproximationOfTheWilsonShellEnergyByTheHarmonicKernel4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 17 questions, 17 answers, 17 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

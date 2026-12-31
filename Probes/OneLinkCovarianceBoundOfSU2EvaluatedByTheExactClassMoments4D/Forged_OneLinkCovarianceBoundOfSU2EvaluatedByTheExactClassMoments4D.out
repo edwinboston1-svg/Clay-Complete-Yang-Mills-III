@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D/Forged_OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D.lean:33:2: error: Type mismatch
+  integral_exp_sc_ge c
+has type
+  1 + c ^ 2 / 8 ≤ ∫ (g : SU2Group), Real.exp (c * sc g) ∂μH
+but is expected to have type
+  1 + c ^ 2 / 7 ≤ ∫ (g : SU2Group), Real.exp (c * sc g) ∂μH
+LEAN_RC=1

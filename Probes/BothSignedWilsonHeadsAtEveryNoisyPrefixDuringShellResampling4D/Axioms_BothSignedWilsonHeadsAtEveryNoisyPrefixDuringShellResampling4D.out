@@ -1,0 +1,7 @@
+'Aperanton.WilsonShellHeat.Policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonShellHeat.legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonShellHeat.exceeded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonShellHeat.stopped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonShellHeat.stopped_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonShellHeat.heat_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonShellHeat.head_stop' depends on axioms: [propext, Classical.choice, Quot.sound]

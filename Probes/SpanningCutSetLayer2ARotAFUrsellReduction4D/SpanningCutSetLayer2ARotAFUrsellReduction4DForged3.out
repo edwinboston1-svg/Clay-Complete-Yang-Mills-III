@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SpanningCutSetLayer2ARotAFUrsellReduction4D/SpanningCutSetLayer2ARotAFUrsellReduction4DForged3.lean:31:75: error: Application type mismatch: The argument
+  hunbdd
+has type
+  ∀ (μ : Fin 4), |a * p μ| = |a * p μ|
+but is expected to have type
+  ∀ (μ : Fin 4), |a * p μ| ≤ Real.pi
+in the application
+  lattice_fourier_symbol_o4_isotropy_and_brillouin_green_diff.right.right ha hunbdd
+LEAN_RC=1

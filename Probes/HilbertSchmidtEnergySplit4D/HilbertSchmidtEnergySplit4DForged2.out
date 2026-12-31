@@ -1,0 +1,45 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HilbertSchmidtEnergySplit4D/HilbertSchmidtEnergySplit4DForged2.lean:41:2: error: Type mismatch
+  wilson_hilbertSchmidt_energy_shift G R hβ Ms sl a w hw b c L j hL t
+has type
+  (meanE G R β (2 * L) Ms sl a (3 * (w + 1) + 4 * b + 4 * c) - meanE G R β L Ms sl a (w + 1 + 2 * b + 2 * c) +
+        t *
+          (wilsonPartition4D G (charPlaq G R) β (cons4 L Ms) *
+                wilsonPartition4D G (charPlaq G R) β (cons4 (2 * L + 2 * j) Ms) /
+              (wilsonPartition4D G (charPlaq G R) β (cons4 (2 * L) Ms) *
+                wilsonPartition4D G (charPlaq G R) β (cons4 (L + 2 * j) Ms)) -
+            1)) ^
+      2 ≤
+    (wilsonPartition4D G (charPlaq G R) β (cons4 L Ms) * wilsonPartition4D G (charPlaq G R) β (cons4 (3 * L) Ms) /
+          wilsonPartition4D G (charPlaq G R) β (cons4 (2 * L) Ms) ^ 2 -
+        1) *
+      (pairE G R β L Ms sl a (2 * b) (2 * c) - meanE G R β L Ms sl a (w + 1 + 2 * b + 2 * c) ^ 2 +
+          2 * t *
+            (meanE G R β (L + 2 * j) Ms sl a (w + 1 + 2 * b + 2 * c + 2 * j) -
+              meanE G R β L Ms sl a (w + 1 + 2 * b + 2 * c)) +
+        t ^ 2 *
+          (wilsonPartition4D G (charPlaq G R) β (cons4 (L + 4 * j) Ms) *
+                wilsonPartition4D G (charPlaq G R) β (cons4 L Ms) /
+              wilsonPartition4D G (charPlaq G R) β (cons4 (L + 2 * j) Ms) ^ 2 -
+            1))
+but is expected to have type
+  (meanE G R β (2 * L) Ms sl a (3 * (w + 1) + 4 * b + 4 * c) - meanE G R β L Ms sl a (w + 1 + 2 * b + 2 * c) +
+        t *
+          (wilsonPartition4D G (charPlaq G R) β (cons4 L Ms) *
+                wilsonPartition4D G (charPlaq G R) β (cons4 (2 * L + 2 * j) Ms) /
+              (wilsonPartition4D G (charPlaq G R) β (cons4 (2 * L) Ms) *
+                wilsonPartition4D G (charPlaq G R) β (cons4 (L + 2 * j) Ms)) -
+            1)) ^
+      2 ≤
+    (wilsonPartition4D G (charPlaq G R) β (cons4 L Ms) * wilsonPartition4D G (charPlaq G R) β (cons4 (3 * L) Ms) /
+          wilsonPartition4D G (charPlaq G R) β (cons4 (2 * L) Ms) ^ 2 -
+        1) *
+      (pairE G R β L Ms sl a (2 * b) (2 * c) - meanE G R β L Ms sl a (w + 1 + 2 * b + 2 * c) ^ 2 +
+          2 * t *
+            (meanE G R β' (L + 2 * j) Ms sl a (w + 1 + 2 * b + 2 * c + 2 * j) -
+              meanE G R β L Ms sl a (w + 1 + 2 * b + 2 * c)) +
+        t ^ 2 *
+          (wilsonPartition4D G (charPlaq G R) β (cons4 (L + 4 * j) Ms) *
+                wilsonPartition4D G (charPlaq G R) β (cons4 L Ms) /
+              wilsonPartition4D G (charPlaq G R) β (cons4 (L + 2 * j) Ms) ^ 2 -
+            1))
+LEAN_RC=1

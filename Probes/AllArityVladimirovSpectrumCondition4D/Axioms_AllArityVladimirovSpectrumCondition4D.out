@@ -1,0 +1,26 @@
+'Aperanton.AllArityVladimirovSpectrumCondition4D.hasBoundedImTubePolyBound_of_hasTubePolyBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllArityVladimirovSpectrumCondition4D.boundedImBoundaryWightman_eq_tubeBoundaryWightman' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllArityVladimirovSpectrumCondition4D.toEucN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AllArityVladimirovSpectrumCondition4D.stepShiftVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllArityVladimirovSpectrumCondition4D.stepDerivCLM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllArityVladimirovSpectrumCondition4D.tubeBoundaryWightman_eq_zero_of_rampFourier_offCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllArityVladimirovSpectrumCondition4D.tubeBoundaryWightman_eq_zero_of_gapFourier_offCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllArityVladimirovSpectrumCondition4D.exp_neg_I_violates_spectrum_condition_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllArityVladimirovSpectrumCondition4D.su2_haar_ultralocal_spectrum_zero_momentum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

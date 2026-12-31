@@ -1,0 +1,11 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NestedBallIncrementOrthogonality4D/NestedBallIncrementOrthogonality4DForged1.lean:40:72: error: Application type mismatch: The argument
+  hG_ext_bad
+has type
+  ∀ (U₁ U₂ : Link4D (cube4 M) → G),
+    (∀ (e : Link4D (cube4 M)), ¬ballLinkPred M r z e → U₁ e = U₂ e) → G_ext U₁ = G_ext U₂
+but is expected to have type
+  ∀ (U₁ U₂ : Link4D (cube4 M) → G),
+    (∀ (e : Link4D (cube4 M)), ¬ballLinkPred M R z e → U₁ e = U₂ e) → G_ext U₁ = G_ext U₂
+in the application
+  ymExpect4D_mul_increment_eq_zero G hs β hrR z hΦ hG hG_ext_bad
+LEAN_RC=1

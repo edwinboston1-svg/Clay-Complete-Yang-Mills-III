@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SectorTimeExchangeAndNeutralSlabAntitone4D/SectorTimeExchangeAndNeutralSlabAntitone4DForged3.lean:22:2: error: Type mismatch
+  su2_slabNeutralDefect_le hβ L (2 * L) (Nat.le_mul_of_pos_left L two_pos)
+has type
+  slabNeutralDefect SU2Group su2FundRep β (2 * L) (fun x => 2 * L) su2Twist ≤ su2NeutralDefect β L
+but is expected to have type
+  su2NeutralDefect β (2 * L) ≤ su2NeutralDefect β L
+LEAN_RC=1

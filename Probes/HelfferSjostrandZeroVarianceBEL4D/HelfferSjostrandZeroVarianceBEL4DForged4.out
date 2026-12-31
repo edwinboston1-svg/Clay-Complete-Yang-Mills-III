@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/HelfferSjostrandZeroVarianceBEL4D/HelfferSjostrandZeroVarianceBEL4DForged4.lean:29:4: error: Application type mismatch: The argument
+  hW0_bad
+has type
+  ∀ (ω : Ω), 0 ≤ W0 ω
+but is expected to have type
+  ∀ (ω : Ω), 0 < W0 ω
+in the application
+  helfferSjostrand_oneLoop_zeroVariance_and_exactAttainment μ W0 f₂ hW0_bad
+LEAN_RC=1

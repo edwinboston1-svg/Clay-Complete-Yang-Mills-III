@@ -1,0 +1,25 @@
+'Aperanton.UniformCubicQuarticAndGreenVariationInTheSignedWilsonHeatResponse4D.cubic_green_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicQuarticAndGreenVariationInTheSignedWilsonHeatResponse4D.plane_green_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicQuarticAndGreenVariationInTheSignedWilsonHeatResponse4D.bare_green_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicQuarticAndGreenVariationInTheSignedWilsonHeatResponse4D.green_path_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicQuarticAndGreenVariationInTheSignedWilsonHeatResponse4D.variation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicQuarticAndGreenVariationInTheSignedWilsonHeatResponse4D.constant_action_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicQuarticAndGreenVariationInTheSignedWilsonHeatResponse4D.signed_thermal_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicQuarticAndGreenVariationInTheSignedWilsonHeatResponse4D.nonlinear_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

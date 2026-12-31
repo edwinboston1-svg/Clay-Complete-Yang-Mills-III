@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged4.lean:14:2: error: Type mismatch
+  (gaussianWick_and_zeroIdentityOPE_refused su3IsCompactConnectedSimpleLieGroup).left
+has type
+  ¬∃ Q, ∀ (T : SeparatedTestQuadruple4D), ursellCumulant4 Q.schwinger T = 0
+but is expected to have type
+  ∃ Q, ∀ (T : SeparatedTestQuadruple4D), ursellCumulant4 Q.schwinger T = 0
+LEAN_RC=1

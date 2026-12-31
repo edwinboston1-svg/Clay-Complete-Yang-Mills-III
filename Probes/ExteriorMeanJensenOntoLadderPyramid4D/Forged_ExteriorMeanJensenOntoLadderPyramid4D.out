@@ -1,0 +1,23 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ExteriorMeanJensenOntoLadderPyramid4D/Forged_ExteriorMeanJensenOntoLadderPyramid4D.lean:42:2: error: Type mismatch
+  ymExpect4D_weight_mul_exp_exteriorMean_le_iterTowerExpect4D_pyrCondExpect G hs aSeq β₀ z P_top hgeo hψ hb hχ hχ0
+    hb_ext hχ_ext hlaw a c
+has type
+  (ymExpect4D G s β₀ (scaleBox4D (r + 1) (cube4 M)) fun U => χ U * Real.exp (a * (b U - c))) ≤
+    iterTowerExpect4D G s aSeq β₀ (cube4 M) (r + 1) fun tr =>
+      χ (towerTopConfig (r + 1) tr) *
+        Real.exp
+          (a *
+            (pyrCondExpect G s aSeq β₀ M (r + 1) R' z ψ (towerBotConfig (r + 1) tr)
+                ((towerToTrajHomeomorph G (cube4 M) (r + 1)) tr).2 -
+              c))
+but is expected to have type
+  (ymExpect4D G s β₀ (scaleBox4D (r + 1) (cube4 M)) fun U => χ U * Real.exp (a * (b U - c))) ≤
+    1 / 2 *
+      iterTowerExpect4D G s aSeq β₀ (cube4 M) (r + 1) fun tr =>
+        χ (towerTopConfig (r + 1) tr) *
+          Real.exp
+            (a *
+              (pyrCondExpect G s aSeq β₀ M (r + 1) R' z ψ (towerBotConfig (r + 1) tr)
+                  ((towerToTrajHomeomorph G (cube4 M) (r + 1)) tr).2 -
+                c))
+LEAN_RC=1

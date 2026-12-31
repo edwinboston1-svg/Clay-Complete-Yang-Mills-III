@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/BallInteriorGaugeAndAnisotropicCubeSubGamma4D/BallInteriorGaugeAndAnisotropicCubeSubGamma4DForged3.lean:41:33: error: Application type mismatch: The last
+  ht0
+argument has type
+  0 ≤ t
+but is expected to have type
+  t * lam₁ < 1
+in the application
+  (anisotropic_selfBounding_cube_subgamma_mgf D hlt hτ₀ hlam₁ hQ_nn hW_c hf_c hf_nn hW_sc hu_lip).left ht0 ht0
+LEAN_RC=1

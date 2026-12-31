@@ -1,0 +1,10 @@
+import Aperanton.TheSignedCenteredEnergyLimitOfTheWilsonCovariance4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonEnergyLimit.scalar_error
+#print axioms Aperanton.WilsonEnergyLimit.thirdTrace
+#print axioms Aperanton.WilsonEnergyLimit.slopeCoeff
+#print axioms Aperanton.WilsonEnergyLimit.coefficient_interval
+#print axioms Aperanton.WilsonEnergyLimit.centered_limit
+#print axioms Aperanton.WilsonEnergyLimit.weighted_error

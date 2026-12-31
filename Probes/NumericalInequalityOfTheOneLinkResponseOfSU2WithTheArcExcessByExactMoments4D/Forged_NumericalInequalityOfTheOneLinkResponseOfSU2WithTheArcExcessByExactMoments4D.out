@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D/Forged_NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D.lean:26:38: error: Application type mismatch: The argument
+  hvl
+has type
+  vl * (3 + r) ≤ 1
+but is expected to have type
+  vl * (4 + r) ≤ 1
+in the application
+  vlow_of_next hκ0 hκ2 hv0 hvN hr0 hr hvl
+LEAN_RC=1

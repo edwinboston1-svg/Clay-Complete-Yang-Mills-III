@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CurvedShellAffineLSISubGamma4D/CurvedShellAffineLSISubGamma4DForged2.lean:45:29: error: Application type mismatch: The argument
+  hθt_bad
+has type
+  |b₁| / (2 * κ_lsi) * |t| = 2
+but is expected to have type
+  |b₁| / (2 * κ_lsi) * |t| < 1
+in the application
+  affine_carre_du_champ_lsi_subgamma_mgf_le μ_f hX_m hκ hX_b hmean hlsi_aff hθt_bad
+LEAN_RC=1

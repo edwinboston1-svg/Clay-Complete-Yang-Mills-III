@@ -1,0 +1,8 @@
+the set 1220spl: the root build of 2026-12-20 14:49:22 -05:00 at HEAD 6b33780566 plus the module and its root line
+CB_RC=0
+✔ [11059/11060] Built Aperanton (18s)
+Build completed successfully (11060 jobs).
+error lines in the build: 0
+root 1767, StraightSpatialBondAsAStapledWilsonLine4D: ✔ [10297/10297] Built Aperanton.StraightSpatialBondAsAStapledWilsonLine4D (28s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 30 questions, 30 answers, 29 with every axiom inside [propext, Classical.choice, Quot.sound], 1 with no axiom

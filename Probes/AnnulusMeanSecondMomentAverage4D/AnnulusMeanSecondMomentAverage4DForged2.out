@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/AnnulusMeanSecondMomentAverage4D/AnnulusMeanSecondMomentAverage4DForged2.lean:38:54: error: Application type mismatch: The argument
+  hR_bad
+has type
+  0 ≤ R
+but is expected to have type
+  1 ≤ R
+in the application
+  @ymExpect4D_sq_annulusCondCentred_ge G ?m.114 inst✝⁷ ?m.116 ?m.117 ?m.118 ?m.119 ?m.120 ?m.121 s hs β ?m.123 R ?m.124
+    hR_bad
+LEAN_RC=1

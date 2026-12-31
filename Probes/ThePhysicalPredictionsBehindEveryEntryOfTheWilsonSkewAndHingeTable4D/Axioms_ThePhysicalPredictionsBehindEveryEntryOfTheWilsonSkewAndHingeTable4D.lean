@@ -1,0 +1,5 @@
+import Aperanton.ThePhysicalPredictionsBehindEveryEntryOfTheWilsonSkewAndHingeTable4D
+#print axioms Aperanton.WilsonHaarContraction4D.SkewCost.in_loop
+#print axioms Aperanton.WilsonHaarContraction4D.SkewCost.covered_row
+#print axioms Aperanton.WilsonHaarContraction4D.SkewCost.read_iff
+#print axioms Aperanton.WilsonHaarContraction4D.SkewCost.price

@@ -1,0 +1,8 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/FaithfulCurvedSaddleIntegralAndDeckDet4D/FaithfulCurvedSaddleIntegralAndDeckDet4DForged4.lean:68:2: error: Type mismatch
+  generalRangeCoupledExit_cold_of_dressedCutMid_cov (SUNGroup 3) (sunFaithfulGaugeCarrier 3 h3) sharpReblockPatchRadius
+    B_Φ β_lo β_hi C_rect C_cov hM₀ hC_nn hcov_small T htube hcov_half hcov_full
+has type
+  GradedBridgeReduction4D.theoryDefect (SUNGroup 3) T.sideTheory M₀ ≤ 1 / 80
+but is expected to have type
+  GradedBridgeReduction4D.theoryDefect (SUNGroup 3) T.sideTheory M₀ ≤ 1 / 320
+LEAN_RC=1

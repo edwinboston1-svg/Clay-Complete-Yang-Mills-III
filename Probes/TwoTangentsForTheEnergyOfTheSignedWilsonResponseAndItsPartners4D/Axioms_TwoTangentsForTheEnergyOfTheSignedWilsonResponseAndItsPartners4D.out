@@ -1,0 +1,5 @@
+'Aperanton.WilsonHaarContraction4D.StarEnergy.tangents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.StarEnergy.mean_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.StarEnergy.fourth_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.StarEnergy.new_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonHaarContraction4D.StarEnergy.walk_price' depends on axioms: [propext, Classical.choice, Quot.sound]

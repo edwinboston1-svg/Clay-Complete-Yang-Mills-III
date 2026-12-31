@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SubExpMGFFourLayerMasterWeld4D/SubExpMGFFourLayerMasterWeld4DForged1.lean:29:13: error: Application type mismatch: The argument
+  hv_bad
+has type
+  0 ≤ v
+but is expected to have type
+  0 < v
+in the application
+  bobkov_ledoux_poincare_subexp_mgf (linkHaar4D SU2Group (cube4 2)) X hX_meas hB hX_bdd hv_bad
+LEAN_RC=1

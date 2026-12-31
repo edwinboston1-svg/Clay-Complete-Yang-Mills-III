@@ -1,0 +1,4 @@
+import Aperanton.ThreeOrFourPrivateLinksInTheRemainingWilsonOctagonPredictions4D
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateOctagon.triple_price
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateOctagon.located
+#print axioms Aperanton.WilsonHaarContraction4D.PrivateOctagon.cost

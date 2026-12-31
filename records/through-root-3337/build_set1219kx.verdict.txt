@@ -1,0 +1,29 @@
+the set 1219kx: the root build of 2026-12-19 18:03:38 at HEAD 23bc5f5303 plus the modules and their root lines
+CB_RC=0
+37112:✔ [10845/10846] Built Aperanton (18s)
+37113:Build completed successfully (10846 jobs).
+error lines in the build: 0
+root 1546, LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D: 36311:✔ [9998/10846] Built Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1547, HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D: 37073:✔ [10763/10846] Built Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D (27s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 12 questions, 12 answers, 12 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1548, CovarianceOfTheArcExcessWithTheCoordinateOfSU2ByExactHaarMoments4D: 37074:✔ [10773/10846] Built Aperanton.CovarianceOfTheArcExcessWithTheCoordinateOfSU2ByExactHaarMoments4D (28s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 11 questions, 11 answers, 11 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1549, OneLinkCovarianceBoundOfSU2WithTheArcExcessByExactMoments4D: 37075:✔ [10777/10846] Built Aperanton.OneLinkCovarianceBoundOfSU2WithTheArcExcessByExactMoments4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 3 questions, 3 answers, 3 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1550, NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D: 37076:✔ [10786/10846] Built Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D (20s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 9 questions, 9 answers, 9 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1551, TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsFirstPart4D: 37109:✔ [10791/10846] Built Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsFirstPart4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 7 questions, 7 answers, 7 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1552, TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsSecondPart4D: 37110:✔ [10795/10846] Built Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsSecondPart4D (24s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 5 questions, 5 answers, 5 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom
+root 1553, ColdWindowOfSU2UpToFifteenHundredthsByExactMomentsOfTheArcExcess4D: 37111:✔ [10844/10846] Built Aperanton.ColdWindowOfSU2UpToFifteenHundredthsByExactMomentsOfTheArcExcess4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 4 questions, 4 answers, 4 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

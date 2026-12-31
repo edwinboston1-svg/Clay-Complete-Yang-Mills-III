@@ -1,0 +1,64 @@
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.signed_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.distance_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.distance_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.distance_le_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.pairCharge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.excess_le_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.clock_le_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.pairVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.scaled_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.varianceExcess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.squareSaving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.saving_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.pair_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.cumulative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.drift_from_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMagneticExcessAndTheReflectedWilsonPairAlongTheCrossings4D.actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

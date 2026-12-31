@@ -1,0 +1,8 @@
+the set 1220ldw: the root build of 2026-12-20 07:20:33 -05:00 at HEAD a548c42bc7 plus the module and its root line
+CB_RC=0
+✔ [10977/10978] Built Aperanton (18s)
+Build completed successfully (10978 jobs).
+error lines in the build: 0
+root 1685, LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D: ✔ [10239/10239] Built Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D (21s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 20 questions, 20 answers, 20 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

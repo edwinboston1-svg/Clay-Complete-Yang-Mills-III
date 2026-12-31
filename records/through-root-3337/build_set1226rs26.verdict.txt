@@ -1,0 +1,8 @@
+TwoSidedScalingOfTheFirstWilsonCrossings4D. start 2026-12-26 02:00:27 at 6750e53fb3
+CB_RC=0 (lake build Aperanton.TwoSidedScalingOfTheFirstWilsonCrossings4D)
+✔ [10533/10533] Built Aperanton.TwoSidedScalingOfTheFirstWilsonCrossings4D (21s)
+Build completed successfully (10533 jobs).
+2720 registered imports checked together. LEAN_RC=0 (rootcheck.set1226rs26.out)
+Axiom probe LEAN_RC=0. 9 answers. 9 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch in 1226rs26.fg.lean.
+SHA256 451cc8e07770498bf9d2450a2d682db7c618f82963d39e6957633138b55a6617

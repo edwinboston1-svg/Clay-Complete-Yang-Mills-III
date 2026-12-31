@@ -1,0 +1,17 @@
+'Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.turnedOn' depends on axioms: [propext, Quot.sound]
+'Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.patchLinks_turnedOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.measurePreserving_turnedOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.exp_half_le_of_box_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.exp_half_le_of_stapled_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChanceOfLeavingABoxAtEveryOutside4D.exp_half_le_of_stapled_box_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

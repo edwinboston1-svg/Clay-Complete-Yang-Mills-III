@@ -1,0 +1,142 @@
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.boxExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.boxFr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.torusDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.flatDiff_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.linkSq_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.linkSq_flat_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.sum_places_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.cubeSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.frameSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.cubeSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.frameSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.cubeSize_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.cubeSize_multiple_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.cubeSize_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.norm_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.coords_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.coords_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.coords_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.coords_zero_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.sum_sq_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.coords_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.framedReal_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.sum_cubeReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.cubeExcess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.cubeExcess_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.sum_torusDiff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.exists_flat_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.half_excess_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.vecSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.flatForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.vecSize_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.vecSize_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.vecSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.linPlaqCurl_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.meanReal_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.flatForm_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.flatForm_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.cubeSize_le_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.sum_cubes_links_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.sum_cubeSize_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.coarse_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.coarse_line_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.sum_starts_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.sq_lineLen_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.sum_lineSize_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSizesOfTheCubesAndOfTheLinesOfABlockStepArePaidByItsFlatForm4D.sum_lineSize_links_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

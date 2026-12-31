@@ -1,0 +1,88 @@
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.target_le_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.add_speed_le_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.inv_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.orbit_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.le_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.stepLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.stepLoss_of_stepBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.stepLossOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.cold_interval_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.orbit_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.starts_of_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.sum_inv_sq_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.starts_of_inv_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.exists_side_of_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.coldSchedule_of_cold_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.coldSchedule_of_crossing_and_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.exists_coldSchedule_on_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.wall_of_loss_and_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.escape_of_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.floor_of_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.escape_iff_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.antitoneOn_inv_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.coldSchedule_of_stepBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.coldSchedule_of_crossing_and_stepBound_on_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.coldSchedule_of_stepBound_and_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.wall_of_stepBound_and_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.exists_stepBound_of_advances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.coldSchedule_of_advances_and_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrbitsOfTheTwoLoopStepStayColdAndTheFloorThatExcludesAStallOfTheFirstCrossings4D.wall_of_advances_and_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

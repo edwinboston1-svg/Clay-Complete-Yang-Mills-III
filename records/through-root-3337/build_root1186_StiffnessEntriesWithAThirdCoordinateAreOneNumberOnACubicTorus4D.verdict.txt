@@ -1,0 +1,8 @@
+root 1186, StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D: the root build of 2026-12-11 04:57:01 at HEAD c1386582b9 plus the module and its root line
+CB_RC=0
+37140:✔ [10477/10479] Built Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D (19s)
+37141:✔ [10478/10479] Built Aperanton (17s)
+37142:Build completed successfully (10479 jobs).
+warning lines in the build that name the module: 0
+error lines in the build: 0
+probe: LEAN_RC=0, 17 statements, every axiom set inside [propext, Classical.choice, Quot.sound]

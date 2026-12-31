@@ -1,0 +1,6 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RayleighRatesAtLastColdUnboundedCold4D/RayleighRatesAtLastColdUnboundedCold4DForged3.lean:31:76: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+LEAN_RC=1

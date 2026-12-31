@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D/Forged_SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.lean:21:2: error: Type mismatch
+  le_taylor_two_of_deriv2_le hg hg' ε hv
+has type
+  g ε ≤ g 0 + g' 0 * ε + v * ε ^ 2 / 2
+but is expected to have type
+  g ε ≤ g 0 + g' 0 * ε + v * ε ^ 2 / 4
+LEAN_RC=1

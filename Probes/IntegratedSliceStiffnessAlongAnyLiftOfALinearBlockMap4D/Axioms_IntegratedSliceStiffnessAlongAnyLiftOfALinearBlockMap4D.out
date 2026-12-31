@@ -1,0 +1,25 @@
+'Aperanton.IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D.continuous_linBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D.linBlock_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D.continuous_fibreForceCoordLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D.hasDerivAt_blockKernelPotential_coordLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D.sum_mul_fibreForceCoordLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D.linBlock_boxMarginal_first_variation_along_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D.hasDerivAt_linBlock_fineForce_mean_along_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessAlongAnyLiftOfALinearBlockMap4D.linBlock_fineForce_mean_response_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

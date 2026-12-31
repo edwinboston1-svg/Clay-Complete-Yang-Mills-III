@@ -1,0 +1,49 @@
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.le_mul_sqrt_mul_sqrt_of_forall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.integrable_of_measurable_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.prob_sq_integral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.prob_two_mul_abs_cov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.prob_two_mul_mean_abs_mul_mean_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.prob_cov_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.density_mean_le_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.density_mean_abs_le_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.density_mean_abs_le_sqrt_of_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.two_mul_abs_weightCondFluctExpect_cov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.two_mul_weightCondFluctExpect_abs_mul_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.weightCondFluctExpect_cov_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.sq_weightCondFluctExpect_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.abs_levelMean_step_cov_le_second_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.abs_levelCov_le_second_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfALevelInSecondMomentsFromTheRelativeMixingOfItsStep4D.levelMean_indicator_mul_step_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

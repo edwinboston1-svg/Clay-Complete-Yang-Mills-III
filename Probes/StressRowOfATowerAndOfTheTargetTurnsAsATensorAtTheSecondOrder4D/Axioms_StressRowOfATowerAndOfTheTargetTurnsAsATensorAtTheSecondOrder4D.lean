@@ -1,0 +1,11 @@
+import Aperanton.StressRowOfATowerAndOfTheTargetTurnsAsATensorAtTheSecondOrder4D
+open Aperanton.StressRowOfTheTowerAtSecondOrder4D
+#print axioms row_signChanged_eq
+#print axioms latticeChannelObs4D_stress_eq
+#print axioms phi_chan_stress_eq
+#print axioms rowOf_signChanged_eq
+#print axioms towerTraceTerm
+#print axioms towerStressRow
+#print axioms tendsto_towerStressRow_linConf
+#print axioms towerStressRow_turns
+#print axioms towerStressRow_turn_entry_iff

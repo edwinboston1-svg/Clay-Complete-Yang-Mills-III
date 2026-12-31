@@ -1,0 +1,36 @@
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.reverse_tensor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.point_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.endpoint_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.box_at_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.in_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.compare_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.stress_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSidedStressBoxAndTheSignedWilsonLogResponse4D.signed_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

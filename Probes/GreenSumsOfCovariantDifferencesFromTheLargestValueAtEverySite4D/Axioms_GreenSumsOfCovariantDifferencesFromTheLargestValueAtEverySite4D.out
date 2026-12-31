@@ -1,0 +1,160 @@
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.sum_abs_choose_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.central_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.sum_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.sum_weights_div_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_pow_le_one_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.add_one_pow_mul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_add_one_pow_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_lazy_pow_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_walk_pow_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.shift_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_shift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.shift_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.shift_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.shift_commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.walk_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_walk_pow_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.sum_mul_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.heat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.heat_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.walk_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.heat_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.sum_mul_heat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.sum_heat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.abs_sign_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.sum_abs_heat_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.sum_inv_sqrt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.defect_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.defect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_sub_le_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_retreat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.defect_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.sum_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.size_fall_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.norm_evolve_spike_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.sum_size_fall_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.resolver_rise_sup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.face_le_of_force_sup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.resolver_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.mass_resolver_rise_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.late_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.late_block_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.sqrt_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.resolver_rise_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.resolver_rise_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.exists_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GreenSumsOfCovariantDifferencesFromTheLargestValueAtEverySite4D.face_le_of_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

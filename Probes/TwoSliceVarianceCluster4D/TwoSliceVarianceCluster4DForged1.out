@@ -1,0 +1,10 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/TwoSliceVarianceCluster4D/TwoSliceVarianceCluster4DForged1.lean:43:49: error: Application type mismatch: The argument
+  hA
+has type
+  exactAxis0Defect G R β N Ms < Real.log 3
+but is expected to have type
+  exactAxis0Defect G R β N Ms < Real.log 2
+in the application
+  @wilson_twoSlice_variance_cluster G inst✝¹¹ inst✝¹⁰ ?m.292 ?m.293 ?m.294 ?m.295 ?m.296 ?m.297 d R β hβ Ms ?m.300 N
+    ?m.301 L ?m.302 hA
+LEAN_RC=1

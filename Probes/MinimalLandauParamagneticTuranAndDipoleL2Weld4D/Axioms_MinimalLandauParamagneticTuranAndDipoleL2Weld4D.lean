@@ -1,0 +1,17 @@
+import Aperanton.MinimalLandauParamagneticTuranAndDipoleL2Weld4D
+
+open Matrix
+open scoped BigOperators
+open Aperanton Aperanton.LatticeGaugeModel4D
+open Aperanton.ElectricLatticeChainFormEverySliceRates4D
+open Aperanton.WeitzenbockLatticeGreenTent4D
+open Aperanton.MinimalLandauParamagneticTuranAndDipoleL2Weld4D
+
+#print axioms su2_minimalLandau_globalMax_divZero_and_gaugeInv
+#print axioms su2ParamagneticScore4_gaugeInv_abelianZero_and_su2Nonzero
+#print axioms probGibbsExpect_sq_ge_cov_sq_div
+#print axioms pinned_twistDeficit_le_diamag_sub_paramagnetic_cov_sq
+#print axioms wilson_linkLevel_submul_and_turan
+#print axioms vesFoilWeight_pos_strictMonoOn_and_violates_turan
+#print axioms tentAnnulus_curl_link_l2_le_inv_pow6_and_pow4
+#print axioms dipole_subGaussian_of_tentAnnulus_l2_and_coercivity

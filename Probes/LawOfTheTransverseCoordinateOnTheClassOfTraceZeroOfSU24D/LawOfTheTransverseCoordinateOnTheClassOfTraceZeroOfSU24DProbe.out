@@ -1,0 +1,5 @@
+'Aperanton.KantorovichRowProbe42.ka1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KantorovichRowProbe42.ka2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KantorovichRowProbe42.ka3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KantorovichRowProbe42.ka4' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

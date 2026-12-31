@@ -1,0 +1,112 @@
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.kerOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.heldWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.kerOf_mul_eq_of_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.kerOf_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.continuous_kerOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.kerOf_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.continuous_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.held_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.held_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.kerQuot_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.kerOf_exchange_of_regions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.fineScreens_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.kerStepWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.kerStepMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.stepStapledWeight_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.weightCondFluctExpect_held' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.stepSetCondExpectW_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.relativeW_zero_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.kerStepWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.kerStepMean_eq_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.abs_log_kerStepWeight_fourPoint_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.abs_log_kerStepWeight_fourPoint_le_of_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.abs_cov_kerStep_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkKernel.setMean_forall_rough_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.actNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.actFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkAction.continuous_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkAction.actNorm_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkAction.linkKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkAction.integral_kerOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkAction.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkAction.mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.LinkAction.mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.linkAction_stapled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AStepWithAnyLinkKernelIsAStepOfSharpnessZeroWhoseFineWeightHoldsTheKernel4D.kerOf_stapled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

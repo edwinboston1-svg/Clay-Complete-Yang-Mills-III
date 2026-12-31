@@ -1,0 +1,8 @@
+CenteredEnergyDifferencesOfTheSignedTransferHessian4D. start 2026-12-26 04:28:07 at cdc82c917b
+CB_RC=0 (lake build Aperanton.CenteredEnergyDifferencesOfTheSignedTransferHessian4D)
+✔ [10402/10402] Built Aperanton.CenteredEnergyDifferencesOfTheSignedTransferHessian4D (24s)
+Build completed successfully (10402 jobs).
+2753 registered imports within combined check of 2754. LEAN_RC=0 (rootcheck.set1226rs46.out)
+Axiom probe LEAN_RC=0. 17 answers. 17 within [propext, Classical.choice, Quot.sound], 0 axiom-free.
+Negative control LEAN_RC=1. One type mismatch for 1226rs46.fg.lean in combined control file.
+SHA256 37d5827b662010a0337d0d61c40045d31f7290b62a13d8b9f4dd32f382e34735

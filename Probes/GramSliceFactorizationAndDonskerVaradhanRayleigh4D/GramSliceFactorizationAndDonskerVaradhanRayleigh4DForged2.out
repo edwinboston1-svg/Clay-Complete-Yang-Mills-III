@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/GramSliceFactorizationAndDonskerVaradhanRayleigh4D/GramSliceFactorizationAndDonskerVaradhanRayleigh4DForged2.lean:39:2: error: Type mismatch
+  (gibbs_nonneg_and_donsker_varadhan_density (probHaar SU3Group) hp hp_nn hp_int hq hq_pos hq_int hΦ η).right.right
+has type
+  η * ∫ (ω : SU3Group), Φ ω * p ω ∂probHaar SU3Group ≤
+    densityKL (probHaar SU3Group) p q + Real.log (∫ (ω : SU3Group), Real.exp (η * Φ ω) * q ω ∂probHaar SU3Group)
+but is expected to have type
+  η * ∫ (g : SU3Group), Φ g * p g ∂probHaar SU3Group ≤
+    Real.log (∫ (g : SU3Group), Real.exp (η * Φ g) * q g ∂probHaar SU3Group)
+LEAN_RC=1

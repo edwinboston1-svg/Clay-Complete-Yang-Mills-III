@@ -1,0 +1,6 @@
+Pinned snapshot checked at dddda8d65aaadaa1052a399ab97504f51bcfffc4 index blob e20b51d97549a8d808c9e4c4fb6e8d409a469d12
+Verified historical import base 5a71b6337304359cf8847c13491aab4b11eaa033 304444803dbc0091c5af6d8208565789972279be 2913
+Verified historical import base c46b3b85bd091c6070755359f3ba6c2245ba09e9 65d4ca08acaf8b5dbdd671bdc612523d2fcabb50 2916
+Verified historical import base f527b2be90d62fd254f1927b03c4af5c426dd7eb ada4d6bf04ca40bec2970da93121464d8a5f8447 2917
+Snapshot patch checked forward, bytes and reverse in scratch, imports 2927 to 2930
+Original patch unchanged. No changes in live III. No Lean run.

@@ -1,0 +1,8 @@
+the set 1221t162: the root build of 2026-12-20 22:19:54 at HEAD 276b0decd7 plus the module and its root line
+CB_RC=0
+37105:✔ [11187/11188] Built Aperanton (17s)
+37106:Build completed successfully (11188 jobs).
+error lines in the build: 0
+root 1895, TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D: 37104:✔ [11186/11188] Built Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D (19s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 18 questions, 18 answers, 18 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

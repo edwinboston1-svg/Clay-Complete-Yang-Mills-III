@@ -1,0 +1,24 @@
+'Aperanton.SignedMasksAndTheStressBudgetAtCouplingPower1264D.short_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMasksAndTheStressBudgetAtCouplingPower1264D.short_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMasksAndTheStressBudgetAtCouplingPower1264D.drift_126' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMasksAndTheStressBudgetAtCouplingPower1264D.masks_126' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMasksAndTheStressBudgetAtCouplingPower1264D.unweighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMasksAndTheStressBudgetAtCouplingPower1264D.interval_126' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMasksAndTheStressBudgetAtCouplingPower1264D.log_budget_126' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedMasksAndTheStressBudgetAtCouplingPower1264D.joint_126' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

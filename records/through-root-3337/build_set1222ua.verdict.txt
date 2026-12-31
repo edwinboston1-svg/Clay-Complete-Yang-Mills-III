@@ -1,0 +1,7 @@
+the set 1222ua: built with 5 other module(s) by one lake build on 2026-12-28, landed at HEAD 8427515e3c (build_vf_1228_0915.out); the root file is not rebuilt
+CB_RC=0 (lake build Aperanton.AFunctionWithoutAPreferredGaugeIsSmallNearTheUnitFieldByItsSecondDerivatives4D Aperanton.TheSumOfALocalFunctionOverAllMovesOfATorusSeesTwoFarChangesSeparately4D Aperanton.ALinkInTheGaugeOfACombNearTheUnitIsASumOfLinksUpToASquare4D Aperanton.TheFourPointsOfAParallelogramAreARingWithASizeThatWeighsTheirDifferences4D Aperanton.TheSquaresOfWeightedSumsOfTheLinksOfABoxAreBoundedByThePlaquettesNearIt4D Aperanton.APlaquetteOfACleanFieldIsBoundedByTheSquaresOfTheBoxesNearIt4D)
+18197:✔ [10644/10650] Built Aperanton.TheFourPointsOfAParallelogramAreARingWithASizeThatWeighsTheirDifferences4D (24s)
+18202:Build completed successfully (10650 jobs).
+lines of the build that begin with error, warning or info and name the module: 0
+the root file of HEAD with the lines of all 6 built module(s) (3152 import lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.vf_1228_0915.out); roots of HEAD left out because they have no compiled file here: 0: 
+TheFourPointsOfAParallelogramAreARingWithASizeThatWeighsTheirDifferences4D: probe LEAN_RC=0, 42 questions, 42 answers, 42 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

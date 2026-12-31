@@ -1,0 +1,13 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged11.lean:9:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged11.lean:10:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged11.lean:14:2: error: Type mismatch
+  (discontinuousDegenerateTube_refused_by_cp10 su3IsCompactConnectedSimpleLieGroup).right
+has type
+  ¬∃ Q, ∀ y ∈ ForwardCone4D, Q.U_tube 0 y = 0
+but is expected to have type
+  ∃ Q, ∀ y ∈ ForwardCone4D, Q.U_tube 0 y = 0
+LEAN_RC=1

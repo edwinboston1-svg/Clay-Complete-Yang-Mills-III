@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RegionConditionalExpectation4D/RegionConditionalExpectation4DForged1.lean:35:62: error: Application type mismatch: The argument
+  hH_ext
+has type
+  ∀ (U₁ U₂ : Link4D N → G), (∀ (e : Link4D N), P e → U₁ e = U₂ e) → H U₁ = H U₂
+but is expected to have type
+  ∀ (U₁ U₂ : Link4D N → G), (∀ (e : Link4D N), ¬P e → U₁ e = U₂ e) → H U₁ = H U₂
+in the application
+  ymExpect4D_mul_regionCondExpect_eq G hs β P hH_cont hΦ_cont hH_ext
+LEAN_RC=1

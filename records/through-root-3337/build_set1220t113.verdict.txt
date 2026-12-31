@@ -1,0 +1,8 @@
+the set 1220t113: the root build of 2026-12-20 19:16:58 at HEAD e4f80e7c22 plus the module and its root line
+CB_RC=0
+37105:✔ [11145/11146] Built Aperanton (20s)
+37106:Build completed successfully (11146 jobs).
+error lines in the build: 0
+root 1853, TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D: 37104:✔ [11144/11146] Built Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D (22s)
+  warning lines in the build that name the module: 0
+  probe: LEAN_RC=0, 20 questions, 20 answers, 20 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

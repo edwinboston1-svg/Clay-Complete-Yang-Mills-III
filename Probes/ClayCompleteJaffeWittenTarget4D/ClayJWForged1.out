@@ -1,0 +1,7 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/ClayCompleteJaffeWittenTarget4D/ClayJWForged1.lean:14:2: error: Type mismatch
+  G0
+has type
+  GroundedYangMills4D SU3Group su3IsCompactConnectedSimpleLieGroup
+but is expected to have type
+  ClayCompleteYangMills4D SU3Group su3IsCompactConnectedSimpleLieGroup
+LEAN_RC=1

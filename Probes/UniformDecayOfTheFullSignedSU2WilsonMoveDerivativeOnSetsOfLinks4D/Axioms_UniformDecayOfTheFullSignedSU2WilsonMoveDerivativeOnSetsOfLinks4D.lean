@@ -1,0 +1,7 @@
+import Aperanton.UniformDecayOfTheFullSignedSU2WilsonMoveDerivativeOnSetsOfLinks4D
+
+#print axioms Aperanton.WilsonConditionalResponse.half_resampling
+#print axioms Aperanton.WilsonConditionalResponse.impact_price
+#print axioms Aperanton.WilsonConditionalResponse.star_product_rate
+#print axioms Aperanton.WilsonConditionalResponse.star_product
+#print axioms Aperanton.WilsonConditionalResponse.move_derivative_product

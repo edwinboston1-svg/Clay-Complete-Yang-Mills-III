@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/DressedBlockedTheory4D/DressedBlockedTheory4DForged3.lean:37:48: error: Application type mismatch: The argument
+  hβ_bad
+has type
+  betaUVFloor G L ≤ T.β_orth
+but is expected to have type
+  betaUVFloor G L + 2 * oneLoopBetaShift2 G L ≤ T.β_orth
+in the application
+  blockTheory_step_dressedTube G L hLc T htube hβ_bad
+LEAN_RC=1

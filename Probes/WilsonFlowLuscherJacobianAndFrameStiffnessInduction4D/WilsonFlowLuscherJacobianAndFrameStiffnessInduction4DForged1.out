@@ -1,0 +1,17 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/WilsonFlowLuscherJacobianAndFrameStiffnessInduction4D/WilsonFlowLuscherJacobianAndFrameStiffnessInduction4DForged1.lean:56:27: error: Application type mismatch: The argument
+  hVar_nn
+has type
+  0 ≤
+    ∫ (ω : (Link4D fun x ↦ 2) → SUNGroup 3),
+      (O ω - ∫ (ω' : (Link4D fun x ↦ 2) → SUNGroup 3), O ω' ∂linkHaar4D (SUNGroup 3) fun x ↦ 2) ^
+        2 ∂linkHaar4D (SUNGroup 3) fun x ↦ 2
+but is expected to have type
+  0 <
+    ∫ (ω : (Link4D fun x ↦ 2) → SUNGroup 3),
+      (O ω - ∫ (ω' : (Link4D fun x ↦ 2) → SUNGroup 3), O ω' ∂linkHaar4D (SUNGroup 3) fun x ↦ 2) ^
+        2 ∂linkHaar4D (SUNGroup 3) fun x ↦ 2
+in the application
+  @cramerRao_stiffness_upper_and_flowedPullbackIBP ((Link4D fun x ↦ 2) → SUNGroup 3) inferInstance
+    (linkHaar4D (SUNGroup 3) fun x ↦ 2) hprob O zf zf zf wf hO hz hO2 hz2 hOz hz hOz hint0 hibp0 κ κ 0 hbel0 hdO0
+    hVar_nn
+LEAN_RC=1

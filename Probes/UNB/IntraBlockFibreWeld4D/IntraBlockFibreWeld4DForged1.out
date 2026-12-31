@@ -1,0 +1,12 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/UNB/IntraBlockFibreWeld4D/IntraBlockFibreWeld4DForged1.lean:62:79: error: Application type mismatch: The argument
+  hElf_h_bad
+has type
+  |∫ (U : Link4D (boxHalf4D L_cur) → G), E_lf_h U ∂linkHaar4D G (boxHalf4D L_cur)| ≤
+    1 / 2 * (z_half * dressedPartition4D G s β c_rect (boxHalf4D L_cur) fun U' ↦ K_base_h U' + R_wrap_h U')
+but is expected to have type
+  |∫ (U : Link4D (boxHalf4D L_cur) → G), E_lf_h U ∂linkHaar4D G (boxHalf4D L_cur)| ≤
+    1 / 5120 * (z_half * dressedPartition4D G s β c_rect (boxHalf4D L_cur) fun U' ↦ K_base_h U' + R_wrap_h U')
+in the application
+  peierls_additive_dressedSwapDefect4D_bridge G hs β c_rect hPh_cont hPf_cont hKb_h_cont hRw_h_cont hKb_f_cont
+    hRw_f_cont hz_half hPh_eq hPf_eq hRw_h_bd hRw_f_bd hElf_h_bad
+LEAN_RC=1

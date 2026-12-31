@@ -1,0 +1,6 @@
+'Aperanton.ThirdFloorOfTheFourKindTower4D.fourKindTower_curvDiff_floor_on_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdFloorOfTheFourKindTower4D.fourKindTower_weyl_excited_of_curvDiff_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

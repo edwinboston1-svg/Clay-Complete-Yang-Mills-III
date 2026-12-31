@@ -1,0 +1,25 @@
+import Aperanton.TheSignedWilsonWallAtEachHeldOriginOfASeparatedTuple4D
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn.next
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn.partition
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn.total
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn.test
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn.center
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn.observed
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn.masked
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn.both
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn.run
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn.variance
+#print axioms Aperanton.HeldOriginWilson4D.shiftOn.wall
+#print axioms Aperanton.HeldOriginWilson4D.origin
+#print axioms Aperanton.HeldOriginWilson4D.selected
+#print axioms Aperanton.HeldOriginWilson4D.uniform_singleton
+#print axioms Aperanton.HeldOriginWilson4D.all_centers
+#print axioms Aperanton.PinnedHeadTest4D.five_pairs
+#print axioms Aperanton.PinnedHeadTest4D.original_charge
+#print axioms Aperanton.PinnedHeadTest4D.distinct_inputs
+#print axioms Aperanton.PinnedHeadTest4D.outside_fixed
+#print axioms Aperanton.PinnedHeadTest4D.child_average
+#print axioms Aperanton.PinnedHeadTest4D.mass_append
+#print axioms Aperanton.WilsonAngularCurrentsAtOnePinnedTrial4D.both_miss
+#print axioms Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.eventually_uvAnnulusRadius

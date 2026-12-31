@@ -1,0 +1,9 @@
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CorrelatorAsymptoticFreedomTarget4D/CorrelatorAsymptoticFreedomTarget4DForged4.lean:24:43: error: Application type mismatch: The argument
+  hbad
+has type
+  0 ≤ Λ
+but is expected to have type
+  0 < Λ
+in the application
+  clayCompleteCorrelator_of_latticeTyped Q hbad
+LEAN_RC=1

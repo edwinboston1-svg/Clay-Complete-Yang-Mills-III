@@ -1,0 +1,79 @@
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.stapledLinkDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.stapledLinkDeficit_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.sum_canonicalLieBasis_stapledFibrePair_sq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.sum_canonicalLieBasis_weighted_second_variation_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.sum_canonicalLieBasis_freeEnergy_hessianTrace_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.stapledLinkAct_exitMove_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.simpleLie_exists_noncommuting_basis_generator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.bandStepDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.iterBandStepDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.fourDim_band_crossing_of_pos_decrement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.abelian_zero_decrement_stalls_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.fiveDim_doubling_diverges_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.softTailSharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.softTailSharpness_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.twoHundredFiftySix_mul_softAlpha_softTailSharpness_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.softTailTopWindowSeq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.softTailPrefactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.softTailCutoffDepth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.softTailUniformOscBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.baseCellsOsc_softTailTopWindow_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.SoftTailTopWindowPinnedMismatchHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.unboundedCold_of_softTailTopWindow_pinnedMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS24D.oneColdBox_S2_of_softTailTopWindow_pinnedMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS2Probe.probe_su2_basis_stapled_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS2Probe.probe_su2_noncomm_and_band_trichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GlobalConjugationSchurAdjointSofteningAndBandS2Probe.probe_su2_softTail_baseCells_and_S2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
